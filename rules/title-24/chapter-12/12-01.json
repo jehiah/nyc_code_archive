@@ -1,0 +1,67 @@
+{
+  "id": "rules/24/12-01",
+  "code": "rules",
+  "cite": "12-01",
+  "citation": "24 RCNY § 12-01",
+  "file": "title-24/chapter-12/12-01.json",
+  "heading": "Introduction, Scope and Applicability.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "Window Falls Prevention"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "When any law, regulation, or order, including, but not limited to, § 27-2043.1 of the Administrative Code of the City of New York (“Administrative Code”) and 24 RCNY Health Code § 131.15, requires the installation of “window guards” in certain dwelling units and public areas of multiple dwellings, window fall prevention devices that are constructed and installed in accordance with the specifications set forth in this Chapter, and that are registered with the Department of Health and Mental Hygiene, must be used."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-01-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-07-23",
+        "effective": "2026-01-01"
+      }
+    ],
+    "note": "(Added City Record 7/23/2025, eff. 1/1/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2043.1"
+    },
+    {
+      "code": "rules",
+      "cite": "131.15"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-104061.xml",
+    "record_id": "0-0-0-154243",
+    "sequence": 52346,
+    "version": "2996"
+  }
+}

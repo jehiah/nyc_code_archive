@@ -1,0 +1,75 @@
+{
+  "id": "rules/49/2-05",
+  "code": "rules",
+  "cite": "2-05",
+  "citation": "49 RCNY § 2-05",
+  "file": "title-49/chapter-2/2-05.json",
+  "heading": "Reproduction Services – Audio-Visual Materials.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "49",
+      "heading": "Department of Records and Information Services"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Municipal Archives Research Service and Copy Fee Schedule"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "No charge",
+          "Low-resolution digital file of any moving image or sound recording previously digitized, per title."
+        ],
+        [
+          "$50.00",
+          "Low-resolution digital file of a moving image or sound recording digitized on demand, per title."
+        ],
+        [
+          "$100.00",
+          "High-resolution non-watermarked digital file of a moving image or sound-recording, digitized on demand, per title."
+        ],
+        [
+          "Ask for quote",
+          "Digitization of motion picture film, videotape, sound recording or other analog format when in-house reformatting is unavailable."
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-05-05",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-04-05",
+        "effective": "2022-05-05"
+      }
+    ],
+    "note": "(Amended City Record 4/5/2022, eff. 5/5/2022)"
+  },
+  "source": {
+    "file": "0-0-0-84554.xml",
+    "record_id": "0-0-0-132788",
+    "sequence": 100011,
+    "version": "2225"
+  }
+}

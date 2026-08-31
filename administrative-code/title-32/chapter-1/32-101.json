@@ -1,0 +1,129 @@
+{
+  "id": "administrative-code/32-101",
+  "code": "administrative code",
+  "cite": "32-101",
+  "citation": "NYC Admin. Code § 32-101",
+  "file": "title-32/chapter-1/32-101.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "32",
+      "heading": "Labor and Employment"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Office of Labor Standards"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "As used in this chapter, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Commissioner. The term “commissioner” means the commissioner of consumer and worker protection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Department. The term “department” means the department of consumer and worker protection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Designated citywide languages. The term “designated citywide languages” has the same meaning as set forth in section 23-1101."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Employee. The term “employee” has the same meaning as set forth in section 20-912."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Employer. The term “employer” has the same meaning as set forth in section 20-912."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Mobile application. The term “mobile application” means a type of application software designed to run on a mobile device, such as a smartphone or tablet computer."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Temporary languages. The term “temporary languages” has the same meaning as set forth in section 23-1105."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Temporary protected status. The term “temporary protected status” has the same meaning as set forth in section 1254a of title 8 of the United States code."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2016,
+      "number": 98,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 161,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-01-02",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2016,
+          "number": 98,
+          "state": false
+        },
+        "date": "2016-08-31",
+        "effective": "2017-02-27"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 161,
+          "state": false
+        },
+        "date": "2023-12-03",
+        "effective": "2024-01-02"
+      }
+    ],
+    "note": "(L.L. 2016/098, 8/31/2016, eff. 2/27/2017; Am. L.L. 2023/161, 12/3/2023, eff. 1/2/2024)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "23-1101"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-912"
+    },
+    {
+      "code": "administrative code",
+      "cite": "23-1105"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-111456.xml",
+    "record_id": "0-0-0-111457",
+    "sequence": 144227,
+    "version": "1959"
+  }
+}

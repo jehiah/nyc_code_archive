@@ -1,0 +1,193 @@
+{
+  "id": "administrative-code/1613.3.3",
+  "code": "administrative code",
+  "cite": "1613.3.3",
+  "citation": "NYC Admin. Code § 1613.3.3",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1613/1613.3.3.json",
+  "heading": "Site coefficients and adjusted maximum considered earthquake spectral response acceleration parameters.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1613",
+      "heading": "Earthquake Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The maximum considered earthquake spectral response acceleration for short periods, S MS , and at 1-second period, S M1 , adjusted for site class effects shall be determined by Equations 16-44 and 16-45, respectively:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "S MS = F a S s (Equation 16-44)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "S M1 = F v S 1 (Equation 16-45)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "F a = Site coefficient defined in Table 1613.3.3(1)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "F v = Site coefficient defined in Table 1613.3.3(2)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "S s = The mapped MCER spectral accelerations for short periods as determined in Section 1613.3.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "S 1 = The mapped MCER spectral accelerations for a 1-s period as determined in Section 1613.3.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: When electronic values of mapped acceleration parameters are used as per Section 1613.3.1 of this code, the site coefficients, F a and F v , cannot be taken from Tables 1613.3.3(1) and 1613.3.3(2) of this code. Rather, general procedures in Chapter 11 of ASCE 7 shall be followed to determine F a and F v ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1613.3.3(1) Values of Site Coefficient F a as a Function of Site Class and Mapped Spectral Response Acceleration at Short Periods (S S ) a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Site Class",
+          "F a"
+        ],
+        [
+          "A",
+          "0.80"
+        ],
+        [
+          "B (V s measured)",
+          "0.90"
+        ],
+        [
+          "B (V s unmeasured)",
+          "1.00"
+        ],
+        [
+          "C",
+          "1.30"
+        ],
+        [
+          "D",
+          "1.57"
+        ],
+        [
+          "E",
+          "2.28"
+        ],
+        [
+          "F",
+          "Note a"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Site-specific geotechnical investigation and dynamic site response analyses shall be performed to determine appropriate values, except that for structures with periods of vibration equal or less than 0.5 second, values of F a for liquefiable soils are permitted to be taken equal to the values for the site class determined without regard to liquefaction in Section 1613.3.4.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1613.3.3(2) Values of Site Coefficient F v as a Function of Site Class and Mapped Spectral Response Acceleration at 1-Second Period ( S 1 ) a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Site Class",
+          "F v"
+        ],
+        [
+          "A",
+          "0.80"
+        ],
+        [
+          "B (V s measured)",
+          "0.90"
+        ],
+        [
+          "B (V s unmeasured)",
+          "1.00"
+        ],
+        [
+          "C",
+          "1.50"
+        ],
+        [
+          "D",
+          "2.40"
+        ],
+        [
+          "E",
+          "4.20"
+        ],
+        [
+          "F",
+          "Note a"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Site-specific geotechnical investigation and dynamic site response analyses shall be performed to determine appropriate values, except that for structures with periods of vibration equal or less than 0.5 second, values of F v for liquefiable soils are permitted to be taken equal to the values for the site class determined without regard to liquefaction in Section 1613.3.4.1."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177821",
+    "sequence": 99480,
+    "version": "1254"
+  }
+}

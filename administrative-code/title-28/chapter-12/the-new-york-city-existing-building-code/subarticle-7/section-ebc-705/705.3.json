@@ -1,0 +1,99 @@
+{
+  "id": "administrative-code/705.3",
+  "code": "administrative code",
+  "cite": "705.3",
+  "citation": "NYC Admin. Code § 705.3",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-7/section-ebc-705/705.3.json",
+  "heading": "Live loads.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Structural"
+    },
+    {
+      "level": "section",
+      "designator": "EBC 705",
+      "heading": "Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Uniform and concentrated live loads shall be in conformance with Section 1607 of the New York City Building Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: For buildings or portions thereof designed to live load criteria in effect prior to July 1, 2008, that are not being modified or structurally altered, design uniform live loads shown in Table 705.3 shall be permitted."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 705.3 Minimum Design Live Loads for Buildings Constructed in Accordance with 1968building Code or Building Code Predating 1968 (Occupancy classifications are as defined by the New York City Building Code)"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "LIVE LOAD OCCUPANCY",
+          "MINIMUM DESIGN LIVE LOAD (PSF)"
+        ],
+        [
+          "Commercial Space - Corridors (Above Ground Floor)",
+          "75"
+        ],
+        [
+          "Manufacturing",
+          "100"
+        ],
+        [
+          "Marquees",
+          "60"
+        ],
+        [
+          "Storage (Light)",
+          "100"
+        ],
+        [
+          "Storage (Heavy)",
+          "150"
+        ],
+        [
+          "Wholesale Stores",
+          "100"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-241703",
+    "sequence": 126900,
+    "version": "2413"
+  }
+}

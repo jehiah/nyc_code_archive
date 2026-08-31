@@ -1,0 +1,100 @@
+{
+  "id": "administrative-code/909.6.2",
+  "code": "administrative code",
+  "cite": "909.6.2",
+  "citation": "NYC Admin. Code § 909.6.2",
+  "file": "title-28/chapter-7/article-701/subarticle-9/section-bc-909/909.6.2.json",
+  "heading": "Maximum pressure difference.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    },
+    {
+      "level": "section",
+      "designator": "BC 909",
+      "heading": "Smoke Control Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The maximum air pressure difference across a smoke barrier shall be determined by required door-opening or closing forces. The actual force required to open exit doors when the system is in the smoke control mode shall be in accordance with Section 1010.1.3. Opening and closing forces for other doors shall be determined by standard engineering methods for the resolution of forces and reactions. The calculated force to set a side-hinged, swinging door in motion shall be determined by:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "F = F dc + K(WA D P)/2(W-d) (Equation 9-1)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A = Door area, square feet (m 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d = Distance from door handle to latch edge of door, feet (m)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "F = Total door opening force, pounds (N)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "F dc = Force required to overcome closing device, pounds (N)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "K = Coefficient 5.2 (1.0)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "W = Door width, feet (m)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D P = Design pressure difference, inches of water (Pa)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-172246",
+    "sequence": 93822,
+    "version": "1254"
+  }
+}

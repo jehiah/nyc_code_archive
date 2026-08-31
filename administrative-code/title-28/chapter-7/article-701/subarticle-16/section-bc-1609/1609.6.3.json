@@ -1,0 +1,70 @@
+{
+  "id": "administrative-code/1609.6.3",
+  "code": "administrative code",
+  "cite": "1609.6.3",
+  "citation": "NYC Admin. Code § 1609.6.3",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1609/1609.6.3.json",
+  "heading": "Design wind load cases.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1609",
+      "heading": "Wind Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The main windforce-resisting system of buildings, whose wind loads have been determined pursuant to Section 1609.6.1, shall be designed for wind load cases as defined below:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Case 1. Full design wind pressure acting on the projected area perpendicular to each principal axis of the structure, considered separately along each principal axis."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Case 2. Seventy-five percent of the design wind pressure acting on the projected area perpendicular to each principal axis of the structure to be applied eccentric to the center of the exposure with eccentricity equal to 15 percent of the exposure width, considered separately for each principal direction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Case 3. Wind loading as defined in Case 1 for each orthogonal direction, but considered to act simultaneously at 75 percent of the specified value."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177734",
+    "sequence": 99393,
+    "version": "1254"
+  }
+}

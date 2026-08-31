@@ -1,0 +1,60 @@
+{
+  "id": "administrative-code/1104.4.2",
+  "code": "administrative code",
+  "cite": "1104.4.2",
+  "citation": "NYC Admin. Code § 1104.4.2",
+  "file": "title-28/chapter-8/article-801/subarticle-11/section-mc-1104/1104.4.2.json",
+  "heading": "Communicating spaces.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "11",
+      "heading": "Refrigeration"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1104",
+      "heading": "System Application Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where an evaporator or condenser is located in an air duct system, the volume of the smallest, enclosed occupied space served by the duct system shall be used to determine the maximum allowable quantity of refrigerant in the system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: If airflow to any enclosed space cannot be reduced below one-quarter of its maximum, the entire space served by the air duct system shall be used to determine the maximum allowable quantity of refrigerant in the system."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-195700",
+    "sequence": 117913,
+    "version": "1254"
+  }
+}

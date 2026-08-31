@@ -1,0 +1,60 @@
+{
+  "id": "administrative-code/709.1",
+  "code": "administrative code",
+  "cite": "709.1",
+  "citation": "NYC Admin. Code § 709.1",
+  "file": "title-28/chapter-8/article-801/subarticle-7/section-mc-709/709.1.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Combustion, Ventilation, and Dilution Air"
+    },
+    {
+      "level": "section",
+      "designator": "MC 709",
+      "heading": "Opening Obstructions"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The required size of openings for combustion, ventilation, and dilution air shall be based on the net free area of each opening. The net free area of an opening shall be that specified by the manufacturer of the opening covering. In the absence of such information, openings covered with metal louvers shall be deemed to have a net free area of 60 percent of the area of the opening, and openings covered with wood louvers shall be deemed to have a net free area of 10 percent of the area of the opening. Louvers and grills shall be fixed in the open position."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Operable louvers shall be interlocked with the appliance so that they are proven to be in the full open position prior to main burner ignition and during main burner operation. Means shall be provided to prevent the main burner from igniting if the louvers fail to open during burner startup and to shut down the main burner if the louvers close during operation."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-194772",
+    "sequence": 116958,
+    "version": "1254"
+  }
+}

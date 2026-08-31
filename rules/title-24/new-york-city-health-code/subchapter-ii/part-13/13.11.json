@@ -1,0 +1,102 @@
+{
+  "id": "rules/24/13.11",
+  "code": "rules",
+  "cite": "13.11",
+  "citation": "24 RCNY § 13.11",
+  "file": "title-24/new-york-city-health-code/subchapter-ii/part-13/13.11.json",
+  "heading": "High-Containment Research Laboratories: Registration.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "II",
+      "heading": "Control of Disease"
+    },
+    {
+      "level": "part",
+      "designator": "13",
+      "heading": "Laboratories"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Registration. Every person operating a high-containment research laboratory in the City of New York must register such laboratory with the Department. Registrations will expire and must be renewed every three years. An entity or person registering with the Department must provide all the information requested by the Department on the registration form, including but not limited to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Name, address and other contact information for the officers or persons in control of the operating entity;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Locations and biosafety level rating or ratings for each research laboratory operated by the registering entity;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Name, title and contact information of at least two designated persons who are individuals at the research laboratory designated to submit to the Department the reports required by 24 RCNY Health Code § 13.13, provided that one such designated person is the manager or other person in control of the research laboratory biosafety committee; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "A listing of all biological agents stored or used in each high-containment research laboratory at the time of registration. The listing must include the parent strain of the agent and any derivative strains identified by the high-containment research laboratory as having unique virulence or pathogenic potential."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "New facilities. Any person intending to operate a new high-containment research laboratory must register such laboratory according to this section before such laboratory commences operation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Changes in registration information. The registrant must notify the Department within thirty (30) calendar days of any changes to the information provided on the registration form that pertains to any select agent or high-risk agent."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-12-12",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-06-15",
+        "effective": "2016-12-12"
+      }
+    ],
+    "note": "(Added City Record 6/15/2016, eff. 12/12/2016)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "13.13"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-44525",
+    "sequence": 54184,
+    "version": "1945"
+  }
+}

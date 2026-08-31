@@ -1,0 +1,140 @@
+{
+  "id": "rules/1/6008-02",
+  "code": "rules",
+  "cite": "6008-02",
+  "citation": "1 RCNY § 6008-02",
+  "file": "title-1/chapter-6000/6008-02.json",
+  "heading": "Referenced Standards.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "6000",
+      "heading": "Fuel Gas Code"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Pursuant to § 28-103.19 of the New York City Administrative Code, delete and replace the following reference standards as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Reference standards ANSI Z21.5.1/CSA 7.1, ANSI Z21.5.2/CSA 7.2, ANSI Z21.10.1/CSA 4.1, ANSI Z21. 13/CSA 4.9, ANSI Z21.18/CSA 6.3, ANSI Z21.40.1/CGA 2.9, ANSI Z21.40.2/CGA 2.92, ANSI Z21.42, ANSI Z21.54, ANSI Z21.58/CSA 1.6, and ANSI Z83.11/CSA 1.8 as added by Section FGC 802 of the New York City Fuel Gas Code are hereby deleted and new ANSI Z21.5.1/CSA 7.1, ANSI Z21.5.2/CSA 7.2, ANSI Z21.10.1/CSA 4.1, ANSI Z21. 13/CSA 4.9, ANSI Z21.18/CSA 6.3, ANSI Z21.40.1/CGA 2.9, ANSI Z21.40.2/CGA 2.92, ANSI Z21.42, ANSI Z21.54, ANSI Z21.58/CSA 1.6, and ANSI Z83.11/CSA 1.8 are added to read as follows:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "ANSI",
+          "American National Standards Institute 25 West 43rd Street, Fourth Floor New York, NY 10036",
+          ""
+        ],
+        [
+          "Standard Reference Number",
+          "Title",
+          "Referenced in code section number"
+        ],
+        [
+          "Z21.5.1/CSA 7.1 -2017",
+          "Gas Clothes Dryers, Volume I, Type 1 Clothes Dryers",
+          "613.1"
+        ],
+        [
+          "Z21.5.2/CSA 7.2 -2016",
+          "Gas Clothes Dryers, Volume II, Type 2 Clothes Dryers",
+          "613.1, 614.3"
+        ],
+        [
+          "Z21.10.1/CSA 4.1 -2013",
+          "Gas Water Heaters - Volume I, Storage Water Heaters with Input Ratings Of 75,000 Btu Per Hour Or Less",
+          "624.1"
+        ],
+        [
+          "Z21. 13/CSA 4.9 -2014",
+          "Gas-Fired Low Pressure Steam And Hot Water Boilers",
+          "631.1"
+        ],
+        [
+          "Z21.18/CSA 6.3 -2007 (R2016)",
+          "Gas Appliance Pressure Regulators",
+          "410.3"
+        ],
+        [
+          "Z21.40.1/CGA 2.9 -96 (R2017)",
+          "Gas-Fired, Heat Activated Air Conditioning and Heat Pump Appliances",
+          "627.1"
+        ],
+        [
+          "Z21.40.2/CGA 2.92 -96 (R2017)",
+          "Gas-Fired, Work Activated Air-Conditioning and Heat Pump Appliances (Internal Combustion)",
+          "627.1"
+        ],
+        [
+          "Z21.42 -2013 (R2018)",
+          "Gas-Fired Illuminating Appliances",
+          "628.1"
+        ],
+        [
+          "Z21.54 -2002 (R2007) & Addenda 2009",
+          "Gas Hose Connectors For Portable Outdoor Gas-Fired Appliances",
+          "411.1"
+        ],
+        [
+          "Z21.58/CSA 1.6 -2015",
+          "Outdoor Cooking Gas Appliances",
+          "623.1"
+        ],
+        [
+          "Z83.11/CSA 1.8 -2016",
+          "Gas Food Service Equipment",
+          "623.1"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-12-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-11-15",
+        "effective": "2023-12-15"
+      }
+    ],
+    "note": "(Added City Record 11/15/2023, eff. 12/15/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-103.19"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-6104.xml",
+    "record_id": "0-0-0-144668",
+    "sequence": 8146,
+    "version": "2641"
+  }
+}

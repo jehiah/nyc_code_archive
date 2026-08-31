@@ -1,0 +1,198 @@
+{
+  "id": "administrative-code/1009.2",
+  "code": "administrative code",
+  "cite": "1009.2",
+  "citation": "NYC Admin. Code § 1009.2",
+  "file": "title-28/chapter-8/article-801/subarticle-10/section-mc-1009/1009.2.json",
+  "heading": "Closed-type expansion tanks.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "10",
+      "heading": "Boilers, Water Heaters and Pressure Vessels"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1009",
+      "heading": "Hot Water Boiler Expansion Tank"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Closed-type expansion tanks shall be installed in accordance with the manufacturer's instructions. Expansion tanks for systems designed to have an operating pressure in excess of 30 psi (205.8 kPa) shall be constructed and certified in accordance with the ASME Boiler and Pressure Vessel Code. The size of the tank shall be based on the capacity of the hot-water-heating system. The minimum size of the tank shall be determined in accordance with the following equation where all necessary information is known:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "V t",
+          "=",
+          "(0.00041T - 0.0466)V s",
+          "(Equation 10-1)"
+        ],
+        [
+          "(P a /P f ) - (P a /P o )"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "V t",
+          "=",
+          "(0.000738T - 0.03348)V s"
+        ],
+        [
+          "(P a /P f ) - (P a /P o )"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "V t",
+          "=",
+          "Minimum volume of tanks (gallons) (L)."
+        ],
+        [
+          "V s",
+          "=",
+          "Volume of system, not including expansion tanks (gallons) (L)."
+        ],
+        [
+          "T",
+          "=",
+          "Average operating temperature (°F) (°C)."
+        ],
+        [
+          "P a",
+          "=",
+          "Atmospheric pressure (psi) (kPa)."
+        ],
+        [
+          "P f",
+          "=",
+          "Fill pressure (psi) (kPa)."
+        ],
+        [
+          "P o",
+          "=",
+          "Maximum operating pressure (psi) (kPa)."
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Where all necessary information is not known, the minimum size of the tank shall be determined from Table 1009.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1009.2 Closed-Type Expansion Tank Sizing"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "System Volume in Gallons",
+          "Tank Capacities in Gallons"
+        ],
+        [
+          "Pressurized Diaphragm Type",
+          "Nonpressurized Type"
+        ],
+        [
+          "100",
+          "9",
+          "15"
+        ],
+        [
+          "200",
+          "17",
+          "30"
+        ],
+        [
+          "300",
+          "25",
+          "45"
+        ],
+        [
+          "400",
+          "33",
+          "60"
+        ],
+        [
+          "500",
+          "42",
+          "75"
+        ],
+        [
+          "1,000",
+          "83",
+          "150"
+        ],
+        [
+          "2,000",
+          "165",
+          "300"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 gallon = 3.795 L"
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-195527",
+    "sequence": 117733,
+    "version": "1254"
+  }
+}

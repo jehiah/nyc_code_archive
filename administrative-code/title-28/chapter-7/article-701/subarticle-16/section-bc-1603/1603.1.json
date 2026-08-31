@@ -1,0 +1,90 @@
+{
+  "id": "administrative-code/1603.1",
+  "code": "administrative code",
+  "cite": "1603.1",
+  "citation": "NYC Admin. Code § 1603.1",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1603/1603.1.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1603",
+      "heading": "Construction Documents"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Construction documents shall include drawings that show the sizes, sections and relative locations of structural members with floor levels, column centers and offsets fully dimensioned. The design loads and other information pertinent to the structural design required by Sections 1603.1.1 through 1603.1.10 shall be clearly indicated on such drawings of parts of the building or structure."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: In lieu of the requirements of 1603.1.1 through 1603.1.10, construction documents for buildings constructed in accordance with the conventional light-frame construction provisions of Section 2308 shall include drawings that indicate the following structural design information:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Floor and roof dead and live loads."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Ground snow load, P g ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Basic design wind speed, V, miles per hour (mph) (km/hr) and allowable stress design wind speed, V asd , as determined in accordance with Section 1609.3.1 and wind exposure."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Seismic design category and site class."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Flood design data, if located in flood hazard areas."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Design load-bearing values of soils or rock under shallow foundations and/or the design load capacity of deep foundations."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177141",
+    "sequence": 98787,
+    "version": "1254"
+  }
+}

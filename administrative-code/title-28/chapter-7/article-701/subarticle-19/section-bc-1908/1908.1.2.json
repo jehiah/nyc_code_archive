@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/1908.1.2",
+  "code": "administrative code",
+  "cite": "1908.1.2",
+  "citation": "NYC Admin. Code § 1908.1.2",
+  "file": "title-28/chapter-7/article-701/subarticle-19/section-bc-1908/1908.1.2.json",
+  "heading": "ACI 318, Section 8.7.2.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "19",
+      "heading": "Concrete"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1908",
+      "heading": "Modifications to ACI 318"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Modify ACI 318, Section 8.7.2.3 and 8.7.2.4, and add new sections 8.7.2.5 and 8.7.2.6 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "8.7.2.3 – For prestressed slabs with Banded-Distributed tendon placement, the maximum spacing s of tendons or groups of tendons in the distributed direction shall be the lesser of 8h and 5ft."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "8.7.2.4 – The placement of tendons banded in both directions over the supports in two-way slabs is allowed. For Banded-Banded tendon placement, all provisions of ACI-318 Chapter 8 shall apply, except section 8.7.2.3, referring to the maximum tendon spacing limitation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "8.7.2.5 – At locations where the average effective prestress is not distributed, the two-way slab shall be designed using non-prestressed reinforcement."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "8.7.2.6 – Concentrated Loads and openings shall be considered in determining tendon spacing."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-180508",
+    "sequence": 102238,
+    "version": "1254"
+  }
+}

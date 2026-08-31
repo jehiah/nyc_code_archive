@@ -1,0 +1,92 @@
+{
+  "id": "administrative-code/6304.2.2",
+  "code": "administrative code",
+  "cite": "6304.2.2",
+  "citation": "NYC Admin. Code § 6304.2.2",
+  "file": "title-29/chapter-2/subchapter-63/section-fc-6304/6304.2.2.json",
+  "heading": "Distance from storage to exposures for oxidizing gases.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "63",
+      "heading": "Oxidizers, Oxidizing Gases and Oxidizing Cryogenic Fluids"
+    },
+    {
+      "level": "section",
+      "designator": "FC 6304",
+      "heading": "Storage"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Outdoor storage areas for oxidizing gases shall be located in accordance with FC Table 6304.2.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 6304.2.2 Oxidizing Gases – Distance from Storage to Exposures a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Quantity of Gas Stored SCF",
+          "Distance to a Building Not Associated with the Manufacture or Distribution of Oxidizing Gases or Public Street, Private Road or Lot Line (feet)",
+          "Distance Between Storage Areas (feet)"
+        ],
+        [
+          "greater than 3,000 up to 50,000",
+          "5",
+          "5"
+        ],
+        [
+          "greater than 50,000 up to 100,000",
+          "10",
+          "10"
+        ],
+        [
+          "greater than 100,000",
+          "15",
+          "15"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 cubic foot = 0.02832 m 3 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The distances do not apply when protective structures having a minimum fire-resistance rating of 2 hours interrupt the line of sight between the storage container and the exposure. The protective structure shall be at least 5 feet from the exposure. The configuration of the protective structure shall be designed to allow natural ventilation to prevent the accumulation of hazardous gas concentrations."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-153438",
+    "sequence": 143049,
+    "version": "1184"
+  }
+}

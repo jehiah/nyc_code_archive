@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/313.3",
+  "code": "administrative code",
+  "cite": "313.3",
+  "citation": "NYC Admin. Code § 313.3",
+  "file": "title-28/chapter-8/article-801/subarticle-3/section-mc-313/313.3.json",
+  "heading": "Minimum structure-borne noise and vibration isolation requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "3",
+      "heading": "General Regulations"
+    },
+    {
+      "level": "section",
+      "designator": "MC 313",
+      "heading": "Noise Control and Vibration Isolation Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All isolators shall comply with the requirements of Sections 313.3.1 through 313.3.10. Where vibration isolation of equipment and appliances is employed, supplemental restraint shall be used to accomplish the support and restraint."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: When specified by the registered design professional, the requirements of Sections 313.3.1 through 313.3.10 may be modified provided that the equipment, appliances, and supports shall be designed and installed so that continuous or intermittent vibration transmitted to structural slabs shall not exceed the following values between 8 Hz and 80 Hz on the structural slab in the affected occupancy space:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Group E, I or R occupancies: 5,600 microinches (142.4 µm) per second."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "All other occupancies: 16,000 microinches (406.4 µm) per second."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For the purposes of this exception, transmitted vibration shall be in accordance with the following parameters:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The peak third-octave band RMS velocity measurements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The method shall be in accordance with ANSI/ASA S2.71."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193139",
+    "sequence": 115312,
+    "version": "1254"
+  }
+}

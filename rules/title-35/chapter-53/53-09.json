@@ -1,0 +1,126 @@
+{
+  "id": "rules/35/53-09",
+  "code": "rules",
+  "cite": "53-09",
+  "citation": "35 RCNY § 53-09",
+  "file": "title-35/chapter-53/53-09.json",
+  "heading": "Fares.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "53",
+      "heading": "Accessible Taxicabs and Accessible Street Hail Vehicles"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Fare Amount. The fare for transporting passengers with disabilities following a dispatch will be the same as the current Taxicab and Street Hail Livery fares set by the Commission."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Rules for Calculating Fares."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "An Approved Driver of an Accessible Vehicle must not charge a fare to a passenger with a disability higher than that indicated on the Taximeter."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 53-09(b)(1)",
+          "Fine: $100, in addition to any Mandatory Penalties required under 35 RCNY § 80-17(a)",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "An Approved Driver MUST NOT turn on the Taximeter when dispatched by the Accessible Taxi Dispatcher until the Passenger is seated and secured in the vehicle."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 53-09(b)(2)",
+          "Fine: $50",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-01-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-09-22",
+        "effective": "2016-10-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-12-15",
+        "effective": "2017-01-14"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-12-09",
+        "effective": "2021-01-08"
+      }
+    ],
+    "note": "(Amended City Record 9/22/2016, eff. 10/22/2016; amended City Record 12/15/2016, eff. 1/14/2017; amended City Record 12/9/2020, eff. 1/8/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "53-09"
+    },
+    {
+      "code": "rules",
+      "cite": "80-17"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-65524.xml",
+    "record_id": "0-0-0-65602",
+    "sequence": 77271,
+    "version": "3"
+  }
+}

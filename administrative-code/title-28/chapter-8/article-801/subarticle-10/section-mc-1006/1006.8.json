@@ -1,0 +1,55 @@
+{
+  "id": "administrative-code/1006.8",
+  "code": "administrative code",
+  "cite": "1006.8",
+  "citation": "NYC Admin. Code § 1006.8",
+  "file": "title-28/chapter-8/article-801/subarticle-10/section-mc-1006/1006.8.json",
+  "heading": "Electrical requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "10",
+      "heading": "Boilers, Water Heaters and Pressure Vessels"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1006",
+      "heading": "Safety and Pressure Relief Valves And Controls"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The power supply to the electrical control system shall be from a two-wire branch circuit that has a grounded conductor, or from an isolation transformer with a two-wire secondary. Where an isolation transformer is provided, one conductor of the secondary winding shall be grounded. Control voltage shall not exceed 150 volts nominal, line to line. Control and limit devices shall interrupt the ungrounded side of the circuit. A means of manually disconnecting the control circuit shall be provided and controls shall be arranged so that when deenergized, the burner shall be inoperative. Such disconnecting means shall be capable of being locked in the off position and shall be provided with ready access."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-195502",
+    "sequence": 117708,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/1613.3.4",
+  "code": "administrative code",
+  "cite": "1613.3.4",
+  "citation": "NYC Admin. Code § 1613.3.4",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1613/1613.3.4.json",
+  "heading": "Design spectral response acceleration parameters.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1613",
+      "heading": "Earthquake Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Five-percent damped design spectral response acceleration at short periods, S DS , and at 1-s period, S D1 , shall be determined from Equations 16-46 and 16-47, respectively:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "S DS = 2/3 S MS (Equation 16-46)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "S D1 = 2/3 S M1 (Equation 16-47)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "S MS = The MCE R spectral response accelerations for short period as determined in Section 1613.3.3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "S M1 = The MCE R spectral response accelerations for 1 second period as determined in Section 1613.3.3."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177837",
+    "sequence": 99496,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "rules/68/10-07",
+  "code": "rules",
+  "cite": "10-07",
+  "citation": "68 RCNY § 10-07",
+  "file": "title-68/chapter-10/subchapter-a/10-07.json",
+  "heading": "Calculation of CityFHEPS Rental Assistance Payment Amount – Rooms.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "City Fighting Homelessness and Eviction Prevention Supplement (CityFHEPS)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "A",
+      "heading": "CityFHEPS – Tenant-Based Rental Assistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Where the CityFHEPS unit is a room, the household's base program participant contribution shall be the greater of the household's actual PA shelter allowance at the time of approval or $50 and, except as provided in 68 RCNY § 10-07(c) with respect to the household's first four months in the CityFHEPS rental assistance program, the monthly CityFHEPS rental assistance payment amount will equal the actual monthly rent for the CityFHEPS unit, up to $800, minus such base program participant contribution."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Except as provided in 68 RCNY § 10-09, the CityFHEPS rental assistance payments will not change until renewal, regardless of changes in household composition, income, the maximum monthly rents, or the actual rent for the CityFHEPS unit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Upon approval of a household for CityFHEPS rental assistance to be applied to a room, HRA will make the following payments to the landlord:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Where the household is remaining in their residence, HRA will pay in the usual course the first month's rent minus any PA shelter allowance."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Where the household is moving to a new residence, HRA will pay the first four months' rent in full, unless the household is receiving a PA shelter allowance, in which case HRA will pay the first month's rent in full plus the CityFHEPS rental assistance payments for the next three months. Notwithstanding the foregoing, HRA will accommodate any request by the landlord to receive only the first month's rent upfront."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "After making the payments described in 68 RCNY § 10-07(c), HRA will pay the CityFHEPS rental assistance payments directly to the landlord each month as long as the household remains eligible and funding for the program remains available."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Notwithstanding anything to the contrary in this section, a CityFHEPS unit may not be a single room that is part of a larger unit where such unit is located outside of New York City."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-02-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-09-28",
+        "effective": "2018-10-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-28",
+        "effective": "2021-11-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-10-06",
+        "effective": "2023-10-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-02-05",
+        "effective": "2024-02-05"
+      }
+    ],
+    "note": "(Added City Record 9/28/2018, eff. 10/28/2018; amended City Record 10/28/2021, eff. 11/28/2021; amended City Record 10/6/2023, eff. 10/6/2023; amended City Record 2/5/2024, eff. 2/5/2024)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-07"
+    },
+    {
+      "code": "rules",
+      "cite": "10-09"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-110020.xml",
+    "record_id": "0-0-0-110039",
+    "sequence": 114167,
+    "version": "1190"
+  }
+}

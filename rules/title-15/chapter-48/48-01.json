@@ -1,0 +1,82 @@
+{
+  "id": "rules/15/48-01",
+  "code": "rules",
+  "cite": "48-01",
+  "citation": "15 RCNY § 48-01",
+  "file": "title-15/chapter-48/48-01.json",
+  "heading": "Purpose and Applicability.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "48",
+      "heading": "Green Infrastructure Grant Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Purpose. The Green Infrastructure Grant Program (\"Program\") is intended to provide funding for the design and construction of green roof retrofits to manage stormwater runoff in New York City."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Applicability. The Program provides funding for the design and construction of green roof retrofits on real property located within the five (5) boroughs of New York City and, except as set forth in 15 RCNY § 48-04(b), real property that is privately owned."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-01-08",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-05-11",
+        "effective": "2017-06-10"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-12-09",
+        "effective": "2020-01-08"
+      }
+    ],
+    "note": "(Added City Record 5/11/2017, eff. 6/10/2017; amended City Record 12/9/2019, eff. 1/8/2020)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "48-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-130630.xml",
+    "record_id": "0-0-0-99740",
+    "sequence": 36319,
+    "version": "279"
+  }
+}

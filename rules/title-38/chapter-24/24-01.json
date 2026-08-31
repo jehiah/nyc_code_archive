@@ -1,0 +1,112 @@
+{
+  "id": "rules/38/24-01",
+  "code": "rules",
+  "cite": "24-01",
+  "citation": "38 RCNY § 24-01",
+  "file": "title-38/chapter-24/24-01.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "38",
+      "heading": "Police Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "24",
+      "heading": "Permits for Take-Off and Landing of Unmanned Aircraft"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Applicant. The term “applicant” means a natural person, corporation, organization, association, or other entity that applies for a permit to take off or land an unmanned aircraft within New York City pursuant to this chapter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C.F.R. The term “C.F.R.” means the Code of Federal Regulations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Cybersecurity Incident. The term “cybersecurity incident” means an attempt to gain illegal or unauthorized access to an unmanned aircraft or an unmanned aircraft’s firmware or software, including any third-party application utilized for the storage or use of still images, video, or audio captured or transmitted by the unmanned aircraft, regardless of whether such attempt was successful."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Department. The term “Department” means the New York City Police Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FAA. The term “FAA” means the Federal Aviation Administration."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NYC Cyber Command. The term “NYC Cyber Command” means the Office of Cyber Command established pursuant to Section 20-j of the New York City Charter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Operator. The term “operator” means a natural person who is directly responsible for conducting the flight of an unmanned aircraft by remotely operating its flight controls."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Public Aircraft. The term “public aircraft” has the same meaning as set forth in 14 C.F.R. § 1.1, or any successor provision."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Take-Off or Landing Site. The term “take-off or landing site” means the location for take-off, or for landing, or for take-off and landing, of an unmanned aircraft, designated by the Department of Transportation pursuant to § 10-126 of the Administrative Code, as expressed on a permit issued pursuant to this chapter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unmanned Aircraft. The term “unmanned aircraft” means an aircraft that is operated without the possibility of direct human intervention from within or on the aircraft, including but not limited to a drone or a model aircraft."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-07-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-07-21",
+        "effective": "2023-07-21"
+      }
+    ],
+    "note": "(Added City Record 7/21/2023, eff. 7/21/2023)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "20-j"
+    },
+    {
+      "code": "administrative code",
+      "cite": "10-126"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-78596.xml",
+    "record_id": "0-0-0-139217",
+    "sequence": 90545,
+    "version": "2528"
+  }
+}

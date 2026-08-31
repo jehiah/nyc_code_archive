@@ -1,0 +1,81 @@
+{
+  "id": "rules/appendix-new-york-city-stormwater-manual",
+  "code": "rules",
+  "cite": "",
+  "citation": "",
+  "file": "title-15/chapter-19/appendix-new-york-city-stormwater-manual.json",
+  "heading": "Appendix: New York City Stormwater Manual",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "19",
+      "heading": "1: Stormwater Management for Water Pollution Control"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "To view or download the New York City Stormwater Manual, click here. To view or download the various appendices to the New York City Stormwater Manual, click below: Appendix A: Stormwater Management Practice Hierarchy Checklist Appendix B: Nitrogen No Net Increase Calculator Guide Appendix C: Stormwater Management Practice Siting Criteria Appendix D: Stormwater Management Practice Sizing Examples Appendix E: Site Design Example Appendix F: Controlled-Flow Pump Workbook [Excel format] Appendix G: Detention in Series Workbook and Examples Workbook [Excel format] Appendix H: Right-of-Way Guidance Materials Tracking Form [Excel format]"
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-09-29",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-02-15",
+        "effective": "2022-02-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-01-02",
+        "effective": "2024-02-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-08-30",
+        "effective": "2024-09-29"
+      }
+    ],
+    "note": "(Added City Record 2/15/2022, eff. 2/15/2022; amended City Record 1/2/2024, eff. 2/1/2024; amended City Record 8/30/2024, eff. 9/29/2024)"
+  },
+  "source": {
+    "file": "0-0-0-27250.xml",
+    "record_id": "0-0-0-132083",
+    "sequence": 32023,
+    "version": "2197"
+  }
+}

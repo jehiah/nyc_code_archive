@@ -1,0 +1,100 @@
+{
+  "id": "rules/40/6-07",
+  "code": "rules",
+  "cite": "6-07",
+  "citation": "40 RCNY § 6-07",
+  "file": "title-40/chapter-6/subchapter-d/6-07.json",
+  "heading": "Policy.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "40",
+      "heading": "Board of Correction"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Restrictive Housing in Correctional Facilities"
+    },
+    {
+      "level": "subchapter",
+      "designator": "D",
+      "heading": "Prohibition on the Use of Punitive Segregation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Punitive segregation, also known as PSEG or solitary confinement, imposes significant risks of psychological and physical harm on people in custody. These risks are intensified for those with pre-existing mental illness or medical conditions and young adults. The risk of self-harm and potentially fatal self-harm is also strongly associated with solitary confinement. The hallmarks of solitary confinement – social deprivation and enforced idleness – create these serious health risks and are antithetical to the goals of social integration and positive behavioral change."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "By July 28, 2024, the use of all forms of punitive segregation as defined in 40 RCNY § 6-03(b)(16), shall be prohibited in all existing and future DOC facilities."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Upon the Department's elimination of punitive segregation and commencing July 28, 2024, the only form of restrictive housing the Department is permitted to operate will be restrictive housing pursuant to 40 RCNY § 6-08 through § 6-25."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-07-28",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-06-09",
+        "effective": "2021-07-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-06-28",
+        "effective": "2024-07-28"
+      }
+    ],
+    "note": "(Added City Record 6/9/2021, eff. 7/9/2021; amended City Record 6/28/2024, eff. 7/28/2024)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "6-03"
+    },
+    {
+      "code": "rules",
+      "cite": "6-08"
+    },
+    {
+      "code": "rules",
+      "cite": "6-25"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-128278.xml",
+    "record_id": "0-0-0-128980",
+    "sequence": 93354,
+    "version": "2744"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "administrative-code/11-143",
+  "code": "administrative code",
+  "cite": "11-143",
+  "citation": "NYC Admin. Code § 11-143",
+  "file": "title-11/chapter-1/11-143.json",
+  "heading": "Contact information of real property owners.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "11",
+      "heading": "Taxation and Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Finance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The department shall make best efforts to collect the name, telephone number, and email address of every owner of real property in the city, or where such information is not available, the name, telephone number, and email address of an individual authorized to receive communications regarding the real property on behalf of such owner. Such best efforts shall include, at a minimum, soliciting the above-listed contact information on hard copy and online forms, applications, and other documents created by the department for submission by a property owner related to the recording of deed-related or mortgage-related documents, as such terms are defined in section 7-628 of this code, or the administration of real property personal tax exemption programs, the tax lien sale, the real property transfer tax, or the tax on mortgages. Upon receipt of any of the contact information described above, the department shall ensure that any computer system or database used by the department for the purpose of maintaining or compiling information about property owners or otherwise administering the real property tax contains such information."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2020,
+      "number": 105,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-07-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2020,
+          "number": 105,
+          "state": false
+        },
+        "date": "2020-10-24",
+        "effective": "2021-07-01"
+      }
+    ],
+    "note": "(L.L. 2020/105, 10/24/2020, eff. 7/1/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "7-628"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-7267.xml",
+    "record_id": "0-0-0-131014",
+    "sequence": 10146,
+    "version": "730"
+  }
+}

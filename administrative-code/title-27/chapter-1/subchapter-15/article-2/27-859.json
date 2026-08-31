@@ -1,0 +1,124 @@
+{
+  "id": "administrative-code/27-859",
+  "code": "administrative code",
+  "cite": "27-859",
+  "citation": "NYC Admin. Code § 27-859",
+  "file": "title-27/chapter-1/subchapter-15/article-2/27-859.json",
+  "heading": "Chimney heights and locations.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "15",
+      "heading": "Chimneys and Gas Vents"
+    },
+    {
+      "level": "article",
+      "designator": "2",
+      "heading": "Chimneys"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Low temperature chimneys. Low temperature chimneys shall extend at least three feet above the highest construction, such as a roof ridge, parapet wall, or penthouse, within ten feet of the chimney outlet, whether the construction is on the same building as the chimney or on another building. However, such constructions do not include other chimneys, vents, or open structural framing. Any chimney located beyond ten feet from such construction, but not more than the distance determined in subdivision (d) of this section, shall be at least as high as the construction."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Medium temperature chimneys. Medium temperature chimneys shall extend at least ten feet above the highest construction, such as a roof ridge, or parapet wall or penthouse within twenty feet of the chimney outlet, whether the construction is on the same building as the chimney or on another building. However, such constructions do not include other chimneys, and vents. Any chimney located beyond twenty-feet from such constructions but not more than the distance determined in subdivision (d) of this section, shall be at least as high as the construction."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "High temperature chimneys. High temperature chimneys shall extend at least twenty feet above the highest construction, such as roof ridge, parapet wall, penthouse, or other obstruction within fifty feet of the chimney outlet, whether the construction is on the same building as the chimney or in another building. However, such constructions do not include other chimneys, vents, or open structural framing. Any chimney located beyond fifty feet from such construction but not more than the distance determined in subdivision (d) of this section, shall be at least as high as the construction."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "Formula. The following formula shall be used for determining the distances referred to in subdivisions (a), (b) and (c) of this section:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D = F Ö A"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where: D = Distance, in ft., measured from the center of the chimney outlet to the nearest edge of the construction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "F = Value determined from table 15-1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A = Free area, in sq. in., of chimney flue space."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "TABLE 15-1 \"F\" Factor for Determining Chimney Distances"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Fuel",
+          "\"F\" Factor"
+        ],
+        [
+          "Low Temp. Chimney",
+          "Medium Temp. Chimney",
+          "High Temp. Chimney"
+        ],
+        [
+          "Gas",
+          "2",
+          "2",
+          "3"
+        ],
+        [
+          "No. 2 Fuel Oils",
+          "2.5",
+          "2.5",
+          "3"
+        ],
+        [
+          "No. 3, No. 6 Fuel Oils, Solid Fuels and Incinerators",
+          "3",
+          "3",
+          "3"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-52610",
+    "sequence": 66880,
+    "version": "3"
+  }
+}

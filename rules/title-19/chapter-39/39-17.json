@@ -1,0 +1,83 @@
+{
+  "id": "rules/19/39-17",
+  "code": "rules",
+  "cite": "39-17",
+  "citation": "19 RCNY § 39-17",
+  "file": "title-19/chapter-39/39-17.json",
+  "heading": "Red Light Violation Monitoring Program.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "39",
+      "heading": "Parking Violations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Liability. The liability of an owner pursuant to § 1111-a of the Vehicle and Traffic Law for a violation of subdivision (d) of § 1111 of such law shall be $50.00."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Additional penalties. An additional penalty of $25.00 may be assessed where the owner fails to make payment or contest the liability within thirty days after the mailing of the notice of liability."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Notice of liability. The notice of liability shall be in accordance with § 1111-a of the Vehicle and Traffic Law and in such form and substance as prescribed by the director of the New York City Parking Violations Bureau."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Adjudication. The Parking Violations Bureau will adjudicate liability imposed upon owners pursuant to § 1111-a of the Vehicle and Traffic Law under § 19-210 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Effective dates. This section shall remain in effect for as long as § 1111-a of the Vehicle and Traffic Law shall remain in effect."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-08-27",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-07-28",
+        "effective": "2022-08-27"
+      }
+    ],
+    "note": "(Amended City Record 7/28/2022, eff. 8/27/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "19-210"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-40773.xml",
+    "record_id": "0-0-0-41098",
+    "sequence": 48860,
+    "version": "3"
+  }
+}

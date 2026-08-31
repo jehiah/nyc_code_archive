@@ -1,0 +1,99 @@
+{
+  "id": "administrative-code/1210.5",
+  "code": "administrative code",
+  "cite": "1210.5",
+  "citation": "NYC Admin. Code § 1210.5",
+  "file": "title-28/chapter-8/article-801/subarticle-12/section-mc-1210/1210.5.json",
+  "heading": "Fittings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "12",
+      "heading": "Hydronic Piping"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1210",
+      "heading": "Plastic Pipe Ground-Source Heat Pump Loop Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Ground-source heat pump pipe fittings shall conform to the standards listed in Table 1210.5 and, if installed underground, shall be suitable for burial."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1210.5 Ground-Source Loop Pipe Fittings"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Material",
+          "Standard (see Chapter 15)"
+        ],
+        [
+          "Chlorinated polyvinyl chloride (CPVC)",
+          "ASTM D 2846; ASTM F 437; ASTM F 438; ASTM F 439; CSA B137.6"
+        ],
+        [
+          "Cross-linked polyethylene (PEX)",
+          "ASTM F 877; ASTM F 1807; ASTM F 1960; ASTM F 2080; ASTM F 2159; ASTM F 2434; CSA B137.5"
+        ],
+        [
+          "Polyethylene/aluminum/polyethylene (PE-AL-PE)",
+          "ASTM F 1282; ASTM F 2434; CSA B137.9"
+        ],
+        [
+          "High Density Polyethylene (HDPE)",
+          "ASTM D 2683; ASTM D 3261; ASTM F 1055; CSA B137.1; CSA C448; NSF 358-1"
+        ],
+        [
+          "Polypropylene (PP-R)",
+          "ASTM F 2389; CSA B137.11"
+        ],
+        [
+          "Polyvinyl chloride (PVC)",
+          "ASTM D 2464; ASTM D 2466; ASTM D 2467; CSA B137.2; CSA B137.3"
+        ],
+        [
+          "Raised temperature polyethylene (PE-RT)",
+          "ASTM D 3261; ASTM F 1807; ASTM F 2159; CSA B137.1"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-196125",
+    "sequence": 118348,
+    "version": "1254"
+  }
+}

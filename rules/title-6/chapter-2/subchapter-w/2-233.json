@@ -1,0 +1,377 @@
+{
+  "id": "rules/6/2-233",
+  "code": "rules",
+  "cite": "2-233",
+  "citation": "6 RCNY § 2-233",
+  "file": "title-6/chapter-2/subchapter-w/2-233.json",
+  "heading": "Records.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Licenses"
+    },
+    {
+      "level": "subchapter",
+      "designator": "W",
+      "heading": "Process Servers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Duty of individual process server to keep records. Each process server must maintain records of all service made by them in compliance with the provisions of section 89-cc of the New York General Business Law and § 20-406.3 of the Administrative Code of the City of New York, as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Maintenance of records of service. Process servers must maintain records of all service and attempted service by keeping bound paginated volumes or by storing electronic records with a third party contractor."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Bound paginated volumes. Where a process server maintains records in bound paginated volumes, the process server must record each entry separately in chronological order contemporaneous with service or attempted service. The process server must make entries in only one volume at a time, which must contain every attempted and effected service made by the process server, until all of the available space in the volume is filled. A process server who maintains records in bound paginated volumes must also maintain an electronic copy of such volumes by scanning records into an image file that legibly reproduces in all details the original record the process server maintains in bound paginated volumes. Such electronic record must be kept as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "the image file must be named with the date of the service or attempted service recorded in the bound paginated volume and the process server's license number, and must be date and time stamped with the date and time that the file was created; and"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "such scanning must be done within three business days from the last event recorded in the records; and"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "the process server must save the scanned image file in a manner that:"
+    },
+    {
+      "level": "item",
+      "designator": "I",
+      "text": "ensures the authenticity, reliability and integrity of the scanned image file;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(II) permits the efficient retrieval of the scanned image file;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(III) contains a backup support system such that the scanned image file must be capable of being reconstructed if an electronic or computer malfunction or unforeseen incident resulting in the destruction of the system or the information contained therein; and"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "where the process server stores scanned image files on a portable media device, such portable media device must be labeled with the process server's last name, license number and the date range of the records stored on the device;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Electronic records with a third party contractor. Where a process server maintains electronic records with a third party contractor, the process server must submit recorded entries in chronological order to such contractor within three business days of service or attempted service. The process server must enter a contract with a contractor pursuant to which such contractor must be required to provide services and perform functions consistent with 6 RCNY § 2-233(c), provided, however, the process server may use the services and functions for electronic record storage that a process serving agency has made available to process servers under a contract with a third party contractor."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Content of records of service. Each record of service and attempted service must include, at a minimum, the following information:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "name of the process server, which will be entered as last name, first name, provided, however, that where a process server keeps records in bound paginated volumes, the name of such process server may be entered on the first page of each bound paginated volume, rather than each record;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "the license number of the process server, which will be specified as a seven-digit number, where the first number must be zero if the process server's license number is less than seven digits, provided, however, that where a process server keeps records in bound paginated volumes, the license number of such process server may be entered on the first page of each bound paginated volume, rather than each record;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "the name and license number of the process serving agency from whom the process served was received, or, if not received from a process serving agency, of such other person or firm from whom the process served was received;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "whether service was effected, as indicated by a Y for yes or N for no;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "the title of the action or proceeding or a reasonable abbreviation thereof;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "the name of the intended recipient of the process, which must be entered in two data fields such that the first data field is the last name of the intended recipient, or, if not a natural person, the name of the entity, and the second data field is the first name of the intended recipient if a natural person;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "the name of the individual to whom process was delivered, which must be entered in two data fields such that the first data field is the last name of the individual, and the second data field is the first name of the individual;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "the date that service was attempted or effected, which must be entered as MM/DD/YYYY;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ix",
+      "text": "the time service was attempted or effected, which must be entered as military time;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "x",
+      "text": "the address where service was attempted or effected, which must be entered in five different fields: the first field will be for the building number; the second field will be for the street name; the third field will be for address details, e.g., apartment, suite, floor or room number; the fourth field will be for the city or borough; and the fifth field will be for the ZIP code;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xi",
+      "text": "the nature of the papers served;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xii",
+      "text": "the court in which the action has been commenced, which must be entered as either Civil Court NYC, Civil Supreme, Criminal, Housing (L/T), or District Court, followed by the county of the court, the judicial department if appellate, or the federal district;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xiii",
+      "text": "the full index number, which must be entered with all information necessary to identify the case, such as XXXXX/XX, unless the case is a Civil Local matter, in which case, it will include the prefix of CV, CC, LT, MI, NC, RE, SC, or TS;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xiv",
+      "text": "if service was effected pursuant to subdivisions (1) through (3) of CPLR § 308, a description of the person served which must consist of seven fields, including sex, color of skin, hair color, approximate age, height, weight, and any other identifying features provided by the process server;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xv",
+      "text": "the type of service delivery, which must be entered as a P for personal delivery service, an S for substituted service, a C for conspicuous service delivery, a CO for corporate service, a PA for partnership service, and a V for VTL service;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xvi",
+      "text": "if service was effected pursuant to subdivision (4) of CPLR § 308 or subdivision (1) of RPAPL § 735, a description of the door and the area adjacent including the color and composition of hallway walls, color and composition of hallway floor or doorstep, and location of premises in relation to stairs, elevator or entranceway;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xvii",
+      "text": "if service is effected pursuant to RPAPL § 735(1) using registered or certified mail, the postal receipt number of registered or certified mail; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xviii",
+      "text": "if an affidavit or affirmation of service is filed with the court by the process server, the record shall include the date of such filing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Duty of licensed process serving agencies to keep records. Every process serving agency must keep complete and accurate records for each individual process server to whom it assigns or distributes process to be served. Such records must be kept in a searchable manner that permits ready identification of (i) the daily activity of each such individual process server and (ii) any or all process assigned or distributed for service by the name of the person or entity from whom the process serving agency received such papers for service."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Maintenance of records. Process serving agencies must maintain electronic records by copying records to an electronic records management system or by submitting records to a third party contractor."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Electronic records management system. If the process serving agency elects to store records itself rather than through a third party contractor, it must save the record to an electronic records management system within three business days from the last event recorded in the record. Such electronic records management system must maintain electronic records, including the required records described in 6 RCNY § 2-233(b)(2), in a manner that:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "ensures the authenticity, reliability and integrity of the electronic records;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "permits the efficient retrieval of electronic records;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "contains a backup support system such that the electronic records must be capable of being reconstructed if an electronic or computer malfunction or unforeseen incident results in the destruction of the system or the information contained therein."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Third party contractor. Where a process serving agency maintains its records with a third party contractor, the process serving agency must submit records to such contractor within three business days from the last event recorded in the record. The process serving agency must enter into a contract with such contractor pursuant to which such contractor must be required to provide services and perform functions consistent with 6 RCNY § 2-233(c)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Required records. Process serving agencies must maintain, at a minimum, the following records:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "An electronic file that legibly reproduces the original record of service or attempted service containing all of the individual process server's records maintained pursuant to 6 RCNY § 2-233(a) of this rule for each day on which the individual process server attempted or effected service of the process assigned or distributed to the individual process server by the process serving agency;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "A copy of every routing sheet, work order or other written instruction given to the individual process server;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Copies of any notes, memoranda or other writings submitted by the individual process server containing information related to the attempted or effected service of process assigned by the process serving agency;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "A copy of every affidavit of service and affirmation of service signed by the individual process server for service assigned by the process serving agency;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "If an affidavit or affirmation of service is filed with the court by the process serving agency, the record must also include the date of such filing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Storage of records with a third party contractor. Where a process server or process serving agency uses a third party contractor to maintain records consistent with 6 RCNY § 2-233(a)(1)(ii) or 6 RCNY § 2-233(b)(1)(ii), respectively, such process server or process serving agency must enter a contract with such contractor pursuant to which such contractor must be required to provide services and perform functions that include, but are not limited to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "maintain a daily backup of all submitted data, and ensure all data is available for review upon request of any and all interested parties;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "maintain the original electronic record submitted by the process server unaltered for a period of not less than seven years;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "prohibit the process server, the process serving agency, or any person to alter the original record;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "maintain the records in a manner that will permit retrieval by the DCWP license number of the process server, the DCWP license number of the process serving agency that has distributed the process for service, the name of the plaintiff or petitioner, the name of the defendant or respondent, the docket number (if any), the name of the person to whom process is delivered and a unique file identifier of the process being served;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "maintain the records in a manner that will ensure that their integrity is adequate for admissibility in a judicial proceeding under the rules of evidence applicable in the state of New York;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "provide a backup support system such that the electronic records must be capable of being reconstructed if an electronic or computer malfunction or unforeseen incident results in the destruction of the system or the information contained therein;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "produce upon request by the Department, a copy of the electronic records, or any reasonably described part involved, certified to be true and accurate;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "produce to the Department upon request the electronic records containing required information set forth in 6 RCNY § 2-233(a)(2) in the format provided by the Department on its website."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Integrity of records. Corrections to bound paginated volumes and electronic records with a third party contractor must be made only as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Bound paginated volumes. A process server may make corrections in bound paginated volumes only by drawing a straight line through the inaccurate entry and clearly printing the accurate information directly above the inaccurate entry. All other methods of correction, including but not limited to erasing, opaquing, obliterating or redacting, are prohibited."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Electronic records with a third party contractor. A process server and process serving agency must ensure that permissions pertaining to electronic records submitted to a third party contractor will be secured so that the data cannot be deleted upon submission to such contractor. No process server or process serving agency may tamper with data or properties of any electronic record kept pursuant to this section after a file is made by modifying, amending, deleting, rearranging or in any other way altering any such data or properties including, but not limited to, using a meta data scrubber or similar device or program. If a typographical error has occurred or if data contained in the process server or process serving agency's record was accidentally omitted from the electronic data entry, the process server or process serving agency must promptly make an amendment to their records of service with the third party contractor. A process server who attempted or effected process may make other corrective amendment, or supplement (such as concerning filing or additional mailing), to the record of service with the third party contractor. Any amendment must be made by creating a new entry in which the original record must be identified by reference in italics within the new entry."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Retention and production of records."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Process servers and process serving agencies must retain all records required to be maintained pursuant to this section for a period of seven years from the date of service. Where a process server is employed as a process server by any person, a copy of such records must also be maintained by such person at such person's principal office for the same period;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Upon request by the Department, process servers and process serving agencies must produce a copy of any record they are required to maintain pursuant to this section, or any reasonably described part involved, certified to be true and accurate;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Except where a process server maintains records in bound paginated volumes, process servers must produce, upon request by the Department, the information required to be maintained pursuant to 6 RCNY § 2-233(a)(2) in the format provided by the Department on its website;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Upon request by the Department, process serving agencies must produce the information required to be maintained pursuant to 6 RCNY § 2-233(a)(2) in the format provided by the Department on its website."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-03-01",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-09-23",
+        "effective": "2022-10-23"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-12-31",
+        "effective": "2025-03-01"
+      }
+    ],
+    "note": "(Amended City Record 9/23/2022, eff. 10/23/2022; amended City Record 12/31/2024, eff. 3/1/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-406.3"
+    },
+    {
+      "code": "rules",
+      "cite": "2-233"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-127530.xml",
+    "record_id": "0-0-0-149057",
+    "sequence": 19613,
+    "version": "2911"
+  }
+}

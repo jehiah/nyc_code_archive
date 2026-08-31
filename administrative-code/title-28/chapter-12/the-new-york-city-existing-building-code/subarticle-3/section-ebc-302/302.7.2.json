@@ -1,0 +1,79 @@
+{
+  "id": "administrative-code/302.7.2",
+  "code": "administrative code",
+  "cite": "302.7.2",
+  "citation": "NYC Admin. Code § 302.7.2",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-3/section-ebc-302/302.7.2.json",
+  "heading": "Calculation of increase in floor surface area.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "3",
+      "heading": "Applicability and General Provisions"
+    },
+    {
+      "level": "section",
+      "designator": "EBC 302",
+      "heading": "General Provisions"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "To determine the percentage by which the floor surface area is increased, the following formula shall be used:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "I = (FSA P – FSA R ) / FSA R x 100 (Equation 3-1)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "I = percent increase in floor surface area."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FSA P = floor surface area proposed upon completion."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FSA R = floor surface area to remain after removals."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-240997",
+    "sequence": 125924,
+    "version": "2395"
+  }
+}

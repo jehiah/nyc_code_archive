@@ -1,0 +1,237 @@
+{
+  "id": "administrative-code/2308.7.5",
+  "code": "administrative code",
+  "cite": "2308.7.5",
+  "citation": "NYC Admin. Code § 2308.7.5",
+  "file": "title-28/chapter-7/article-701/subarticle-23/section-bc-2308/2308.7.5.json",
+  "heading": "Wind uplift.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "23",
+      "heading": "Wood"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2308",
+      "heading": "Conventional Light-Frame Construction"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The roof construction shall have rafter and truss ties to the wall below. Resultant uplift loads shall be transferred to the foundation using a continuous load path. The rafter or truss to wall connection shall comply with Tables 2304.10.1 and 2308.7.5."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2308.7.5 Required Rating of Approved Uplift Connectors (Pounds) a, b, c, e, f, g, h"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Allowable Stress Design Wind Speed, V asd i",
+          "Roof Span (feet)",
+          "Overhangs (pounds/feet) d"
+        ],
+        [
+          "12",
+          "20",
+          "24",
+          "28",
+          "32",
+          "36",
+          "40"
+        ],
+        [
+          "85",
+          "-72",
+          "-120",
+          "-145",
+          "-169",
+          "-193",
+          "-217",
+          "-241",
+          "-38.55"
+        ],
+        [
+          "90",
+          "-91",
+          "-151",
+          "-181",
+          "-212",
+          "-242",
+          "-272",
+          "-302",
+          "-43.22"
+        ],
+        [
+          "100",
+          "-131",
+          "-281",
+          "-262",
+          "-305",
+          "-349",
+          "-393",
+          "-436",
+          "-53.36"
+        ],
+        [
+          "110",
+          "-175",
+          "-292",
+          "-351",
+          "-409",
+          "-467",
+          "-526",
+          "-584",
+          "-64.56"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm, 1 mile per hour = 1.61 km/hr, 1 pound = 0.454 Kg, 1 pound per foot = 14.5939 N/m."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The uplift connection requirements are based on a 30-foot mean roof height located in Exposure B. For Exposure C or D and for other mean roof heights, multiply the above loads by the adjustment coefficients below."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Exposure",
+          "Mean Roof Height (feet)"
+        ],
+        [
+          "15",
+          "20",
+          "25",
+          "30",
+          "35",
+          "40",
+          "45",
+          "50",
+          "55",
+          "60"
+        ],
+        [
+          "B",
+          "1.00",
+          "1.00",
+          "1.00",
+          "1.00",
+          "1.05",
+          "1.09",
+          "1.12",
+          "1.16",
+          "1.19",
+          "1.22"
+        ],
+        [
+          "C",
+          "1.21",
+          "1.29",
+          "1.35",
+          "1.40",
+          "1.45",
+          "1.49",
+          "1.53",
+          "1.56",
+          "1.59",
+          "1.62"
+        ],
+        [
+          "D",
+          "1.47",
+          "1.55",
+          "1.61",
+          "1.66",
+          "1.70",
+          "1.74",
+          "1.78",
+          "1.81",
+          "1.84",
+          "1.87"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The uplift connection requirements are based on the framing being spaced 24 inches on center. Multiply by 0.67 for framing spaced 16 inches on center and multiply by 0.5 for framing spaced 12 inches on center."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The uplift connection requirements include an allowance for 10 pounds of dead load."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The uplift connection requirements do not account for the effects of overhangs. The magnitude of the above loads shall be increased by adding the overhang loads found in the table. The overhang loads are also based on framing spaced 24 inches on center. The overhang loads given shall be multiplied by the overhang projection and added to the roof uplift value in the table."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The uplift connection requirements are based upon wind loading on end zones as defined in Figure 28.5-1 of ASCE 7. Connection loads for connections located a distance of 20 percent of the least horizontal dimension of the building from the corner of the building are permitted to be reduced by multiplying the table connection value by 0.7 and multiplying the overhang load by 0.8."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "For wall-to-wall and wall-to-foundation connections, the capacity of the uplift connector is permitted to be reduced by 100 pounds for each full wall above. (For example, if a 500-pound rated connector is used on the roof framing, a 400-pound rated connector is permitted at the next floor level down)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Interpolation is permitted for intermediate values of V asd and roof spans."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "The rated capacity of approved tie-down devices is permitted to include up to a 60-percent increase for wind effects where allowed by material specifications."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "V asd shall be determined in accordance with Section 1609.3.1."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-182531",
+    "sequence": 104287,
+    "version": "1254"
+  }
+}

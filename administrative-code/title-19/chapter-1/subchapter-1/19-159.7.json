@@ -1,0 +1,123 @@
+{
+  "id": "administrative-code/19-159.7",
+  "code": "administrative code",
+  "cite": "19-159.7",
+  "citation": "NYC Admin. Code § 19-159.7",
+  "file": "title-19/chapter-1/subchapter-1/19-159.7.json",
+  "heading": "Map of bicycle infrastructure conditions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Transportation"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Streets and Sidewalks"
+    },
+    {
+      "level": "subchapter",
+      "designator": "1",
+      "heading": "Construction, Maintenance, Repair, Obstruction and Closure of Streets"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definition. For purposes of this section, the term “micromobility share program” means a program for the provision of devices for personal transportation for shared use within the city of New York under a contract with an operator that permits payment for the use of such devices, including but not limited to bike share, as that term is defined in section 19-193, or any similar program for the shared use of electric scooters, as that term is defined in section 114-e of the vehicle and traffic law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Beginning no later than February 1, 2025, the department shall make available on a website owned and operated by the department, and update as feasible when data becomes available, a searchable map of every bicycle lane in the city. Such map shall include:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A notation identifying each street with a bicycle lane that has an active permit for street construction, maintenance, or repair that may obstruct such bicycle lane, in whole or in part, for a period of 1 day or longer;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The location of every temporary bicycle lane maintained pursuant to section 19-159.3;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A notation identifying the different types of bicycle lanes, including protected bike lanes, conventional bike lanes, shared lanes, and off-street bicycle lanes;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The location of any active street resurfacing project that may affect the surface of a bicycle lane;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The location of all city-owned bicycle parking infrastructure;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The location of stations for micromobility share programs and real time availability data for each such station, if feasible; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "A notation identifying every open street designated pursuant to section 19-107.1."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The website with the map required by this section shall include information on how to report bicycle lane issues to the 311 customer service center."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2023,
+      "number": 124,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-09-03",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 124,
+          "state": false
+        },
+        "date": "2023-09-03",
+        "effective": "2023-09-03"
+      }
+    ],
+    "note": "(L.L. 2023/124, 9/3/2023, eff. 9/3/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "19-193"
+    },
+    {
+      "code": "administrative code",
+      "cite": "19-159.3"
+    },
+    {
+      "code": "administrative code",
+      "cite": "19-107.1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-30397.xml",
+    "record_id": "0-0-0-225730",
+    "sequence": 37933,
+    "version": "1921"
+  }
+}

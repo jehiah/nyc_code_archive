@@ -1,0 +1,97 @@
+{
+  "id": "rules/40/6-10",
+  "code": "rules",
+  "cite": "6-10",
+  "citation": "40 RCNY § 6-10",
+  "file": "title-40/chapter-6/subchapter-e/6-10.json",
+  "heading": "Placement Criteria.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "40",
+      "heading": "Board of Correction"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Restrictive Housing in Correctional Facilities"
+    },
+    {
+      "level": "subchapter",
+      "designator": "E",
+      "heading": "Restrictive Housing"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Except for pre-hearing temporary restrictive housing as set forth in 40 RCNY § 6-04, the Department may only confine a person to restrictive housing after a finding within the past thirty (30) days that the person is guilty of having committed a Grade I violent offense."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "If a person has been found guilty of an offense at a disciplinary hearing, their sentence must be proportional to the infraction charge."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Within 3 months of the Effective Date of the Rule, the Department shall provide the Board with a written penalty grid describing each Grade I violent offense that would render a person eligible for placement in restrictive housing and the sentence range for each offense."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The Department shall immediately notify the Board, in writing, of any material changes to the penalty grid."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-07-28",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-06-09",
+        "effective": "2021-07-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-06-28",
+        "effective": "2024-07-28"
+      }
+    ],
+    "note": "(Added City Record 6/9/2021, eff. 7/9/2021; amended City Record 6/28/2024, eff. 7/28/2024)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "6-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-128278.xml",
+    "record_id": "0-0-0-128968",
+    "sequence": 93376,
+    "version": "2744"
+  }
+}

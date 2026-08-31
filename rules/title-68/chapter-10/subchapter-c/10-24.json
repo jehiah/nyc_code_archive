@@ -1,0 +1,137 @@
+{
+  "id": "rules/68/10-24",
+  "code": "rules",
+  "cite": "10-24",
+  "citation": "68 RCNY § 10-24",
+  "file": "title-68/chapter-10/subchapter-c/10-24.json",
+  "heading": "Subchapter C Units.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "City Fighting Homelessness and Eviction Prevention Supplement (CityFHEPS)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "CityFHEPS – Rent Stabilized Unit Repair Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "To be eligible to receive a Subchapter C unit repair grant, a dwelling unit must meet the following criteria:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The unit must be located in New York City and be rent stabilized pursuant to the rent stabilization law of 1969, the rent stabilization code, the emergency tenant protection act of 1974, or any successor statute or regulation addressing substantially the same subject matter;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The unit must be vacant at the time of application for a preliminary certificate of eligibility pursuant to 28 RCNY Chapter 60, and must have been timely registered as vacant in its 2023 and 2024 annual rent registrations with the New York State Division of Housing and Community Renewal; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The legal rent for the unit must be timely registered during the April 1 to July 31 filing period for both the 2022 and 2023 annual rent registrations filed with the New York State Division of Housing and Community Renewal, and must be at or below the following thresholds:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "$1,200 for a dwelling unit with up to one bedroom;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "$1,300 for a dwelling unit with two bedrooms; and"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "$1,400 for a dwelling unit with three or more bedrooms."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "No more than three dwelling units in a multiple dwelling may be designated as Subchapter C units."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "DSS will issue a Subchapter C Unit Repair Grant to the owner of a dwelling unit once such owner has (i) received a final certificate of eligibility from HPD in accordance with the requirements of 28 RCNY Chapter 60 and (ii) complied with subdivision (b) of 68 RCNY § 10-25."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Applications for participation in CityFHEPS Program will be considered on a first-come, first-served basis."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The Subchapter C Unit Repair Grant will not exceed $50,000 per dwelling unit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "The CityFHEPS Program pilot is subject to the availability of funding."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-09-13",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-11-16",
+        "effective": "2023-12-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-08-14",
+        "effective": "2025-09-13"
+      }
+    ],
+    "note": "(Added City Record 11/16/2023, eff. 12/16/2023; amended City Record 8/14/2025, eff. 9/13/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-25"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-110020.xml",
+    "record_id": "0-0-0-144735",
+    "sequence": 114339,
+    "version": "2643"
+  }
+}

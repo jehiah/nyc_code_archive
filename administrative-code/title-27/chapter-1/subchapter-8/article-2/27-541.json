@@ -1,0 +1,181 @@
+{
+  "id": "administrative-code/27-541",
+  "code": "administrative code",
+  "cite": "27-541",
+  "citation": "NYC Admin. Code § 27-541",
+  "file": "title-27/chapter-1/subchapter-8/article-2/27-541.json",
+  "heading": "Exit signs.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "8",
+      "heading": "Places of Assembly"
+    },
+    {
+      "level": "article",
+      "designator": "2",
+      "heading": "Basic Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Signs meeting the requirements of subchapter six of this chapter and subdivision (e) of section 27-534 of this article shall be provided in all assembly spaces to indicate the location of exits and, where necessary, the direction to the exits. All exit or directional signs shall be placed so that they are clearly visible from all parts of the assembly spaces, and the bottom of all signs shall be at least seven feet above floor level. Signs shall be of the internally lighted type in all assembly spaces where the general illumination is reduced to less than five foot candles during a performance or during occupancy. Signs shall be lighted at all times during occupancy."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "TABLE 8-1 Determination of Exit and Access Requirements"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Occupancy Group Classification",
+          "Maximum Travel Distance Within Assembly Space (ft.) a",
+          "Capacity (number of persons per unit of width)",
+          "Ramps Corridors, Safe Areas, Exit Passageways"
+        ],
+        [
+          "Primary",
+          "Secondary",
+          "Aisle and Cross Aisle e",
+          "Doors or Openings",
+          "Stairs and Escalators"
+        ],
+        [
+          "From Assembly Space",
+          "From Safe Area"
+        ],
+        [
+          "F-1a b",
+          "85",
+          "125",
+          "80",
+          "50",
+          "100",
+          "60",
+          "80"
+        ],
+        [
+          "F-1b c",
+          "100",
+          "125",
+          "90",
+          "80",
+          "125",
+          "80",
+          "100"
+        ],
+        [
+          "F-2",
+          "175",
+          "250",
+          "400",
+          "400",
+          "500",
+          "320",
+          "425"
+        ],
+        [
+          "F-3",
+          "100 d",
+          "125 d",
+          "90",
+          "80",
+          "125",
+          "80",
+          "100"
+        ],
+        [
+          "F-4",
+          "85 d",
+          "125 d",
+          "80",
+          "50",
+          "100",
+          "60",
+          "80"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Notes for Table 8-1:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "a See section 27-533. When an exit opening from an assembly space discharges into corridor that does not meet the requirements of this code for a safe area, the travel distance shall include the distance within the corridor to an exit."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b See paragraph four of subdivision (b) of section 27-546 for stages."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "c See paragraph three of subdivision (b) of section 27-547 for stages."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d In places of assembly completely equipped with automatic sprinklers, this distance may be increased fifty percent."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "e See section 27-532."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-534"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-533"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-546"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-547"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-532"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-50484",
+    "sequence": 64747,
+    "version": "3"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "rules/24/6-18",
+  "code": "rules",
+  "cite": "6-18",
+  "citation": "24 RCNY § 6-18",
+  "file": "title-24/chapter-6/6-18.json",
+  "heading": "Intervals Between Inspection Cycles.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Mobile Food Vending"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The time between a completed cycle and the initial inspection in the next inspection cycle for a unit that receives 14 or more points on its initial inspection shall be determined by the higher score from either its initial inspection or its reinspection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "An initial inspection commencing a new cycle shall be conducted approximately one year after issuance of an \"A\" grade to a unit that received less than 14 points on its initial inspection in the previous cycle."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "An initial inspection commencing a new inspection cycle shall be conducted 150 - 210 days after the reinspection of any unit that receives a score of 14 - 27 points on an initial inspection or reinspection and does not score 28 or more points on either of these inspections."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "An initial inspection commencing a new inspection cycle shall be conducted 90 to 150 days after the final inspection of the cycle of a unit that receives a score of 28 or more points on its initial inspection or reinspection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "An initial inspection commencing a new inspection cycle shall be conducted within 60 to 120 days of reopening for a unit that is authorized by the Department to reopen following a Department closure that occurs on an initial or reinspection of that unit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "When there is an increased risk to public health as determined by the Department, nothing in these rules shall prevent the Department from inspecting a unit and treating that inspection as the initial inspection in a new inspection cycle. Such circumstances include, but are not limited to, a unit having a history of Department closure(s), being the subject of complaints of unsanitary conditions, or being compromised following an environmental emergency."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Notwithstanding the provisions of this section, a new inspection cycle shall commence whenever:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A mobile food vending unit changes from a pushcart to a vehicle or from a vehicle to a pushcart, as such terms are defined in 24 RCNY Health Code Article 89."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A new decal is issued because there has been a change in the permit classification as described in 24 RCNY § 6-03."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-12-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-11-09",
+        "effective": "2018-12-09"
+      }
+    ],
+    "note": "(Added City Record 11/9/2018, eff. 12/9/2018)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "89.00"
+    },
+    {
+      "code": "rules",
+      "cite": "6-03"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-155091.xml",
+    "record_id": "0-0-0-111348",
+    "sequence": 51740,
+    "version": "1942"
+  }
+}

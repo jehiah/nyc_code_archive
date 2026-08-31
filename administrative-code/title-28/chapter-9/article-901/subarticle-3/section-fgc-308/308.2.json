@@ -1,0 +1,318 @@
+{
+  "id": "administrative-code/308.2",
+  "code": "administrative code",
+  "cite": "308.2",
+  "citation": "NYC Admin. Code § 308.2",
+  "file": "title-28/chapter-9/article-901/subarticle-3/section-fgc-308/308.2.json",
+  "heading": "Reduction table.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "3",
+      "heading": "General Regulations"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 308",
+      "heading": "Clearance Reduction"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The allowable clearance reduction shall be based on one of the methods specified in Table 308.2 or shall utilize a reduced clearance protective assembly listed and labeled in accordance with UL 1618. Where required clearances are not listed in Table 308.2, the reduced clearances shall be determined by linear interpolation between the distances listed in the table. Reduced clearances shall not be derived by extrapolation below the range of the table. The reduction of the required clearances to combustibles for listed and labeled appliances and equipment shall be in accordance with the requirements of this section except that such clearances shall not be reduced where reduction is specifically prohibited by the terms of the appliance or equipment listing (see Figures 308.2(1) through 308.2(3))."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 308.2 a through k Reduction of Clearances With Specified Forms of Protection"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Protection Applied to and Covering All Surfaces of Combustible Material Within the Distance Specified as the Required Clearance With No Protection",
+          "Where the Required Clearance With No Protection Appliance, Vent Connector, or Single-Wall Metal Pipe is: (inches)"
+        ],
+        [
+          "36",
+          "18",
+          "12",
+          "9",
+          "6"
+        ],
+        [
+          "Allowable clearances with specified protection (inches)"
+        ],
+        [
+          "Use Column 1 for clearances above appliance or horizontal connector. Use Column 2 for clearances from appliance, vertical connector, and single-wall metal pipe."
+        ],
+        [
+          "Above Col. 1",
+          "Sides and rear Col. 2",
+          "Above Col. 1",
+          "Sides and rear Col. 2",
+          "Above Col. 1",
+          "Sides and rear Col. 2",
+          "Above Col. 1",
+          "Sides and rear Col. 2",
+          "Above Col. 1",
+          "Sides and rear Col. 2"
+        ],
+        [
+          "1. 3 1/2-inch-thick masonry wall without ventilated airspace",
+          "—",
+          "24",
+          "—",
+          "12",
+          "—",
+          "9",
+          "—",
+          "6",
+          "—",
+          "5"
+        ],
+        [
+          "2. 1/2-inch insulation board over1-inch glass fiber or mineral wool batts",
+          "24",
+          "18",
+          "12",
+          "9",
+          "9",
+          "6",
+          "6",
+          "5",
+          "4",
+          "3"
+        ],
+        [
+          "3. 0.0296 inch (No. 22 gauge) galvanized sheet metal over 1-inch glass fiber or mineral wool batts reinforced with wire on rear face with ventilated airspace",
+          "18",
+          "12",
+          "9",
+          "6",
+          "6",
+          "4",
+          "5",
+          "3",
+          "3",
+          "3"
+        ],
+        [
+          "4. 3 1/2-inch-thick masonry wall with ventilated airspace",
+          "—",
+          "12",
+          "—",
+          "6",
+          "—",
+          "6",
+          "—",
+          "6",
+          "—",
+          "6"
+        ],
+        [
+          "5. 0.024-inch (nominal 24 gage) sheet metal with ventilated airspace",
+          "18",
+          "12",
+          "9",
+          "6",
+          "6",
+          "4",
+          "5",
+          "3",
+          "3",
+          "2"
+        ],
+        [
+          "6. 1/2-inch thick insulation board with ventilated airspace",
+          "18",
+          "12",
+          "9",
+          "6",
+          "6",
+          "4",
+          "5",
+          "3",
+          "3",
+          "3"
+        ],
+        [
+          "7. 0.024-inch (nominal 24 gage) sheet metal with ventilated airspace over 0.024-inch (nominal 24 gage) sheet metal with ventilated airspace",
+          "18",
+          "12",
+          "9",
+          "6",
+          "6",
+          "4",
+          "5",
+          "3",
+          "3",
+          "3"
+        ],
+        [
+          "8. 1-inch glass fiber or mineral wool batts sandwiched between two sheets 0.024-inch (nominal 24 gage) sheet metal with ventilated airspace",
+          "18",
+          "12",
+          "9",
+          "6",
+          "6",
+          "4",
+          "5",
+          "3",
+          "3",
+          "3"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, °C = [(°F-32)/1.8], 1 pound per cubic foot = 16.02 kg/m 3 , 1 Btu per inch per square foot per hour per °F = 0.144 W/m 2 K."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Reduction of clearances from combustible materials shall not interfere with combustion air, draft hood clearance and relief, and accessibility of servicing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "All clearances shall be measured from the outer surface of the combustible material to the nearest point on the surface of the appliance, disregarding any intervening protection applied to the combustible material."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Spacers and ties shall be of noncombustible material. No spacer or tie shall be used directly opposite an appliance or connector."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "For all clearance reduction systems using a ventilated airspace, adequate provision for air circulation shall be provided as described."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "There shall be not less than 1 inch between clearance reduction systems and combustible walls and ceilings for reduction systems using ventilated airspace."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Where a wall protector is mounted on a single flat wall away from corners, it shall have a minimum 1-inch air gap. To provide air circulation, the bottom and top edges, or only the side and top edges, or all edges shall be left open."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Mineral wool batts (blanket or board) shall have a minimum density of 8 pounds per cubic foot and a minimum melting point of 1,500°F."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Insulation material used as part of a clearance reduction system shall have a thermal conductivity of 1.0 Btu per inch per square foot per hour per °F or less."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "There shall be not less than 1 inch between the appliance and the protector. In no case shall the clearance between the appliance and the combustible surface be reduced below that allowed in this table."
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "All clearances and thicknesses are minimum; larger clearances and thicknesses are acceptable."
+    },
+    {
+      "level": "subdivision",
+      "designator": "k",
+      "text": "Listed single-wall connectors shall be installed in accordance with the manufacturer's instructions."
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "FGCFig308-2-1",
+      "src": "FGCFig308-2-1"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Notes:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"A\" equals the clearance with no protection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"B\" equals the reduced clearance permitted in accordance with Table 308.2. The protection applied to the construction using combustible materials shall extend far enough in each direction to make \"C\" equal to \"A\"."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Figure 308.2(1) Extent of Protection Necessary to Reduce Clearances from Appliance or Vent Connections"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "FGCFig308-2-2",
+      "src": "FGCFig308-2-2"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 Inch = 25.4 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Figure 308.2(2) Wall Protector Clearance Reduction System"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "FGCFig308-2-3",
+      "src": "FGCFig308-2-3"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 Inch = 25.4 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Figure 308.2(3) Masonry Clearance Reduction System"
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-197674",
+    "sequence": 119926,
+    "version": "1254"
+  }
+}

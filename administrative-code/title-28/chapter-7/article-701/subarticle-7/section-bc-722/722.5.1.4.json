@@ -1,0 +1,130 @@
+{
+  "id": "administrative-code/722.5.1.4",
+  "code": "administrative code",
+  "cite": "722.5.1.4",
+  "citation": "NYC Admin. Code § 722.5.1.4",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.5.1.4.json",
+  "heading": "Concrete-protected columns.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The fire resistance of structural steel columns protected with concrete, as illustrated in Figure 722.5.1(6)(a) and (b), shall be permitted to be determined from the following expression:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = R 0 (1 + 0.03m) (Equation 7-14)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R 0 = 10 (W/D) 0.7 + 17(h 1.6 /k c 0.2 ) × (1 + 26 (h/p c c c h (L + h)) 0.8 )"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "As used in these expressions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = Fire endurance at equilibrium moisture conditions (minutes)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R 0 = Fire endurance at zero moisture content (minutes)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "m = Equilibrium moisture content of the concrete by volume (percent)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "W = Average weight of the steel column (pounds per linear foot)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D = Heated perimeter of the steel column (inches)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "h = Thickness of the concrete cover (inches)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "k c = Ambient temperature thermal conductivity of the concrete (Btu/hr ft °F)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "H = Ambient temperature thermal capacity of the steel column = 0.11W (Btu/ft °F)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "p c = Concrete density (pounds per cubic foot)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "c c = Ambient temperature specific heat of concrete (Btu/lb °F)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L = Interior dimension of one side of a square concrete box protection (inches)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170700",
+    "sequence": 92262,
+    "version": "1254"
+  }
+}

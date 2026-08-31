@@ -1,0 +1,689 @@
+{
+  "id": "administrative-code/1607.1",
+  "code": "administrative code",
+  "cite": "1607.1",
+  "citation": "NYC Admin. Code § 1607.1",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1607/1607.1.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1607",
+      "heading": "Live Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Live loads are those loads defined in Chapter 2 of this code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1607.1 Minimum Uniformly Distributed Live Loads, L O , and Minimum Concentrated Live Loads g"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Occupancy or Use",
+          "Uniform (psf)",
+          "Concentrated pounds)"
+        ],
+        [
+          "1. Apartments (see residential)",
+          "—",
+          "—"
+        ],
+        [
+          "2. Access floor systems",
+          "",
+          ""
+        ],
+        [
+          "Office use",
+          "50",
+          "2,000"
+        ],
+        [
+          "Computer use",
+          "100",
+          "2,000"
+        ],
+        [
+          "3. Armories and drill rooms",
+          "150 n",
+          "—"
+        ],
+        [
+          "4. Assembly areas",
+          "",
+          "—"
+        ],
+        [
+          "Fixed seats (fastened to floor)",
+          "60 m"
+        ],
+        [
+          "Follow spot, projections and control rooms",
+          "50"
+        ],
+        [
+          "Lobbies",
+          "100 m"
+        ],
+        [
+          "Movable seats",
+          "100 m"
+        ],
+        [
+          "Private assembly spaces, including conference rooms",
+          "50"
+        ],
+        [
+          "Stages floors",
+          "150 n"
+        ],
+        [
+          "Platforms (assembly)",
+          "100 m"
+        ],
+        [
+          "Other assembly spaces",
+          "100 m"
+        ],
+        [
+          "5. Balconies and Decks h",
+          "1.5 times the live load for the occupancy served. Not required to exceed 100 psf",
+          "—"
+        ],
+        [
+          "6. Catwalks",
+          "40",
+          "300"
+        ],
+        [
+          "7. Cornices",
+          "60",
+          "—"
+        ],
+        [
+          "8. Corridors",
+          "",
+          "—"
+        ],
+        [
+          "First floor",
+          "100"
+        ],
+        [
+          "Other floors",
+          "Same as occupancy served except as indicated"
+        ],
+        [
+          "9. Dining rooms and restaurants",
+          "100 m",
+          "—"
+        ],
+        [
+          "10. Dwellings (see residential)",
+          "—",
+          "—"
+        ],
+        [
+          "11. Elevator machine room and control room grating (on area of 2 inches by 2 inches)",
+          "—",
+          "300"
+        ],
+        [
+          "12. Equipment rooms, including pump rooms, generator rooms, transformer vaults, and areas for switch gear, ventilating, air conditioning, and similar electrical and mechanical equipment",
+          "75",
+          "—"
+        ],
+        [
+          "13. Finish light floor plate construction (on area of 1 inch by 1 inch)",
+          "—",
+          "200"
+        ],
+        [
+          "14. Fire escapes (Exterior)",
+          "100",
+          "—"
+        ],
+        [
+          "On single-family dwellings only",
+          "40"
+        ],
+        [
+          "15. Garages (passenger vehicles only)",
+          "40 o",
+          "Note a"
+        ],
+        [
+          "Trucks and buses",
+          "See Section 1607.7"
+        ],
+        [
+          "16. Handrails, guards and grab bars",
+          "See Section 1607.8"
+        ],
+        [
+          "17. Helipads",
+          "See Section 1607.6"
+        ],
+        [
+          "18. Hospitals",
+          "",
+          ""
+        ],
+        [
+          "Corridors above first floor",
+          "80",
+          "1,000"
+        ],
+        [
+          "Operating rooms, laboratories",
+          "60",
+          "1,000"
+        ],
+        [
+          "Patient rooms",
+          "40",
+          "1,000"
+        ],
+        [
+          "19. Hotels (see residential)",
+          "—",
+          "—"
+        ],
+        [
+          "20. Libraries",
+          "",
+          ""
+        ],
+        [
+          "Corridors above first floor",
+          "80",
+          "1,000"
+        ],
+        [
+          "Reading rooms",
+          "60",
+          "1,000"
+        ],
+        [
+          "Stack rooms",
+          "150 b, n",
+          "1,000"
+        ],
+        [
+          "21. Manufacturing",
+          "",
+          ""
+        ],
+        [
+          "Heavy",
+          "250 n",
+          "3,000"
+        ],
+        [
+          "Light",
+          "125 n",
+          "2,000"
+        ],
+        [
+          "22. Marquees, except one- and two-family dwellings",
+          "75",
+          "—"
+        ],
+        [
+          "23. Office buildings",
+          "",
+          ""
+        ],
+        [
+          "Corridors above first floor",
+          "80",
+          "2,000"
+        ],
+        [
+          "File and computer rooms shall be designed for heavier loads based on anticipated occupancy",
+          "—",
+          "—"
+        ],
+        [
+          "Lobbies and first-floor corridors",
+          "100",
+          "2,000"
+        ],
+        [
+          "Offices",
+          "50",
+          "2,000"
+        ],
+        [
+          "24. Penal Institutions",
+          "",
+          "—"
+        ],
+        [
+          "Cell blocks",
+          "40"
+        ],
+        [
+          "Corridors",
+          "100"
+        ],
+        [
+          "25. Recreational uses:",
+          "",
+          "—"
+        ],
+        [
+          "Bowling alleys, poolrooms and similar uses",
+          "75 m"
+        ],
+        [
+          "Dance halls and ballrooms",
+          "100 m"
+        ],
+        [
+          "Gymnasiums",
+          "100 m"
+        ],
+        [
+          "Ice skating rink",
+          "250 n"
+        ],
+        [
+          "Reviewing stands, grandstands and bleachers",
+          "100 c, m"
+        ],
+        [
+          "Roller skating rink",
+          "100 m"
+        ],
+        [
+          "Stadiums and arenas with fixed seats (fastened to floor)",
+          "60 c, m"
+        ],
+        [
+          "26. Residential",
+          "",
+          "—"
+        ],
+        [
+          "One- and two-family dwellings",
+          ""
+        ],
+        [
+          "Uninhabitable attics without storage i",
+          "10"
+        ],
+        [
+          "Uninhabitable attics with storage i, j, k",
+          "20"
+        ],
+        [
+          "Habitable attics and sleeping areas k",
+          "30"
+        ],
+        [
+          "Canopies, including marquees",
+          "20"
+        ],
+        [
+          "All other areas",
+          "40"
+        ],
+        [
+          "Hotels and multifamily dwellings",
+          ""
+        ],
+        [
+          "Private rooms and corridors serving them",
+          "40"
+        ],
+        [
+          "Public rooms and corridors serving them",
+          "100"
+        ],
+        [
+          "27. Roofs",
+          "",
+          ""
+        ],
+        [
+          "All roof surfaces subject to maintenance workers",
+          "",
+          "300"
+        ],
+        [
+          "Awnings and canopies:",
+          "",
+          ""
+        ],
+        [
+          "Fabric construction supported by a skeleton structure",
+          "5 m",
+          ""
+        ],
+        [
+          "All other construction, except one- and two-family dwellings",
+          "20",
+          ""
+        ],
+        [
+          "Ordinary flat, pitched, and curved roofs (that are not occupiable)",
+          "20",
+          ""
+        ],
+        [
+          "Primary roof members exposed to a work floor",
+          "",
+          ""
+        ],
+        [
+          "Single panel point of lower chord of roof trusses or any point along primary structural members supporting roofs over manufacturing, storage warehouses, and repair garages",
+          "",
+          "2,000"
+        ],
+        [
+          "All other primary roof members",
+          "",
+          "300"
+        ],
+        [
+          "Occupiable roofs:",
+          "",
+          ""
+        ],
+        [
+          "Roof gardens",
+          "100",
+          ""
+        ],
+        [
+          "Assembly areas",
+          "100 m",
+          ""
+        ],
+        [
+          "All other similar areas",
+          "Note l",
+          "Note l"
+        ],
+        [
+          "28. Schools",
+          "",
+          ""
+        ],
+        [
+          "Classrooms",
+          "40",
+          "1,000"
+        ],
+        [
+          "Corridors above first floor",
+          "80",
+          "1,000"
+        ],
+        [
+          "First-floor corridors",
+          "100",
+          "1,000"
+        ],
+        [
+          "29. Scuttles, skylight ribs and accessible ceilings",
+          "—",
+          "200"
+        ],
+        [
+          "30. Sidewalks, vehicular driveways and yards, subject to trucking",
+          "300 d, m",
+          "8,000 e or 20,000 d"
+        ],
+        [
+          "31. Stairs and exits",
+          "",
+          ""
+        ],
+        [
+          "One- and two-family dwellings",
+          "40",
+          "300 f"
+        ],
+        [
+          "All other",
+          "100",
+          "300 f"
+        ],
+        [
+          "32. Storage warehouses (shall be designed for heavier loads if required for anticipated storage)",
+          "",
+          "—"
+        ],
+        [
+          "Heavy",
+          "250 n"
+        ],
+        [
+          "Light",
+          "125 n"
+        ],
+        [
+          "33. Stores",
+          "",
+          ""
+        ],
+        [
+          "Retail",
+          "",
+          ""
+        ],
+        [
+          "First floor",
+          "100",
+          "1,000"
+        ],
+        [
+          "Upper floors",
+          "75",
+          "1,000"
+        ],
+        [
+          "Wholesale, all floors",
+          "125 n",
+          "1,000"
+        ],
+        [
+          "34. Vehicle barriers",
+          "See Section 1607.9"
+        ],
+        [
+          "35. Walkways and elevated platforms (other than exitways)",
+          "60",
+          "—"
+        ],
+        [
+          "36. Yards and terraces, pedestrians",
+          "100 m",
+          "—"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 square inch = 645.16 mm 2 , 1 square foot = 0.0929 m 2 , 1 pound per square foot = 0.0479 kN/m 2 , 1 pound = 0.004448 kN, 1 pound per cubic foot = 16 kg/m 3 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Floors in garages or portions of buildings used for the storage of motor vehicles shall be designed for the uniformly distributed live loads of this Table or the following concentrated loads: (1) for garages restricted to passenger vehicles accommodating not more than nine passengers, 3,000 pounds acting on an area of 4 1/2 inches by 4 1/2 inches; (2) for mechanical parking structures without slab or deck which are used for storing passenger vehicles only, 2,250 pounds per wheel."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The loading applies to stack room floors that support nonmobile, double-faced library book stacks, subject to the following limitations:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The nominal book stack unit height shall not exceed 90 inches;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The nominal shelf depth shall not exceed 12 inches for each face; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Parallel rows of double-faced book stacks shall be separated by aisles not less than 36 inches wide."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Design in accordance with Section 1029.1."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The concentrated wheel load of 20,000 pounds shall be applied as follows 8,000 pounds on an area of 20 square inches, 20,000 pounds on a 20 inch by 10 inch area."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The concentrated wheel load shall be applied on an area of 4.5 inches by 4.5 inches."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "The minimum concentrated load on stair treads shall be applied on an area of 2 inches by 2 inches. This load need not be assumed to act concurrently with the uniform load."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Where snow loads occur that are in excess of the design conditions, the structure shall be designed to support the loads due to the increased loads caused by drift buildup or a greater snow design determined by the department (see Section 1608)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "See Section 1604.8.3 for decks attached to exterior walls."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Uninhabitable attics without storage are those where the maximum clear height between the joists and rafters is less than 42 inches, or where there are not two or more adjacent trusses with web configurations capable of accommodating an assumed rectangle 42 inches in height by 24 inches in width, or greater, within the plane of the trusses. This live load need not be assumed to act concurrently with any other live load requirements."
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "Uninhabitable attics with storage are those where the maximum clear height between the joists and rafters is 42 inches or greater, or where there are two or more adjacent trusses with web configurations capable of accommodating an assumed rectangle 42 inches in height by 24 inches in width, or greater, within the plane of the trusses."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The live load need only be applied to those portions of the joists of truss bottom chords where both of the following conditions are met:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The attic area is accessible from an opening not less than 20 inches in width by 30 inches in length that is located where the clear height in the attic is a minimum of 30 inches; and"
+    },
+    {
+      "level": "subdivision",
+      "designator": "ii",
+      "text": "The slopes of the joists or truss bottom chords are no greater than two units vertical in 12 units horizontal."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The remaining portions of the joists or truss bottom chords shall be designed for a uniformly distributed concurrent live load of not less than 10 pounds per square foot."
+    },
+    {
+      "level": "subdivision",
+      "designator": "k",
+      "text": "Attic spaces served by stairways other than the pull-down type shall be designed to support the minimum live load specified for habitable attics and sleeping rooms."
+    },
+    {
+      "level": "subdivision",
+      "designator": "l",
+      "text": "Areas of occupiable roofs, other than roof gardens and assembly areas, shall be designed for appropriate loads as approved by the department. Unoccupied landscaped areas of roofs shall be designed in accordance with Section 1607.13.3."
+    },
+    {
+      "level": "subdivision",
+      "designator": "m",
+      "text": "Live load reduction is not permitted."
+    },
+    {
+      "level": "subdivision",
+      "designator": "n",
+      "text": "Live Load reduction is only permitted in accordance with Section 1607.11.1.2 or Item 1 of Section 1607.11.2."
+    },
+    {
+      "level": "subdivision",
+      "designator": "o",
+      "text": "Live Load reduction is only permitted in accordance with Section 1607.11.1.3 or Item 2 of Section 1607.11.2."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177332",
+    "sequence": 98984,
+    "version": "1254"
+  }
+}

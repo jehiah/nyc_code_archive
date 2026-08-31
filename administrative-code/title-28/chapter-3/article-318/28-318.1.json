@@ -1,0 +1,115 @@
+{
+  "id": "administrative-code/28-318.1",
+  "code": "administrative code",
+  "cite": "28-318.1",
+  "citation": "NYC Admin. Code § 28-318.1",
+  "file": "title-28/chapter-3/article-318/28-318.1.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Maintenance of Buildings"
+    },
+    {
+      "level": "article",
+      "designator": "318",
+      "heading": "Periodic Inspection of Gas Piping Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Building gas piping systems, other than gas piping systems of buildings classified in occupancy group R-3, shall be periodically inspected in accordance with this article."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A building that contains no gas piping and for which the owner of such building has submitted to the commissioner, in a form and manner determined by the commissioner, a certificate of a registered design professional, a licensed master plumber or an individual under the direct and continuing supervision of a licensed master plumber, or a person satisfying other qualifications that the commissioner may establish, that such building contains no gas piping."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A building that contains gas piping but that is not currently supplied with gas, that does not contain any appliance connected to any gas piping and that complies with section 28-318.3.5."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2021/126."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2016,
+      "number": 152,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2021,
+      "number": 126,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-11-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2016,
+          "number": 152,
+          "state": false
+        },
+        "date": "2016-12-06",
+        "effective": "2016-12-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 138,
+          "state": false
+        },
+        "date": "2021-11-21",
+        "effective": "2020-01-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 126,
+          "state": false
+        },
+        "date": "2021-11-07",
+        "effective": "2022-11-07"
+      }
+    ],
+    "note": "(L.L. 2016/152, 12/6/2016, eff. 12/6/2016; Am. L.L. 2021/138, 11/21/2021, retro eff. 1/1/2020; Am. L.L. 2021/126, 11/7/2021, eff. 11/7/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-318.3.5"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-231478.xml",
+    "record_id": "0-0-0-158810",
+    "sequence": 79805,
+    "version": "1254"
+  }
+}

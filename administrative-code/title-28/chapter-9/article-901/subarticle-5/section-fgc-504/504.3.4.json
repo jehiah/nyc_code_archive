@@ -1,0 +1,74 @@
+{
+  "id": "administrative-code/504.3.4",
+  "code": "administrative code",
+  "cite": "504.3.4",
+  "citation": "NYC Admin. Code § 504.3.4",
+  "file": "title-28/chapter-9/article-901/subarticle-5/section-fgc-504/504.3.4.json",
+  "heading": "Vent connector manifold.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Chimneys and Vents"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 504",
+      "heading": "Sizing of Category I Appliance Venting Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where the vent connectors are combined prior to entering the vertical portion of the common vent to form a common vent manifold, the size of the common vent manifold and the common vent shall be determined by applying a 10 percent reduction (0.90 × maximum common vent capacity) to the common vent capacity part of the common vent tables. The length of the common vent connector manifold (L M ) shall not exceed 1 1/2 feet for each inch (18 mm for each mm) of common vent connector manifold diameter (D) (see Figure 504.3.4)."
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "FGCFig504-3-4",
+      "src": "FGCFig504-3-4"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Example: Manifolded Common Vent Connector L M shall be no greater than 18 times the common vent connector manifold inside diameter; i.e., a 4-inch (102 mm) inside diameter common vent connector manifold shall not exceed 72 inches (1829 mm) in length (see Section 504.3.4)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Figure 504.3.4 Use of a Manifold Common Vent Connector"
+    }
+  ],
+  "notes": [
+    "Note: This is an illustration of a typical manifolded vent connector. Different appliance, vent connector, or common vent types are possible. Consult Section 502.3."
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-199030",
+    "sequence": 121315,
+    "version": "1254"
+  }
+}

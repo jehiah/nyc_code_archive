@@ -1,0 +1,77 @@
+{
+  "id": "rules/19/15-09",
+  "code": "rules",
+  "cite": "15-09",
+  "citation": "19 RCNY § 15-09",
+  "file": "title-19/chapter-15/15-09.json",
+  "heading": "Apportionment of Expenses of the IBF.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "15",
+      "heading": "Treatment of an International Banking Facility for Purposes of the Financial Corporation Tax"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "(§ 11-641(f), Administrative Code)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "When the IBF has eligible gross income and ineligible gross income, the expenses that are applicable to eligible gross income shall be the sum of the following amounts:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "the amount of direct expenses of the IBF (as determined in 19 RCNY §§ 15-05, 15-06(b)(1) and 15-07, supra) for the taxable year that are specifically identified with eligible gross income, and"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "an amount computed by multiplying the sum of direct expenses of the IBF (as determined in 19 RCNY §§ 15-05 and 15-06(b)(1), supra) for the taxable year that are not specifically identified with either the eligible gross income or the ineligible gross income of the IBF and all indirect expenses of the IBF (as determined in 19 RCNY §§ 15-06 and 15-08, supra) for the taxable year by a fraction, the numerator of which is the eligible gross income of the IBF for the taxable year and the denominator of which is the gross income of the IBF for the taxable year."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-641"
+    },
+    {
+      "code": "rules",
+      "cite": "15-05"
+    },
+    {
+      "code": "rules",
+      "cite": "15-06"
+    },
+    {
+      "code": "rules",
+      "cite": "15-07"
+    },
+    {
+      "code": "rules",
+      "cite": "15-08"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-37851.xml",
+    "record_id": "0-0-0-37966",
+    "sequence": 45214,
+    "version": "3"
+  }
+}

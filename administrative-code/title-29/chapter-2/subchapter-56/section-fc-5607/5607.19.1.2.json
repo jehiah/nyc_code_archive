@@ -1,0 +1,60 @@
+{
+  "id": "administrative-code/5607.19.1.2",
+  "code": "administrative code",
+  "cite": "5607.19.1.2",
+  "citation": "NYC Admin. Code § 5607.19.1.2",
+  "file": "title-29/chapter-2/subchapter-56/section-fc-5607/5607.19.1.2.json",
+  "heading": "Maximum allowable global tensile wall strain.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "56",
+      "heading": "Explosives, Fireworks and Special Effects"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5607",
+      "heading": "Blasting Operations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Unless otherwise authorized by the department, the blast monitoring specialist shall ensure that appropriate equipment is utilized, in accordance with the rules, to enable the calculation of global tensile wall strain after each blast. If peak particle velocity (PPV) limits set forth in FC Table 5607.19.1 are exceeded, then measurements obtained from structure-mounted geophones shall be used to compute global shear wall strain and subsequently the maximum global tensile wall strain over the entire height of the building or structure for each of two perpendicular structure walls closest to the blast. Global tensile wall strain, computed from the maximum time-correlated differential displacement time histories measured between the upper and lower portions of the building or structure, shall not exceed:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1. 25 µ-strains in any one of two conjoined walls closest to the blast for structures consisting of fragile aged interior plaster and other vibration-sensitive materials, and landmark structures; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2. 50 µ-strains for buildings constructed of modern drywall in or after 1950."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-150842",
+    "sequence": 140453,
+    "version": "1184"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "administrative-code/21-323",
+  "code": "administrative code",
+  "cite": "21-323",
+  "citation": "NYC Admin. Code § 21-323",
+  "file": "title-21/chapter-3/21-323.json",
+  "heading": "Referral of additional services.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "21",
+      "heading": "Social Services"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Department of Homeless Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For the purposes of this section, the term \"shelter\" means temporary emergency housing provided to homeless individuals by the department or by a provider under contract or similar agreement with the department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall refer any individual who discloses to their case manager, as defined in section 21-314, that while in shelter they have received an opioid antagonist to combat the symptoms consistent with those of an opioid overdose, to appropriate service providers for appropriate additional services."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2018,
+      "number": 127,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-08-25",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 127,
+          "state": false
+        },
+        "date": "2018-06-26",
+        "effective": "2018-08-25"
+      }
+    ],
+    "note": "(L.L. 2018/127, 6/26/2018, eff. 8/25/2018)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "21-314"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-246557.xml",
+    "record_id": "0-0-0-37757",
+    "sequence": 48236,
+    "version": "3"
+  }
+}

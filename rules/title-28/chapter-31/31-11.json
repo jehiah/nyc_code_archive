@@ -1,0 +1,95 @@
+{
+  "id": "rules/28/31-11",
+  "code": "rules",
+  "cite": "31-11",
+  "citation": "28 RCNY § 31-11",
+  "file": "title-28/chapter-31/31-11.json",
+  "heading": "Tax Exemption: Effective Date, Duration and Amount.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "31",
+      "heading": "Tax Exemptions Under Section 420-c of the Real Property Tax Law"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Effective date of exemption. Tax exemption under 28 RCNY §§ 31-07 through 31-12 shall commence on the latter of: (i) the date of acquisition of the Eligible Real Property by the Eligible Owner or, (ii) the effective date of a Regulatory Agreement, or (iii) the date of issuance of an Allocation Document, except as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Where Eligible Real Property acquired after January 5 was exempt from Real Property taxation on the date of such transfer, the property shall remain exempt for the balance of the tax year in progress and for the next full tax year."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Where dwelling units in the Real Property were formerly assisted under the Tax Credit Program and the Eligible Owner has agreed to continue to rent such units in accordance with the income and other requirements of the Tax Credit Program, the tax exemption under 28 RCNY §§ 3-07 through 3-12 shall commence on the latter of: (i) the date of acquisition of the Eligible Real Property by the Eligible Owner or, (ii) the effective date of a Regulatory Agreement in which such Eligible Owner has agreed to continue to subject the dwelling units in such Real Property to the restrictions of the Tax Credit Program."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Duration of exemption. The exemption shall expire upon the expiration or termination of the Regulatory Agreement but in no event shall exceed sixty years."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Amount of tax exemption. With respect to the portions of Real Property which are not Eligible Real Property, the Department of Finance will apportion assessed value between exempt portions of Real Property and non-exempt portions thereof (both as determined by the Office) based upon each portion's relative percentage of the entire parcel's full market value."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2015,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2015-09-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2015,
+          "state": false
+        },
+        "date": "2015-08-21",
+        "effective": "2015-09-19"
+      }
+    ],
+    "note": "(Added City Record 8/21/2015, eff. 9/19/2015)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "31-07"
+    },
+    {
+      "code": "rules",
+      "cite": "31-12"
+    },
+    {
+      "code": "rules",
+      "cite": "3-07"
+    },
+    {
+      "code": "rules",
+      "cite": "3-12"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-57966.xml",
+    "record_id": "0-0-0-97117",
+    "sequence": 66573,
+    "version": "57"
+  }
+}

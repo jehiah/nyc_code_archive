@@ -1,0 +1,261 @@
+{
+  "id": "administrative-code/5004.2.2",
+  "code": "administrative code",
+  "cite": "5004.2.2",
+  "citation": "NYC Admin. Code § 5004.2.2",
+  "file": "title-29/chapter-2/subchapter-50/section-fc-5004/5004.2.2.json",
+  "heading": "Secondary containment for hazardous material liquids and solids.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "50",
+      "heading": "Hazardous Materials – General Provisions"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5004",
+      "heading": "Storage"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where required by FC Table 5004.2.2, buildings, structures, rooms or areas used for the storage of hazardous materials liquids or solids shall be provided with secondary containment in accordance with this section when the capacity of an individual vessel or the aggregate capacity of multiple vessels exceeds the following quantities:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Liquids: Capacity of an individual vessel exceeds 55 gallons (208 L) or the aggregate capacity of multiple vessels exceeds 1,000 gallons (3785 L)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Solids: Capacity of an individual vessel exceeds 550 pounds (250 kg) or the aggregate capacity of multiple vessels exceeds 10,000 pounds (4540 kg)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5004.2.2 Required Secondary Containment – Hazardous Material Solids and Liquids Storage"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Material",
+          "Indoor Storage",
+          "Outdoor Storage"
+        ],
+        [
+          "Solids",
+          "Liquids",
+          "Solids",
+          "Liquids"
+        ],
+        [
+          "Physical-hazard materials"
+        ],
+        [
+          "Combustible liquids",
+          "Class II",
+          "Not Applicable",
+          "See FC Chapter 57",
+          "Not Applicable",
+          "See FC Chapter 57"
+        ],
+        [
+          "Class IIIA",
+          "See FC Chapter 57",
+          "See FC Chapter 57"
+        ],
+        [
+          "Class IIIB",
+          "See FC Chapter 57",
+          "See FC Chapter 57"
+        ],
+        [
+          "Cryogenic fluids",
+          "See FC Chapter 55",
+          "See FC Chapter 55"
+        ],
+        [
+          "Explosives a",
+          "See FC Chapter 56",
+          "See FC Chapter 56"
+        ],
+        [
+          "Flammable liquids",
+          "Class IA",
+          "Not Applicable",
+          "See FC Chapter 57",
+          "Not Applicable",
+          "See FC Chapter 57"
+        ],
+        [
+          "Class IB",
+          "See FC Chapter 57",
+          "See FC Chapter 57"
+        ],
+        [
+          "Class IC",
+          "See FC Chapter 57",
+          "See FC Chapter 57"
+        ],
+        [
+          "Flammable solids",
+          "Not Required",
+          "Not Applicable",
+          "Not Required",
+          "Not Applicable"
+        ],
+        [
+          "Organic peroxides, nondetonable",
+          "Class I",
+          "Required",
+          "Required",
+          "Not Required",
+          "Required"
+        ],
+        [
+          "Class II",
+          "Required",
+          "Required",
+          "Not Required",
+          "Not Required"
+        ],
+        [
+          "Class III"
+        ],
+        [
+          "Class IV"
+        ],
+        [
+          "Class V",
+          "Not Required",
+          "Not Required",
+          "Not Required",
+          "Not Required"
+        ],
+        [
+          "Oxidizers",
+          "Class 4",
+          "Required",
+          "Required",
+          "Not Required",
+          "Required"
+        ],
+        [
+          "Class 3",
+          "Not Required"
+        ],
+        [
+          "Class 2",
+          "Not Required"
+        ],
+        [
+          "Class 1",
+          "Not Required",
+          "Not Required",
+          "Not Required",
+          "Not Required"
+        ],
+        [
+          "Pyrophorics, nondetonable",
+          "Not Required",
+          "Required",
+          "Not Required",
+          "Required"
+        ],
+        [
+          "Unstable (reactives), nondetonable",
+          "Class 4",
+          "Required",
+          "Required",
+          "Required",
+          "Required"
+        ],
+        [
+          "Class 3"
+        ],
+        [
+          "Class 2"
+        ],
+        [
+          "Class 1",
+          "Not Required",
+          "Not Required",
+          "Not Required",
+          "Not Required"
+        ],
+        [
+          "Water-reactives, nondetonable",
+          "Class 3",
+          "Required",
+          "Required",
+          "Required",
+          "Required"
+        ],
+        [
+          "Class 2"
+        ],
+        [
+          "Class 1",
+          "Not Required",
+          "Not Required",
+          "Not Required",
+          "Not Required"
+        ],
+        [
+          "Health-hazard materials"
+        ],
+        [
+          "Corrosives",
+          "Not Required",
+          "Required",
+          "Not Required",
+          "Required"
+        ],
+        [
+          "Highly toxics",
+          "Required",
+          "Required",
+          "Required",
+          "Required"
+        ],
+        [
+          "Toxics"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Unclassified detonable organic peroxides (see FC Chapter 62), detonable pyrophoric materials (see FC Chapter 64), detonable unstable (reactive) materials (see FC Chapter 66) and detonable water-reactive materials (see FC Chapter 67) shall be treated as explosives for purposes of storage, handling and use (see FC Chapter 56)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-148952",
+    "sequence": 138563,
+    "version": "1184"
+  }
+}

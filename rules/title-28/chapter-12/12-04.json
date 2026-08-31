@@ -1,0 +1,87 @@
+{
+  "id": "rules/28/12-04",
+  "code": "rules",
+  "cite": "12-04",
+  "citation": "28 RCNY § 12-04",
+  "file": "title-28/chapter-12/12-04.json",
+  "heading": "Form for Records or Smoke Detecting Devices.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "Smoke Detecting Devices, Carbon Monoxide Detecting Devices and Natural Gas Detecting Devices in Multiple Dwellings and Private Dwellings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A sample notice as required by 28 RCNY § 12-01(b) follows:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "NOTICE The law requires the owner of the premises to provide and install one or more approved and operational smoke detectors in each apartment in this building and to periodically replace such devices upon the expiration of their useful life in accordance with Article 312 of Chapter 3 of Title 28 of the New York City Administrative Code. The tenant of each apartment is responsible for the maintenance and repair of the detectors installed in the apartment and for replacing any or all detectors which are stolen, removed, missing or become inoperable during the occupancy of the apartment with a device meeting the requirements of Article 312 of Chapter 3 of Title 28 of the Administrative Code, unless a detector becomes inoperable within one year of being installed due to a manufacturing defect. The tenant of each apartment in this building in which a battery-operated smoke detector is provided and installed shall pay the owner a maximum of $25.00, or a maximum of $50.00 where a combined smoke and carbon monoxide detecting device or a combined smoke and natural gas detecting device is installed for the cost of providing and installing each detector or a maximum of $75.00 where a combined smoke, carbon monoxide and natural gas detecting device is installed. The tenant has one (1) year from the date of installation to make such payment to the owner."
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-02-01",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-09-18",
+        "effective": "2017-10-18"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-01-02",
+        "effective": "2026-02-01"
+      }
+    ],
+    "note": "(Amended City Record 9/18/2017, eff. 10/18/2017; amended City Record 1/2/2026, eff. 2/1/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "12-01"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-312"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-55981.xml",
+    "record_id": "0-0-0-154955",
+    "sequence": 64446,
+    "version": "3014"
+  }
+}

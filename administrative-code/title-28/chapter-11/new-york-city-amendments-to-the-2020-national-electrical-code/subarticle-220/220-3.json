@@ -1,0 +1,74 @@
+{
+  "id": "administrative-code/220",
+  "code": "administrative code",
+  "cite": "220",
+  "citation": "NYC Admin. Code § 220",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-220/220-3.json",
+  "heading": "87",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "220",
+      "heading": "Branch-Circuit, Feeder, and Service Load Calculations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 220.87 – Revise Section 220.87 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "220.87 Determining Existing Loads. The calculation of a feeder or service load for existing installations shall be permitted to use actual maximum demand to determine the existing load under all of the following conditions:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "The maximum demand data is available for a 1-year period."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: If the maximum demand data for a 1-year period is not available, the calculated load shall be permitted to be based on the maximum demand (the highest average kilowatts reached and maintained for a 15-minute interval) continuously recorded over a minimum 30-day period using a recording ammeter or power meter connected to the highest loaded phase of the feeder or service, based on the initial loading at the start of the recording. The recording shall reflect the maximum demand of the feeder or service by being taken when the building or space is occupied and shall include by measurement or calculation the larger of the heating or cooling equipment load, and other loads that might be periodic in nature due to seasonal or similar conditions. This exception shall not apply if the feeder or service has a renewable energy system (i.e., solar photovoltaic or wind electric) or employs any form of peak load shaving."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "The maximum demand at 125 percent plus the new load does not exceed the ampacity of the feeder or rating of the service."
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "The feeder has overcurrent protection in accordance with 240.4, and the service has overload protection in accordance with 230.90."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-231993",
+    "sequence": 124210,
+    "version": "2186"
+  }
+}

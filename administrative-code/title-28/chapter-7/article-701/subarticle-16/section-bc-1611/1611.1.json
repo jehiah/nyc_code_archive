@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/1611.1",
+  "code": "administrative code",
+  "cite": "1611.1",
+  "citation": "NYC Admin. Code § 1611.1",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1611/1611.1.json",
+  "heading": "Design rain loads.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1611",
+      "heading": "Rain Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Each portion of a roof shall be designed to sustain the load of rainwater that will accumulate on it if the primary drainage system for that portion is blocked plus the uniform load caused by water that rises above the inlet of the secondary drainage system at its design flow."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = 5.2 (d s + d h ) (Equation 16-43)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: R = 0.0098 (d s + d h )"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d h = Additional depth of water on the undeflected roof above the inlet of secondary drainage system at its design flow (i.e., the hydraulic head), in inches (mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d s = Depth of water on the undeflected roof up to the inlet of secondary drainage system when the primary drainage system is blocked (i.e., the static head), in inches (mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = Rain load on the undeflected roof, in psf (kN/m 2 ). When the phrase \"undeflected roof\" is used, deflections from loads (including dead loads) shall not be considered when determining the amount of rain on the roof."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177776",
+    "sequence": 99435,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "rules/52/15-05",
+  "code": "rules",
+  "cite": "15-05",
+  "citation": "52 RCNY § 15-05",
+  "file": "title-52/chapter-15/15-05.json",
+  "heading": "Training.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "52",
+      "heading": "Campaign Finance Board*"
+    },
+    {
+      "level": "chapter",
+      "designator": "15",
+      "heading": "Special Elections"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Candidates and treasurers must complete training in accordance with 52 RCNY § 2-06(a)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For any candidate to be eligible to receive a public funds payment, such training must be completed on or before the 15th business day before the payment is scheduled to be made, or for a post-election payment, by the last day of the reporting period of the January semi-annual disclosure statement in the year following the election."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-12-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-16",
+        "effective": "2019-09-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-11-19",
+        "effective": "2024-12-19"
+      }
+    ],
+    "note": "(Added City Record 8/16/2019, eff. 9/15/2019; amended City Record 11/19/2024, eff. 12/19/2024)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "2-06"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-122849.xml",
+    "record_id": "0-0-0-122895",
+    "sequence": 102337,
+    "version": "1568"
+  }
+}

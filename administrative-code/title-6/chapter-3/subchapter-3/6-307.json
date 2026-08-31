@@ -1,0 +1,88 @@
+{
+  "id": "administrative-code/6-307",
+  "code": "administrative code",
+  "cite": "6-307",
+  "citation": "NYC Admin. Code § 6-307",
+  "file": "title-6/chapter-3/subchapter-3/6-307.json",
+  "heading": "Office equipment energy use reduction.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Contracts, Purchases and Franchises"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Environmental Purchasing"
+    },
+    {
+      "level": "subchapter",
+      "designator": "3",
+      "heading": "Energy Efficiency"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Notwithstanding section 6-302 of this chapter, this section shall apply to every computer, printer, facsimile machine, photocopy machine and all other office equipment owned or leased by any agency that contains power management software that may be calibrated to achieve energy savings."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The power management software options of every computer, printer, facsimile machine, photocopy machine and other piece of office equipment that contains such software shall be calibrated to achieve the highest energy savings practicable."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "For any computer that contains power management software, the computer monitor and central processing unit shall be set to enter into a low power mode after the shortest practicable period of inactivity. Any screensaver or other computer program that directly interferes with the proper functioning of the low power mode of any computer monitor or central processing unit, shall be disabled."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Any agency need not comply with the provisions of this section if compliance would interfere with any mission of such agency or cause instability in any computer system."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2005/119."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2021,
+      "number": 111,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-04-22",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 111,
+          "state": false
+        },
+        "date": "2021-10-24",
+        "effective": "2022-04-22"
+      }
+    ],
+    "note": "(Am. L.L. 2021/111, 10/24/2021, eff. 4/22/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "6-302"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-3923.xml",
+    "record_id": "0-0-0-209077",
+    "sequence": 5228,
+    "version": "1462"
+  }
+}

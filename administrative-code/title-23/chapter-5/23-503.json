@@ -1,0 +1,87 @@
+{
+  "id": "administrative-code/23-503",
+  "code": "administrative code",
+  "cite": "23-503",
+  "citation": "NYC Admin. Code § 23-503",
+  "file": "title-23/chapter-5/23-503.json",
+  "heading": "Web portal administration.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "23",
+      "heading": "Communications"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Accessibility To Public Data Sets"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The department may take reasonable measures to maintain bandwidth availability of the web portal."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall conspicuously publish the open data legal policy, as provided in section 23-504, on the web portal."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department shall implement an on-line forum to solicit feedback from the public and to encourage public discussion on open data policies and public data set availability on the web portal."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Requests received via the on-line forum for inclusion of particular public data sets shall be considered by agencies in making determinations as to priority for public data set inclusion on the single web portal pursuant to paragraph 5 of subdivision b of section 23-506. The department shall provide an initial response to each such request within two weeks of receipt. The agency to which the department refers the request shall post its final determination as to the request on the single web portal within two months of receipt."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2012/011 and L.L. 2015/109."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2015,
+      "number": 109,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2015-12-30",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2015,
+          "number": 109,
+          "state": false
+        },
+        "date": "2015-11-30",
+        "effective": "2015-12-30"
+      }
+    ],
+    "note": "(Am. L.L. 2015/109, 11/30/2015, eff. 12/30/2015)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "23-504"
+    },
+    {
+      "code": "administrative code",
+      "cite": "23-506"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-216807.xml",
+    "record_id": "0-0-0-204578",
+    "sequence": 55174,
+    "version": "1368"
+  }
+}

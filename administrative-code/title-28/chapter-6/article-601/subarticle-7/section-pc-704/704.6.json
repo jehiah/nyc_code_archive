@@ -1,0 +1,86 @@
+{
+  "id": "administrative-code/704.6",
+  "code": "administrative code",
+  "cite": "704.6",
+  "citation": "NYC Admin. Code § 704.6",
+  "file": "title-28/chapter-6/article-601/subarticle-7/section-pc-704/704.6.json",
+  "heading": "Suds Pressure Zones Vents.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Sanitary Drainage"
+    },
+    {
+      "level": "section",
+      "designator": "PC 704",
+      "heading": "Drainage Piping Installation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where sinks, laundry trays, laundry washing machines, bathtubs, and similar fixtures in which detergents producing suds are normally used and discharged at an upper floor level into a soil or waste stack that also serves fixtures in other occupancy units at a lower floor level, the drainage and vent piping for such lower fixtures shall be arranged so as to avoid connection to suds pressure zones in the sanitary drainage and vent systems. If connected to the sanitary system, a suds relief vent relieving to a nonpressure zone shall be provided at each suds pressure zone where such connections are installed. The diameter of such relief vent shall be at least 3/4 the diameter of the piping in which the pressure zone occurs, but not less than 2 inches (51 mm). Suds pressure zones shall be considered to exist at the following locations in sanitary drainage and vent systems when the piping serves fixtures on two or more floors that receive wastes that contain detergents producing suds:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "In a soil or waste stack a zone shall be considered to exist in the vertical portion within 40 stack diameters of the base fitting."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "In the horizontal drain at the base of a soil or waste stack a zone shall be considered to exist in the horizontal portion within 10 stack diameters of the base fitting. Where a 60-degree (1.05 rad) or 90-degree (1.57 rad) fitting is installed in the horizontal drain, a zone shall be considered to exist in the horizontal portion within 40 drain diameters upstream of and 10 drain diameters downstream of the fitting in accordance with Figure 704.6 ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "In a soil or waste stack offset of 60 degrees (1.05 rad) or 90 degrees (1.57 rad), a zone shall be considered to exist in the vertical portion of the stack within 40 stack diameters of the base fitting for the upper section of the stack. The zone shall be considered to exist in the horizontal offset within 10 stack diameters of such base fitting and within 40 stack diameters of the top fitting for the lower section of the stack."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "In a vent stack that has its base connected to a suds pressure zone in the sanitary drainage system, a zone shall be considered to exist in the portion of the vent stack extending from its base connection up to the lowest branch vent fitting located above the level of the suds pressure zone in the sanitary drainage system."
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "PCFig704-6",
+      "src": "PCFig704-6"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Figure 704.6 Suds Pressure Zones"
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-162538",
+    "sequence": 83999,
+    "version": "1254"
+  }
+}

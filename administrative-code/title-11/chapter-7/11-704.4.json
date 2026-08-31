@@ -1,0 +1,151 @@
+{
+  "id": "administrative-code/11-704.4",
+  "code": "administrative code",
+  "cite": "11-704.4",
+  "citation": "NYC Admin. Code § 11-704.4",
+  "file": "title-11/chapter-7/11-704.4.json",
+  "heading": "Small business tax credit.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "11",
+      "heading": "Taxation and Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Commercial Rent or Occupancy Tax"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. As used in this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Income factor. The term \"income factor\" shall mean:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1. for a tenant with total income of not more than five million dollars, one;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2. for a tenant with total income of more than five million dollars but not more than ten million dollars, a fraction the numerator of which is ten million dollars minus the amount of total income and the denominator of which is five million dollars; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3. for a tenant with total income of more than ten million dollars, zero."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Rent factor. The term \"rent factor\" shall mean:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1. for a tenant whose small business tax credit base rent is less than five hundred thousand dollars, one; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2. for a tenant whose small business tax credit base rent is at least five hundred thousand dollars but not more than five hundred and fifty thousand dollars, a fraction the numerator of which is five hundred and fifty thousand dollars minus the amount of small business tax credit base rent and the denominator of which is fifty thousand dollars."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Small business tax credit base rent. The term \"small business tax credit base rent\" shall mean the base rent calculated without regard to any reduction in base rent allowed by paragraph two of subdivision h of section 11-704."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Total income. The term \"total income\" shall mean the amount reported by a person, as defined by section 7701 of the internal revenue code, to the internal revenue service for the purpose of the federal income tax in the tax year immediately preceding the period for which the tenant is applying for the credit set forth in subdivision b that is equal to the gross receipts or sales of the person minus any returns and allowances, minus the cost of goods sold plus the amount of any dividends, interest, gross rents, gross royalties, capital gain net income, net gain or loss from the sale of business property, net farm profit or loss, ordinary income or loss from other partnerships, estates or trusts or other income or loss; except that, if the tenant is a limited liability company or other business entity that is not separate from its owner for federal income tax purposes under section 301.7701-2(c)(2) of title 26 of the code of federal regulations, total income as defined in this section shall mean the total income of the person that reports the activities of the tenant as its sole owner for federal income tax purposes"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Beginning on June 1, 2018 and for each tax year beginning thereafter, a credit shall be allowed against the tax imposed by this chapter as follows: a tenant whose small business tax credit base rent is at least two hundred and fifty thousand dollars but not more than five hundred and fifty thousand dollars shall be allowed a credit in the amount determined by multiplying the tax imposed on the tenant pursuant to section 11-702 minus any allowable credits or exemptions set forth outside this section by the income factor and by the rent factor. If the tenant's small business tax credit base rent is over five hundred and fifty thousand dollars, no credit shall be allowed under this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department of finance may promulgate any rules necessary to implement the provisions of this section, including, but not limited to, rules that prevent abuse of this section by related parties."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2017,
+      "number": 254,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2018,
+      "number": 121,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-06-23",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2017,
+          "number": 254,
+          "state": false
+        },
+        "date": "2017-12-22",
+        "effective": "2017-12-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2017,
+          "number": 256,
+          "state": false
+        },
+        "date": "2017-12-22",
+        "effective": "2017-12-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 121,
+          "state": false
+        },
+        "date": "2018-06-23",
+        "effective": "2018-06-23"
+      }
+    ],
+    "note": "(L.L. 2017/254, 12/22/2017, eff. 12/22/2017; Am. L.L. 2017/256, 12/22/2017, eff. 12/22/2017; Am. L.L. 2018/121, 6/23/2018, eff. 6/23/2018)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-704"
+    },
+    {
+      "code": "administrative code",
+      "cite": "11-702"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-12115.xml",
+    "record_id": "0-0-0-216938",
+    "sequence": 15589,
+    "version": "1603"
+  }
+}

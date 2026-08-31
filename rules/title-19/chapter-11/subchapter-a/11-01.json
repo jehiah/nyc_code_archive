@@ -1,0 +1,55 @@
+{
+  "id": "rules/19/11-01",
+  "code": "rules",
+  "cite": "11-01",
+  "citation": "19 RCNY § 11-01",
+  "file": "title-19/chapter-11/subchapter-a/11-01.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "General Corporation Tax"
+    },
+    {
+      "level": "subchapter",
+      "designator": "A",
+      "heading": "Corporations Subject to Tax"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "(§ 11-603, subdivisions 1 and 4, Administrative Code.) Subchapter 2 of Chapter 6 of Title 11 of the Administrative Code subjects to tax all corporations which are not subject to one of the specifically enumerated taxes imposed under some other title or part of the Administrative Code and which are not exempt from tax (See: 19 RCNY § 11-04, infra)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-603"
+    },
+    {
+      "code": "rules",
+      "cite": "11-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-36570.xml",
+    "record_id": "0-0-0-36572",
+    "sequence": 43816,
+    "version": "3"
+  }
+}

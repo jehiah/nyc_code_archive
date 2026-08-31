@@ -1,0 +1,63 @@
+{
+  "id": "rules/48/8-01",
+  "code": "rules",
+  "cite": "8-01",
+  "citation": "48 RCNY § 8-01",
+  "file": "title-48/chapter-8/8-01.json",
+  "heading": "Scope.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "48",
+      "heading": "Office of Administrative Trials and Hearings (OATH)"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "Petitions for Rulemaking"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "These rules govern the procedures by which the public may submit to the Office of Administrative Trials and Hearings (OATH) petitions for rulemaking, pursuant to Section 1043(g) of the New York City Charter (City Administrative Procedure Act), and the procedures for OATH's consideration and disposition of such petitions."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-02-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-01-10",
+        "effective": "2022-02-09"
+      }
+    ],
+    "note": "(Added City Record 1/10/2022, eff. 2/9/2022)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "1043"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-84522.xml",
+    "record_id": "0-0-0-131757",
+    "sequence": 99938,
+    "version": "2186"
+  }
+}

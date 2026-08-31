@@ -1,0 +1,137 @@
+{
+  "id": "rules/6/6-76",
+  "code": "rules",
+  "cite": "6-76",
+  "citation": "6 RCNY § 6-76",
+  "file": "title-6/chapter-6/subchapter-b/6-76.json",
+  "heading": "Car Rentals Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Unless otherwise specified, the penalties set forth for each section of law or rule shall also apply to all subdivisions, paragraphs, subparagraphs, clauses, items, or any other provision contained therein. Each subdivision, paragraph, subparagraph, clause, item, or other provision charged in the Notice of Violation shall constitute a separate violation of the law or rule."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified in this section or by law, a second, third, or fourth and subsequent violation means a violation by the same respondent, whether by pleading guilty, being found guilty in a decision, or entering into a settlement agreement for violating the same provision of law or rule, within two years of the prior violation(s)."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Citation",
+          "Violation Description",
+          "First Violation",
+          "First Default",
+          "Second Violation",
+          "Second Default",
+          "Third and Subsequent Violation",
+          "Third and Subsequent Default"
+        ],
+        [
+          "Admin. Code § 20-861",
+          "Failure to display notice of consumer rights",
+          "$150",
+          "$150",
+          "$250",
+          "$250",
+          "$350",
+          "$350"
+        ],
+        [
+          ""
+        ],
+        [
+          "6 RCNY § 5-290(a)",
+          "Failure to comply with car rental reservation requirements",
+          "$150",
+          "$150",
+          "$250",
+          "$250",
+          "$350",
+          "$350"
+        ],
+        [
+          "6 RCNY § 5-290(b) and (c)",
+          "Failure to meet the requirement(s) for a car rental business",
+          "$150",
+          "$150",
+          "$250",
+          "$250",
+          "$350",
+          "$350"
+        ],
+        [
+          "6 RCNY § 5-290(d)",
+          "Failure to display the required notice of consumer rights or meet sign requirements",
+          "$150",
+          "$150",
+          "$250",
+          "$250",
+          "$350",
+          "$350"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-12-26",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-11-26",
+        "effective": "2021-12-26"
+      }
+    ],
+    "note": "(Added City Record 11/26/2021, eff. 12/26/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-861"
+    },
+    {
+      "code": "rules",
+      "cite": "5-290"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-131300",
+    "sequence": 23539,
+    "version": "2165"
+  }
+}

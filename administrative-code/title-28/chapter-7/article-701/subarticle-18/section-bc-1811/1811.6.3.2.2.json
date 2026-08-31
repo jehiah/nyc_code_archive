@@ -1,0 +1,213 @@
+{
+  "id": "administrative-code/1811.6.3.2.2",
+  "code": "administrative code",
+  "cite": "1811.6.3.2.2",
+  "citation": "NYC Admin. Code § 1811.6.3.2.2",
+  "file": "title-28/chapter-7/article-701/subarticle-18/section-bc-1811/1811.6.3.2.2.json",
+  "heading": "Design in Seismic Design Category D.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "18",
+      "heading": "Soils and Foundations"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1811",
+      "heading": "Driven Deep Foundations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where a structure is assigned to Seismic Design Category D in accordance with Section 1613.3.5, the requirements for Seismic Design Category C in Section 1811.6.3.2.1 shall be met, in addition to the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Requirements in ACI 318, Chapter 18, do not apply, unless specifically referenced."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Where the total length of the deep foundation in the soil is 35 feet (10 668 mm) or less, the lateral transverse reinforcement in the ductile region shall occur through the length of the precast prestressed concrete pile. Where the precast prestressed concrete pile length exceeds 35 feet (10 668 mm), the ductile region of the deep foundation shall be taken as the greater of 35 feet (10 668 mm) or the distance from the underside of the pile cap to the point of zero curvature plus three times the least dimension of the precast prestressed concrete pile."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "In the ductile region, the center-to-center spacing of the spirals or hoop reinforcement shall not exceed one-fifth of the least dimension of the deep foundation element, six times the diameter of the longitudinal strand or 8 inches (203.2 mm), whichever is smaller."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Circular spiral reinforcement shall be spliced by lapping one full turn and bending the end of the spiral to a 90-degree (1.6-rad) hook or by use of a mechanical or welded splice complying with Section 25.5.7 of ACI 318."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Where the transverse reinforcement consists of circular spirals, the volumetric ratio of spiral transverse reinforcement in the ductile region shall comply with the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(Equation 18-2)"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq18-2",
+      "src": "BCEq18-2"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "but not exceed:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "r s = 0.21 (Equation 18-3)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A g = Pile cross-sectional area, square inches (mm 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "f ' c = Specified compressive strength of concrete, psi (MPa)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "f yh = Yield strength of spiral reinforcement £ 85,000 psi (586 MPa)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "P = Axial load on pile, pounds (kN), as determined from Equations 16-5 and 16-7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "r s = Volumetric ratio (vol. spiral/ vol. core)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "This required amount of spiral reinforcement is permitted to be obtained by providing an inner and outer spiral."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: The minimum spiral reinforcement required by Equation 18-2 shall not apply in cases where the design includes full consideration of load combinations specified in ASCE 7, Section 2.3.6 and the applicable overstrength factor, W 0 . In such cases, minimum spiral reinforcement index shall be as specified in Section 1811.6.1.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "When transverse reinforcement consists of rectangular hoops and cross ties, the total cross-sectional area of lateral transverse reinforcement in the ductile region with spacing, s, and perpendicular to dimension, h c , shall conform to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(Equation 18-4)"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq18-5",
+      "src": "BCEq18-5"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "but not less than:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(Equation 18-5)"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq18-5",
+      "src": "BCEq18-5"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "f yh = Yield strength of transverse reinforcement £ 70,000 psi (483 MPa)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "h c = Cross-sectional dimension of pile core measured center to center of hoop reinforcement, inch (mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "s = Spacing of transverse reinforcement measured along length of pile, inch (mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A sh = Cross-sectional area of transverse reinforcement, square inches (mm 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "f ' c = Specified compressive strength of concrete, psi (MPa)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The hoops and cross ties shall be equivalent to deformed bars not less than No. 3 in size. Rectangular hoop ends shall terminate at a corner with seismic hooks."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Outside of the length of the pile requiring transverse confinement reinforcing, the spiral or hoop reinforcing with a volumetric ratio not less than one-half of that required for transverse confinement reinforcing shall be provided."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-179512",
+    "sequence": 101214,
+    "version": "1254"
+  }
+}

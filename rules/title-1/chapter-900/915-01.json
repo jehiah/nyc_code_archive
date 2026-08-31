@@ -1,0 +1,172 @@
+{
+  "id": "rules/1/915-01",
+  "code": "rules",
+  "cite": "915-01",
+  "citation": "1 RCNY § 915-01",
+  "file": "title-1/chapter-900/915-01.json",
+  "heading": "Carbon Monoxide Detectors.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "900",
+      "heading": "Fire Protection Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Scope. Pursuant to section 915.1.2 of the Building Code (BC), listed carbon monoxide (CO) detectors must be installed in buildings equipped with a fire alarm system that contain Group A-1, A-2, A-3, B or M occupancies, as defined in BC Chapter 3. Such listed carbon monoxide detectors must be connected to the fire alarm system control panel and installed in accordance with the requirements of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Reference. See § 28-315.11 of the New York City Administrative Code (AC), and BC sections 915.1.2, 915.3, 915.4, and 915.6."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Group A-1, A-2, A-3, B or M occupancies. CO detectors with built-in sounder bases meeting the requirements of BC section 915.6 and subdivision (g) of this section must be installed in the following locations:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Any room containing CO-producing equipment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Any interior space or area immediately adjacent to a CO-producing source, including the vertical projection of the immediate area of the floor above the CO-producing source and the immediate area of the floor below the CO-producing source."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Any interior space or area immediately adjacent to an enclosed parking garage or a loading dock, including the vertical projection of the immediate area of the floor above the enclosed parking garage or loading dock and the immediate area of the floor below the enclosed parking garage or loading dock."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Any parking attendant’s office or booth located within an enclosed parking garage or loading dock."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "As an alternative to installation as provided in paragraphs (1) through (4) of this subdivision and subject to the Department’s approval, in locations determined by a performance-based design that is in accordance with section 5.8.5.3.2 of reference standard National Fire Protection Association (“NFPA”) 720 – 2015 edition."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Equipment shutdown. Activation of a CO detector located at the source of CO-producing equipment must shut down that pursuant to BC section 915.3.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: This provision does not apply where the source is a generator."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Installation requirements. CO detectors must be installed in accordance with NFPA 720 – 2015 edition, as modified for New York City by 1 RCNY § 3616-08."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Fire alarm control units. CO detectors must be connected and monitored at the fire alarm control panel or Fire Command Center. Pursuant to the provisions of section 23.8.2.2 of NFPA 72 – 2016, if there is insufficient space in the existing fire alarm control panel to monitor the carbon monoxide detectors, a new separate fire alarm control panel may be installed. However, the new fire alarm control panel must function as if it were part of the original building fire alarm system, and such dedicated function fire alarm control panel must be interconnected with the building’s master fire alarm control panel or Fire Command Station."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Visual Notification Appliance Installation Requirements. In Group A-1, A-2, A-3, B or M occupancies where CO detection is required, visual notification appliances required by Section 6.4.1.1 of NFPA 720 – 2015, must be installed in accordance with this subdivision."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Visual notification appliance devices must be installed within 10 feet of any CO detector."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Where multiple detectors are within the same zone, circuit activation is acceptable."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A permanently identified lamacoid label or a permanent marking on the device with the wording “ALERT’, “EMERGENCY” or “CARBON MONOXIDE” must be either affixed to the device or within the vicinity of the visual appliance device employed by the fire alarm system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "A visual notification appliance device must not have the word “FIRE”, or any fire symbol, in any form (i.e., stamped, imprinted, etc.) in any location on the device that is visible to the public. A notification appliance device with multiple visible elements is permitted to have “FIRE” markings only on those visible elements used for fire signaling."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The lens of the notification appliance device for the carbon monoxide system must be amber in color."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-01-26",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-10-10",
+        "effective": "2019-11-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-03-02",
+        "effective": "2021-04-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-12-27",
+        "effective": "2025-01-26"
+      }
+    ],
+    "note": "(Amended City Record 10/10/2019, eff. 11/9/2019; amended City Record 3/2/2021, eff. 4/1/2021; amended City Record 12/27/2024, eff. 1/26/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-315.11"
+    },
+    {
+      "code": "rules",
+      "cite": "3616-08"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-4003.xml",
+    "record_id": "0-0-0-4033",
+    "sequence": 4941,
+    "version": "2824"
+  }
+}

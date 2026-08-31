@@ -1,0 +1,112 @@
+{
+  "id": "administrative-code/304.5.2",
+  "code": "administrative code",
+  "cite": "304.5.2",
+  "citation": "NYC Admin. Code § 304.5.2",
+  "file": "title-28/chapter-9/article-901/subarticle-3/section-fgc-304/304.5.2.json",
+  "heading": "Known air-infiltration-rate method.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "3",
+      "heading": "General Regulations"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 304",
+      "heading": "Combustion, Ventilation and Dilution Air"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where the air infiltration rate of a structure is known, the minimum required volume shall be determined as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For appliances other than fan-assisted, calculate volume using Equation 3-1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(Equation 3-1}"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "FGCEq3-1",
+      "src": "FGCEq3-1"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For fan-assisted appliances, calculate volume using Equation 3-2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(Equation 3-2)"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "FGCEq3-2",
+      "src": "FGCEq3-2"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "I other = All appliances other than fan assisted (input in Btu/h)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "I fan = Fan-assisted appliance (input in Btu/h)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ACH = Air change per hour (percent of volume of space exchanged per hour, expressed as a decimal)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For purposes of this calculation, an infiltration rate greater than 0.60 ACH shall not be used in Equations 3-1 and 3-2."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-197490",
+    "sequence": 119742,
+    "version": "1254"
+  }
+}

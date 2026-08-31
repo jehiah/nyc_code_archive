@@ -1,0 +1,167 @@
+{
+  "id": "rules/24/33-02",
+  "code": "rules",
+  "cite": "33-02",
+  "citation": "24 RCNY § 33-02",
+  "file": "title-24/chapter-33/33-02.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "33",
+      "heading": "Operation of Body Scanners in Correctional Facilities"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Terms that are defined in 24 RCNY Health Code Article 175 have the same meaning when used in this Chapter unless defined otherwise."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "In addition, the following definitions apply:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"ANSI Standard 42.47\" means the American National Standards Institute American National Standard for Measuring the Imaging Performance of X-ray and Gamma Ray Systems for Security Screening of Humans N42.47-2010 or any successor to such standard."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"ANSI Standard 43.17\" means the American National Standards Institute American National Standard Radiation Safety for Personnel Security Screening Systems Using X-Ray or Gamma Radiation, ANSI/HSP N43.17-2009 or any successor to such standard."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Body scanner\" means a limited-use system or equipment that utilizes a low dose of ionizing radiation to create an anatomical image capable of detecting objects placed on, attached to, or secreted within a person's body."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Department\" means the New York City Department of Health and Mental Hygiene."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Detainee\" means an individual in the custody of the New York City Department of Correction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"DOC\" means the New York City Department of Correction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Health Code\" means the New York City Health Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Minor\" means an individual under the age of 18."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Occupational dose\" means the dose received by an individual in the course of employment in which the individual's assigned duties involve exposure to radiation or to radioactive material from licensed and unlicensed sources of radiation, whether in the possession of the licensee, registrant, or another person. \"Occupational dose\" does not include a dose received from background radiation, from any medical administration the individual has received, from exposure to individuals administered radioactive material as part of medical treatment, from voluntary participation in medical research programs, or as a member of the public."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Public\" means any person other than a worker or a subject."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Qualified Physicist\" means a medical physicist certified by the American Board of Radiology, a New York State-licensed Medical Physicist, or a health physicist certified by the American Board of Health Physics and/or licensed by New York State in medical health physics, all with demonstrated relevant experience in diagnostic subspecialties involving human imaging equipment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Radiation safety manual\" means a manual for each body scanner maintained by DOC and available to the Department at any time that contains all documents related to the administration and operational aspects of DOC's radiation safety program, including the documents submitted to register each piece of scanning equipment and any mandated reports and test results."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Radiation Safety Officer\" means the individual responsible for administrating the radiation protection program for the body scanner described in 24 RCNY § 33-04, the qualifications for which position are the same as for the Qualified Physicist."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Reference effective dose\" means a quantity based on measureable parameters used by ANSI Standard 43.17 for setting dose limits. It is obtained from air kerma (or exposure) and HVL measurements as described in Section 6.1.3 of ANSI Standard 43.17."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Scan\" means the operation necessary to produce one image (e.g., front view) from one radiation source. One radiation source simultaneously producing multiple images also constitutes one scan. Two sources simultaneously producing two images constitute two scans. In some cases, several scans may be required for a single screening of a subject."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Screening\" means the sum of radiation exposures or scans necessary to image objects concealed on all sides of the body as intended by the system design under normal conditions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Subject\" means a person being scanned by a body scanner."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Technique factors\" means the conditions of operating radiation equipment, including the following: (1) the peak kilovoltage applied to the x-ray tube, (2) the electric current passing through the x-ray tube, and (3) the scan time."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Worker\" means any DOC employee or contracted person whose responsibilities include at least one of the following: initiating or stopping a scan; verifying that body scanner equipment is operating correctly; providing information and instructions to individuals being screened; controlling access to the inspection zone; and interpreting results of scans."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-02-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-01-16",
+        "effective": "2019-02-15"
+      }
+    ],
+    "note": "(Added City Record 1/16/2019, eff. 2/15/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "175.00"
+    },
+    {
+      "code": "rules",
+      "cite": "33-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-113968.xml",
+    "record_id": "0-0-0-114097",
+    "sequence": 53212,
+    "version": "1374"
+  }
+}

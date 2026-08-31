@@ -1,0 +1,208 @@
+{
+  "id": "administrative-code/412.4.6",
+  "code": "administrative code",
+  "cite": "412.4.6",
+  "citation": "NYC Admin. Code § 412.4.6",
+  "file": "title-28/chapter-7/article-701/subarticle-4/section-bc-412/412.4.6.json",
+  "heading": "Fire suppression.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Special Detailed Requirements Based on Use and Occupancy"
+    },
+    {
+      "level": "section",
+      "designator": "BC 412",
+      "heading": "Aircraft-Related Occupancies"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Aircraft hangars shall be provided with a fire suppression system designed in accordance with NFPA 409, based upon the classification for the hangar given in Table 412.4.6 of this code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Where a fixed base operator has separate repair facilities on site, Group II hangars operated by a fixed base operator used for storage of transient aircraft only shall have a fire suppression system, but the system is exempt from foam requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 412.4.6 Hangar Fire Suppression Requirements a, b, c"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Maximum Single Fire Area (square feet)",
+          "Type of Construction"
+        ],
+        [
+          "IA",
+          "IB",
+          "IIA",
+          "IIB",
+          "IIIA",
+          "IIIB",
+          "IV",
+          "VA d",
+          "VB d"
+        ],
+        [
+          "³ 40,001",
+          "Group I",
+          "Group I",
+          "Group I",
+          "Group I",
+          "Group I",
+          "Group I",
+          "Group I",
+          "Group I",
+          "Group I"
+        ],
+        [
+          "40,000",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II"
+        ],
+        [
+          "30,000",
+          "Group III",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II"
+        ],
+        [
+          "20,000",
+          "Group III",
+          "Group III",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II",
+          "Group II"
+        ],
+        [
+          "15,000",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group II",
+          "Group III",
+          "Group II",
+          "Group III",
+          "Group II",
+          "Group II"
+        ],
+        [
+          "12,000",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group II",
+          "Group II"
+        ],
+        [
+          "8,000",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group II"
+        ],
+        [
+          "5,000",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group III",
+          "Group II",
+          "Group II"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 square foot = 0.0929 m 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Aircraft hangars with a door height greater than 28 feet shall be provided with fire suppression for a Group I hangar regardless of maximum fire area."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Groups shall be as classified in accordance with NFPA 409."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Membrane structures complying with Section 3102 shall be classified as a Group IV hangar."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Construction Types VA and VB are not permitted in Fire Districts. See Tables 504.3, 504.4 and 506.2."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-167561",
+    "sequence": 89085,
+    "version": "1254"
+  }
+}

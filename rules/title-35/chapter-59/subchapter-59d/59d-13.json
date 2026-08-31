@@ -1,0 +1,192 @@
+{
+  "id": "rules/35/59D-13",
+  "code": "rules",
+  "cite": "59D-13",
+  "citation": "35 RCNY § 59D-13",
+  "file": "title-35/chapter-59/subchapter-59d/59d-13.json",
+  "heading": "Operations – Service Requirements (Customers).",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "59",
+      "heading": "For-Hire Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "59D",
+      "heading": "High-Volume For-Hire Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Customer Complaints. A High-Volume For-Hire Service will be responsible for handling customer complaints and must provide any information requested by the Chairperson regarding such complaints."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59D-13(a)",
+          "Fine: $150",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Provide Accessible Transportation. A High-Volume For-Hire Service's passenger-facing booking tool must allow prospective Passengers to request a wheelchair accessible vehicle."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59D-13(b)",
+          "Fine: $150 and suspension until compliance",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Vehicle requirements. Each High-Volume For-Hire Service must dispatch to vehicles in accordance with the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "In each of the following years, each High-Volume For-Hire Service must dispatch at least the following percentage of trips to either a Zero-Emission Vehicle or an Accessible Vehicle:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "2024: five percent (5%)."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "2025: fifteen percent (15%)."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "2026: twenty-five percent (25%)."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "2027: forty percent (40%)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "2028: sixty percent (60%)."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "2029: eighty percent (80%)."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "2030: one-hundred percent (100%)."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59D-13(c)(1)",
+          "Fine: $50 for each 1,000 trips below the percentage requirement in that calendar year. If a High-Volume For-Hire Service does not fulfill the requirement in a calendar year, the High-Volume For-Hire Service must file a corrective action plan for approval by the Commission. The corrective action plan must outline the steps the High-Volume For-Hire Service will take to meet its percentage requirements for the following calendar years.",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The above percentages will be calculated by adding the number of trips dispatched to, and completed by, a Zero-Emission Vehicle or Accessible Vehicle during the calendar year by the High-Volume For-Hire Service, and dividing the sum by the total number of trips dispatched by the High-Volume For-Hire Service in that calendar year."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Nothing in this subdivision shall be construed to alter the requirements of subdivision (c) of 35 RCNY § 59B-17 or subdivision (f) of such section."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-11-29",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-12-11",
+        "effective": "2019-01-10"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-06-30",
+        "effective": "2021-07-30"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-10-30",
+        "effective": "2023-11-29"
+      }
+    ],
+    "note": "(Added City Record 12/11/2018, eff. 1/10/2019; amended City Record 6/30/2021, eff. 7/30/2021; amended City Record 10/30/2023, eff. 11/29/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "59D-13"
+    },
+    {
+      "code": "rules",
+      "cite": "59B-17"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-68003.xml",
+    "record_id": "0-0-0-112345",
+    "sequence": 81798,
+    "version": "1329"
+  }
+}

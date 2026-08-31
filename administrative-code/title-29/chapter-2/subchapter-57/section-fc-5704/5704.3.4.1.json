@@ -1,0 +1,119 @@
+{
+  "id": "administrative-code/5704.3.4.1",
+  "code": "administrative code",
+  "cite": "5704.3.4.1",
+  "citation": "NYC Admin. Code § 5704.3.4.1",
+  "file": "title-29/chapter-2/subchapter-57/section-fc-5704/5704.3.4.1.json",
+  "heading": "Maximum allowable quantity per control area.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "57",
+      "heading": "Flammable and Combustible Liquids"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5704",
+      "heading": "Storage"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For occupancies other than Group M wholesale and retail sales uses, indoor storage of flammable and combustible liquids shall not exceed the maximum allowable quantities per control area indicated in FC Table 5003.1.1(1) and shall not exceed the additional limitations set forth in this section. For Group M occupancy wholesale and retail sales uses, indoor storage of flammable and combustible liquids shall not exceed the maximum allowable quantities per control area indicated in FC Table 5704.3.4.1, except that no gasoline or flammable liquid motor fuel may be stored in portable containers for wholesale or retail sale. Storage of hazardous production material flammable and combustible liquids in Group H-5 occupancies shall be in accordance with FC Chapter 27."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5704.3.4.1 Maximum Allowable Quantity of Flammable and Combustible Liquids in Wholesale and Retail Sales Uses per Control Area a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Liquid",
+          "Maximum Allowable Quantity Per Control Area (gallons)"
+        ],
+        [
+          "Sprinklered b per footnote densities and arrangements",
+          "Sprinklered per FC Tables 5704.3.6.3(4) through 5704.3.6.3(8) and FC Table 5704.3.7.5.1 and the construction codes, including the Building Code",
+          "Nonsprinklered"
+        ],
+        [
+          "Class IA",
+          "60",
+          "60",
+          "30"
+        ],
+        [
+          "Class IB, IC, II and IIIA",
+          "7,500 c",
+          "15,000 c",
+          "1,600"
+        ],
+        [
+          "Class IIIB",
+          "Unlimited",
+          "Unlimited",
+          "13,200"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 square foot = 0.0929 m 2 , 1 gallon = 3.785 L, 1 gallon per minute per square foot = 40.75 L/min/m 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Control areas shall be separated from each other by not less than a 1-hour fire barrier wall."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "To be considered as sprinklered, a building shall be protected throughout by a sprinkler system with a design providing minimum densities as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "For uncartoned commodities on shelves 6 feet or less in height where the ceiling height does not exceed 18 feet, quantities are those allowed with a minimum sprinkler design density of Ordinary Hazard Group 2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For cartoned, palletized or racked commodities where storage is 4 feet 6 inches or less in height and where the ceiling height does not exceed 18 feet, quantities are those allowed with a minimum sprinkler design density of 0.21 gallon per minute per square foot over the most remote 1,500-squarefoot area."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Where wholesale and retail sales or storage areas exceed 50,000 square feet in area, the maximum allowable quantities are allowed to be increased by 2 percent for each 1,000 square feet of area in excess of 50,000 square feet, up to a maximum of 100 percent of the table amounts. A control area separation is not required. The cumulative amounts, including amounts attained by having an additional control area, shall not exceed 30,000 gallons."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-151656",
+    "sequence": 141267,
+    "version": "1184"
+  }
+}

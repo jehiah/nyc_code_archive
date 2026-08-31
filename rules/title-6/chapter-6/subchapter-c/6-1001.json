@@ -1,0 +1,81 @@
+{
+  "id": "rules/6/6-1001",
+  "code": "rules",
+  "cite": "6-1001",
+  "citation": "6 RCNY § 6-1001",
+  "file": "title-6/chapter-6/subchapter-c/6-1001.json",
+  "heading": "Notice.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Public Hearings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Notice shall be provided in the manner prescribed by the statute authorizing the Department to hold the hearing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Unless otherwise provided by law, notice shall be reasonable and afford all parties who are affected by the proceeding an opportunity to present their views."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "repealed": false,
+    "effective": "2023-03-03",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-08-22",
+        "effective": "2016-08-22"
+      },
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-01",
+        "effective": "2023-03-03"
+      }
+    ],
+    "note": "(Added City Record 8/22/2016, eff. 8/22/2016; renumbered City Record 2/1/2023, eff. 3/3/2023)"
+  },
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-98119",
+    "sequence": 23641,
+    "version": "2371"
+  }
+}

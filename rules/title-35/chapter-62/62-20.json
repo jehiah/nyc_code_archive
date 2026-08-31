@@ -1,0 +1,96 @@
+{
+  "id": "rules/35/62-20",
+  "code": "rules",
+  "cite": "62-20",
+  "citation": "35 RCNY § 62-20",
+  "file": "title-35/chapter-62/62-20.json",
+  "heading": "Business Procedures – Record Keeping.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "62",
+      "heading": "Taxicab Brokers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Retention of Records. A Broker must keep and maintain all documents required by 35 RCNY § 62-19 and any other documents provided by the Broker and signed by the Broker's client for ten years."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 62-20(a)",
+          "Fine: $250 - $1,000 for each missing document",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Inspection of Records. Upon demand, a Broker must furnish all records and documents listed above to the Commission or its representatives for inspection."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 62-20(b)",
+          "Fine: $500 - $1,500 and/or suspension",
+          "Appearance REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-03-13",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-02-12",
+        "effective": "2020-03-13"
+      }
+    ],
+    "note": "(Amended City Record 2/12/2020, eff. 3/13/2020)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "62-19"
+    },
+    {
+      "code": "rules",
+      "cite": "62-20"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-71037.xml",
+    "record_id": "0-0-0-125588",
+    "sequence": 84144,
+    "version": "1663"
+  }
+}

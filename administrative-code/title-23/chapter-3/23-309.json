@@ -1,0 +1,89 @@
+{
+  "id": "administrative-code/23-309",
+  "code": "administrative code",
+  "cite": "23-309",
+  "citation": "NYC Admin. Code § 23-309",
+  "file": "title-23/chapter-3/23-309.json",
+  "heading": "Updating 311 request for service or complaint types.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "23",
+      "heading": "Communications"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Non-Emergency City Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Within 30 days of the effective date of a local law that the commissioner or head of any agency or office determines would provide an individual with the opportunity to make a new request for service from such agency or office, such commissioner or head shall notify the commissioner of information technology and telecommunications and the 311 customer service center of the potential need to add a request for service or complaint type to, or update a request for service or complaint type on, the 311 customer service center, website and mobile device platforms."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "No later than February 1, 2024, and every February 1 thereafter, the director of the 311 customer service center shall report to the mayor and speaker of the council all requests for service or complaint types that were added to or updated on the 311 customer service center, website and mobile device platforms during the previous year in accordance with this section. Such report shall be posted on the website of the 311 customer service center and shall include (i) the date when each such request for service or complaint type was added to or updated on the 311 customer service center, website and mobile device platforms and (ii) an explanation of any obstacles experienced by the 311 customer service center or relevant agency in adding such request for service or complaint types to, or updating such request for service or complaint types on, the 311 customer service center, website and mobile device platforms."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Beginning February 1, 2024, the director of the 311 customer service center shall make publicly available a dataset on the submission of correspondence by the public requesting the addition of, or an update to, a request for service or complaint type. Such dataset shall be available on the city's website, updated semiannually, and include, but need not be limited to, the following information for each such submission made on or after August 1, 2023:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The date and time of the submission;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The subject of the correspondence;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The office or agency to which such submission was communicated for response; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Whether such request was implemented."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2022,
+      "number": 97,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-12-29",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2022,
+          "number": 97,
+          "state": false
+        },
+        "date": "2022-10-30",
+        "effective": "2022-12-29"
+      }
+    ],
+    "note": "(L.L. 2022/097, 10/30/2022, eff. 12/29/2022)"
+  },
+  "source": {
+    "file": "0-0-0-42650.xml",
+    "record_id": "0-0-0-155389",
+    "sequence": 55000,
+    "version": "1250"
+  }
+}

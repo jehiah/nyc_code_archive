@@ -1,0 +1,69 @@
+{
+  "id": "administrative-code/700",
+  "code": "administrative code",
+  "cite": "700",
+  "citation": "NYC Admin. Code § 700",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-700/700-6.json",
+  "heading": "11",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "700",
+      "heading": "Emergency Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 700.11 – Add a new Section 700.11 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "700.11 Generator Supply Conductors without Overcurrent Protection."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Conductors Ampacity. See 445.13 of this code."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Installation of Generator Conductors. Conductors from the generator output terminal to the first overcurrent device shall be installed in accordance with 230.6."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Overcurrent Devices. The number of overcurrent devices supplied by the generator shall not be limited."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-232702",
+    "sequence": 124910,
+    "version": "2186"
+  }
+}

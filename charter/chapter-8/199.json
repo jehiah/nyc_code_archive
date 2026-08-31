@@ -1,0 +1,77 @@
+{
+  "id": "charter/199",
+  "code": "charter",
+  "cite": "199",
+  "citation": "New York City Charter § 199",
+  "file": "chapter-8/199.json",
+  "heading": "Projects and changes in city map.",
+  "path": [
+    {
+      "level": "title",
+      "heading": "NEW YORK CITY CHARTER"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "City Planning"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "No improvement or project affecting the city map and no addition to or change in the city map shall be authorized otherwise than as provided in this charter."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The review of any proposed addition to or change in the city map initiated by or referred to the city planning commission shall be made pursuant to section one hundred ninety-seven-c and section one hundred ninety-seven-d, or pursuant to section one hundred ninety-seven-e, as applicable."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 177,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-12-02",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 177,
+          "state": false
+        },
+        "date": "2025-12-02",
+        "effective": "2025-12-02"
+      }
+    ],
+    "note": "(Am. L.L. 2025/177, 12/2/2025, eff. 12/2/2025)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "197-c"
+    },
+    {
+      "code": "charter",
+      "cite": "197-d"
+    },
+    {
+      "code": "charter",
+      "cite": "197-e"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-795.xml",
+    "record_id": "0-0-0-7694",
+    "sequence": 1824,
+    "version": "988"
+  }
+}

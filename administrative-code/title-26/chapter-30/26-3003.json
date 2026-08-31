@@ -1,0 +1,154 @@
+{
+  "id": "administrative-code/26-3003",
+  "code": "administrative code",
+  "cite": "26-3003",
+  "citation": "NYC Admin. Code § 26-3003",
+  "file": "title-26/chapter-30/26-3003.json",
+  "heading": "Prohibitions.*",
+  "path": [
+    {
+      "level": "title",
+      "designator": "26",
+      "heading": "Housing and Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "30",
+      "heading": "Tenant Data Privacy"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "It shall be unlawful for any owner of a smart access building or third party that collects reference data or authentication data pursuant to section 26-3002 to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1. sell, lease or otherwise disclose such data to another person except:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "pursuant to any law, subpoena, court ordered warrant, other authorized court ordered process or active law enforcement investigation;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "to a third party that operates or facilitates the operation of such building's smart access system, provided that the user has given express authorization, in writing or through a mobile application, and has received in writing, in advance of such authorization: (i) the name of the third party, (ii) the intended use of such data by such third party, and (iii) any privacy policy of such third party;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "for data collected pursuant to subdivision f of section 26-3002, to an entity employed, retained or contracted by the owner to improve the energy efficiency of such building;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "to a guest as expressly authorized, in writing or through a mobile application, by a tenant; or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "as otherwise required by law;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2. utilize any satellite navigation system or other similar system in the equipment or software of a smart access system to track the location of any user of a smart access system outside of the building using such smart access system;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3. use a smart access system to capture the reference data of any minor, except as authorized in writing by such minor's parent or legal guardian;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "4. use a smart access system to deliberately collect information on or track the relationship status of tenants and their guests, except as otherwise required by law;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "5. use a smart access system to collect or track information about the frequency and time of use of such system by a tenant and their guests to harass or evict a tenant;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6. use a smart access system to collect reference data from a person who is not a tenant in such smart access building who has not given express consent, in writing or through a mobile application, provided that reference data may be collected for any employee or agent of an owner in a smart access building, and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "7. share any data that may be collected from a smart access system regarding any minor, unless such entity has received the written authorization of such minor's parent or legal guardian."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "It shall additionally be unlawful for any owner of a smart access building, or an agent thereof, to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1. utilize data collected through a smart access system for any purpose other than: (i) to grant access to and monitor entrances and exits to the smart access building, and to common areas in such building, including but not limited to laundry rooms, mail rooms, and the like, and (ii) to grant access to dwelling units in such buildings that use a smart access system to grant entry into dwelling units;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2. use a smart access system to limit the time of entry into the building by any user except as requested by a tenant;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3. require a tenant to use a smart access system to gain entry to such tenant's dwelling unit; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "4. use any information collected through a smart access system to harass or evict a tenant."
+    }
+  ],
+  "notes": [
+    "* Editor's note: there are two sections designated as § 26-3003.",
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2021/063."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2021,
+      "number": 63,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-07-29",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 63,
+          "state": false
+        },
+        "date": "2021-05-30",
+        "effective": "2021-07-29"
+      }
+    ],
+    "note": "(L.L. 2021/063, 5/30/2021, eff. 7/29/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "26-3002"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-130977.xml",
+    "record_id": "0-0-0-133570",
+    "sequence": 61948,
+    "version": "1143"
+  }
+}

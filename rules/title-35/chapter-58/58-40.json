@@ -1,0 +1,102 @@
+{
+  "id": "rules/35/58-40",
+  "code": "rules",
+  "cite": "58-40",
+  "citation": "35 RCNY § 58-40",
+  "file": "title-35/chapter-58/58-40.json",
+  "heading": "Vehicle Equipment – Technology System Installation.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "58",
+      "heading": "Medallion Taxicab Service"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Required Installation. Owners must ensure that all of their Taxicabs are equipped with a Technology System provided by a licensed Technology System Provider, and otherwise meet the requirements of these provisions."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 58-40(a)",
+          "Fine: $1,000 and suspension until compliance",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "E-Hail Application. Any licensed E-Hail Application that provides for E-Payment used in a Taxicab must integrate with the Technology System or Taximeter. Owner must not allow any E-Hail Application to be used to process payment that is not a licensed E-Hail Application."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 58-40(b)",
+          "Fine: $350 if plead guilty before a hearing; $500 if found guilty following a hearing.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-06-16",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-09-22",
+        "effective": "2016-10-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      }
+    ],
+    "note": "(Amended City Record 9/22/2016, eff. 10/22/2016; amended City Record 5/17/2018, eff. 6/16/2018)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "58-40"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-66497.xml",
+    "record_id": "0-0-0-67682",
+    "sequence": 79321,
+    "version": "852"
+  }
+}

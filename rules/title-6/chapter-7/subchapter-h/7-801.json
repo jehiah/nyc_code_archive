@@ -1,0 +1,152 @@
+{
+  "id": "rules/6/7-801",
+  "code": "rules",
+  "cite": "7-801",
+  "citation": "6 RCNY § 7-801",
+  "file": "title-6/chapter-7/subchapter-h/7-801.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Office of Labor Policy and Standards"
+    },
+    {
+      "level": "subchapter",
+      "designator": "H",
+      "heading": "Contracted Delivery Workers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "As used in this subchapter, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "\"Cancellation\" or \"Cancelled\", when used with respect to a trip or delivery, means that the trip or delivery ends prior to drop-off of an order with the customer. When used with respect to trips including multiple deliveries, the terms mean that the trip ends prior to the completion of all planned drop-offs on the trip. The terms encompass cancellation initiated by a customer, a contracted delivery worker, or a delivery service."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "\"Direct distance\" also known as the \"as-the-crow-flies\" distance, means the length of a direct path between two locations, without accounting for detours, roads, or geographic obstacles."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "\"Internal identifier\" means a character string comprised of letters, numbers, or symbols that a delivery service assigns to a contracted delivery worker for purposes of uniquely identifying such worker within its records."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "\"Merchant\" means a food service establishment, grocery store or other retail food establishment, or other business that sells or provides goods delivered to a customer by a contracted delivery worker."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "\"On-call time\" means the time a contracted delivery worker is connected to a delivery service's electronic system for arranging or monitoring trips in a status where the contracted delivery worker is available to receive or accept trip offers or assignments with a pickup or drop-off location in New York City and excludes all trip time."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "\"Routed distance\" means the distance a contracted delivery worker would have to travel to follow a defined path that connects two or more locations using a public right-of-way."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "\"Third-party courier service\" means a delivery service that (i) facilitates the same-day delivery or same-day pickup of food, beverages, or other goods from a food service establishment on behalf of such food service establishment or a third-party food delivery service; and (ii) is owned and operated by a person other than the person who owns such food service establishment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "\"Third-party food delivery service\" means a delivery service that: (i) offers or arranges for the sale of food and beverages prepared by, and the same-day delivery or same-day pickup of food and beverages from, a food service establishment; and (ii) is owned and operated by a person other than the person who owns such food service establishment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "\"Third-party grocery delivery service\" means a delivery service that: (i) facilitates, offers or arranges for the delivery of goods from a retail food establishment; and (ii) is owned or operated by a person other than the person who owns such retail food establishment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "10",
+      "text": "\"Trip time\" means the span of time between the moment a contracted delivery worker accepts an offer from a delivery service to perform a trip with a pickup or drop-off location in New York City, or receives an assignment to perform such a trip, through the moment such trip is completed or cancelled."
+    },
+    {
+      "level": "paragraph",
+      "designator": "11",
+      "text": "\"Utilization rate\" means a third-party food delivery service, third-party courier service, or third-party grocery delivery service's total trip time divided by the sum of its trip time and on-call time."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "As used in this subchapter, the following terms have the same meanings as set forth in § 20-1501 of the Administrative Code: \"contracted delivery worker\", \"customer\", \"deactivation\", \"delivery service\", \"food delivery worker\", \"goods\", \"gratuity\", \"grocery delivery worker\", \"food service establishment\", \"pay period\", \"retail food establishment\", \"retained\", and \"trip\"."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-01-25",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-06-09",
+        "effective": "2022-07-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-06-12",
+        "effective": "2023-07-12"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-12-26",
+        "effective": "2026-01-25"
+      }
+    ],
+    "note": "(Added City Record 6/9/2022, eff. 7/9/2022; amended City Record 6/12/2023, eff. 7/12/2023; amended City Record 12/26/2025, eff. 1/25/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-1501"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98122.xml",
+    "record_id": "0-0-0-131805",
+    "sequence": 24309,
+    "version": "2241"
+  }
+}

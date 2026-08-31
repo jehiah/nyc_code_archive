@@ -1,0 +1,87 @@
+{
+  "id": "rules/24/12-13",
+  "code": "rules",
+  "cite": "12-13",
+  "citation": "24 RCNY § 12-13",
+  "file": "title-24/chapter-12/12-13.json",
+  "heading": "Civil Penalties.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "Window Falls Prevention"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Failure of an owner to provide a notice required pursuant to 24 RCNY § 12-03(a) to any occupant of a multiple dwelling is punishable by a civil penalty of five hundred dollars per dwelling unit, per year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Failure of an owner to post a notice required pursuant to 24 RCNY § 12-03(b) is punishable by a civil penalty of five hundred dollars per violation, per year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "An owner’s use of a notice form that was not provided or approved by the Department pursuant to 24 RCNY § 12-03 is punishable by a civil penalty of five hundred dollars per dwelling unit per year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Failure of an owner of a multiple dwelling to provide copies of completed notices received from occupants to the Department pursuant to 24 RCNY § 12-03(e), is punishable by a civil penalty of five hundred dollars per multiple dwelling per year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Failure of a manufacturer to register a window fall prevention device as required pursuant to 24 RCNY § 12-11(a) is punishable by a civil penalty of one thousand dollars per violation."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-01-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-07-23",
+        "effective": "2026-01-01"
+      }
+    ],
+    "note": "(Added City Record 7/23/2025, eff. 1/1/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "12-03"
+    },
+    {
+      "code": "rules",
+      "cite": "12-11"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-104061.xml",
+    "record_id": "0-0-0-154341",
+    "sequence": 52483,
+    "version": "2996"
+  }
+}

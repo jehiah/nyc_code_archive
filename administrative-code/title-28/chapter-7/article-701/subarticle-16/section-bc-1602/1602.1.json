@@ -1,0 +1,295 @@
+{
+  "id": "administrative-code/1602.1",
+  "code": "administrative code",
+  "cite": "1602.1",
+  "citation": "NYC Admin. Code § 1602.1",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1602/1602.1.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1602",
+      "heading": "Definitions and Notations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The following terms are defined in Chapter 2:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ALLOWABLE STRESS DESIGN."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "BALCONY, EXTERIOR."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "DEAD LOAD."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "DECK."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "DESIGN STRENGTH."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "DIAPHRAGM."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Diaphragm, blocked."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Diaphragm boundary."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Diaphragm chord."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ESSENTIAL FACILITIES."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FABRIC PARTITION."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FACTORED LOAD."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "HELIPAD."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ICE-SENSITIVE STRUCTURE."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "IMPACT LOAD."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "LIMIT STATE."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "LIVE LOAD."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "LIVE LOAD (ROOF)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "LOAD AND RESISTANCE FACTOR DESIGN (LRFD)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "LOAD EFFECTS."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "LOAD FACTOR."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "LOADS."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NOMINAL LOADS."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "OTHER STRUCTURES."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "PANEL (PART OF A STRUCTURE)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "RESISTANCE FACTOR."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "RISK CATEGORY."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "STRENGTH, NOMINAL."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "STRENGTH, REQUIRED."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "STRENGTH DESIGN."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "SUSCEPTIBLE BAY."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "VEHICLE BARRIER."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NOTATIONS."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D = Dead load."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D i = Weight of ice in accordance with Chapter 10 of ASCE 7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "E = Combined effect of horizontal and vertical earthquake induced forces as defined in Section 12.4.2 of ASCE 7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "F = Load due to fluids with well-defined pressures and maximum heights."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "F a = Flood load in accordance with Chapter 5 of ASCE 7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "H = Load due to lateral earth pressures, ground water pressure or pressure of bulk materials."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L = Roof live load greater than 20 psf (0.96 kN/m 2 ) and floor live load."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L r = Roof live load of 20 psf (0.96 kN/m 2 ) or less."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = Rain load."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "S = Snow load."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "T = Cumulative effects of self-straining load forces and effects."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "V asd = Allowable stress design wind speed, miles per hour (mph) (km/hr) where applicable."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "V = Basic design wind speeds, miles per hour (mph) (km/hr) determined from Table 1609.3 of this code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "W = Load due to wind pressure."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "W i = Wind-on-ice in accordance with Chapter 10 of ASCE 7."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177090",
+    "sequence": 98736,
+    "version": "1254"
+  }
+}

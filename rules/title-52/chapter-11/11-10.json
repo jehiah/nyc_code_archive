@@ -1,0 +1,82 @@
+{
+  "id": "rules/52/11-10",
+  "code": "rules",
+  "cite": "11-10",
+  "citation": "52 RCNY § 11-10",
+  "file": "title-52/chapter-11/11-10.json",
+  "heading": "Notice of Conference or Hearing.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "52",
+      "heading": "Campaign Finance Board*"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "Procedural Rules for Formal Adjudications"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "When a case is placed on either the conference calendar or the trial calendar, the Board shall serve the respondent(s) with notice in accordance with OATH Rules of Practice § 1-28 (48 RCNY § 1-28)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The notice of conference or hearing shall be served by first class mail, or, upon consent of the parties, by electronic means, and appropriate proof of service shall be maintained. A copy of the notice of conference, with proof of service, must be filed with OATH at or before the commencement of the conference."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-02-22",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-16",
+        "effective": "2019-09-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-01-23",
+        "effective": "2026-02-22"
+      }
+    ],
+    "note": "(Added City Record 8/16/2019, eff. 9/15/2019; amended City Record 1/23/2026, eff. 2/22/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "1-28"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-122459.xml",
+    "record_id": "0-0-0-122519",
+    "sequence": 101968,
+    "version": "1567"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "administrative-code/1020.1.2",
+  "code": "administrative code",
+  "cite": "1020.1.2",
+  "citation": "NYC Admin. Code § 1020.1.2",
+  "file": "title-28/chapter-7/article-701/subarticle-10/section-bc-1020/1020.1.2.json",
+  "heading": "Public corridors.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "10",
+      "heading": "Means of Egress"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1020",
+      "heading": "Corridors"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Public corridors shall be fire-resistance rated in accordance with Table 1020.1.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1020.1.2 Public Corridor Fire-Resistance Rating"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Occupancy",
+          "Required Fire Resistance Rating (hours)"
+        ],
+        [
+          "H-1, H-2, H-3",
+          "2"
+        ],
+        [
+          "H-4, H-5",
+          "1"
+        ],
+        [
+          "A, E, F, M, S, U",
+          "1"
+        ],
+        [
+          "B",
+          "1 a"
+        ],
+        [
+          "R (Noncombustible)",
+          "1 c"
+        ],
+        [
+          "R (Combustible)",
+          "2 b"
+        ],
+        [
+          "I-1, I-2, I-3, I-4",
+          "1"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Public corridors need not be fire-rated in high-rise buildings in occupancy Group B equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1, where such building is provided with smokeproof enclosures in stairways in accordance with Section 403.5.4."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Public corridors in buildings not exceeding two stories in height, or that are three stories in height and occupied by not more than one family on each story, may be constructed with one hour fire-resistance rating."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Corridors serving accessory rooms or spaces in Group R-2 occupancies pursuant to Section 1004.1.1.2.3 shall be constructed with fire barriers with 1-hour fire-resistance rating, and 2-hour fire-resistance rating where the dead-end distance exceeds 40 feet (12 192 mm) in length."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-174041",
+    "sequence": 95638,
+    "version": "1254"
+  }
+}

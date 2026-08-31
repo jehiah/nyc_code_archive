@@ -1,0 +1,86 @@
+{
+  "id": "rules/28/11-10",
+  "code": "rules",
+  "cite": "11-10",
+  "citation": "28 RCNY § 11-10",
+  "file": "title-28/chapter-11/11-10.json",
+  "heading": "Postponements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "[Lead-based Paint Abatement; Dwellings; Children]"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "An owner may apply to the department in writing for postponement of the time to correct a lead-based paint hazard violation issued pursuant to § 27-2056.6 or § 27-2056.6.1 of Article 14 of the Housing Maintenance Code within the five days preceding the date set for correction of such violation pursuant to § 27-2115(l)(1)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Grant of a postponement shall be in the sole discretion of the department, and will be limited to circumstances where a showing has been made by the owner, to the satisfaction of the department, that such owner has taken steps to correct the violation promptly but that full correction could not be completed expeditiously because of the existence of a serious technical difficulty, inability to obtain necessary materials, funds or labor, or inability to gain access to the dwelling unit or other area of the building necessary to make the required repair. An application for postponement shall contain a detailed statement by the registered owner or agent, or registered managing agent, explaining the steps taken to correct the violation promptly and the specific circumstances surrounding the inability to fully correct the violation within the time set for correction of the violation. Where an owner claims inability to gain access, such application shall include a description of the steps taken to gain access, including but not limited to providing a written notice to the tenant, delivered by certified or registered mail, informing the tenant of the necessity of access to the dwelling unit to correct the violation and the reason why access could not be gained."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "1) The department shall make a determination in writing whether the postponement shall be granted or denied, and the reasons therefor. The department may include such other conditions as are deemed necessary to insure correction of the violation within the time set by the postponement. If the postponement is granted, a new date for correction shall be set, which shall not exceed fourteen days from the date set for correction in the notice of violation, provided, however, that the department may grant an additional postponement of fourteen days where the department determines that the conditions which is the subject of the violation has been stabilized."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The department may grant a postponement of the time to correct a lead-based paint hazard violation in excess of the twenty-eight days provided for in paragraph (1) of this subdivision, where the department determines that the work to be done to remediate the violation includes one or more substantial capital improvements to be made in conjunction with such work, and that such improvements will significantly reduce the presence of lead-based paint in such multiple dwelling or dwelling unit, provided that the paint which is the subject of the violation is stabilized. An owner who applies for such longer postponement shall submit an application within the time period specified in subdivision (a) of this section, and shall include with such application such documentation as the department may require to make its determination, which may include, but is not limited to, written contracts for work, building permits, plans filed with the department of buildings; invoices for materials purchased; and evidence that work has commenced and substantial progress has been made."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-03-16",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-02-14",
+        "effective": "2025-03-16"
+      }
+    ],
+    "note": "(Amended City Record 2/14/2025, eff. 3/16/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2056.6"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2056.6.1"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2115"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-55737.xml",
+    "record_id": "0-0-0-55912",
+    "sequence": 64258,
+    "version": "3"
+  }
+}

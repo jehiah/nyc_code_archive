@@ -1,0 +1,76 @@
+{
+  "id": "rules/24/5-04",
+  "code": "rules",
+  "cite": "5-04",
+  "citation": "24 RCNY § 5-04",
+  "file": "title-24/chapter-5/5-04.json",
+  "heading": "Disposition of and Restrictions on Permits.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Pet Shops"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Permit authorizing sale of dogs or cats. Any permit issued by the Department authorizing the permittee to sell or offer for sale of dogs or cats lapsed by operation of law effective December 15, 2024 and is null and void."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Permit authorizing the sale of small animals other than dogs and cats. The holder of a permit issued pursuant to 24 RCNY Health Code § 161.09 must not sell or offer for sale animals other than small animals authorized by such permit and for which possession is not prohibited by 24 RCNY Health Code § 161.01 and transfer is not prohibited by 24 RCNY § 5-03."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-03-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-02-17",
+        "effective": "2026-03-19"
+      }
+    ],
+    "note": "(Added CIty Record 2/17/2026, eff. 3/19/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "161.09"
+    },
+    {
+      "code": "rules",
+      "cite": "161.00"
+    },
+    {
+      "code": "rules",
+      "cite": "5-03"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-105407.xml",
+    "record_id": "0-0-0-155088",
+    "sequence": 51493,
+    "version": "3025"
+  }
+}

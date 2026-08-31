@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/3-193",
+  "code": "administrative code",
+  "cite": "3-193",
+  "citation": "NYC Admin. Code § 3-193",
+  "file": "title-3/chapter-1/subchapter-9/3-193.json",
+  "heading": "Interactive map of mental health service providers.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Elected officials"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Mayor"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Office of Community Mental Health"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The office, in consultation with relevant agencies, shall maintain, through its website, access to a publicly accessible interactive map of the mental health services included in the database described in section 3-191. The office shall indicate on its website that such map provides access to the following information on each mental health service provider, to the extent such information is provided to the city:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Address, office hours, and contact information;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Mental health services provided; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Payment information."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2023,
+      "number": 117,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-01-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 117,
+          "state": false
+        },
+        "date": "2023-08-13",
+        "effective": "2024-01-19"
+      }
+    ],
+    "note": "(L.L. 2023/117, 8/13/2023, eff. 1/19/2024)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "3-191"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-108.xml",
+    "record_id": "0-0-0-225189",
+    "sequence": 1401,
+    "version": "1911"
+  }
+}

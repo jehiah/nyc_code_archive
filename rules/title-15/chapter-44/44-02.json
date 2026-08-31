@@ -1,0 +1,112 @@
+{
+  "id": "rules/15/44-02",
+  "code": "rules",
+  "cite": "44-02",
+  "citation": "15 RCNY § 44-02",
+  "file": "title-15/chapter-44/44-02.json",
+  "heading": "Test Procedures.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "44",
+      "heading": "Standard Test Procedures to Determine Smoke Emissions from Generators with an Output of 40 kw or More"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Exemptions. The following generators are not subject to this rule's testing requirements: Generators that are (1) certified Tier IV as set forth in table one of 40 C.F.R. § 1039.101 or any subsequent United States environmental protection agency, and (2) newly installed and being registered for the first time."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Test Procedures. All generators that are subject to the test requirements of this rule must be tested in accordance with the procedures set forth in paragraph (1) or (2) below."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Stack Test Procedure."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Generators must meet equivalent Tier IV particulate matter (PM) emissions standards established by the United States Environmental Protection Agency (EPA) as set forth in table one of 40 C.F.R. § 1039.101 or any subsequent United States EPA emissions standard for such generator that is at least as stringent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "In order to demonstrate that the PM emissions from the stack of a generator meet the Tier IV PM emissions standard, testing must be performed by the equipment owner following EPA Method 5, titled \"Determination of particulate matter emissions from stationary sources\" (Appendix A-3 to 40 C.F.R. Part 60). The P.E. or R.A, must certify the stack test results."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Smoke Test Procedure. A smoke test on a generator shall be performed in accordance with the procedures set forth in EPA Method 9, titled \"Visual determination of the opacity of emissions from stationary sources\" (Appendix A-4 to 40 C.F.R. Part 60). The test results shall indicate less than 20 percent opacity for any two consecutive minutes in any 60-minute period. The smoke test must be performed and certified by a qualified visible emissions evaluator."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Recordkeeping."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "For generators that require a registration under § 24-109 of the Administrative Code (those stationary generators with an output from 40 kw to less than 450 kw and all emergency and portable generators with an output of 40 kw or greater), proof that the generator passed either a stack test using EPA Method 5 or a smoke test using EPA Method 9 must be submitted to the department upon request."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For generators that require a certificate of operation under § 24-122 of the Administrative Code (those with an output of 450 kw or more), proof that the generator passed either a stack test using EPA Method 5 or a smoke test using EPA Method 9 must be submitted to the department with the application for an original inspection request to obtain the Certificate of Operation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Records of tests required by this rule shall be maintained by the equipment owner for five years."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-01-04",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-12-05",
+        "effective": "2017-01-04"
+      }
+    ],
+    "note": "(Added City Record 12/5/2016, eff. 1/4/2017)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-109"
+    },
+    {
+      "code": "administrative code",
+      "cite": "24-122"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-97842.xml",
+    "record_id": "0-0-0-98272",
+    "sequence": 36218,
+    "version": "174"
+  }
+}

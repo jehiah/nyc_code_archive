@@ -1,0 +1,162 @@
+{
+  "id": "administrative-code/27-237",
+  "code": "administrative code",
+  "cite": "27-237",
+  "citation": "NYC Admin. Code § 27-237",
+  "file": "title-27/chapter-1/subchapter-3/article-2/27-237.json",
+  "heading": "Occupancy groups.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "3",
+      "heading": "Occupancy and Construction Classification"
+    },
+    {
+      "level": "article",
+      "designator": "2",
+      "heading": "Occupancy Classifications"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Table 3-1 lists occupancy groups and sub groups that shall be established for classifying buildings and spaces in accordance with the provisions of articles three through twelve of this subchapter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "TABLE 3-1 Occupancy Classifications"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Occupancy Group",
+          "Classification",
+          "Fire Index"
+        ],
+        [
+          "A",
+          "High hazard",
+          "4"
+        ],
+        [
+          "B-1",
+          "Storage (moderate hazard)",
+          "3"
+        ],
+        [
+          "B-2",
+          "Storage (low hazard)",
+          "2"
+        ],
+        [
+          "C",
+          "Mercantile",
+          "2"
+        ],
+        [
+          "D-1",
+          "Industrial (moderate hazard)",
+          "3"
+        ],
+        [
+          "D-2",
+          "Industrial (low hazard)",
+          "2"
+        ],
+        [
+          "E",
+          "Business",
+          "2"
+        ],
+        [
+          "F-1a",
+          "Assembly (theaters, etc.)",
+          "1"
+        ],
+        [
+          "F-1b",
+          "Assembly (churches, concert halls, etc.)",
+          "1"
+        ],
+        [
+          "F-2",
+          "Assembly (outdoors)",
+          "1"
+        ],
+        [
+          "F-3",
+          "Assembly (museums, etc.)",
+          "1"
+        ],
+        [
+          "F-4",
+          "Assembly (restaurants, etc.)",
+          "1"
+        ],
+        [
+          "G",
+          "Education",
+          "1"
+        ],
+        [
+          "H-1",
+          "Institutional (restrained)",
+          "1"
+        ],
+        [
+          "H-2",
+          "Institutional (incapacitated)",
+          "1"
+        ],
+        [
+          "J-1",
+          "Residential (hotels, etc.)",
+          "1"
+        ],
+        [
+          "J-2",
+          "Residential (apartment houses, etc.)",
+          "1"
+        ],
+        [
+          "J-3",
+          "Residential (one- and two-family dwellings)",
+          "1"
+        ],
+        [
+          "K",
+          "Miscellaneous",
+          ""
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-48677",
+    "sequence": 62996,
+    "version": "3"
+  }
+}

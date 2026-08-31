@@ -1,0 +1,66 @@
+{
+  "id": "administrative-code/27-240",
+  "code": "administrative code",
+  "cite": "27-240",
+  "citation": "NYC Admin. Code § 27-240",
+  "file": "title-27/chapter-1/subchapter-3/article-2/27-240.json",
+  "heading": "Separation of occupancies.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "3",
+      "heading": "Occupancy and Construction Classification"
+    },
+    {
+      "level": "article",
+      "designator": "2",
+      "heading": "Occupancy Classifications"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Occupancies within buildings shall be separated from one another as follows:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Spaces classified in occupancy groups having a higher fire index, as listed in table 3-1, than the fire index of the occupancy group classification of the building, shall be separated from ad joining spaces by construction meeting the fire-resistance rating requirements for fire divisions under the provisions of subdivision (a) of section 27-339 of article five of subchapter five of this chapter. Such occupancies shall, for the purposes of this code, be classified and treated as separate buildings (hereinafter referred to as \"building section\")."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Spaces classified in occupancy groups having the same or lower fire index, as listed in table 3-1, than the fire index of the occupancy group classification of the building, shall be separated from adjoining spaces by construction meeting the fire-resistance rating requirements for fire separations under the provisions of subdivision (b) of section 27-339 of article five of subchapter five of this chapter."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-339"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-48685",
+    "sequence": 63004,
+    "version": "3"
+  }
+}

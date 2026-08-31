@@ -1,0 +1,70 @@
+{
+  "id": "administrative-code/1810.9.2.1",
+  "code": "administrative code",
+  "cite": "1810.9.2.1",
+  "citation": "NYC Admin. Code § 1810.9.2.1",
+  "file": "title-28/chapter-7/article-701/subarticle-18/section-bc-1810/1810.9.2.1.json",
+  "heading": "Design details for deep foundations and grade beams.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "18",
+      "heading": "Soils and Foundations"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1810",
+      "heading": "Deep Foundations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Design details for deep foundations and grade beams shall comply with the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Deep foundations shall be designed and constructed to withstand maximum imposed curvatures from earthquake ground motions and structure response. Curvatures shall include free-field soil strains modified for soil-pile-structure interaction coupled with deformations of deep foundations induced by lateral resistance of deep foundations to structure seismic forces."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Concrete piles on Site Class E or F sites, as determined in Section 1613.3.2 of this code, shall be designed and detailed in accordance with Sections 1813.4.1 and 1813.4.2 of ACI 318 within a distance of 7 diameters of the deep foundation element of the pile cap and the interfaces of soft to medium stiff clay or liquefiable strata. For precast prestressed concrete piles, detailing provisions as given in Sections 1811.6.3.2 and 1811.6.3.2.2 of this code shall apply."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Grade beams shall be designed as beams in accordance with ACI 318, Chapter 18. When grade beams have the capacity to resist the forces from the load combinations in Section 1605.4 of this code, they need not conform to ACI 318, Chapter 18."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-179396",
+    "sequence": 101098,
+    "version": "1254"
+  }
+}

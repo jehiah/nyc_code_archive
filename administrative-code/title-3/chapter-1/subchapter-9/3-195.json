@@ -1,0 +1,79 @@
+{
+  "id": "administrative-code/3-195",
+  "code": "administrative code",
+  "cite": "3-195",
+  "citation": "NYC Admin. Code § 3-195",
+  "file": "title-3/chapter-1/subchapter-9/3-195.json",
+  "heading": "Community outreach regarding the availability of mental health resources in response to violent and traumatic incidents.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Elected officials"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Mayor"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Office of Community Mental Health"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For purposes of this section, the term “mental health resources” means in-person, online, telephonic, or telehealth resources including, but not limited to, suicide and crisis hotlines, and the online services database as provided in section 3-101."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Upon receiving notice of a violent or traumatic incident from the police department as required pursuant to section 14-119.1, the office, and any additional mayoral office or agency designated by the mayor, shall conduct outreach to the local community in which such violent or traumatic incident occurred regarding the availability of mental health resources."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2025,
+      "number": 18,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-02-22",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 18,
+          "state": false
+        },
+        "date": "2025-02-22",
+        "effective": "2026-02-22"
+      }
+    ],
+    "note": "(L.L. 2025/018, 2/22/2025, eff. 2/22/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "3-101"
+    },
+    {
+      "code": "administrative code",
+      "cite": "14-119.1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-108.xml",
+    "record_id": "0-0-0-225630",
+    "sequence": 1419,
+    "version": "2157"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "administrative-code/1020.2",
+  "code": "administrative code",
+  "cite": "1020.2",
+  "citation": "NYC Admin. Code § 1020.2",
+  "file": "title-28/chapter-7/article-701/subarticle-10/section-bc-1020/1020.2.json",
+  "heading": "Width and capacity.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "10",
+      "heading": "Means of Egress"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1020",
+      "heading": "Corridors"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The required capacity of corridors shall be determined as specified in Section 1005, but the minimum width shall be not less than that specified in Table 1020.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: In Group I-2 occupancies, corridors are not required to have a clear width of 96 inches (2438.4 mm) in areas where there will not be stretcher or bed movement for access to care or as part of the defend-in-place strategy."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1020.2 Minimum Corridor Width"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Occupancy",
+          "Minimum Width (inches)"
+        ],
+        [
+          "Any facilities not listed below",
+          "44"
+        ],
+        [
+          "Access to and utilization of mechanical, plumbing or electrical systems or equipment",
+          "24"
+        ],
+        [
+          "With an occupant load of 50 or less, except as otherwise required by Chapter 11",
+          "36"
+        ],
+        [
+          "Within a dwelling unit, in Occupancy Groups I-1 and R-1, except as otherwise required by Section 1107",
+          "36"
+        ],
+        [
+          "Within a dwelling unit, in Occupancy Groups R-2 and R-3, except as otherwise required by Section 1107",
+          "30"
+        ],
+        [
+          "In Group E serving classrooms",
+          "66"
+        ],
+        [
+          "In corridors and areas serving stretcher traffic in occupancies where patients receive outpatient medical care that causes the patients to be incapable of self-preservation",
+          "72"
+        ],
+        [
+          "Group I-2 in areas where required for bed movement",
+          "96"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-174048",
+    "sequence": 95645,
+    "version": "1254"
+  }
+}

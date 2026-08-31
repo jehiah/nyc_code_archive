@@ -1,0 +1,518 @@
+{
+  "id": "rules/3/5809-01",
+  "code": "rules",
+  "cite": "5809-01",
+  "citation": "3 RCNY § 5809-01",
+  "file": "title-3/chapter-58/5809-01.json",
+  "heading": "Sanitary Landfill Methane Gas Recovery Facilities.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Fire Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "58",
+      "heading": "Flammable Gases"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Scope. This section sets forth standards, requirements and procedures for the design, installation, operation and maintenance of methane recovery facilities that recover methane gas from sanitary landfills, process such gas to remove impurities, and/or compress, flare and odorize such gas."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "General Provisions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Applicable provisions of law. Pursuant to FC 5809.1, methane gas recovery facilities at sanitary landfills must be designed, installed, operated and maintained in compliance with the requirements of the Fire Code, this section, the Construction Codes and the Electrical Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Design and installation documents. Design and installation documents for the facility, detailing the methane recovery process and fire protection systems, including a process flow diagram showing all vessels and instrumentation, shall be filed with the Department of Buildings and the Bureau of Fire Prevention, together with supporting information and documentation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Supervision. The facility shall be under the continuous personal supervision (on a 24 hour, seven-day-a-week basis), by at least one (1) person holding a certificate of fitness for supervision of sanitary landfill methane recovery facilities, which qualifies the holder to perform or supervise gas compressing, fire alarm maintenance, and operation of a refrigerating system, at a sanitary landfill methane recovery facility."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Design and Installation Requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Pressure Vessels. Pressure vessels shall be designed to comply with the ASME Boiler and Pressure Vessel Code. Manufacturer ASME data sheets for pressure vessels shall be maintained on the premises and made available for inspection by any Department representative."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Electrical equipment. Electrical equipment shall comply with the following requirements:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Electrical equipment within 25 feet of any process equipment shall be explosion-proof, including the control center, electric service, overhead lights, air handling equipment, and the odorant room, if located within such area."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Electrical instrumentation shall be designed to provide for fail-safe operation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Piping systems. Process systems shall comply with the following requirements:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Design. Except as otherwise provided in this section, the design and installation of piping systems shall comply with ANSI Standard B31.3."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Types of materials."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "All materials, including gaskets and thread compounds, shall be suitable for the temperatures to which they may be exposed. A materials list shall be prepared and submitted to the Department for review and acceptance."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Seamless steel pipe shall be used for process and transfer piping containing flammable liquid or flammable gas. Welded pipe may be used if seamless pipe is not available in the size required and if the weld and heat affected zone comply with ANSI Standard B31.3 (impact test) and are non-destructively examined in a manner acceptable to the Department. Notwithstanding the foregoing, plastic piping may be used for low pressure (15 psig or less) service for the wells and gathering lines used for collecting the raw gas from the landfill up to the feed gas inlet to the treatment and process plant."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Threaded steel pipe shall be at least Schedule 80 but no threaded pipe over 2-inch nominal pipe size shall be used for flammable liquid or flammable gas, and all threaded joints used shall be sealed with tetrafluorethylene (Teflon) tape or equivalent. Larger size threaded plastic piping is allowed when used in low pressure service as specified in 3 RCNY § 5809-01(c)(3)(B)(2)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "All valves on piping containing flammable gas or liquids or combustible liquids shall be of steel construction"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Gaskets on piping containing flammable gases or flammable liquids shall be of the compressed noncombustible type."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Piping insulation shall be of a noncombustible material."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Pipe connections."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Butt-welded joints shall be used where practicable. Socket welds are permitted on flammable gas or flammable liquid lines for branch pipe connections of less than two (2) inches diameter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Expansion or contraction of piping shall be compensated for by use of appropriately designed piping loops or offsets. In addition, appropriately designed expansion joints may be used in piping carrying flammables or combustibles at pressures of 15 psig or less, and in piping carrying other materials at pressures of 100 psig or less."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "All flanges for flammable gas or flammable liquid lines shall be raised face. Flanges and other pipe fittings two (2) inches to eight (8) inches shall be butt welded to the piping, ten (10) inches to 24 inches shall be slip on and welded."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Shut-off valves and other control valves shall be installed so that their operation will not be affected by icing or other weather conditions."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Weld certifications."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Welds of steel process piping shall be made by certified welders, and evidence of their certifications shall be filed with the Department. Piping welders shall be certified to the Department by their employers after qualifying under the ASME Boiler and Pressure Vessel Code, or API Standard 1104-1999."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Upon completion of the installation, the owner or operator of the facility shall submit to the Bulk Fuel Unit of the Bureau of Fire Prevention an affidavit executed by the manufacturer or installer of the piping system, attesting to the integrity of all welds, including welds pre-fabricated in a piping shop."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Refrigerating systems. Refrigerating systems, if used, shall utilize a nonflammable refrigerant."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Emergency shut down of process equipment."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The process equipment shall be provided with an emergency shut-down system capable of automatic and manual operation. The emergency shut-down system shall initiate upon the following activation:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Manual activation of the system at the process control center."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Activation of the fire detection system detectors located in the feed gas engine compressors area, or in other areas as determined by the Department."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Activation of the emergency shut-down system shall initiate audible and visible alarms at the control center, an audible alarm outside the control center, and a visible alarm at the field alarm panel, followed by automatic shut down of process equipment within two (2) minutes, and depressurization of process piping to 100 psig or less with seven (7) minutes, and to 20 psig or less within twelve (12) minutes. Instrument air compressors are not required to shut down upon activation of the emergency shut-down system."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "One (1) or more emergency shut-down system abort switches may be provided in the control center and/or in the field alarm panel that, when activated within the first two (2) minutes of initiation of the emergency shut-down system, causes an override of the emergency shut-down system. Activation of such abort switch shall not interrupt any required transmission of alarms to central station. Manual activation of the emergency shut-down system shall override any abort switches."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Alarm systems. Alarm systems shall be designed and installed in compliance with the following requirements:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Methane gas detection system. A methane gas detection system that initiates audible and visible alarms in the control center at 25% LEL shall be provided throughout the facility. Such system shall have an audible alarm outside the control center and a visible alarm on the field alarm panel. The methane gas detection system may be interconnected with the emergency shut-down system when arranged to initiate such shut down if gas detection of 50% LEL is reached. Methane gas detectors shall be provided in the following locations:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Feed gas compressor areas"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Feed gas intercool areas"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Vacuum compressor areas"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Vacuum module"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "H.P. flash module"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Pretreatment module"
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Solvent recovery system area"
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Such other area as determined by the Department."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Ultra-violet fire detection system. An ultra-violet fire detection system shall be provided to protect the gas compressor area. The system shall initiate an audible and visible alarm at the control center, and an audible alarm on the field alarm panel. Activation of the fire detection system shall initiate the facility emergency shut-down system and shall transmit a fire alarm to a central station."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Manual fire alarm systems. At least one (1) manual fire alarm box shall be provided in the control center. At least one (1) additional manual fire alarm box shall be provided within the facility and near the facility entrance, which, if manually activated, shall transmit an alarm to a central station."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Process alarms. Process alarms for abnormal operating conditions shall be provided."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Yard hydrant system. The facility shall be provided with a yard hydrant system designed and installed in accordance with the requirements of FC 508 and the Building Code. The yard hydrant system shall be designed and installed in compliance with the following requirements:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Hydrants shall be a type complying with the requirements of the Department of Environmental Protection and have Fire Department approved threads;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "The hydrant system piping shall be a minimum eight (8) inches in diameter;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Fire Department connections to the hydrant system piping shall be provided at one (1) or more approved locations;"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "The system shall be supplied water from a source capable of providing a minimum of 2,500 gpm;"
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "A hydrant loop grid system shall be provided with block valves at one (1) or more approved locations for emergency and maintenance purposes;"
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "Hose reels and nozzles shall be provided at one (1) or more approved locations and shall be readily available for use; and"
+    },
+    {
+      "level": "item",
+      "designator": "G",
+      "text": "Where required by the Department, fire water monitors shall be provided at one (1) or more approved locations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Fire extinguishing systems. If a fire extinguishing system other than a sprinkler system is installed in an interior motor control room, it shall be of an approved type, and shall comply with FC 904 and the Building Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "Odorant room."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "A sprinkler system or other approved non-water fire extinguishing system designed and installed in accordance with FC Chapter 9 and the Building Code shall be provided for protection of a gas odorant room."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "A fire detection system shall be provided in the odorant room. Activation of the fire detection system shall cause the gas valves to close gas valves and initiate audible and visible alarms locally and in the control center."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "A flammable gas detection system shall be provided in the odorant room. Activation of the flammable gas detection system shall initiate audible and visible alarms locally and in the control center."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "The odorant room shall be equipped with absorbing or neutralizing equipment to prevent escape of any odorant to the atmosphere."
+    },
+    {
+      "level": "paragraph",
+      "designator": "10",
+      "text": "Lightning Protection and Grounding."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The highest structural steel, process vessels and columns shall be provided with lightning protection in accordance with the Electrical Code."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "All process equipment and piping shall be electrically grounded."
+    },
+    {
+      "level": "paragraph",
+      "designator": "11",
+      "text": "Flammable and combustible liquids. Flammable and combustible liquids, in the gas recovery and treatment system, and in stationary tanks, shall be stored, handled and used in compliance with the requirements of FC Chapter 34 and the rules. Solvents with low flash points and solvents used at a temperature above their flash points may be used only when approved."
+    },
+    {
+      "level": "paragraph",
+      "designator": "12",
+      "text": "Compressor enclosures. Natural gas compressors shall be located outdoors, except that such compressors may be partially enclosed in light-weight noncombustible construction for protection against the weather, provided such enclosure is open at the top and bottom in an approved manner that provides for adequate ventilation and explosion venting."
+    },
+    {
+      "level": "paragraph",
+      "designator": "13",
+      "text": "Flaring systems. The design and installation of any flaring system shall be approved."
+    },
+    {
+      "level": "paragraph",
+      "designator": "14",
+      "text": "Markings. Process, fire protection and other critical piping shall be identified in accordance with FC Chapters 9 and 27."
+    },
+    {
+      "level": "paragraph",
+      "designator": "15",
+      "text": "Security. A fence constructed of noncombustible material shall be provided around the perimeter of the facility, at least 25 feet away from any process equipment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "16",
+      "text": "Fire apparatus. At least two (2) means of fire apparatus access shall be provided to the methane gas recovery facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "17",
+      "text": "Space heating systems. Only hot water space heating systems may be installed within the facility. The location of any space heating plant shall be approved."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Operational and Maintenance Requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Reporting of alarms. Initiation of the emergency shut-down system, whether manually or automatically activated, shall be followed by a telephone call from the control center to the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Operator response to alarms."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Upon activation of the emergency shut-down system, the lube oil pumps for the feed-gas engine compressors and refrigerating system compressors shall also be manually shut down as necessary to ensure the safe operation of the facility."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "The emergency shut-down system abort switch authorized by 3 RCNY § 5809-01(c)(5)(C) may be activated only after the operator has investigated the cause of the alarm condition and determined that shut down of the system is unwarranted due to an unwarranted alarm or other good cause, and consistent with safe operation of the facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Piping systems."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Installation testing. All process piping, except plastic piping used for wells and gathering lines, shall be hydrostatically pressure tested at the owner's risk by his or her representative before a representative of the Department for one (1) hour at twice the maximum operating pressure or 100 psig, whichever is greater, with no loss of pressure. Plastic piping used for wells and gathering lines shall be tested at 50 psig. In lieu of the testing of plastic piping for wells and gathering lines, an oxygen analyzer installed at the inlet side of the compressor to detect air leakage into the system may be accepted, providing such analyzer or detector will shut the plant down before any air mixture that can cause an explosion reaches the compressor. The oxygen analyzer may be installed at the discharge side of the first compressor stage, if evidence is submitted, satisfactory to the Commissioner that no \"dieseling or compression\" explosion can take place in the compressor due to air mixture, and that the oxygen analyzer can shut the plant down before detected \"air\" can reach any other portion of the plant where explosion in a flammable gas-air mixture is possible."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Installation system start-up testing. Prior to any initial startup of the process equipment, systems and subsystems having piping previously tested pursuant to 3 RCNY § 5809-01(d)(3)(A) whose integrity has been breached by interconnected piping or equipment shall be hydrostatically retested at the owner's risk by his or her representative before a representative of the Department. The test pressure for each such system shall be the maximum anticipated operating pressure (above normal operating pressure), but in no case shall such pressure exceed the relief valve set pressures, machinery seals maximum design pressure, and the maximum design pressure for process equipment. Systems shall be tested prior to any plant start-up operation."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Piping system test modifications. When it is demonstrated to the satisfaction of the Department that a hydrostatic test is not feasible for piping and process equipment, the following alternative tests may be performed:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A pneumatic pressure test of piping utilizing a soap test on all joints."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "An approved strength test of process equipment when the equipment will not sustain a pressure test."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Pressure recording charts. All piping pressure tests required by this section shall be conducted using a pressure recording chart showing exact locations and the extent of such test performed. The owner or operator of the facility shall submit the results from such pressure recording chart to the Department."
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "Weld testing. All welded joints on flammable gas or flammable liquid piping shall be 100% radiograph tested by an independent person or firm. Certifications on acceptance or rejection of each weld shall be filed with the Department by the facility owner or operator."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Periodic testing of fire protection systems. Periodic testing of the fire detection, fire extinguishing, gas detection, alarm and emergency shut-down system shall be performed by the certificate of fitness holder. Such testing shall be performed at least annually at the owner's risk by his or her representative before a representative of the Department. Records of testing shall be maintained on the premises."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Yard hydrant systems. The yard hydrant system shall be hydrostatically tested at the owner's risk by his or her representative before a representative of the Department at 300 psig for one (1) hour."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Required signage. Instructions on the operation of the facility fire protection systems and a concise process flow diagram shall be conspicuously posted at an approved location."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Hot work operations. Hot work operations within the facility shall comply with the requirements of FC Chapter 26. Such operations shall additionally be conducted under the personal supervision of the certificate of fitness holder for the facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Vegetation. A clearance distance of 25 feet shall be maintained from any process equipment to vegetation, and within 25 feet on either side of the fence required by 3 RCNY § 5809-01(c)(15)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "Smoking. It shall be unlawful to smoke within the facility. No smoking signs shall be conspicuously posted throughout the facility in accordance with FC 310."
+    },
+    {
+      "level": "paragraph",
+      "designator": "10",
+      "text": "Periodic filing of reports. The owner or operator of the facility shall submit monthly reports of problems, unusual occurrences and incidents relating to the operation of the facility. Such reporting shall continue for one (1) year after issuance of the original permit authorizing operation of the facility."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Portable Fire Extinguisher Requirements. The facility shall be provided with portable fire extinguishers having at least a 40-B:C rating. The maximum travel distance to such extinguishers shall not exceed 30 feet."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "repealed": false,
+    "effective": "2023-10-20",
+    "events": [
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-09-20",
+        "effective": "2023-10-20"
+      }
+    ],
+    "note": "(Renumbered City Record 9/20/2023, eff. 10/20/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "5809-01"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-141153.xml",
+    "record_id": "0-0-0-141481",
+    "sequence": 15790,
+    "version": "2616"
+  }
+}

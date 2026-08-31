@@ -1,0 +1,120 @@
+{
+  "id": "administrative-code/1108.2.7.1",
+  "code": "administrative code",
+  "cite": "1108.2.7.1",
+  "citation": "NYC Admin. Code § 1108.2.7.1",
+  "file": "title-28/chapter-7/article-701/subarticle-11/section-bc-1108/1108.2.7.1.json",
+  "heading": "Receivers.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "11",
+      "heading": "Accessibility"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1108",
+      "heading": "Special Occupancies"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The number and type of receivers shall be provided for assistive listening systems in accordance with Table 1108.2.7.1 of this code"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Where a building contains more than one room or space used for assembly purposes, the total number of required receivers shall be permitted to be calculated based on the total number of seats in the building, provided that all receivers are usable with all systems and if the rooms or spaces used for assembly purposes required to provide assistive listening are under one management."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Where all seats in a building, room or space used for assembly purposes are served by an induction loop assistive listening system, the minimum number of receivers required by Table 1108.2.7.1 of this code to be hearing-aid compatible shall not be required."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1108.2.7.1 Receivers for Assistive Listening Systems"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Capacity of Seating in Assembly Areas",
+          "Minimum Required Number of Receivers",
+          "Minimum Number of Receivers to be Hearing-Aid Compatible"
+        ],
+        [
+          "50 or less",
+          "2",
+          "2"
+        ],
+        [
+          "51 to 200",
+          "2, plus 1 per 25 seats over 50 seats*",
+          "2"
+        ],
+        [
+          "201 to 500",
+          "2, plus 1 per 25 seats over 50 seats*",
+          "1 per 4 receivers*"
+        ],
+        [
+          "501 to 1,000",
+          "20, plus 1 per 33 seats over 500 seats*",
+          "1 per 4 receivers*"
+        ],
+        [
+          "1,001 to 2,000",
+          "35, plus 1 per 50 seats over 1,000 seats*",
+          "1 per 4 receivers*"
+        ],
+        [
+          "Over 2,000",
+          "55, plus 1 per 100 seats over 2,000 seats*",
+          "1 per 4 receivers*"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "Note: * = or fraction thereof"
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-175245",
+    "sequence": 96860,
+    "version": "1254"
+  }
+}

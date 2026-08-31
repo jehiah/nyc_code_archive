@@ -1,0 +1,76 @@
+{
+  "id": "administrative-code/27-363",
+  "code": "administrative code",
+  "cite": "27-363",
+  "citation": "NYC Admin. Code § 27-363",
+  "file": "title-27/chapter-1/subchapter-6/article-3/27-363.json",
+  "heading": "Remote location.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "6",
+      "heading": "Means of Egress"
+    },
+    {
+      "level": "article",
+      "designator": "3",
+      "heading": "Location of Exits"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "When more than one exit is required from a floor of a building, each such required exit shall be placed as remote from the others as is practicable. Where this results in a distance between exits exceeding the maximum travel distances required by section 27-357, additional remote vertical exits shall be provided."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "In addition to the requirements of subdivision (a) of this section:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "For exits serving spaces classified in occupancy groups G or J-2, in no event shall such exits be less than fifteen feet distant from each other."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "For exits serving spaces classified in other occupancies, in no event shall such distance be less than thirty feet or one-third the maximum travel distance required by section 27-357, whichever is greater."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "On any floor containing ten thousand square feet or more in a high rise building classified in occupancy group E (office space), each exit that is required to be remote from another exit shall not share any common walls, floors, ceilings, scissor stair assemblies, or other enclosures."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-357"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-49449",
+    "sequence": 63689,
+    "version": "3"
+  }
+}

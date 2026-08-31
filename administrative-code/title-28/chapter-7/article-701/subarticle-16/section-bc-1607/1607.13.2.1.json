@@ -1,0 +1,160 @@
+{
+  "id": "administrative-code/1607.13.2.1",
+  "code": "administrative code",
+  "cite": "1607.13.2.1",
+  "citation": "NYC Admin. Code § 1607.13.2.1",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1607/1607.13.2.1.json",
+  "heading": "Ordinary roofs, awnings and canopies.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1607",
+      "heading": "Live Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Ordinary flat, pitched and curved roofs, and awnings and canopies other than of fabric construction supported by a skeleton structure, are permitted to be designed for a reduced uniformly distributed roof live load, L r , as specified in the following equations or other controlling combinations of loads as specified in Section 1605, whichever produces the greater load effect."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "In structures such as greenhouses, where special scaffolding is used as a work surface for workers and materials during maintenance and repair operations, a lower roof load than specified in the following equations shall not be used unless approved by the commissioner. Such structures shall be designed for a minimum roof live load of 12 psf (0.58 kN/m 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L r = L o R 1 R 2 (Equation 16-33)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "12 £ L r £ 20"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: L r = L o R 1 R 2"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "0.58 £ L r £ 0.96"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L o = Unreduced roof live load per square foot (m 2 ) of horizontal projection supported by the member (see Table 1607.1)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L r = Reduced live load per square foot (m 2 ) of horizontal projection supported by the member."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The reduction factors R 1 and R 2 shall be determined as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R 1 = 1 for A t £ 200 square feet (18.58 m 2 ) (Equation 16-34)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R 1 = 1.2 - 0.001A t for 200 square feet < A t < 600 square feet (Equation 16-35)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1.2 - 0.011A t for 18.58 square meters < A t < 55.74 square meters"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R t = 0.6 for A t ³ 600 square feet (55.74 m 2 ) (Equation 16-36)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A t = Tributary area (span length multiplied by effective width) in square feet (m 2 ) supported by any structural member, and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R 2 = 1 for F £ 4 (Equation 16-37)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R 2 = 1.2 - 0.05 F for 4 £ F £ 12 (Equation 16-38)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R 2 = 0.6 for F ³ 12 (Equation 16-39)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "F = For a sloped roof, the number of inches of rise per foot (for SI: F = 0.12 × slope, with slope expressed as a percentage), or for an arch or dome, the rise-to-span ratio multiplied by 32."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177491",
+    "sequence": 99149,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "administrative-code/506.2.3",
+  "code": "administrative code",
+  "cite": "506.2.3",
+  "citation": "NYC Admin. Code § 506.2.3",
+  "file": "title-28/chapter-7/article-701/subarticle-5/section-bc-506/506.2.3.json",
+  "heading": "Single-occupancy, multistory buildings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "General Building Heights and Areas; Separation of Occupancies"
+    },
+    {
+      "level": "section",
+      "designator": "BC 506",
+      "heading": "Building Area Modifications"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The allowable area of a single-occupancy building with more than one story above grade plane shall be determined in accordance with Equation 5-2:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A a = [A t + (NS × I f )] × S a (Equation 5-2)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A a = Allowable area (square feet)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A t = Tabular allowable area factor (NS, S13D, S13R or SM value, as applicable) in accordance with Table 506.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NS = Tabular allowable area factor in accordance with Table 506.2 for a nonsprinklered building (regardless of whether the building is sprinklered)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "I f Area factor increase due to frontage (percent) as calculated in accordance with Section 506.3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "S a Actual number of building stories above grade plane, not to exceed three. For buildings equipped throughout with an automatic sprinkler system installed in accordance with Section 903.3.1.2, use the actual number of building stories above grade plane, not to exceed four."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "No individual story shall exceed the allowable area (Aa) as determined by Equation 5-2 using the value of S a = 1."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-168524",
+    "sequence": 90057,
+    "version": "1254"
+  }
+}

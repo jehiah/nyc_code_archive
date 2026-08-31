@@ -1,0 +1,77 @@
+{
+  "id": "rules/15/50-02",
+  "code": "rules",
+  "cite": "50-02",
+  "citation": "15 RCNY § 50-02",
+  "file": "title-15/chapter-50/50-02.json",
+  "heading": "Cook Stoves and Charcoal Burning Appliances.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "50",
+      "heading": "Registration of Other Emission Sources or Activities"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definition."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Cook stove\" shall have the same meaning as set forth in § 24-104(28) of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "No person shall cause or permit the installation, use, or operation of any cook stove unless he or she has first registered the cook stove or appliance with the Department in accordance with the requirements of § 24-109 of the Administrative Code."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-08-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-07-02",
+        "effective": "2018-08-01"
+      }
+    ],
+    "note": "(Added City Record 7/2/2018, eff. 8/1/2018)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-104"
+    },
+    {
+      "code": "administrative code",
+      "cite": "24-109"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-104636.xml",
+    "record_id": "0-0-0-108122",
+    "sequence": 36434,
+    "version": "930"
+  }
+}

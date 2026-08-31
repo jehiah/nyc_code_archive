@@ -1,0 +1,105 @@
+{
+  "id": "rules/6/6-70",
+  "code": "rules",
+  "cite": "6-70",
+  "citation": "6 RCNY § 6-70",
+  "file": "title-6/chapter-6/subchapter-b/6-70.json",
+  "heading": "Polystyrene Items Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All citations are to Title 16 of the Administrative Code of the City of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified, the penalties set forth for each section of law or rule shall also apply to all subdivisions, paragraphs, subparagraphs, clauses, items, or any other provision contained therein. Each subdivision, paragraph, subparagraph, clause, item, or other provision charged in the Notice of Violation shall constitute a separate violation of the law or rule."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified by law, a second or third or subsequent violation shall mean a violation by the same respondent, whether by pleading guilty, being found guilty in a decision, or entering into a settlement agreement for violating the same provision of law or rule, within one year of the prior violation(s)."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Citation",
+          "Violation Description",
+          "First Violation",
+          "First Default",
+          "Second Violation",
+          "Second Default",
+          "Third and Subsequent Violation",
+          "Third and Subsequent Default"
+        ],
+        [
+          "Admin. Code § 16-329",
+          "Possession, sale, or offer for use expanded polystyrene single service articles",
+          "$250",
+          "$250",
+          "$500",
+          "$500",
+          "$1,000",
+          "$1,000"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-02-13",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-01-14",
+        "effective": "2019-02-13"
+      }
+    ],
+    "note": "(Added City Record 1/14/2019, eff. 2/13/2019)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "16-329"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-113946",
+    "sequence": 23500,
+    "version": "1368"
+  }
+}

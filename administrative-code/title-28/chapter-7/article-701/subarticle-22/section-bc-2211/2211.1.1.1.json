@@ -1,0 +1,60 @@
+{
+  "id": "administrative-code/2211.1.1.1",
+  "code": "administrative code",
+  "cite": "2211.1.1.1",
+  "citation": "NYC Admin. Code § 2211.1.1.1",
+  "file": "title-28/chapter-7/article-701/subarticle-22/section-bc-2211/2211.1.1.1.json",
+  "heading": "Seismic Design Categories B and C.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "22",
+      "heading": "Steel"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2211",
+      "heading": "Cold-Formed Steel Light-Frame Construction"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where a response modification coefficient, R, in accordance with Table 1613.5 is used for the design of cold-formed steel light-frame construction assigned to Seismic Design Category B or C, the seismic force-resisting system shall be designed and detailed in accordance with the requirements of AISI S400."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: The response modification coefficient, R, designated for \"Steel systems not specifically detailed for seismic resistance, excluding cantilever column systems\" in Table 1613.5 shall be permitted for systems designed and detailed in accordance with AISI S240 and need not be designed and detailed in accordance with AISI S400."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-181453",
+    "sequence": 103192,
+    "version": "1254"
+  }
+}

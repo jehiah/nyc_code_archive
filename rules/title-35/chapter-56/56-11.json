@@ -1,0 +1,184 @@
+{
+  "id": "rules/35/56-11",
+  "code": "rules",
+  "cite": "56-11",
+  "citation": "35 RCNY § 56-11",
+  "file": "title-35/chapter-56/56-11.json",
+  "heading": "Comply with Laws – Unlicensed Activity Prohibited.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "56",
+      "heading": "Paratransit Drivers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Vehicle Must be Licensed. A Driver must not operate a paratransit vehicle for hire within the City of New York, unless it is properly licensed by the Commission."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 56-11(a)",
+          "MANDATORY PENALTIES: See 35 RCNY § 56-02",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Driver Must be Licensed. A driver of a New York City Paratransit Vehicle for hire must be licensed as a Paratransit Driver by the Commission."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 56-11(b)",
+          "Fine: First Violation: $1,500 Second Violation in 36 months: $2,000 Third Violation: revocation.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Driver Must Have Valid Chauffeur's License. A Driver must not operate a Paratransit Vehicle unless he or she possesses a Valid Chauffeur's License. The License of a Driver who operates a Paratransit Vehicle without a Valid Chauffer's License will be summarily suspended. A Driver must not operate a Paratransit Vehicle if the Driver’s driving privileges in New York State have been suspended or revoked."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 56-11(c)",
+          "Fine: First Violation: $350 and Suspension until compliance. Second Violation in 36 months: $500 and Suspension until compliance. Third Violation: revocation.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Driver Must Not Permit Unlicensed Activity."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A Driver must not permit any individual who is not currently licensed by the Commission to operate the Paratransit Vehicle in which he or she is dispatched, unless directed to do so by the owner or his or her agents."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 56-11(d)(1)",
+          "MANDATORY PENALTIES: See 35 RCNY § 56-02",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Vehicle Must be Insured. A Driver must not operate a Paratransit Vehicle unless the vehicle is adequately insured in accordance with New York State Law."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 56-11(e)",
+          "Fine: $100",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "A driver who operates as a licensee after the expiration date of a License and before the renewal License has been issued is engaged in Unlicensed Activity."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Driver Must Not Drive with a Suspended or Revoked Paratransit License. A driver must not operate a Paratransit Vehicle in New York City while his Paratransit Driver's License is revoked, suspended or expired."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 56-11(g)",
+          "Fine: $100 – 1st Offense $250 – 2nd Offense $350 – 3rd Offense Revocation – 4 or more offenses within 12 months",
+          "Appearance REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-09",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-06-15",
+        "effective": "2017-07-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-05-10",
+        "effective": "2023-06-09"
+      }
+    ],
+    "note": "(Amended City Record 6/15/2017, eff. 7/15/2017; amended City Record 5/10/2023, eff. 6/9/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "56-11"
+    },
+    {
+      "code": "rules",
+      "cite": "56-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-65747.xml",
+    "record_id": "0-0-0-65892",
+    "sequence": 77574,
+    "version": "3"
+  }
+}

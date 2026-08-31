@@ -1,0 +1,147 @@
+{
+  "id": "rules/66/17-04",
+  "code": "rules",
+  "cite": "17-04",
+  "citation": "66 RCNY § 17-04",
+  "file": "title-66/chapter-17/17-04.json",
+  "heading": "Selection Criteria.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "66",
+      "heading": "Department of Small Business Services"
+    },
+    {
+      "level": "chapter",
+      "designator": "17",
+      "heading": "NYC Small Business COVID Recovery Grant Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "DSBS will use the following processes & documents to determine whether a business meets the eligibility criteria in 66 RCNY § 17-03. The documentation types listed below are illustrative and not exhaustive."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "CATEGORY",
+          "DOCUMENTATION TYPE"
+        ],
+        [
+          "Applicant is a small business and has no more than 500 employees",
+          "Most recent tax return filed and signed Form 1120 – Line 1(a) (Gross receipts or sales), or other comparable tax form; Most recent NY State Tax Form #45"
+        ],
+        [
+          "Applicant operates an LMI small business",
+          "For businesses in LMI Census tract areas: business address"
+        ],
+        [
+          "Applicant operates a business with a North American Industry Classification System (NAICS) code that begins with 71 (Arts, Entertainment, and Recreation) or 72 (Accommodation and Food Services)",
+          "Signed attestation"
+        ],
+        [
+          "Applicant must demonstrate at least a 25% reduction in gross receipts or revenues",
+          "Tax forms, financial statements (P&L), bank statements"
+        ],
+        [
+          "Applicant must be in substantial compliance with applicable Federal, State, and local laws, rules, and other legal requirements",
+          "Signed attestation"
+        ],
+        [
+          "Applicant must be current or in repayment on all Federal, State or City taxes (incl. delinquency repayment, prior to December 31, 2019)",
+          "Signed attestation"
+        ],
+        [
+          "Applicant did not receive a grant from any of the following programs: (1) Shuttered Venues Operator Grant Program, or (2) Restaurant Revitalization Fund",
+          "Signed attestation"
+        ],
+        [
+          "Applicant intends to use grant funds to cover operating costs such as payroll, rent or utilities",
+          "Signed attestation"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Funding Priority: Funding will be released in rounds, with all eligible applicants funded in order of prioritization within each round. If there is insufficient funding available for all applicants in a given round, funding will be provided according to prioritization level and on a first-come, first-served basis within each prioritization level, based on the order in which applicants have submitted a complete application."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "",
+          "First priority: LMI small businesses in any sector with up to $1M in revenue* OR Non-LMI small businesses in the following sectors: Arts, Recreation, Entertainment, Food Service, or Accommodation with up to $1M in revenue*",
+          "Second priority: LMI small businesses in any sector with between $1M - $3M in revenue* OR Non-LMI small businesses in the following sectors: Arts, Recreation, Entertainment, Food Service, or Accommodation with between $1M-$3M in revenue*",
+          "Third priority: LMI small businesses in any sector with more than $3M+ in revenue* OR Non-LMI small businesses in the following sectors: Arts, Recreation, Entertainment, Food Service, or Accommodation with more than $3M+ in revenue*"
+        ],
+        [
+          "Round 1",
+          "1",
+          "",
+          ""
+        ],
+        [
+          "Round 2",
+          "1",
+          "2",
+          ""
+        ],
+        [
+          "Round 3",
+          "1",
+          "2",
+          "3"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "* In calendar year 2019"
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-09-17",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-09-17",
+        "effective": "2021-09-17"
+      }
+    ],
+    "note": "(Added City Record 9/17/2021, eff. 9/17/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "17-03"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-129834.xml",
+    "record_id": "0-0-0-129872",
+    "sequence": 112629,
+    "version": "2048"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "administrative-code/H102.2.3",
+  "code": "administrative code",
+  "cite": "H102.2.3",
+  "citation": "NYC Admin. Code § H102.2.3",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-h/section-ebc-h102/h102.2.3.json",
+  "heading": "Draped mesh concrete floors.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "H",
+      "heading": "In-Place Material, Component Properties, and Archaic Structural Systems"
+    },
+    {
+      "level": "section",
+      "designator": "EBC H102",
+      "heading": "In-Place Archaic and Legacy Structural Systems or Assemblies"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Draped-mesh concrete slabs are one-way concrete slabs spanning between encased metal beams reinforced with wires or wire mesh designed to carry floor gravity loads through catenary action. Commonly made with cinder concrete (concrete with coal cinders as coarse aggregate) but sometimes with stone concrete. Load is transferred from the slabs to the beams through both the encasement and the wires. Draped mesh concrete floors that were designed using the formulas specified in prior versions of the New York City Building Code may be allowed to support code-listed gravity loads without testing or listing individual material properties in accordance with the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "w = (3CA s ) / L 2 (Equation H-1)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "w is the allowable gross uniform load on the floor (psf)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A s is the cross-sectional area of the main reinforcement (in 2 / ft of slab width)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L is the clear span between steel-beam flanges (ft)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C is a coefficient as set forth below in note b."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Note b: C is 20,000 psi for lightweight concrete (including cinder concrete) with continuous reinforcing; 14,000 psi for lightweight concrete (including cinder concrete) with reinforcing hooked or attached at 1 or both supports; 23,000 psi for stone concrete with continuous reinforcing; 15,000 psi for stone concrete (with reinforcing hooked or attached at 1 or both supports)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L may not exceed 10 feet (3048 mm) for gross floor load of 200 psf or less; L may not exceed 8 feet (2438 mm) for gross floor load that exceeds 200 psf."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Reinforcing wire must have an ultimate stress of at least 55,000 psi."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C may be increased by the ratio of the actual ultimate stress to 55,000 psi, up to a maximum 30 percent increase."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Where the slabs have been exposed to water (at the roof or at areas with plumbing) or have been previously altered, the reinforcing shall be examined for deterioration or cuts that reduce continuity or anchorage. Steel beams in cinder concrete areas exposed to water shall be examined for loss of section. Drawings for new alterations shall include details to preserve continuity and anchorage."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-243488",
+    "sequence": 129376,
+    "version": "2438"
+  }
+}

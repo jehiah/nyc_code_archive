@@ -1,0 +1,90 @@
+{
+  "id": "rules/appendix",
+  "code": "rules",
+  "cite": "",
+  "citation": "",
+  "file": "title-24/chapter-35/appendix.json",
+  "heading": "Appendix",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "35",
+      "heading": "Designating Rat Mitigation Zones"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Rat Mitigation Zone",
+          "Community District",
+          "Borough"
+        ],
+        [
+          "Chinatown, East Village, Lower East Side Zone",
+          "103",
+          "Manhattan"
+        ],
+        [
+          "Harlem Zone",
+          "109, 110, 111",
+          "Manhattan"
+        ],
+        [
+          "Grand Concourse Zone",
+          "203, 204, 205, 206, 207",
+          "Bronx"
+        ],
+        [
+          "Bushwick, Bedford Stuyvesant, Prospect Heights Zone",
+          "303, 304, 308",
+          "Brooklyn"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "24RCNY35App",
+      "src": "24RCNY35App"
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-07-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-06-07",
+        "effective": "2023-07-07"
+      }
+    ],
+    "note": "(Added City Record 6/7/2023, eff. 7/7/2023)"
+  },
+  "source": {
+    "file": "0-0-0-136531.xml",
+    "record_id": "0-0-0-138867",
+    "sequence": 53381,
+    "version": "2515"
+  }
+}

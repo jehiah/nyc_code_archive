@@ -1,0 +1,119 @@
+{
+  "id": "administrative-code/26-3201",
+  "code": "administrative code",
+  "cite": "26-3201",
+  "citation": "NYC Admin. Code § 26-3201",
+  "file": "title-26/chapter-32/26-3201.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "26",
+      "heading": "Housing and Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "32",
+      "heading": "Requirements for Booking Services with Respect to Short-Term Rentals"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "As used in this chapter:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Administering agency. The term \"administering agency\" means the office of special enforcement, as established under executive order number 96 for the year 2006, or such other agency as the mayor may designate by executive order."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Application program interface. The term \"application program interface\" means a software intermediary that makes it possible for application programs to interact with each other and share data or successor technologies."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Class B multiple dwelling. The term class B multiple dwelling has the meaning ascribed to such term by subchapter 1 of the housing maintenance code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Booking service. The term \"booking service\" has the meaning ascribed to such term by section 26-2101, as added by local law number 146 for the year 2018."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Directly or indirectly. The term \"directly or indirectly\" has the meaning ascribed to such term by section 26-2101."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Dwelling unit. The term \"dwelling unit\" has the meaning ascribed to such term by subchapter 1 of the housing maintenance code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Electronic verification system. The term \"electronic verification system\" means an application program interface created and maintained by the administering agency that a booking service may use to: (i) verify whether the housing accommodation or dwelling unit that is the subject of a short-term rental is included on the list of class B multiple dwellings published pursuant to section 26-2103, as added by local law number 146 for the year 2018; or (ii) verify that the dwelling unit or housing accommodation that is the subject of such short-term rental has a currently valid short-term rental registration number, and that the full legal name of the host and the physical address of the dwelling unit associated with such short-term rental match the host and physical address information associated with such registration number, and that the uniform resource locator or listing identifier being used to offer the short term rental is associated with the currently valid short-term rental registration number; and (iii) obtain a unique confirmation number reflecting that such verification has occurred."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Listing. The term \"listing\" means an advertisement on a booking service that offers a short-term rental."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Short-term rental. The term \"short-term rental\" has the meaning ascribed to such term in section 26-2101, as added by local law number 146 for the year 2018."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Short-term rental registration number. The term \"short-term rental registration number\" means a registration number issued in accordance with the registration of a dwelling unit pursuant to chapter 31 of this title."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2022,
+      "number": 18,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-01-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2022,
+          "number": 18,
+          "state": false
+        },
+        "date": "2022-01-09",
+        "effective": "2023-01-09"
+      }
+    ],
+    "note": "(L.L. 2022/018, 1/9/2022, eff. 1/9/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "26-2101"
+    },
+    {
+      "code": "administrative code",
+      "cite": "26-2103"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-137273.xml",
+    "record_id": "0-0-0-137274",
+    "sequence": 62074,
+    "version": "1117"
+  }
+}

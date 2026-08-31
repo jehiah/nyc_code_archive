@@ -1,0 +1,475 @@
+{
+  "id": "administrative-code/2306.2",
+  "code": "administrative code",
+  "cite": "2306.2",
+  "citation": "NYC Admin. Code § 2306.2",
+  "file": "title-28/chapter-7/article-701/subarticle-23/section-bc-2306/2306.2.json",
+  "heading": "Wood-frame diaphragms.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "23",
+      "heading": "Wood"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2306",
+      "heading": "Allowable Stress Design"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Wood-frame diaphragms shall be designed and constructed in accordance with AWC SDPWS. Where panels are fastened to framing members with staples, requirements and limitations of AWC SDPWS shall be met and the allowable shear values set forth in Table 2306.2(1) or 2306.2(2) shall be permitted. The allowable shear values in Tables 2306.2(1) and 2306.2(2) are permitted to be increased 40 percent for wind design."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2306.2(1) Allowable Shear Values (Pounds per Foot) for Wood Structural Panel Diaphragms Utilizing Staples with Framing of Douglas Fir-Larch, or Southern Pine a for Wind or Seismic Loading f"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Panel Grade",
+          "Staple Length and Gaged",
+          "Minimum Fastener Penetration in Framing (inches)",
+          "Minimum Nominal Panel Thickness (inch)",
+          "Minimum Nominal Width of Framing Members at Adjoining Panel Edges and Boundaries e (inches)",
+          "Blocked Diaphragms",
+          "Unblocked Diaphragms"
+        ],
+        [
+          "Fastener spacing (inches) at diaphragm boundaries (all cases) at continuous panel edges parallel to load (Cases 3,4), and at all panel edges (Cases 5,6) b",
+          "Fasteners spaced 6 max. at supported edges b"
+        ],
+        [
+          "6",
+          "4",
+          "2 1/2 c",
+          "2 c",
+          "Case 1 (No unblocked edges or continuous joints parallel to load)",
+          "All other configurations (Cases 2, 3, 4, 5 and 6)"
+        ],
+        [
+          "Fastener spacing (inches) at other panel edges (Cases 1, 2, 3 and 4) b"
+        ],
+        [
+          "6",
+          "6",
+          "4",
+          "3"
+        ],
+        [
+          "Structural I grades",
+          "1 1/2 16 Gage",
+          "1",
+          "3/8",
+          "2",
+          "175",
+          "235",
+          "350",
+          "400",
+          "155",
+          "115"
+        ],
+        [
+          "3",
+          "200",
+          "265",
+          "395",
+          "450",
+          "175",
+          "130"
+        ],
+        [
+          "15/32",
+          "2",
+          "175",
+          "235",
+          "350",
+          "400",
+          "155",
+          "120"
+        ],
+        [
+          "3",
+          "200",
+          "265",
+          "395",
+          "450",
+          "175",
+          "130"
+        ],
+        [
+          "Sheathing, single floor and other grades covered in DOC PS 1 and PS 2",
+          "1 1/2 16 Gage",
+          "1",
+          "3/8",
+          "2",
+          "160",
+          "210",
+          "315",
+          "360",
+          "140",
+          "105"
+        ],
+        [
+          "3",
+          "180",
+          "235",
+          "355",
+          "400",
+          "160",
+          "120"
+        ],
+        [
+          "7/16",
+          "2",
+          "165",
+          "225",
+          "335",
+          "380",
+          "150",
+          "110"
+        ],
+        [
+          "3",
+          "190",
+          "250",
+          "375",
+          "435",
+          "165",
+          "125"
+        ],
+        [
+          "15/32",
+          "2",
+          "160",
+          "210",
+          "315",
+          "360",
+          "140",
+          "105"
+        ],
+        [
+          "3",
+          "180",
+          "235",
+          "355",
+          "405",
+          "160",
+          "120"
+        ],
+        [
+          "19/32",
+          "2",
+          "175",
+          "235",
+          "350",
+          "400",
+          "155",
+          "115"
+        ],
+        [
+          "3",
+          "200",
+          "265",
+          "395",
+          "450",
+          "175",
+          "130"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCTable2306-2-1b",
+      "src": "BCTable2306-2-1b"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 pound per foot = 14.5939 N/m."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For framing of other species: (1) Find specific gravity for species of lumber in ANSI/AWC NDS. (2) For staples, find shear value from table above for Structural I panels (regardless of actual grade) and multiply value by 0.82 for species with specific gravity of 0.42 or greater, or 0.65 for all other species."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Space fasteners maximum 12 inches on center along intermediate framing members (6 inches on center where supports are spaced 48 inches on center)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Framing at adjoining panel edges shall be 3 inches nominal or wider."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Staples shall have a minimum crown width of 7/16 inch and shall be installed with their crowns parallel to the long dimension of the framing members."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The minimum nominal width of framing members not located at boundaries or adjoining panel edges shall be 2 inches."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "For shear loads of normal or permanent load duration as defined by the ANSI/AWC NDS, the values in the table above shall be multiplied by 0.63 or 0.56, respectively."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2306.2(2) Allowable Shear Values (pounds per foot) for Wood Structural Panel Blocked Diaphragms Utilizing Multiple Rows of Staples (High-Load Diaphragms) with Framing of Douglas Fir-Larch or Southern Pine a for Wind or Seismic Loading b, g, h"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Panel Grade",
+          "Staple Gage f",
+          "Minimum Fastener Penetration in Framing (inches)",
+          "Minimum Nominal Panel Thickness (inch)",
+          "Minimum Nominal Width of Framing Members at Adjoining Panel Edges and Boundaries e",
+          "Lines of Fasteners",
+          "Blocked Diaphragms"
+        ],
+        [
+          "Cases 1 and 2 d"
+        ],
+        [
+          "Fastener Spacing Per Line at Boundaries (inches)"
+        ],
+        [
+          "4",
+          "2 1/2",
+          "2"
+        ],
+        [
+          "Fastener Spacing Per Line at Other Panel Edges (inches)"
+        ],
+        [
+          "6",
+          "4",
+          "4",
+          "3",
+          "3",
+          "2"
+        ],
+        [
+          "Structural I grades",
+          "14 Gage Staples",
+          "2",
+          "15/32",
+          "3",
+          "2",
+          "600",
+          "600",
+          "860",
+          "960",
+          "1,060",
+          "1,200"
+        ],
+        [
+          "4",
+          "3",
+          "860",
+          "900",
+          "1,160",
+          "1,295",
+          "1,295",
+          "1,400"
+        ],
+        [
+          "19/32",
+          "3",
+          "2",
+          "600",
+          "600",
+          "875",
+          "960",
+          "1,075",
+          "1,200"
+        ],
+        [
+          "4",
+          "3",
+          "875",
+          "900",
+          "1,175",
+          "1,440",
+          "1,475",
+          "1,795"
+        ],
+        [
+          "Sheathing, single floor and other grades covered in DOC PS 1 and PS 2",
+          "14 Gage Staples",
+          "2",
+          "15/32",
+          "3",
+          "2",
+          "540",
+          "540",
+          "735",
+          "865",
+          "915",
+          "1,080"
+        ],
+        [
+          "4",
+          "3",
+          "735",
+          "810",
+          "1,005",
+          "1,105",
+          "1,105",
+          "1,195"
+        ],
+        [
+          "19/32",
+          "3",
+          "2",
+          "600",
+          "600",
+          "865",
+          "960",
+          "1,065",
+          "1,200"
+        ],
+        [
+          "4",
+          "3",
+          "865",
+          "900",
+          "1,130",
+          "1,430",
+          "1,370",
+          "1,485"
+        ],
+        [
+          "23/32",
+          "4",
+          "3",
+          "865",
+          "900",
+          "1,130",
+          "1,490",
+          "1,430",
+          "1,545"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 pound per foot = 14.5939 N/m."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For framing of other species: (1) Find specific gravity for species of framing lumber in ANSI/AWC NDS. (2) For staples, find shear value from table above for Structural I panels (regardless of actual grade) and multiply value by 0.82 for species with specific gravity of 0.42 or greater, or 0.65 for all other species."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Fastening along intermediate framing members: Space fasteners not greater than 12 inches on center, except 6 inches on center for spans greater than 32 inches."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Panels conforming to PS 1 or PS 2."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "This table gives shear values for Cases 1 and 2 as shown in Table 2306.2(1). The values shown are applicable to Cases 3, 4, 5 and 6 as shown in Table 2306.2(1), providing fasteners at all continuous panel edges are spaced in accordance with the boundary fastener spacing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The minimum nominal depth of framing members shall be 3 inches nominal. The minimum nominal width of framing members not located at boundaries or adjoining panel edges shall be 2 inches."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Staples shall have a minimum crown width of 7/16 inch, and shall be installed with their crowns parallel to the long dimension of the framing members."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "High-load diaphragms shall be subject to special inspection in accordance with Section 1705.5.1."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "For shear loads of normal or permanent load duration as defined by the ANSI/AWC NDS, the values in the table above shall be multiplied by 0.63 or 0.56, respectively."
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCTable2306-2-2a",
+      "src": "BCTable2306-2-2a"
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-182065",
+    "sequence": 103812,
+    "version": "1254"
+  }
+}

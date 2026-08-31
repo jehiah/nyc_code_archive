@@ -1,0 +1,79 @@
+{
+  "id": "administrative-code/27-938",
+  "code": "administrative code",
+  "cite": "27-938",
+  "citation": "NYC Admin. Code § 27-938",
+  "file": "title-27/chapter-1/subchapter-17/article-3/27-938.json",
+  "heading": "Size of standpipe risers.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "17",
+      "heading": "Fire Alarm, Detection and Extinguishing Equipment"
+    },
+    {
+      "level": "article",
+      "designator": "3",
+      "heading": "Standpipe Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The size of standpipe risers shall be in accordance with Table 17-1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "TABLE 17-1 Size of Standpipe Risers"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Height1",
+          "Minimum Riser Size Required (I.P.S.)"
+        ],
+        [
+          "150 ft. or less",
+          "4 in."
+        ],
+        [
+          "Greater than 150 ft",
+          "6 in."
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Note for Table 17-1: 1 The height shall be that of the individual riser to the highest hose outlet (not including manifold outlets) from the level of the entrance floor at street level at which the riser begins."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-53153",
+    "sequence": 67433,
+    "version": "3"
+  }
+}

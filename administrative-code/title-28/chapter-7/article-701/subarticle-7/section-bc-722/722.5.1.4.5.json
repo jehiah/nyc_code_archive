@@ -1,0 +1,105 @@
+{
+  "id": "administrative-code/722.5.1.4.5",
+  "code": "administrative code",
+  "cite": "722.5.1.4.5",
+  "citation": "NYC Admin. Code § 722.5.1.4.5",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.5.1.4.5.json",
+  "heading": "Masonry protection.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The fire resistance of structural steel columns protected with concrete masonry units or clay masonry units as illustrated in Figure 722.5.1(7), shall be permitted to be determined from the following expression:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = 0.17 (W/D) 0.7 + [0.285 (T e 1.6 /K 0.2 )][1.0 + 42.7 {(A s /d m T e )/(0.25p + T e )} 0.8 ] (Equation 7-16)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = Fire-resistance rating of column assembly (hours)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "W = Average weight of steel column (pounds per foot)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D = Heated perimeter of the steel column (inches) (see Figure 722.5.1(7))."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "T e = Equivalent thickness of concrete or clay masonry unit (inches) (see Table 722.3.2 Note a or Section 722.4.1)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "K = Thermal conductivity of concrete or clay masonry unit (Btu/hr ft °F) (see Table 722.5.1(3))."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A s = Cross-sectional area of steel column (square inches)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d m = Density of the concrete or clay masonry unit (pounds per cubic foot)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "p = Inner perimeter of concrete or clay masonry protection (inches) (see Figure 722.5.1(7))."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170730",
+    "sequence": 92292,
+    "version": "1254"
+  }
+}

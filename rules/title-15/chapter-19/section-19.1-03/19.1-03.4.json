@@ -1,0 +1,97 @@
+{
+  "id": "rules/15/19.1-03.4",
+  "code": "rules",
+  "cite": "19.1-03.4",
+  "citation": "15 RCNY § 19.1-03.4",
+  "file": "title-15/chapter-19/section-19.1-03/19.1-03.4.json",
+  "heading": "Selecting SMPs Using the SMP Hierarchy.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "19",
+      "heading": "1: Stormwater Management for Water Pollution Control"
+    },
+    {
+      "level": "section",
+      "designator": "19.1-03",
+      "heading": "Construction and Post-Construction Stormwater Sources."
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "SMPs must be selected, using the SMP hierarchy, as follows, and as more fully described in the NYC Stormwater Manual:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Vegetated retention practices must be used, to the maximum extent practicable to meet requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Where vegetated retention practices are not possible or cannot meet the entire runoff reduction volume due to site constraints, the site constraints must be documented in the SWPPP and non-vegetated retention practices must be used, to the maximum extent practicable to meet requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Where both vegetated and non-vegetated retention practices are not possible or cannot meet the entire runoff reduction volume due to site constraints, the site constraints must be documented in the SWPPP and:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "In the combined sewer service area, any remaining requirements must be met using either vegetated or non-vegetated detention practices;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "In the MS4 area, any remaining requirements must be met using either vegetated or non-vegetated treatment practices."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "When SMPs are deemed infeasible due to site constraints, including soil, subsurface, \"hotspot,\" surface and space constraints, the designer must provide the appropriate documentation that demonstrates each constraint."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "All documentation for constraints and justification for the selection of practices must be included in the SWPPP and are subject to review and approval by the Department."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-02-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-02-15",
+        "effective": "2022-02-15"
+      }
+    ],
+    "note": "(Added City Record 2/15/2022, eff. 2/15/2022)"
+  },
+  "source": {
+    "file": "0-0-0-27250.xml",
+    "record_id": "0-0-0-132204",
+    "sequence": 32010,
+    "version": "2196"
+  }
+}

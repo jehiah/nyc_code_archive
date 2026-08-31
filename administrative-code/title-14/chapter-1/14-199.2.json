@@ -1,0 +1,120 @@
+{
+  "id": "administrative-code/14-199.2",
+  "code": "administrative code",
+  "cite": "14-199.2",
+  "citation": "NYC Admin. Code § 14-199.2",
+  "file": "title-14/chapter-1/14-199.2.json",
+  "heading": "Access to police dispatch radio communications.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "14",
+      "heading": "Police"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Police Department"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For purposes of this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Encryption. The term “encryption” means a method of encoding information for the purpose of preventing unauthorized individuals from accessing such information."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Professional journalist. The term “professional journalist” has the same meaning as set forth in section 79-h of the civil rights law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Radio communication. The term “radio communication” means verbal communications that are (i) transmitted over a department radio frequency, including communications between a police dispatch center and department personnel and among department personnel, and (ii) accessible to all department personnel monitoring such frequency. Such term shall not include point-to-point communications between two devices."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Sensitive information. The term “sensitive information” means any portion of a radio communication that, if disclosed, would: (i) identify a confidential source or disclose confidential information; or (ii) reveal any non-routine criminal investigative techniques or procedures."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall adopt a written radio encryption policy governing department radio communications. Such policy shall meet the following requirements:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Reports of critical incidents shall be broadcast over an unencrypted, citywide channel accessible in real-time to the general public."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Encrypted radio communications transmitted over all precinct-level, borough-level, transit, and housing bureau channels, and any other department channel that does not routinely transmit sensitive information, shall be available to professional journalists who have (i) received press credentials in accordance with section 3-119.4; and (ii) paid reasonable costs, not to exceed costs incurred by the department to provide such access."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Sensitive information shall not be made available to the public or to professional journalists."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department shall publish a proposal of the policy required by subdivision b of this section on the department’s website no more than 180 days after the effective date of the local law that added this section. Upon publication of the proposed policy, the public shall have 45 days to submit comments on such policy to the commissioner."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The commissioner shall consider public comments and include in the publication of the final policy an explanation of any changes that were made in response to comments. Such final policy shall be provided to the speaker of the council and the mayor and shall be posted on the department’s website no more than 45 days after the conclusion of the public comment period established pursuant to subdivision c of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The department shall implement the final policy required by subdivision d no more than 12 months after the effective date of the local law that added this section."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2026,
+      "number": 46,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-01-17",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 46,
+          "state": false
+        },
+        "date": "2026-01-17",
+        "effective": "2026-01-17"
+      }
+    ],
+    "note": "(L.L. 2026/046, 1/17/2026, eff. 1/17/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "3-119.4"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-24870.xml",
+    "record_id": "0-0-0-240008",
+    "sequence": 30176,
+    "version": "2371"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "rules/15/64-03",
+  "code": "rules",
+  "cite": "64-03",
+  "citation": "15 RCNY § 64-03",
+  "file": "title-15/chapter-64/64-03.json",
+  "heading": "Types of Control Devices.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "64",
+      "heading": "Emissions Reduction Technologies for Existing Under-Fired Commercial Char Broilers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Only the following technologies may be used to achieve the reduction in PM 10:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Wet Scrubbers Systems and Air Filtration Devices must comply with UL 1978 (2010) and be correctly sized for the cooking appliance as specified by the manufacturer of the under-fired commercial char broiler."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Electrostatic Precipitators must comply with UL 867 (2011) or UL 8782 (2017), must have a certificate of approval from the Fire Department, and must be correctly sized for the cooking appliance as specified by the manufacturer."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Air Filtration Devices such as a carbon cartridge."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Other technology approved by the Department as posted on the Department’s website."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-11-20",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-05-20",
+        "effective": "2025-11-20"
+      }
+    ],
+    "note": "(Added City Record 5/20/2025, eff. 11/20/2025)"
+  },
+  "source": {
+    "file": "0-0-0-150568.xml",
+    "record_id": "0-0-0-150640",
+    "sequence": 36910,
+    "version": "2875"
+  }
+}

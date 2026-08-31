@@ -1,0 +1,101 @@
+{
+  "id": "administrative-code/705.6",
+  "code": "administrative code",
+  "cite": "705.6",
+  "citation": "NYC Admin. Code § 705.6",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-7/section-ebc-705/705.6.json",
+  "heading": "Seismic loads.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Structural"
+    },
+    {
+      "level": "section",
+      "designator": "EBC 705",
+      "heading": "Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Seismic design shall be in accordance with either the New York City Building Code or ASCE 41, with each code followed in its entirety, as specified below:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Demand and capacity determined in accordance with the New York City Building Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Demand and capacity determined in accordance with ASCE 41, using a Tier 3 procedure and the two-level performance objective indicated in Table 705.6 for the applicable Risk Category. Site Class shall be determined in accordance with Chapter 16 of the New York City Building Code. Liquefaction evaluation shall be performed in accordance with Chapter 18 of the New York City Building Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 705.6 Performance Objectives for Use in ASCE 41 for Compliance with New York City Building Code-Level Seismic Forces"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "RISK CATEGORY (Based on New York City Building Code Table 1604.5)",
+          "STRUCTURAL PERFORMANCE LEVEL FOR USE WITH BSE-1N EARTHQUAKE HAZARD LEVEL",
+          "STRUCTURAL PERFORMANCE LEVEL FOR USE WITH BSE-2N EARTHQUAKE HAZARD LEVEL"
+        ],
+        [
+          "I",
+          "Life Safety (S-3)",
+          "Collapse Prevention (S-5)"
+        ],
+        [
+          "II",
+          "Life Safety (S-3)",
+          "Collapse Prevention (S-5)"
+        ],
+        [
+          "III",
+          "Damage Control (S-2)",
+          "Limited Safety (S-4)"
+        ],
+        [
+          "IV",
+          "Immediate Occupancy (S-1)",
+          "Life Safety (S-3)"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-241711",
+    "sequence": 126913,
+    "version": "2413"
+  }
+}

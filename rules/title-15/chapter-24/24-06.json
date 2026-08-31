@@ -1,0 +1,62 @@
+{
+  "id": "rules/15/24-06",
+  "code": "rules",
+  "cite": "24-06",
+  "citation": "15 RCNY § 24-06",
+  "file": "title-15/chapter-24/24-06.json",
+  "heading": "Notification.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "24",
+      "heading": "[Contamination of Tax Lot by Hazardous Materials or Hazardous Waste; Placement and Removal of an (E) Designation on Tax Lot in Connection with Zoning Map Amendment]"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Discovery of a petroleum spill or the discharge of other contaminants on a tax lot(s) for which reporting requirements have been established by federal, state or local law, regulation, or rule must be reported by the applicant in accordance with such law, regulation, or rule."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Discovery of evidence of \"reportable quantities\" of hazardous materials or hazardous wastes by the Department and/or the applicant on a tax lot(s) that pose a potential or actual significant threat to public health or the environment under federal, state, or local law, regulation, or rule, must be reported by the applicant in accordance with such law, regulation, or rule."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "repealed": false,
+    "effective": "2022-03-04",
+    "events": [
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-02-02",
+        "effective": "2022-03-04"
+      }
+    ],
+    "note": "(Renumbered from former § 24-10, City Record 2/2/2022, eff. 3/4/2022)"
+  },
+  "source": {
+    "file": "0-0-0-28463.xml",
+    "record_id": "0-0-0-28544",
+    "sequence": 33329,
+    "version": "2202"
+  }
+}

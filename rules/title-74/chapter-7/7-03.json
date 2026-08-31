@@ -1,0 +1,84 @@
+{
+  "id": "rules/74/7-03",
+  "code": "rules",
+  "cite": "7-03",
+  "citation": "74 RCNY § 7-03",
+  "file": "title-74/chapter-7/7-03.json",
+  "heading": "Civil Penalties.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "74",
+      "heading": "Community Hiring"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Non-Compliance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Schedule of Civil Penalties. The Mayoral Agency, in consultation with the Director, may impose penalties in accordance with the following penalty schedule:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Citation",
+          "Description of Non-Compliance",
+          "Penalty"
+        ],
+        [
+          "74 RCNY § 5-03",
+          "Failure to demonstrate best efforts to meet applicable Community Hiring Goal",
+          "$2,500"
+        ],
+        [
+          "74 RCNY § 7-02",
+          "Failure to demonstrate required corrective action taken to remedy the non-compliance",
+          "$1,000 per week"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "state": false
+        }
+      }
+    ],
+    "note": "(Added City Record 12/24/24, eff. 1/23/25)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "5-03"
+    },
+    {
+      "code": "rules",
+      "cite": "7-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-148560.xml",
+    "record_id": "0-0-0-148558",
+    "sequence": 115086,
+    "version": "2810"
+  }
+}

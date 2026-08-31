@@ -1,0 +1,103 @@
+{
+  "id": "administrative-code/303.3.1.7",
+  "code": "administrative code",
+  "cite": "303.3.1.7",
+  "citation": "NYC Admin. Code § 303.3.1.7",
+  "file": "title-28/chapter-9/article-901/subarticle-3/section-fgc-303/303.3.1.7.json",
+  "heading": "Clearances.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "3",
+      "heading": "General Regulations"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 303",
+      "heading": "Appliance Location"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Gas-fired direct vented appliances shall be installed with the following clearances:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Clearances from adjacent combustible surfaces shall meet the minimum clearances indicated by the manufacturer's instructions and the listing agency."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Clearances from adjacent openings or packaged terminal air conditioners (PTAC) and packaged terminal heat pumps (PTHP), the bottom of the vent terminal and the air intake shall be located at least 12 inches (304.8 mm) above finished ground level and in accordance with Table 303.3.1.7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "For all other equipment, all vent termination clearances from adjacent openings shall be in accordance with Section 503.8."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 303.3.1.7 PTAC and PTHP Vent Termination Clearance to Air Openings"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Appliance Input Rating (BTU per hour)",
+          "Vent Termination Clearance to Any Air Opening Into Same or Adjacent Building (inches)"
+        ],
+        [
+          "10,000 or less",
+          "6"
+        ],
+        [
+          "Over 10,000 but less than 50,000",
+          "9"
+        ],
+        [
+          "50,000 or over",
+          "12"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 British thermal unit per hour = 0.2931 W."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-197442",
+    "sequence": 119690,
+    "version": "1254"
+  }
+}

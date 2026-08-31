@@ -1,0 +1,91 @@
+{
+  "id": "rules/6/7-651",
+  "code": "rules",
+  "cite": "7-651",
+  "citation": "6 RCNY § 7-651",
+  "file": "title-6/chapter-7/subchapter-f/subpart-3/7-651.json",
+  "heading": "Schedule Changes.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Office of Labor Policy and Standards"
+    },
+    {
+      "level": "subchapter",
+      "designator": "F",
+      "heading": "Fair Workweek"
+    },
+    {
+      "level": "subpart",
+      "designator": "3",
+      "heading": "Retail and Utility Safety"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Where a retail or utility safety employer subtracts more than 15 minutes from a retail or utility safety employee's scheduled shift without at least 72 hours of advance notice before the start time of the scheduled shift, such change is a cancellation under § 20-1251(a)(2) of the Fair Workweek Law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For a cancellation under § 20-1251(a)(2) of the Fair Workweek Law, \"relief required to make the employee or former employee whole\" as provided in § 20-1208 and \"relief required to make the employee whole\" as provided in § 20-1211 must include the difference between the employee's scheduled work time and the employee's actual work time."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Where a retail or utility safety employer adds more than 15 minutes to a retail or utility safety employee's scheduled shift without at least 72 hours of advance notice before the start time of the scheduled shift, such change constitutes \"requir[ing] a retail or utility safety employee to work\" under § 20-1251(a)(3) of the Fair Workweek Law."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-06-23",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-05-24",
+        "effective": "2022-06-23"
+      }
+    ],
+    "note": "(Added City Record 5/24/2022, eff. 6/23/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-1251"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-1208"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-1211"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98122.xml",
+    "record_id": "0-0-0-133980",
+    "sequence": 24271,
+    "version": "2247"
+  }
+}

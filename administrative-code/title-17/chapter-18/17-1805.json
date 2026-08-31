@@ -1,0 +1,114 @@
+{
+  "id": "administrative-code/17-1805",
+  "code": "administrative code",
+  "cite": "17-1805",
+  "citation": "NYC Admin. Code § 17-1805",
+  "file": "title-17/chapter-18/17-1805.json",
+  "heading": "Communication from correctional health services.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "17",
+      "heading": "Health"
+    },
+    {
+      "level": "chapter",
+      "designator": "18",
+      "heading": "Police and Correctional Healthcare Evaluation and Sharing"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Short title. This section shall be known as and may be cited as \"The Get Well and Get Out Act\"."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Information sharing with attorneys of individuals diagnosed with serious mental illness in the custody of the department of correction. For each incarcerated individual who is not sentenced and who is diagnosed with a serious mental illness, correctional health services shall seek voluntary consent from such individual to share medical information with the attorney of record of such individual within 48 hours of their diagnosis, and provide such information created or obtained pursuant to sections 17-1802 and 17-1804 to the attorney of record for any such individual within five calendar days of obtaining consent from the individual. Correctional health services shall make a good faith effort to ascertain such individual's attorney of record, including but not limited to consulting the website maintained by the New York state unified court system, speaking with the individual, contacting the clerk of the court, or any other reasonable means necessary to identify such individual's attorney."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Confidential medical condition letter. Within five business days prior to any court date indicated by the New York city department of correction's inmate information system, correctional health services shall provide a confidential medical condition letter to the attorney of record for any incarcerated individual to whom subdivision a of this section applies, as permitted by law. Such letter shall include the following information for each such individual:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The psychiatric diagnosis."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The type of mental health treatment available in the housing area in which the individual is being housed, including the level of additional support offered in the housing area that facilitates the treatment of the individual's psychiatric condition."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The prescribed psychiatric medication regimen."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Their record of adherence to such medication regimen, including any factors that may have contributed to their record of adherence."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "A detailed description of their current condition, including but not limited to any reduction in symptoms and any indication that the individual's condition has improved or diagnosis changed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Any relevant documentation related to referrals made by correctional health services for the purpose of discharge planning, if available."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Notwithstanding the requirements of subdivision c, correctional health services shall not be required to issue a new confidential medical condition letter for a scheduled court appearance within one week of a prior scheduled court appearance."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2019,
+      "number": 190,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-03-16",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 190,
+          "state": false
+        },
+        "date": "2019-11-17",
+        "effective": "2020-03-16"
+      }
+    ],
+    "note": "(L.L. 2019/190, 11/17/2019, eff. 3/16/2020)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "17-1802"
+    },
+    {
+      "code": "administrative code",
+      "cite": "17-1804"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-130173.xml",
+    "record_id": "0-0-0-113689",
+    "sequence": 36368,
+    "version": "220"
+  }
+}

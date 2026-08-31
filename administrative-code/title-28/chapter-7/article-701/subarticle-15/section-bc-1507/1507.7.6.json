@@ -1,0 +1,88 @@
+{
+  "id": "administrative-code/1507.7.6",
+  "code": "administrative code",
+  "cite": "1507.7.6",
+  "citation": "NYC Admin. Code § 1507.7.6",
+  "file": "title-28/chapter-7/article-701/subarticle-15/section-bc-1507/1507.7.6.json",
+  "heading": "Application.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "15",
+      "heading": "Roof Assemblies and Rooftop Structures"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1507",
+      "heading": "Requirements for Roof Coverings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Minimum headlap for slate shingles shall be in accordance with Table 1507.7.6 Slate shingles shall be secured to the roof with two fasteners per slate."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1507.7.6 Slate Shingle Headlap"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Slope",
+          "Headlap (inches)"
+        ],
+        [
+          "4:12 < slope < 8:12",
+          "4"
+        ],
+        [
+          "8:12 < slope < 20:12",
+          "3"
+        ],
+        [
+          "slope ³ 20:12",
+          "2"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-176781",
+    "sequence": 98422,
+    "version": "1254"
+  }
+}

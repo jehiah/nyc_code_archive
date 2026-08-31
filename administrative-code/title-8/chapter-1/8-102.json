@@ -1,0 +1,784 @@
+{
+  "id": "administrative-code/8-102",
+  "code": "administrative code",
+  "cite": "8-102",
+  "citation": "NYC Admin. Code § 8-102",
+  "file": "title-8/chapter-1/8-102.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "8",
+      "heading": "Civil Rights"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Commission on Human Rights"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Except as otherwise expressly provided, when used in this chapter, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Acts or threats of violence. The term \"acts or threats of violence\" includes, but is not limited to, acts, which would constitute violations of the penal law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Caregiver. The term \"caregiver\" means a person who provides direct and ongoing care for a minor child or a care recipient. As used in this definition:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Care recipient. The term \"care recipient\" means a person with a disability who: (i) is a covered relative, or a person who resides in the caregiver's household and (ii) relies on the caregiver for medical care or to meet the needs of daily living."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Covered relative. The term \"covered relative\" means a caregiver's child, spouse, domestic partner, parent, sibling, grandchild or grandparent, or the child or parent of the caregiver's spouse or domestic partner, or any other individual in a familial relationship with the caregiver as designated by the rules of the commission."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Grandchild. The term \"grandchild\" means a child of a caregiver's child."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Grandparent. The term \"grandparent\" means a parent of a caregiver's parent."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Parent. The term \"parent\" means a biological, foster, step- or adoptive parent, or a legal guardian of a caregiver, or a person who stood in loco parentis when the caregiver was a minor child."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Sibling. The term \"sibling\" means a caregiver's brother or sister, including half-siblings, step-siblings and siblings related through adoption."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Spouse. The term \"spouse\" means a person to whom a caregiver is legally married under the laws of the state of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Child. The term \"child\" means a biological, adopted or foster child, a legal ward or a child of a caregiver standing in loco parentis."
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "Minor child. The term \"minor child\" means a child under the age of 18."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Commercial space. The term \"commercial space\" means any space in a building, structure or portion thereof which is used or occupied or is intended, arranged or designed to be used or occupied for the manufacture, sale, resale, processing, reprocessing, displaying, storing, handling, garaging or distribution of personal property; and any space which is used or occupied, or is intended, arranged or designed to be used or occupied as a business or professional unit or office in any building, structure or portion thereof."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Commission. The term \"commission,\" unless a different meaning clearly appears from the text, means the city commission on human rights."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Conditional offer of employment. The term \"conditional offer of employment\" means an offer of employment, promotion or transfer which may only be revoked based on one of the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The results of a criminal background check, conducted in accordance with the provisions of this chapter;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The results of a medical exam as permitted by the Americans with Disabilities Act of 1990, as amended, 42 U.S.C. § 12112; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Other information the employer could not have reasonably known before making the conditional offer if the employer can show as an affirmative defense that, based on the information, it would not have made the offer regardless of the results of the criminal background check."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Consumer credit history. The term \"consumer credit history\" means an individual's credit worthiness, credit standing, credit capacity, or payment history, as indicated by: (i) a consumer credit report; (ii) credit score; or (iii) information an employer obtains directly from the individual regarding (1) details about credit accounts, including the individual's number of credit accounts, late or missed payments, charged-off debts, items in collections, credit limit, prior credit report inquiries, or (2) bankruptcies, judgments or liens. A consumer credit report shall include any written or other communication of any information by a consumer reporting agency that bears on a consumer's creditworthiness, credit standing, credit capacity or credit history."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Cooperative dialogue. The term \"cooperative dialogue\" means the process by which a covered entity and a person entitled to an accommodation, or who may be entitled to an accommodation under the law, engage in good faith in a written or oral dialogue concerning the person's accommodation needs; potential accommodations that may address the person's accommodation needs, including alternatives to a requested accommodation; and the difficulties that such potential accommodations may pose for the covered entity."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Covered entity. The term \"covered entity\" means a person required to comply with any provision of section 8-107."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Disability. The term \"disability\" means any physical, medical, mental or psychological impairment, or a history or record of such impairment. As used in this definition:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Physical, medical, mental, or psychological impairment. The term \"physical, medical, mental, or psychological impairment\" means:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "An impairment of any system of the body; including, but not limited to, the neurological system; the musculoskeletal system; the special sense organs and respiratory organs, including, but not limited to, speech organs; the cardiovascular system; the reproductive system; the digestive and genito-urinary systems; the hemic and lymphatic systems; the immunological systems; the skin; and the endocrine system; or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "A mental or psychological impairment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "In the case of alcoholism, drug addiction or other substance abuse, the term \"disability\" only applies to a person who (i) is recovering or has recovered and (ii) currently is free of such abuse, and does not include an individual who is currently engaging in the illegal use of drugs, when the covered entity acts on the basis of such use."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Domestic partner. The term \"domestic partner\" means any person who has a registered domestic partnership pursuant to section 3-240, a domestic partnership registered in accordance with executive order number 123, dated August 7, 1989, or a domestic partnership registered in accordance with executive order number 48, dated January 7, 1993."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Educational institution. The term \"educational institution\" includes kindergartens, primary and secondary schools, academies, colleges, universities, professional schools, extension courses, and all other educational facilities."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Employer. For purposes of subdivisions 1, 2, 3, 10, 11-a, 22, 23, 32, subparagraph 1 of paragraph a of subdivision 21, and paragraph e of subdivision 21 of section 8-107, the term \"employer\" does not include any employer that has fewer than four persons in the employ of such employer at all times during the period beginning twelve months before the start of an unlawful discriminatory practice and continuing through the end of such unlawful discriminatory practice, provided however, that in an action for unlawful discriminatory practice based on a claim of gender-based harassment pursuant to subdivision one of section 8-107, the term \"employer\" shall include any employer, including those with fewer than four persons in their employ. For purposes of this definition, (i) natural persons working as independent contractors in furtherance of an employer's business enterprise shall be counted as persons in the employ of such employer and (ii) the employer's parent, spouse, domestic partner or child if employed by the employer are included as in the employ of such employer."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Employment agency. The term \"employment agency\" includes any person undertaking to procure employees or opportunities to work."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Family. The term \"family,\" as used in subparagraph (4) of paragraph a of subdivision 5 of section 8-107, means either a person occupying a dwelling and maintaining a household, with not more than four boarders, roomers or lodgers, or two or more persons occupying a dwelling, living together and maintaining a common household, with not more than four boarders, roomers or lodgers. As used in this definition, a \"boarder,\" \"roomer\" or \"lodger\" residing with a family means a person living within the household who pays a consideration for such residence and does not occupy such space within the household as an incident of employment therein."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Gender. The term \"gender\" includes actual or perceived sex, gender identity and gender expression, including a person's actual or perceived gender-related self-image, appearance, behavior, expression or other gender-related characteristic, regardless of the sex assigned to that person at birth."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Housing accommodation. The term \"housing accommodation\" includes any building, structure or portion thereof that is used or occupied or is intended, arranged or designed to be used or occupied, as the home, residence or sleeping place of one or more human beings. Except as otherwise specifically provided, such term includes a publicly-assisted housing accommodation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Immigration or citizenship status. The term \"immigration or citizenship status\" means:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The citizenship of any person, or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The immigration status of any person who is not a citizen or national of the United States."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Intelligence information. The term \"intelligence information\" means records and data compiled for the purpose of criminal investigation or counterterrorism, including records and data relating to the order or security of a correctional facility, reports of informants, investigators or other persons, or from any type of surveillance associated with an identifiable individual, or investigation or analysis of potential terrorist threats."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Intern."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The term \"intern\" means an individual who performs work for an employer on a temporary basis whose work:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Provides training or supplements training given in an educational environment such that the employability of the individual performing the work may be enhanced;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Provides experience for the benefit of the individual performing the work; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Is performed under the close supervision of existing staff."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The term includes such individuals without regard to whether the employer pays them a salary or wage."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Labor organization. The term \"labor organization\" includes any organization that exists and is constituted for the purpose, in whole or in part, of collective bargaining or of dealing with employers concerning grievances, terms and conditions of employment, or of other mutual aid or protection in connection with employment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Lactation room. The term \"lactation room\" means a sanitary place, other than a restroom, that can be used to express breast milk shielded from view and free from intrusion and that includes at minimum an electrical outlet, a chair, a surface on which to place a breast pump and other personal items, and nearby access to running water."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Lawful source of income. The term \"lawful source of income\" includes, but is not limited to, child support, alimony, foster care subsidies, income derived from social security, or any form of federal, state, or local public assistance or housing assistance including, but not limited to, section 8 vouchers, whether or not such income or credit is paid or attributed directly to a landlord."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Marijuana. The term \"marijuana\" has the same meaning as the term \"marihuana\" as such term is defined in subdivision 21 of section 3302 of the public health law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "National origin. The term \"national origin\" includes \"ancestry.\""
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "National security information. The term \"national security information\" means any knowledge relating to the national defense or foreign relations of the United States, regardless of its physical form or characteristics, that is owned by, is produced by or for, or is under the control of the United States government and is defined as such by the United States government and its agencies and departments."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Occupation. The term \"occupation\" means any lawful vocation, trade, profession or field of specialization."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Partnership status. The term \"partnership status\" means the status of being in a domestic partnership, as defined by subdivision a of section 3-240."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Person. The term \"person\" includes one or more natural persons, proprietorships, partnerships, associations, group associations, organizations, governmental bodies or agencies, corporations, legal representatives, trustees, trustees in bankruptcy, or receivers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Person aggrieved."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The term \"person aggrieved,\" except as used in section 8-123, includes a person whose right created, granted or protected by this chapter is violated by a covered entity directly or through conduct of the covered entity to which the person's agent or employee is subjected while the agent or employee was acting, or as a result of the agent or employee having acted, within the scope of the agency or employment relationship. For purposes of this definition, an agent or employee's protected status is imputed to that person's principal or employer when the agent or employee acts within the scope of the agency or employment relationship. It is irrelevant whether or not the covered entity knows of the agency or employment relationship."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A person is aggrieved even if that person's only injury is the deprivation of a right granted or protected by this chapter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "This definition does not limit or exclude any other basis for a cause of action."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Place or provider of public accommodation. The term \"place or provider of public accommodation\" includes providers, whether licensed or unlicensed, of goods, services, facilities, accommodations, advantages or privileges of any kind, and places, whether licensed or unlicensed, where goods, services, facilities, accommodations, advantages or privileges of any kind are extended, offered, sold, or otherwise made available. Such term does not include any club which proves that it is in its nature distinctly private. A club is not in its nature distinctly private if it has more than 400 members, provides regular meal service and regularly receives payment for dues, fees, use of space, facilities, services, meals or beverages directly or indirectly from or on behalf of non-members for the furtherance of trade or business. For the purposes of this definition, a corporation incorporated under the benevolent orders law or described in the benevolent orders law but formed under any other law of this state, or a religious corporation incorporated under the education law or the religious corporation law is deemed to be in its nature distinctly private. No club that sponsors or conducts any amateur athletic contest or sparring exhibition and advertises or bills such contest or exhibition as a New York state championship contest or uses the words \"New York state\" in its announcements is a private exhibition within the meaning of this definition."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Public agency. The term \"public agency\" means the state or any local subdivision thereof, or any state or local department, agency, board or commission."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Publicly-assisted housing accommodations. The term \"publicly-assisted housing accommodations\" includes:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Publicly-owned or operated housing accommodations;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Housing accommodations operated by housing companies under the supervision of the state commissioner of housing and community renewal, or the department of housing preservation and development;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Housing accommodations constructed after July 1, 1950, and housing accommodations sold after July 1, 1991:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "That are exempt in whole or in part from taxes levied by the state or any of its political subdivisions;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "That are constructed on land sold below cost by the state or any of its political subdivisions or any agency thereof, pursuant to the federal housing act of 1949;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "That are constructed in whole or in part on property acquired or assembled by the state or any of its political subdivisions or any agency thereof through the power of condemnation or otherwise for the purpose of such construction; or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "For the acquisition, construction, repair or maintenance for which the state or any of its political subdivisions or any agency thereof supplies funds or other financial assistance; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Housing accommodations, the acquisition, construction, rehabilitation, repair or maintenance of which is, after July 1, 1955, financed in whole or in part by a loan, whether or not secured by a mortgage, the repayment of which is guaranteed or insured by the federal government or any agency thereof, or the state or any of its political subdivisions or any agency thereof."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Real estate broker. The term \"real estate broker\" means any person who, for another and for a fee, commission or other valuable consideration, lists for sale, sells, at auction or otherwise, exchanges, buys or rents, or offers or attempts to negotiate a sale at auction, or otherwise, exchange, purchase or rental of an estate or interest in real estate or collects or offers or attempts to collect rent for the use of real estate, or negotiates, or offers or attempts to negotiate, a loan secured or to be secured by a mortgage or other incumbrance upon or transfer of real estate. In the sale of lots pursuant to the provisions of article nine-a of the real property law, the term \"real estate broker\" shall also include any person employed by or on behalf of the owner or owners of lots or other parcels of real estate, at a stated salary, or upon commission, or upon a salary and commission, or otherwise, to sell such real estate, or any parts thereof, in lots or other parcels, and who shall sell or exchange, or offer or attempt or agree to negotiate the sale or exchange of any such lot or parcel of real estate."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Real estate salesperson. The term \"real estate salesperson\" means a person employed by or authorized by a licensed real estate broker to list for sale, sell or offer for sale at auction or otherwise to buy or offer to buy or to negotiate the purchase or sale or exchange of real estate or to negotiate a loan on real estate or to lease or rent or offer to lease, rent or place for rent any real estate, or who collects or offers or attempts to collect rents for the use of real estate for or on behalf of such real estate broker."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Reasonable accommodation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The term \"reasonable accommodation\" means such accommodation that can be made that does not cause undue hardship in the conduct of the covered entity's business. The covered entity has the burden of proving undue hardship. In making a determination of undue hardship with respect to claims filed under subdivisions 1, 2, 22 or 27 of section 8-107, the factors which may be considered include but are not limited to:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "The nature and cost of the accommodation;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "The overall financial resources of the facility or the facilities involved in the provision of the reasonable accommodation; the number of persons employed at such facility; the effect on expenses and resources, or the impact otherwise of such accommodation upon the operation of the facility;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "The overall financial resources of the covered entity; the overall size of the business of a covered entity with respect to the number of its employees, the number, type, and location of its facilities; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "The type of operation or operations of the covered entity, including the composition, structure and functions of the workforce of such entity; the geographic separateness, administrative or fiscal relationship of the facility or facilities in question to the covered entity."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "In making a determination of undue hardship with respect to claims for reasonable accommodation to an employee's or prospective employee's religious observance filed under subdivision 3 of section 8-107, the definition of \"undue hardship\" set forth in paragraph b of such subdivision applies."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Relevant fair chance factors. The term \"relevant fair chance factors\" means:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "i",
+      "text": "With respect to arrests or convictions preceding employment, other than arrests or criminal accusations pending at the time of application for employment, the factors set forth in section 753 of the correction law."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "With respect to arrests or criminal accusations pending at the time of an application for employment and arrests or convictions that have occurred during employment:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "the policy of the city, as expressed in this chapter, to overcome stigma toward and unnecessary exclusion of persons with criminal justice involvement in the areas of licensure and employment;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "the specific duties and responsibilities necessarily related to the employment held by the person;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "the bearing, if any, of the criminal offense or offenses for which the applicant or employee was convicted, or that are alleged in the case of pending arrests or criminal accusations, on the applicant or employee's fitness or ability to perform one or more such duties or responsibilities;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "whether the person was 25 years of age or younger at the time of occurrence of the criminal offense or offenses for which the person was convicted, or that are alleged in the case of pending arrests or criminal accusations;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "the seriousness of such offense or offenses; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "f",
+      "text": "the legitimate interest of the public agency or private employer in protecting property, and the safety and welfare of specific individuals or the general public; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "g",
+      "text": "any additional information produced by the applicant or employee, or produced on their behalf, in regards to their rehabilitation or good conduct, including history of positive performance and conduct on the job or in the community, or any other evidence of good conduct."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Sexual and reproductive health decisions. The term \"sexual and reproductive health decisions\" means any decision by an individual to receive services, which are arranged for or offered or provided to individuals relating to sexual and reproductive health, including the reproductive system and its functions. Such services include, but are not limited to, fertility-related medical procedures, sexually transmitted disease prevention, testing, and treatment, and family planning services and counseling, such as birth control drugs and supplies, emergency contraception, sterilization procedures, pregnancy testing, and abortion."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Sexual orientation. The term \"sexual orientation\" means an individual's actual or perceived romantic, physical or sexual attraction to other persons, or lack thereof, on the basis of gender. A continuum of sexual orientation exists and includes, but is not limited to, heterosexuality, homosexuality, bisexuality, asexuality and pansexuality."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Tetrahydrocannabinols. The term \"tetrahydrocannabinols\" has the same meaning as such term is defined in paragraph 21 of subdivision d of section 3306 of the public health law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Trade secrets. The term \"trade secrets\" means information that (i) derives independent economic value, actual or potential, from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use; (ii) is the subject of efforts that are reasonable under the circumstances to maintain its secrecy; and (iii) can reasonably be said to be the end product of significant innovation. The term \"trade secrets\" does not include general proprietary company information such as handbooks and policies. The term \"regular access to trade secrets\" does not include access to or the use of client, customer or mailing lists."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unemployed or unemployment. The term \"unemployed\" or \"unemployment\" means not having a job, being available for work, and seeking employment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Uniformed service. The term \"uniformed service\" means:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Current or prior service in:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "The United States army, navy, air force, marine corps, coast guard, commissioned corps of the national oceanic and atmospheric administration, commissioned corps of the United States public health services, army national guard or air national guard;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "The organized militia of the state of New York, as described in section 2 of the military law, or the organized militia of any other state, territory or possession of the United States; or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Any other service designated as part of the \"uniformed services\" pursuant to subsection (16) of section 4303 of title 38 of the United States code;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Membership in any reserve component of the United States army, navy, air force, marine corps, or coast guard; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Being listed on the state reserve list or the state retired list as described in section 2 of the military law or comparable status for any other state, territory or possession of the United States."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unlawful discriminatory practice. The term \"unlawful discriminatory practice\" includes only those practices specified in section 8-107."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Victim of domestic violence. The term \"victim of domestic violence\" means:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A person who has been subjected to acts or threats of violence, not including acts of self-defense, committed by a current or former spouse or domestic partner of the victim, by a person with whom the victim shares a child in common, by a person who is cohabiting with or has cohabited with the victim, by a person who is or has been in a continuing social relationship of a romantic or intimate nature with the victim, or by a person who is living or has continually or at regular intervals lived in the same household as the victim; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A person who has been subjected to acts or threats of economic abuse, committed by a current or former spouse or domestic partner of the victim, by a person with whom the victim shares a child in common, by a person who is cohabiting with or has cohabited with the victim, by a person who is or has been in a continuing social relationship of a romantic or intimate nature with the victim, or by a person who is living or has continually or at regular intervals lived in the same household as the victim. As used in this definition, the term “economic abuse” means acts or omissions that control, obstruct, or interfere with a person’s ability to use or maintain economic resources to which they are entitled or to acquire economic resources, including by coercion, deception, fraud, or manipulation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Victim of sex offenses or stalking. The term \"victim of sex offenses or stalking\" means a victim of acts that would constitute violations of article 130 of the penal law or a victim of acts that would constitute violations of sections 120.45, 120.50, 120.55, or 120.60 of the penal law."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1989/052, L.L. 1991/039, L.L. 2002/003, L.L. 2005/085, L.L. 2008/010, L.L. 2013/078, L.L. 2015/037, L.L. 2015/063, and L.L. 2021/004."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 31,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-07-04",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2015,
+          "number": 37,
+          "state": false
+        },
+        "date": "2015-05-06",
+        "effective": "2015-09-03"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2015,
+          "number": 63,
+          "state": false
+        },
+        "date": "2015-06-29",
+        "effective": "2015-10-27"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2016,
+          "number": 1,
+          "state": false
+        },
+        "date": "2016-01-05",
+        "effective": "2016-05-04"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2016,
+          "number": 40,
+          "state": false
+        },
+        "date": "2016-04-06",
+        "effective": "2016-08-04"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2017,
+          "number": 119,
+          "state": false
+        },
+        "date": "2017-07-22",
+        "effective": "2017-11-19"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 38,
+          "state": false
+        },
+        "date": "2018-01-11",
+        "effective": "2018-05-11"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 59,
+          "state": false
+        },
+        "date": "2018-01-19",
+        "effective": "2018-10-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 63,
+          "state": false
+        },
+        "date": "2018-01-19",
+        "effective": "2018-10-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 98,
+          "state": false
+        },
+        "date": "2018-05-09",
+        "effective": "2018-05-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 185,
+          "state": false
+        },
+        "date": "2018-11-17",
+        "effective": "2019-03-17"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 20,
+          "state": false
+        },
+        "date": "2019-01-20",
+        "effective": "2019-05-20"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 91,
+          "state": false
+        },
+        "date": "2019-05-10",
+        "effective": "2020-05-10"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 172,
+          "state": false
+        },
+        "date": "2019-10-13",
+        "effective": "2020-01-11"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2020,
+          "number": 58,
+          "state": false
+        },
+        "date": "2020-06-29",
+        "effective": "2020-08-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2020,
+          "number": 119,
+          "state": false
+        },
+        "date": "2020-11-17",
+        "effective": "2021-02-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 4,
+          "state": false
+        },
+        "date": "2021-01-10",
+        "effective": "2021-07-29"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2022,
+          "number": 32,
+          "state": false
+        },
+        "date": "2022-01-15",
+        "effective": "2022-11-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2022,
+          "number": 59,
+          "state": false
+        },
+        "date": "2022-05-12",
+        "effective": "2022-11-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 31,
+          "state": false
+        },
+        "date": "2023-03-06",
+        "effective": "2023-07-04"
+      }
+    ],
+    "note": "(Am. L.L. 2015/037, 5/6/2015, eff. 9/3/2015; Am. L.L. 2015/063, 6/29/2015, eff. 10/27/2015; Am. L.L. 2016/001, 1/5/2016, eff. 5/4/2016; Am. L.L. 2016/040, 4/6/2016, eff. 8/4/2016; Am. L.L. 2017/119, 7/22/2017, eff. 11/19/2017; Am. L.L. 2018/038, 1/11/2018, eff. 5/11/2018; Am. L.L. 2018/059, 1/19/2018, eff. 10/16/2018; Am. L.L. 2018/063, 1/19/2018, eff. 10/16/2018; Am. L.L. 2018/098, 5/9/2018, eff. 5/9/2018 and 10/16/2018; Am. L.L. 2018/185, 11/17/2018, eff. 3/17/2019; Am. L.L. 2019/020, 1/20/2019, eff. 5/20/2019; Am. L.L. 2019/091, 5/10/2019, eff. 5/10/2020; Am. L.L. 2019/172, 10/13/2019, eff. 1/11/2020; Am. L.L. 2020/058, 6/29/2020, eff. 8/28/2020; Am. L.L. 2020/119, 11/17/2020, eff. 2/15/2021; Am. L.L. 2021/004, 1/10/2021, eff. 7/29/2021; Am. L.L. 2022/032, 1/15/2022, eff. 11/1/2022; Am. L.L. 2022/059, 5/12/2022, eff. 11/1/2022; Am. L.L. 2023/031, 3/6/2023, eff. 7/4/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "8-107"
+    },
+    {
+      "code": "administrative code",
+      "cite": "3-240"
+    },
+    {
+      "code": "administrative code",
+      "cite": "8-123"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-4607.xml",
+    "record_id": "0-0-0-207412",
+    "sequence": 5930,
+    "version": "1429"
+  }
+}

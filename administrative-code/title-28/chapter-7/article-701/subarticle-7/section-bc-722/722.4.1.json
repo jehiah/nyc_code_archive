@@ -1,0 +1,326 @@
+{
+  "id": "administrative-code/722.4.1",
+  "code": "administrative code",
+  "cite": "722.4.1",
+  "citation": "NYC Admin. Code § 722.4.1",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.4.1.json",
+  "heading": "Masonry walls.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The fire-resistance rating of masonry walls shall be based upon the equivalent thickness as calculated in accordance with this section. The calculation shall take into account finishes applied to the wall and airspaces between wythes in multi-wythe construction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.4.1(1) Fire-Resistance Periods of Clay Masonry Walls"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Material Type",
+          "Minimum Required Equivalent Thickness for Fire Resistance a, b, c (Inches)"
+        ],
+        [
+          "1 hour",
+          "2 hours",
+          "3 hours",
+          "4 hours"
+        ],
+        [
+          "Solid brick of clay or shale d",
+          "2.7",
+          "3.8",
+          "4.9",
+          "6.0"
+        ],
+        [
+          "Hollow brick or tile of clay or shale, unfilled",
+          "2.3",
+          "3.4",
+          "4.3",
+          "5.0"
+        ],
+        [
+          "Hollow brick or tile of clay or shale, grouted or filled with materials specified in Section 722.4.1.1.3",
+          "3.0",
+          "4.4",
+          "5.5",
+          "6.6"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Equivalent thickness as determined from Section 722.4.1.1."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Calculated fire resistance between the hourly increments listed shall be determined by linear interpolation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Where combustible members are framed in the wall, the thickness of solid material between the end of each member and the opposite face of the wall, or between members set in from opposite sides, shall be not less than 93 percent of the thickness shown."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "For units in which the net cross-sectional area of cored brick in any plane parallel to the surface containing the cores is at least 75 percent of the gross cross-sectional area measured in the same plane."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.4.1(2) Fire-Resistance Ratings for Bearing Steel Frame Brick Veneer Walls or Partitions"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Wall or Partition Assembly",
+          "Plaster Side Exposed (hours)",
+          "Brick Faced Side Exposed (hours)"
+        ],
+        [
+          "Outside facing of steel studs: 1/2\" wood fiberboard sheathing next to studs, 3/4\" airspace formed with 3/4\" × 1 5/8\" wood strips placed over the fiberboard and secured to the studs; metal or wire lath nailed to such strips, 3 3/4\" brick veneer held in place by filling 3/4\" airspace between the brick and lath with mortar. Inside facing of studs: 3/4\" unsanded gypsum plaster on metal or wire lath attached to 5/16\" wood strips secured to edges of the studs.",
+          "1.5",
+          "4"
+        ],
+        [
+          "Outside facing of steel studs: 1\" insulation board sheathing attached to studs, 1\" airspace, and 3 3/4\" brick veneer attached to steel frame with metal ties every 5th course. Inside facing of studs: 7/8\" sanded gypsum plaster (1:2 mix) applied on metal or wire lath attached directly to the studs.",
+          "1.5",
+          "4"
+        ],
+        [
+          "Same as above except use 7/8\" vermiculite – gypsum plaster or 1\" sanded gypsum plaster (1:2 mix) applied to metal or wire",
+          "2",
+          "4"
+        ],
+        [
+          "Outside facing of steel studs: 1/2\" gypsum sheathing board, attached to studs, and 3 3/4\" brick veneer attached to steel frame with metal ties every 5th course. Inside facing of studs: 1/2\" sanded gypsum plaster (1:2 mix) applied to 1/2\" perforated gypsum lath securely attached to studs and having strips of metal lath 3 inches wide applied to all horizontal joints of gypsum lath.",
+          "2",
+          "4"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.4.1(3) Values of R n 0.59"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "R n 0.59",
+          "R (hours)"
+        ],
+        [
+          "1",
+          "1.0"
+        ],
+        [
+          "2",
+          "1.50"
+        ],
+        [
+          "3",
+          "1.91"
+        ],
+        [
+          "4",
+          "2.27"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.4.1(4) Coefficients for Plaster, Pl a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Thickness of Plaster (inch)",
+          "One Side",
+          "Two Sides"
+        ],
+        [
+          "1/2",
+          "0.3",
+          "0.6"
+        ],
+        [
+          "5/8",
+          "0.37",
+          "0.75"
+        ],
+        [
+          "3/4",
+          "0.45",
+          "0.90"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Values listed in the table are for 1:3 sanded gypsum plaster."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.4.1(5) Reinforced Masonry Lintels"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Nominal Lintel Width (inches)",
+          "Minimum Longitudinal Reinforcement Cover For Fire Resistance (inches)"
+        ],
+        [
+          "1 hour",
+          "2 hours",
+          "3 hours",
+          "4 hours"
+        ],
+        [
+          "6",
+          "1 1/2",
+          "2",
+          "NP",
+          "NP"
+        ],
+        [
+          "8",
+          "1 1/2",
+          "1 1/2",
+          "1 3/4",
+          "3"
+        ],
+        [
+          "10 or more",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "1 3/4"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NP = Not permitted."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.4.1(6) Reinforced Clay Masonry Columns"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Column Size",
+          "Fire-Resistance Rating (hours)"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        [
+          "Minimum column dimension (inches)",
+          "8",
+          "10",
+          "12",
+          "14"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170513",
+    "sequence": 92073,
+    "version": "1254"
+  }
+}

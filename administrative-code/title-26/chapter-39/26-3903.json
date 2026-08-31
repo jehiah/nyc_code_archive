@@ -1,0 +1,103 @@
+{
+  "id": "administrative-code/26-3903",
+  "code": "administrative code",
+  "cite": "26-3903",
+  "citation": "NYC Admin. Code § 26-3903",
+  "file": "title-26/chapter-39/26-3903.json",
+  "heading": "Eligibility.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "26",
+      "heading": "Housing and Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "39",
+      "heading": "Rental Assistance Voucher Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A household that meets the following criteria shall be eligible for the rental assistance voucher program established pursuant to this chapter:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "An income-eligible tenant or lawful occupant of a unit, who is named as a respondent in a pending eviction proceeding for nonpayment of rent in housing court, provided that such unit is subject to rent stabilization. A tenant or lawful occupant is not eligible if such unit is subject to a regulatory agreement;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "An income-eligible household who is residing in a shelter operated by or on behalf of an agency other than the department of social services or human resources administration; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "An income-eligible household residing in a shelter operated by or on behalf of the department of social services or human resources administration but whose income exceeds 200 percent of the federal poverty level or who does not work enough hours to meet the work requirements set forth in clause (i) of subparagraph (A) of paragraph (8) of subdivision (a) of section 10-04 of title 68 of the rules of the city of New York or successor provision."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall verify that a household is income-eligible."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department shall not consider whether a household is employed as a condition of eligibility."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "A household who receives a rental assistance voucher pursuant to this chapter shall annually certify its income for the purpose of determining continued eligibility and any adjustments to such rental assistance."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "A household meeting the criteria in paragraph 1 of subdivision a of this section shall not use such a rental assistance voucher to move from its current unit to a new unit except in cases where such move (i) is necessary for a reasonable accommodation of a disability, (ii) is necessary to enable the household to leave a situation of domestic violence, provided that the household assisted by such voucher does not include the perpetrator of such violence, or (iii) in other extraordinary health and safety circumstances as determined by the commissioner of housing preservation and development."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2026/126."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2026,
+      "number": 126,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2027-01-26",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 126,
+          "state": false
+        },
+        "date": "2026-07-30",
+        "effective": "2027-01-26"
+      }
+    ],
+    "note": "(L.L. 2026/126, 7/30/2026, eff. 1/26/2027)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-236364.xml",
+    "record_id": "0-0-0-246281",
+    "sequence": 62429,
+    "version": "2519"
+  }
+}

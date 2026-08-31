@@ -1,0 +1,77 @@
+{
+  "id": "rules/62/12-03",
+  "code": "rules",
+  "cite": "12-03",
+  "citation": "62 RCNY § 12-03",
+  "file": "title-62/chapter-12/12-03.json",
+  "heading": "Review and Queuing of Applications.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "62",
+      "heading": "City Planning"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "Rules for the Processing of Applications for FRESH Certifications Pursuant to Section 63-30 of the Zoning Resolution of the City of New York"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Department will queue all projects in the order that their respective FAS was received by the Department, provided that, with respect to an FAS that is a PAS, such PAS has been determined by the Department to be complete in accordance with 62 RCNY § 10-04(b)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "When two or more projects, including the proposed project, are located within a Radius and the total of FRESH Residential Floor Area among them exceeds 40,000 sq ft, the project for which an FAS was first received and is deemed in compliance with this title will have priority to obtain all of its requested FRESH Residential Floor Area. The project that is next in the Queue will then have priority to obtain all the remaining FRESH Residential Floor Area within such Radius which has not been claimed by a project earlier in the Queue. The use of remaining FRESH Residential Floor Area unclaimed by projects earlier in the Queue will continue in this manner for subsequent projects until there is no additional unclaimed FRESH Residential Floor Area within the Radius."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "After a project has been added to the Queue, if there is no response from the project sponsor within two (2) months after the interdivisional meeting, held in accordance with 62 RCNY § 10-05, or the last communication of instructions from the Department, whichever is later, the Department will notify the project sponsor that its project will be placed on hold if it does not respond within a specified period of time from such notice. If the project sponsor responds within the specified timeframe but does not provide the requested materials, if any, within thirty (30) days of such response, the project will be placed on hold. If a project is on hold for twelve (12) months, the project record will be closed or the corresponding Application terminated, as applicable, and the project will be removed from the Queue. The previously claimed FRESH Residential Floor Area corresponding to the removed project will then be available to projects remaining in the Queue. For terminated Applications, if the Department permits the applicant to proceed directly to filing a new Application, the Department will place such Application in the Queue in accordance with subdivision (a) of this section as if such Application were a new FAS."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-03-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-02-17",
+        "effective": "2022-03-19"
+      }
+    ],
+    "note": "(Added City Record 2/17/2022, eff. 3/19/2022)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-04"
+    },
+    {
+      "code": "rules",
+      "cite": "10-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-132368.xml",
+    "record_id": "0-0-0-132393",
+    "sequence": 107714,
+    "version": "2199"
+  }
+}

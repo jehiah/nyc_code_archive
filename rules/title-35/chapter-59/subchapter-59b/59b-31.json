@@ -1,0 +1,202 @@
+{
+  "id": "rules/35/59B-31",
+  "code": "rules",
+  "cite": "59B-31",
+  "citation": "35 RCNY § 59B-31",
+  "file": "title-35/chapter-59/subchapter-59b/59b-31.json",
+  "heading": "Vehicle – Equipment.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "59",
+      "heading": "For-Hire Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "59B",
+      "heading": "For-Hire Base Owners"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A Base Owner must not dispatch a Vehicle from its Base unless the Vehicle is in compliance with all of the following requirements."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Roof Light. A Base Owner must not dispatch a For-Hire Vehicle that is equipped with a roof light, unless the vehicle falls under one of the following categories:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Staten Island Vehicles: The Vehicle operates primarily in Staten Island and is affiliated with a Base located in Staten Island. A roof light on a Staten Island Vehicle must meet the specifications in the definition of \"roof light\" in these rules; or"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59B-31(a)(i)",
+          "Fine: $350 – first violation $500 – second violation in 24 months Revocation for third violation in 36 months",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Street Hail Livery Vehicles: The Vehicle is a Street Hail Livery. A Street Hail Livery vehicle must be equipped with a roof light meeting the requirements of 35 RCNY § 82-52."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59B-31(a)(ii)",
+          "Fine: $100",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Taximeter. A Base Owner must not dispatch a For-Hire Vehicle that is equipped with a taximeter. Exception: A Street Hail Livery must be equipped with a taximeter. See 35 RCNY § 59B-51."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59B-31(b)",
+          "Fine: $50",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Distress Signal Light – Livery Vehicle."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Requirement. A Base Owner must not dispatch a Livery Vehicle unless it is equipped with a help or distress signaling light system meeting the specifications in 35 RCNY § 59C-03."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Exemption. Vehicles affiliated only with a Black Car Base or a Luxury Limousine Base are not subject to this requirement."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Requirement. A Base Owner must not dispatch a Livery Vehicle unless it is equipped with a help or distress signaling light system meeting the specifications in 35 RCNY § 59C-03."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59B-31(c)",
+          "Fine: $175 and suspension of the vehicle license until the condition is corrected. Respondent must provide a condition corrected form issued by the TLC's Safety and Emissions Division.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Electronic Dispatching Device. A Base Owner must not dispatch a For-Hire Vehicle that is equipped with more than the number of electronic devices used to accept dispatches from a Base allowed under 35 RCNY § 59A-31(e)."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59B-31(f)*",
+          "Fine: $50",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "* Editor's note: the reference is presented here exactly as promulgated by TLC."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-01-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2015,
+          "state": false
+        },
+        "date": "2015-06-29",
+        "effective": "2015-07-29"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-12-09",
+        "effective": "2021-01-08"
+      }
+    ],
+    "note": "(Amended City Record 6/29/2015, eff. 7/29/2015; amended City Record 12/9/2020, eff. 1/8/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "59B-31"
+    },
+    {
+      "code": "rules",
+      "cite": "82-52"
+    },
+    {
+      "code": "rules",
+      "cite": "59B-51"
+    },
+    {
+      "code": "rules",
+      "cite": "59C-03"
+    },
+    {
+      "code": "rules",
+      "cite": "59A-31"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-68003.xml",
+    "record_id": "0-0-0-69514",
+    "sequence": 81502,
+    "version": "3"
+  }
+}

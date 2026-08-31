@@ -1,0 +1,151 @@
+{
+  "id": "administrative-code/5003.8.2",
+  "code": "administrative code",
+  "cite": "5003.8.2",
+  "citation": "NYC Admin. Code § 5003.8.2",
+  "file": "title-29/chapter-2/subchapter-50/section-fc-5003/5003.8.2.json",
+  "heading": "Required detached buildings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "50",
+      "heading": "Hazardous Materials – General Provisions"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5003",
+      "heading": "General Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Group H occupancies containing quantities of hazardous materials in excess of those set forth in FC Table 5003.8.2 shall be in detached buildings."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5003.8.2 Required Detached Storage"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Detached Storage Is Required When the Quantity of Material Exceeds That Listed Herein"
+        ],
+        [
+          "Material",
+          "Class",
+          "Solids and liquids (tons) a, b",
+          "Gases (SCF) a, b"
+        ],
+        [
+          "Explosives a",
+          "Division 1.1 Division 1.2 Division 1.3 Division 1.4 Division 1.4 c Division 1.5 Division 1.6",
+          "Maximum Allowable Quantity Maximum Allowable Quantity Maximum Allowable Quantity Maximum Allowable Quantity 1 Maximum Allowable Quantity Maximum Allowable Quantity",
+          "Not Applicable"
+        ],
+        [
+          "Oxidizers",
+          "Class 4",
+          "Maximum Allowable Quantity",
+          "Maximum Allowable Quantity"
+        ],
+        [
+          "Unstable (reactives) detonable",
+          "Class 3 or 4",
+          "Maximum Allowable Quantity",
+          "Maximum Allowable Quantity"
+        ],
+        [
+          "Water-reactives detonable",
+          "Class 2 or 3",
+          "Maximum Allowable Quantity",
+          "Not Applicable"
+        ],
+        [
+          "Oxidizer, liquids and solids",
+          "Class 3 Class 2",
+          "1,200 2,000",
+          "Not Applicable"
+        ],
+        [
+          "Organic peroxides",
+          "Unclassified Detonable Class I Class II Class III",
+          "Maximum Allowable Quantity Maximum Allowable Quantity 25 50",
+          "Not Applicable"
+        ],
+        [
+          "Unstable (reactives) nondetonable",
+          "Class 4 Class 3 Class 2",
+          "Maximum Allowable Quantity 1 25",
+          "Maximum Allowable Quantity 2,000 10,000"
+        ],
+        [
+          "Water-reactives nondetonable",
+          "Class 3 Class 2",
+          "1 25",
+          "Not Applicable"
+        ],
+        [
+          "Pyrophoric material detonable",
+          "Not Applicable",
+          "Maximum Allowable Quantity",
+          "Maximum Allowable Quantity"
+        ],
+        [
+          "Pyrophoric gases nondetonable",
+          "Not Applicable",
+          "Not Applicable",
+          "2,000"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 pound = 0.454 kg, 1 cubic foot = 0.02832 m 3 , 1 ton = 2,000 pounds = 907.2 kg."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For materials that are detonable, the distance to other buildings or lot lines shall be as specified in the Building Code. For materials classified as explosives, the required separation distances shall be as specified in FC Chapter 56. Unclassified detonable organic peroxides (see FC Chapter 62), detonable pyrophoric materials (see FC Chapter 64), detonable unstable (reactive) materials (see FC Chapter 66) and detonable water-reactive materials (see FC Chapter 67) shall be treated as explosives for purposes of storage, handling and use (see FC Chapter 56)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "\"Maximum Allowable Quantity\" means the maximum allowable quantity per control area set forth in FC Table 5003.1.1(1)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Limited to Division 1.4 materials and articles, including articles packaged for shipment, that are not regulated as an explosive under Bureau of Alcohol, Tobacco, Firearms and Explosives regulations, or unpackaged articles used in process operations that do not propagate a detonation or deflagration between articles, providing the net explosive weight of individual articles does not exceed 1 pound."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-148776",
+    "sequence": 138387,
+    "version": "1184"
+  }
+}

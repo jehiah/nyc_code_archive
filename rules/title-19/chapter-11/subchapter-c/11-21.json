@@ -1,0 +1,94 @@
+{
+  "id": "rules/19/11-21",
+  "code": "rules",
+  "cite": "11-21",
+  "citation": "19 RCNY § 11-21",
+  "file": "title-19/chapter-11/subchapter-c/11-21.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "General Corporation Tax"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Computation of Tax"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Under Subchapter 2 of Chapter 6 of Title 11 of the Administrative Code, every corporation is treated as a holding corporation to the extent that it holds investments in subsidiaries, as an investment trust to the extent that it holds other securities, and as a business corporation to the extent that it is engaged in ordinary business. In the case of every such corporation, Subchapter 2 of Chapter 6 of Title 11 of the Administrative Code defines and treats differently"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "its subsidiary capital (capital invested in subsidiaries) and the income therefrom;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "its investment capital and investment income (See 19 RCNY § 11-36 \"Investment Capital\" and 19 RCNY § 11-69 \"Investment Income\"); and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "its business capital and business income (all capital other than subsidiary capital and investment capital, and all income other than investment income and income from subsidiary capital). However, for the sake of simplicity, the law gives some corporations which are predominantly business corporations an election to be taxed entirely as business corporations, and some corporations which predominantly hold investments in securities, an election to be taxed entirely as investment trusts."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The taxpayer's \"entire net income,\" or the portion thereof allocated to New York City, is the primary measure for the computation of the tax under Subchapter 2 of Chapter 6 of Title 11. In computing entire net income, all income from subsidiary capital (which does not include any recovery in respect of any war loss) and one-half of all dividends from nonsubsidiary corporations are excluded. The rate of the tax measured by entire net income is five and one-half percent for taxable years beginning before January 1, 1971, and six and seven-tenths percent for taxable years beginning on or after such date."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Subchapter 2 of Chapter 6 of Title 11 also provides for three alternative bases for measuring the tax:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "the tax on capital, measured by the value of assets (exclusive of subsidiary capital); (2) the tax measured by entire net income plus compensation paid to officers and certain stockholders; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "the fixed minimum tax of $25. In every case, the corporation is required to pay the tax measured by its entire net income, or one of the three alternative taxes, whichever is greatest. However, a real estate investment trust, as defined in subdivision 7 of § 11-603 of the Administrative Code, shall be subject only to the tax measured by its entire net income or the minimum tax of $25, whichever is greater. In addition, every corporation having any subsidiary capital is required to pay a tax measured thereby at the rate of one-half mill."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "11-36"
+    },
+    {
+      "code": "rules",
+      "cite": "11-69"
+    },
+    {
+      "code": "administrative code",
+      "cite": "11-603"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-36570.xml",
+    "record_id": "0-0-0-36712",
+    "sequence": 43956,
+    "version": "3"
+  }
+}

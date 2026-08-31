@@ -1,0 +1,512 @@
+{
+  "id": "rules/35/59D-14",
+  "code": "rules",
+  "cite": "59D-14",
+  "citation": "35 RCNY § 59D-14",
+  "file": "title-35/chapter-59/subchapter-59d/59d-14.json",
+  "heading": "Operations – Trip Record Information.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "59",
+      "heading": "For-Hire Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "59D",
+      "heading": "High-Volume For-Hire Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Required Information. A High-Volume For-Hire Service must collect and transmit on a bi-weekly basis to the Commission, in a format, layout and procedure prescribed by the Commission, the following records:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "With respect to all trips the High-Volume For-Hire Service dispatches:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The date, the time, and the location of the Passenger pickup and drop-off"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The Driver's TLC Driver License number"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The dispatched Vehicle's License number"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "The TLC License number of the For-Hire Base that dispatched the Vehicle"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "The TLC License number of the For-Hire Base affiliated to the dispatched Vehicle"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "The total number of passengers picked up and dropped off"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "The total trip mileage"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "The date and time the Passenger requested the trip"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ix",
+      "text": "The itemized fare for the trip including the amount of the fare, any toll, surcharge, commission rate, other deduction and any gratuity and a breakdown of the amount such passenger paid for the trip"
+    },
+    {
+      "level": "subdivision",
+      "designator": "x",
+      "text": "The payment the Driver received for the trip or the Driver's hourly paid rate"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xi",
+      "text": "If the trip enters the Congestion Zone but the pick-up did not occur in the Congestion Zone, the date, time, and location (latitude, longitude, and human-readable street address) of the point at which the vehicle entered the Congestion Zone and, if applicable, the date, time, and location (latitude, longitude, and human-readable street address) of the point at which the vehicle exited the Congestion Zone"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xii",
+      "text": "An indicator as to whether the trip was administered as part of the MTA's Access-A-Ride program, and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xiii",
+      "text": "the time at which the dispatched Vehicle reached the pickup location."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For each time a Vehicle makes itself available to be dispatched by the High-Volume For-Hire Service:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The Vehicle License number"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The TLC Driver License number of the Driver operating the Vehicle"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The date and time at which the Vehicle became available to accept dispatches from the High-Volume For-Hire Service"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "The geographic position of the Vehicle during the entire time the Vehicle is available to accept dispatches from the High-Volume For-Hire Service at intervals no less frequent than every sixty (60) seconds, with a designation of the Vehicle status at each geographic position and the distance traveled since the previous geographic position"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "The date and time at which the Vehicle became unavailable to accept dispatches from the High-Volume For-Hire Service, or was prevented from becoming available, with a designation of the reason for the Vehicle unavailability including failure to meet licensure requirements, violation of TLC rules, violation of company rules or policies, and supply management"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "If the Vehicle enters the Congestion Zone while available to accept dispatches from the High-Volume For-Hire Service, the date, time, and location (latitude, longitude, and human-readable street address) of the point at which the Vehicle entered the Congestion Zone and, if applicable, the date, time, and location (latitude, longitude, and human-readable street address) of the point at which the Vehicle exited the Congestion Zone."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The amount of time spent transporting passengers each day by each Vehicle that has made itself available to be dispatched by the High-Volume For-Hire Service, and the amount of time spent by such Vehicles between trips but not on the way to the passenger,"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The amount of time each Available Vehicle spends each day in the Congestion Zone, and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The amount of time each Available Vehicle spends each day Cruising in the Congestion Zone."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59D-14(a)(1)-(5)",
+          "Fine: $500 for each day past the date the records are due if plead guilty before a hearing and suspension until compliance; $1,000 for each day past the date the records are due if found guilty following a hearing and suspension until compliance. Fine amount not to exceed $10,000 per bi-weekly submission of records.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Timely Submission of Trip Records."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "A High Volume For-Hire Service must submit trip records on a bi-weekly basis. The following penalties accrue with respect to each submission of trip records that were not submitted on time:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59D-14(a)(6)",
+          "Fine: $500 for each day past the date the records are due if plead guilty before a hearing and suspension until compliance; $1,000 for each day past the date the records are due if found guilty following a hearing and suspension until compliance. Fine amount not to exceed $10,000 per bi-weekly submission of records.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Incomplete Trip Records. With respect to all trip records submitted to TLC:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Each set of submitted records must be complete and include all information listed in this subdivision and in subdivision (b) of this section. The following penalties accrue with respect to each trip for which all required information was not submitted."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59D-14(a)(7)(i)",
+          "Fine: $100 per incomplete trip record for the first ten incomplete records and suspension until compliance; $500 per each incomplete record thereafter and suspension until compliance. Fine amount not to exceed $10,000 per bi-weekly submission of records.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Inaccurate Trip Records. With respect to all trip records submitted to TLC:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The records that each Base submits for any time period in which they dispatch trips must not contain inaccuracies. For example, the date, time and location of the passenger pick-up that is required by paragraph (1) of this subdivision must be accurate."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59D-14(a)(8)(i)",
+          "Fine: $100 per trip record inaccuracy for the first ten inaccuracies and suspension until compliance; $500 per inaccuracy thereafter and suspension until compliance. Fine amount not to exceed $10,000 per bi-weekly submission of records.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Collection and Maintenance of Required Information."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "All records related to the location of a Vehicle, including the location at which a Vehicle enters and exits the Congestion Zone, must be collected via an in-vehicle Global Positioning System enabled device."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A High-Volume For-Hire Service must ensure that all required information listed above is kept and made available for inspection by Commission representatives during regular business hours."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Required trip records must be maintained by the High-Volume For-Hire Service for 18 months."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59D-14(b)",
+          "Fine: $100 if plead guilty before a hearing; $150 if found guilty following a hearing.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Special Trip Record Requirements for Minimum Driver Payments."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A High-Volume For-Hire Service must collect and transmit to the Commission on a bi-weekly basis, in a format, layout and procedure prescribed by the Commission, the following information for each time a Driver is available to accept dispatches from the High-Volume For-Hire Service:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The Driver's TLC Driver License number of the Driver who is available to accept dispatches from the High-Volume For-Hire Service."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The Vehicle Identification Number of the Vehicle operated by the Driver specified in subparagraph (i) of this paragraph."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The date and time at which the Driver became available to accept dispatches from the High-Volume For-Hire Service."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "The Vehicle License number of the Vehicle operated by the Driver specified in subparagraph (i) of this paragraph."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "The geographic position of the Vehicle operated by the Driver specified in subparagraph (i) of this paragraph during the entire time the Driver is available to accept dispatches from the High-Volume For-Hire Service at an interval of no less frequent than every sixty (60) seconds."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "The date, time and geographic position of the Vehicle operated by the Driver specified in subparagraph (i) of this paragraph when the Driver accepts a dispatch."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "Total miles driven by the Driver specified in subparagraph (i) of this paragraph while the Driver was available to accept dispatches from the High-Volume For-Hire Service."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "Total miles driven with a Passenger while the Driver specified in subparagraph (i) of this paragraph was available to accept dispatches from the High-Volume For-Hire Service."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ix",
+      "text": "The date and time at which the Driver specified in subparagraph (i) of this paragraph became unavailable to accept dispatches from the High-Volume For-Hire Service."
+    },
+    {
+      "level": "subdivision",
+      "designator": "x",
+      "text": "An indicator as to whether the Driver specified in subparagraph (i) of this paragraph or the Base made the Driver unavailable to accept dispatches from the High-Volume For-Hire Service."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xi",
+      "text": "The total Driver earnings paid to the Driver specified in subparagraph (i) of this paragraph for the period in which the Driver was available to accept dispatches from the High-Volume For-Hire Service."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xii",
+      "text": "The date and time at which the Driver specified in subparagraph (i) of this paragraph arrived at the pick-up location of a dispatched trip."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xiii",
+      "text": "The date and time at which a Passenger entered the Vehicle operated by the Driver specified in subparagraph (i) of this paragraph to commence the dispatched trip."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xiv",
+      "text": "The date and time at which a Passenger exited the Vehicle operated by the Driver specified in subparagraph (i) of this paragraph to conclude the dispatched trip."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A High-Volume For-Hire Service must collect and transmit to the Commission on a bi-weekly basis, in a format, layout and procedure prescribed by the Commission, for each Driver to which the High-Volume For-Hire Service dispatched a trip, a weekly statement of the Driver's total earnings, itemized to include any deductions made from the Driver's earnings and any payments made in addition to per-trip or hourly payments."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A High-Volume For-Hire Service must collect and transmit to the Commission on a bi-weekly basis, in a format, layout and procedure prescribed by the Commission, the following additional information with respect to all dispatched calls:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The itemized fare for the trip charged to the Passenger (fare, tolls, taxes, gratuity, commission rate, deductions and surcharges);"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The total number of Passengers picked up and dropped off during each dispatched call referenced in paragraph (1) of subdivision (a) of this section;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The total trip mileage for each dispatched call referenced in paragraph (1) of subdivision (a) of this section;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "The total trip mileage outside of the limits of the City for each dispatched call referenced in .paragraph (1) of subdivision (a) of this section;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "The total trip time outside of the limits of the City for each dispatched call referenced in .paragraph (1) of subdivision (a) of this section;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "The date and time such trip request was made by a Passenger;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "Instances where a Passenger makes multiple requests for a single, completed trip, the date and time of the latest such request;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "Instances where a trip is requested but not completed because:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A. The Passenger canceled the request, the Date, time and Vehicle location when the passenger canceled the request."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "B. The Passenger failed to show up for the requested trip, the Date and time at which the Driver canceled the request due to lack of passenger at pick-up location."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C. The Driver canceled the request, the Date, time and Vehicle location when the Driver canceled the request."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D. No Driver accepted the trip after the trip was requested."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ix",
+      "text": "The total trip time, as calculated as the time between when the Passenger entered the vehicle and when the Passenger exited the vehicle;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "x",
+      "text": "The total time between trips for the same Driver, as calculated as the time between when the prior trip ends and when the Driver receives dispatch for the subsequent trip;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xi",
+      "text": "For trips dispatched to Drivers paid on a per-trip basis by the High-Volume For-Hire Service, the total Driver earnings paid to the Driver for each trip;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xii",
+      "text": "For trips dispatched to Drivers paid on an hourly basis, the total Driver earnings paid to the Driver for each hour the Driver was available to receive dispatches from the High-Volume For-Hire Service."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-08-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-12-11",
+        "effective": "2019-01-10"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-12",
+        "effective": "2019-08-12"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-06-30",
+        "effective": "2021-07-30"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-02-04",
+        "effective": "2025-03-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-07-02",
+        "effective": "2025-08-01"
+      }
+    ],
+    "note": "(Added City Record 12/11/2018, eff. 1/10/2019; amended City Record 8/12/2019, eff. 8/12/2019; amended City Record 6/30/2021, eff. 7/30/2021; amended City Record 2/4/2025, eff. 3/6/2025; amended City Record 7/2/2025, eff. 8/1/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "59D-14"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-68003.xml",
+    "record_id": "0-0-0-112344",
+    "sequence": 81816,
+    "version": "1329"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "administrative-code/16-144",
+  "code": "administrative code",
+  "cite": "16-144",
+  "citation": "NYC Admin. Code § 16-144",
+  "file": "title-16/chapter-1/16-144.json",
+  "heading": "Zero waste goal.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "16",
+      "heading": "Sanitation"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Sanitation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For purposes of this section, the term “citywide-generated recyclable waste” means all recyclable materials, as defined in section 16-303, collected within the city by the department and by entities licensed to collect trade waste pursuant to title 16-A."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Diversion of citywide-generated recyclable waste. The department shall establish a goal of diverting citywide-generated recyclable waste by 100 percent by calendar year 2030 from landfills or incinerators."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If the department determines that the citywide-generated recyclable waste diversion goal established pursuant to subdivision b of this section is not feasible despite the best efforts of city government, the department shall report such findings and make recommendations with respect to policies, programs, and actions that may be undertaken to achieve such diversion, as part of the department's annual zero waste report required pursuant to subdivision b of section 16-316.5."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2023,
+      "number": 86,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-07-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 86,
+          "state": false
+        },
+        "date": "2023-07-09",
+        "effective": "2023-07-09"
+      }
+    ],
+    "note": "(L.L. 2023/086, 7/9/2023, eff. 7/9/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "16-303"
+    },
+    {
+      "code": "administrative code",
+      "cite": "16-316.5"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-25974.xml",
+    "record_id": "0-0-0-133907",
+    "sequence": 31304,
+    "version": "1882"
+  }
+}

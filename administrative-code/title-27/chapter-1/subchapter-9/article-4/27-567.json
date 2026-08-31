@@ -1,0 +1,70 @@
+{
+  "id": "administrative-code/27-567",
+  "code": "administrative code",
+  "cite": "27-567",
+  "citation": "NYC Admin. Code § 27-567",
+  "file": "title-27/chapter-1/subchapter-9/article-4/27-567.json",
+  "heading": "Contributory floor areas.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Loads"
+    },
+    {
+      "level": "article",
+      "designator": "4",
+      "heading": "Live Load Reduction"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For purposes of computing live load reduction, contributory floor areas shall be determined as follows:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "For the design of one-way and two-way slabs: the product of the shorter span length and a width equal to one-half the shorter span length. Ribbed slabs shall be considered as though the slabs were solid."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "For the design of slabs in flat plate or flat slab construction: one-half the area of the panel."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "For the design of columns and girders or trusses framing into columns: the loaded area directly supported by the column, girder, or truss. For columns supporting more than one floor, the loaded area shall be the cumulative total area of all the floors that are supported."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "For the design of joists and similar multiple members framing into girders or trusses, or minor framing around openings: twice the loaded area directly supported but not more than the area of the panel in which the framing occurs."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-50725",
+    "sequence": 64988,
+    "version": "3"
+  }
+}

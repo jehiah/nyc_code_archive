@@ -1,0 +1,90 @@
+{
+  "id": "rules/19/11-92",
+  "code": "rules",
+  "cite": "11-92",
+  "citation": "19 RCNY § 11-92",
+  "file": "title-19/chapter-11/subchapter-e/11-92.json",
+  "heading": "Corporations Not Required or Permitted to File a Combined Report.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "General Corporation Tax"
+    },
+    {
+      "level": "subchapter",
+      "designator": "E",
+      "heading": "Reports"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "(§ 11-605(4), Administrative Code.)"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A corporation not subject to tax will not be required to be included in a combined report unless the requirements described in 19 RCNY § 11-91(e) have been met and the Commissioner of Finance determines that inclusion is necessary to properly reflect the tax liability of one or more taxpayers included in the group because of:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "substantial intercorporate transactions (see: 19 RCNY § 11-91(f)(3)); or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "an agreement, understanding, arrangement or transaction whereby the activity, business, income or capital of any taxpayer is improperly or inaccurately reflected."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Example 1: A parent corporation, which is a taxpayer, is the sole owner of a finance subsidiary which is a corporation not subject to tax. The parent manufactures furniture which it sells to independent retail dealers. The parent has an agreement with its finance subsidiary that the subsidiary will directly finance the purchase of the parent's furniture when it is purchased by customers of the independent retail dealers. The subsidiary's income is predominantly derived from financing retail sales of its parent's products. The independent retail dealer arranges the financing for the customer with the subsidiary. The parent and finance subsidiary will be required to file a combined report because of this agreement."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "An alien corporation (a corporation organized under the laws of a country other than the United States) may not be included in a combined report."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Example 2: A taxpayer has several 80 percent or more owned alien subsidiaries. It organizes an 80 percent or more owned domestic subsidiary to provide financing for the alien subsidiaries. Assume the parent, the domestic subsidiary and the alien subsidiaries are conducting a unitary business. The parent and the domestic subsidiary will be permitted or required to file a combined report if they meet the requirement set forth in 19 RCNY § 11-91(f). However, in no event will the alien subsidiaries be allowed in a combined report."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A corporation which is taxable under Subchapter 3 or Subchapter 4 of Chapter 6 of Title 11 or under Chapter 11 of Title 11 (except a vendor of utility services which is taxable under both Chapter 11 of Title 11 and Subchapter 2 of Chapter 6 of Title 11) may not be included in a combined report. Insurance corporations formerly taxable under former Part IV, Title R, Chapter 46 may not be included in combined reports."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-605"
+    },
+    {
+      "code": "rules",
+      "cite": "11-91"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-36570.xml",
+    "record_id": "0-0-0-37460",
+    "sequence": 44706,
+    "version": "3"
+  }
+}

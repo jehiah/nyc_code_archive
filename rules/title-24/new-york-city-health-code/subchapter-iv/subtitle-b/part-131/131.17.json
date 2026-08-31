@@ -1,0 +1,81 @@
+{
+  "id": "rules/24/131.17",
+  "code": "rules",
+  "cite": "131.17",
+  "citation": "24 RCNY § 131.17",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-b/part-131/131.17.json",
+  "heading": "Dry Cleaning Facilities.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "B",
+      "heading": "Control of Environment"
+    },
+    {
+      "level": "part",
+      "designator": "131",
+      "heading": "Buildings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Perchloroethylene emissions. Dry cleaning facilities shall exhaust emissions from equipment using perchloroethylene so that no perchloroethylene vapors in excess of the nuisance level specified in subdivision (b) of this section enter co-located or adjacent dwellings, child-occupied facilities, or other occupied premises through windows, ventilation systems, or building structural penetrations."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Nuisance level. Detection of perchloroethylene vapors from dry cleaning facilities in dwellings, child-occupied facilities, or other occupied premises at levels at or above 30 micrograms per cubic meter (mg/m3) shall constitute a nuisance."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Remediation orders. The Department may order the operators of such facilities to evaluate and correct problems when deemed necessary to prevent or remediate such nuisance."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-07-15",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-06-15",
+        "effective": "2016-07-15"
+      }
+    ],
+    "note": "(Amended City Record 6/15/2016, eff. 7/15/2016)"
+  },
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-46793",
+    "sequence": 56960,
+    "version": "1948"
+  }
+}

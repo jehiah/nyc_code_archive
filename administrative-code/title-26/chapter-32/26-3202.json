@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/26-3202",
+  "code": "administrative code",
+  "cite": "26-3202",
+  "citation": "NYC Admin. Code § 26-3202",
+  "file": "title-26/chapter-32/26-3202.json",
+  "heading": "Verification of lawful rental.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "26",
+      "heading": "Housing and Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "32",
+      "heading": "Requirements for Booking Services with Respect to Short-Term Rentals"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "It shall be unlawful for a booking service to charge, collect or receive a fee from a person in connection with a short-term rental of a dwelling unit or housing accommodation unless such booking service has used the electronic verification system maintained by the administering agency either to (i) verify that such short-term rental is for a dwelling unit or housing accommodation within a class B multiple dwelling on the list of class B multiple dwellings published pursuant to section 26-2103, as added by local law number 146 for the year 2018; or (ii) to verify that the dwelling unit or housing accommodation that is the subject of such short-term rental is associated with the short-term rental registration number submitted by such person to the booking service and such registration is currently valid, that the uniform resource locator or listing identifier being used to offer the short-term rental is associated with the short-term rental registration number, and that the host and physical address information provided by such person to the booking service match the information contained in the electronic verification system, including, but not limited to, the full legal name of the host and the full physical address of the dwelling unit or housing accommodation. The electronic verification system shall provide a unique confirmation number reflecting that such verification has occurred. A booking service shall reconfirm the active registration of a dwelling unit any time it knows or should have known that any data it used to complete the verification in this section has changed, and the administering agency may establish by rule a minimum reverification period."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A booking service shall report to the administering agency on a monthly basis in a manner and form established by the administering agency for each transaction relating to a short-term rental: the booking services public uniform resource locator for the listing or other identifier, and the unique confirmation number obtained from the electronic verification. Upon submission of such report, a booking service shall certify that the verification required by subdivision a of this section has occurred for each transaction in the report."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Electronic verification system fee. There shall be a fee for the use of the electronic verification system in an amount to be established by rule by the administering agency. Such fee shall not exceed the cost to build, operate, and maintain such system."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2022,
+      "number": 18,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-01-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2022,
+          "number": 18,
+          "state": false
+        },
+        "date": "2022-01-09",
+        "effective": "2023-01-09"
+      }
+    ],
+    "note": "(L.L. 2022/018, 1/9/2022, eff. 1/9/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "26-2103"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-137273.xml",
+    "record_id": "0-0-0-137348",
+    "sequence": 62087,
+    "version": "1117"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "id": "administrative-code/28-320.3.1",
+  "code": "administrative code",
+  "cite": "28-320.3.1",
+  "citation": "NYC Admin. Code § 28-320.3.1",
+  "file": "title-28/chapter-3/article-320/28-320.3.1.json",
+  "heading": "Annual building emissions limits 2024 through 2029.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Maintenance of Buildings"
+    },
+    {
+      "level": "article",
+      "designator": "320",
+      "heading": "Building Energy and Emissions Limits"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For calendar years 2024 through 2029 the annual building emissions limits for covered buildings shall be calculated pursuant to items 1 through 10 of this section. For the purposes of such calculation the department shall provide a method for converting categories of uses under the United States environmental protection agency Portfolio Manager tool to the equivalent uses and occupancy groups set forth in this section. For a covered building with spaces classified in more than one occupancy group, the annual building emissions limit shall be the sum of the calculated values from items 1 through 10 of this paragraph, as applicable for each space."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "For spaces classified as occupancy group A: multiply the building emissions intensity limit of 0.01074 tCO 2 e/sf by the corresponding gross floor area (sf);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For spaces classified as occupancy group B other than as described in item 6: multiply the building emissions intensity limit of 0.00846 tCO 2 e/sf by the corresponding gross floor area (sf);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "For spaces classified as occupancy groups E and I-4: multiply the building emissions intensity limit of 0.00758 tCO 2 e/sf by the corresponding gross floor area (sf);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "For spaces classified as occupancy group I-1: multiply the building emissions intensity limit of 0.01138 tCO 2 e/sf by the corresponding gross floor area (sf);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "For spaces classified as occupancy group F: multiply the building emissions intensity limit of 0.00574 tCO 2 e/sf by the corresponding gross floor area (sf);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "For spaces classified as occupancy groups B civic administrative facility for emergency response services, B nonproduction laboratory, Group B ambulatory health care facility, H, I-2 and I-3: multiply the building emissions intensity limit of 0.02381 tCO 2 e/sf by the corresponding gross floor area (sf);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "For spaces classified as occupancy group M: multiply the building emissions intensity limit of 0.01181 tCO 2 e/sf by the corresponding gross floor area (sf);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "For spaces classified as occupancy group R-1: multiply the building emissions intensity limit of 0.00987 tCO 2 e/sf by the corresponding gross floor area (sf);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "For spaces classified as occupancy group R-2: multiply the building emissions intensity limit of 0.00675 tCO 2 e/sf by the corresponding gross floor area (sf);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "10",
+      "text": "For spaces classified as occupancy groups S and U: multiply the building emissions intensity limit of 0.00426 tCO 2 e/sf by the corresponding gross floor area (sf)."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2019,
+      "number": 97,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 97,
+          "state": false
+        },
+        "date": "2019-05-19",
+        "effective": "2019-11-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(L.L. 2019/097, 5/19/2019, eff. 11/15/2019; Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "source": {
+    "file": "0-0-0-231478.xml",
+    "record_id": "0-0-0-158939",
+    "sequence": 79935,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": "administrative-code/308.4.2",
+  "code": "administrative code",
+  "cite": "308.4.2",
+  "citation": "NYC Admin. Code § 308.4.2",
+  "file": "title-28/chapter-8/article-801/subarticle-3/section-mc-308/308.4.2.json",
+  "heading": "Reduction table.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "3",
+      "heading": "General Regulations"
+    },
+    {
+      "level": "section",
+      "designator": "MC 308",
+      "heading": "Clearance Reduction"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The allowable clearance reduction shall be based on one of the methods specified in Table 308.4.2. Where required clearances are not listed in Table 308.4.2, the reduced clearances shall be determined by linear interpolation between the distances listed in the table. Reduced clearances shall not be derived by extrapolation below the range of the table."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 308.4.2 Clearance Reduction Methods b"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Protective Assembly a",
+          "Reduced Clearance With Protection (inches) a"
+        ],
+        [
+          "Horizontal combustible assemblies located above the heat source",
+          "Horizontal combustible assemblies located beneath the heat source and all vertical combustible assemblies"
+        ],
+        [
+          "Required clearance to combustibles without protection (inches) a",
+          "Required clearance to combustible without protection (inches) a"
+        ],
+        [
+          "36",
+          "18",
+          "9",
+          "6",
+          "36",
+          "18",
+          "9",
+          "6"
+        ],
+        [
+          "Galvanized sheet metal, minimum nominal thickness of .0296 inch (No. 22 Gage), mounted on 1-inch glass fiber or mineral wool batt reinforced with wire on the back, 1 inch off the combustible assembly",
+          "18",
+          "9",
+          "5",
+          "3",
+          "12",
+          "6",
+          "3",
+          "3"
+        ],
+        [
+          "Two layers of galvanized sheet metal, minimum nominal thickness of 0.024 inch (No. 24 Gage), having a 1-inch airspace between layers, spaced 1 inch off the combustible assembly",
+          "18",
+          "9",
+          "5",
+          "3",
+          "12",
+          "6",
+          "3",
+          "3"
+        ],
+        [
+          "Two layers of galvanized sheet metal,minimum nominal thickness of 0.024 inch (No. 24 Gage), having 1 inch of fiberglass insulation between layers, spaced 1 inch off the combustible assembly",
+          "18",
+          "9",
+          "5",
+          "3",
+          "12",
+          "6",
+          "3",
+          "3"
+        ],
+        [
+          "0.5-inch inorganic insulating board, over 1 inch of fiberglass or mineral wool batt, against the combustible assembly",
+          "24",
+          "12",
+          "6",
+          "4",
+          "18",
+          "9",
+          "5",
+          "3"
+        ],
+        [
+          "3 1/2-inch brick wall, spaced 1 inch off the combustible wall",
+          "—",
+          "—",
+          "—",
+          "—",
+          "12",
+          "6",
+          "6",
+          "6"
+        ],
+        [
+          "3 1/2-inch brick wall, against the combustible wall",
+          "—",
+          "—",
+          "—",
+          "—",
+          "24",
+          "12",
+          "6",
+          "5"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, °C = ((°F)-32)/1.8, 1 pound per cubic foot = 16.02 kg/m 3 , 1.0 Btu · in/(ft 2 · h · °F) = 0.144 W/m 2 · K."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Mineral wool and glass fiber batts (blanket or board) shall have a minimum density of 8 pounds per cubic foot and a minimum melting point of 1,500°F. Insulation material utilized as part of a clearance reduction system shall have a thermal conductivity of 1.0 Btu · in./(ft 2 · h · °F) or less. Insulation board shall be formed of noncombustible material."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For limitations on clearance reduction for solid fuel-burning appliances, masonry chimneys, connector pass-throughs, masonry fireplaces and kitchen ducts, see Sections 308.4.2.1 through 308.4.2.5."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193100",
+    "sequence": 115272,
+    "version": "1254"
+  }
+}

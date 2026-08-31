@@ -1,0 +1,101 @@
+{
+  "id": "rules/24/13-04",
+  "code": "rules",
+  "cite": "13-04",
+  "citation": "24 RCNY § 13-04",
+  "file": "title-24/chapter-13/13-04.json",
+  "heading": "Signage.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "13",
+      "heading": "Cigarette and Tobacco Product Sales"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Age restriction sign. Pursuant to subdivision (c) of § 17-706 of the Administrative Code, any person operating a place of business where cigarettes, tobacco products, liquid nicotine, electronic cigarettes, or non-tobacco smoking products are sold or offered for sale must post in a conspicuous place a sign, printed on a white card in bold red letters that are at least one-half inch in height and capitalized as indicated below, which states:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"PROHIBITED for SALE to persons UNDER 21: Cigarettes, cigars, smokeless tobacco, other tobacco products, electronic cigarettes and component parts, liquid nicotine, non-tobacco shisha, herbal cigarettes, pipes, rolling papers, or smoking paraphernalia\""
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Cigarette tax stamp sign. Pursuant to § 17-703.1 of the Administrative Code, a retail dealer must post, in a conspicuous place at the point of sale of cigarettes or at the place where cigarettes are displayed or offered for sale, a sign that complies with the requirements of this subdivision. The sign must be printed on a white card in bold red letters that are at least one-half inch in height and capitalized as indicated below. The sign must include images of the current New York City and New York State tax stamp and a pack of cigarettes with a New York City and New York State tax stamp on the bottom of the pack, and must state:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"ALL CIGARETTES MUST HAVE A NEW YORK CITY AND NEW YORK STATE TAX STAMP\""
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The sign must also include the contact number for the Sheriff's hotline for reporting potential violations, available on the New York City Department of Consumer Affairs website."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "redesignated": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "repealed": false,
+    "effective": "2018-10-11",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-04-10",
+        "effective": "2018-05-10"
+      },
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-09-11",
+        "effective": "2018-10-11"
+      }
+    ],
+    "note": "(Amended City Record 4/10/2018, eff. 5/10/2018; renumbered and former section repealed, City Record 9/11/2018, eff. 10/11/2018)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "17-706"
+    },
+    {
+      "code": "administrative code",
+      "cite": "17-703.1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-43238.xml",
+    "record_id": "0-0-0-43250",
+    "sequence": 52521,
+    "version": "1180"
+  }
+}

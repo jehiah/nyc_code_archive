@@ -1,0 +1,88 @@
+{
+  "id": "rules/35/82-50",
+  "code": "rules",
+  "cite": "82-50",
+  "citation": "35 RCNY § 82-50",
+  "file": "title-35/chapter-82/subchapter-b/82-50.json",
+  "heading": "Standard Specifications for Accessible Street Hail Liveries.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "82",
+      "heading": "Street Hail Livery Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Rules for Street Hail Livery Hack-up and Maintenance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "An Accessible Street Hail Livery must be designed for the purpose of transporting persons in wheelchairs or must contain a physical device or alteration designed to permit access to and enable the transportation of persons using wheelchairs in accordance with the Americans With Disabilities Act."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "An Accessible Street Hail Livery must meet the safety and design specifications set forth in 35 RCNY § 59C-04."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "An Accessible Street Hail Livery must also be equipped with restraints to secure a wheelchair in place in the vehicle."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-10-25",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-12-09",
+        "effective": "2021-01-08"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-09-25",
+        "effective": "2025-10-25"
+      }
+    ],
+    "note": "(Amended City Record 12/9/2020, eff. 1/8/2021; amended City Record 9/25/2025, eff. 10/25/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "59C-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98179.xml",
+    "record_id": "0-0-0-131032",
+    "sequence": 88485,
+    "version": "2146"
+  }
+}

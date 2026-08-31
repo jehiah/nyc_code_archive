@@ -1,0 +1,452 @@
+{
+  "id": "administrative-code/21-905",
+  "code": "administrative code",
+  "cite": "21-905",
+  "citation": "NYC Admin. Code § 21-905",
+  "file": "title-21/chapter-9/21-905.json",
+  "heading": "§ 21-905",
+  "path": [
+    {
+      "level": "title",
+      "designator": "21",
+      "heading": "Social Services"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "Children's Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "By January 15, 2025, and no later than 90 days after the end of each quarter thereafter, ACS shall submit a report about the demographics of juveniles in the juvenile justice system to the speaker of the council and post such report on ACS’s website. All data contained in such report must be in a machine-readable format and include a comparison of the data in the current reporting period to the data in the 4 preceding reporting periods, to the extent such information is available. The report required by this section must be accessible through the city’s open data web portal. Such report must include the following information:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Admissions to detention facilities."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The number of admissions during the previous quarter to the following facilities:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "secure and specialized secure detention facilities, disaggregated by facility; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "non-secure detention facilities."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The data provided pursuant to paragraph 1 of this subdivision shall be disaggregated by the following factors:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "age;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "gender;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "race;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "zip code of residence;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "for youth remanded to a detention facility by a court, the most serious charged offense on the court petition, complaint, or indictment at the time ACS assumed custody, further disaggregated by the youth’s age, gender, and race;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "f",
+      "text": "for youth brought to detention by police, the top arrest charge at the time ACS assumed custody, further disaggregated by the youth’s age, gender, and race; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "g",
+      "text": "whether such youth is in foster care."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Demographic data for detention facilities."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The average daily population during the previous quarter in the following facilities:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "secure and specialized secure detention facilities, in total and disaggregated by facility; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "non-secure detention facilities in total."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The number of youth admitted to a detention facility during the previous quarter who spent time either in non-secure detention only, secure and specialized secure detention only, or both non-secure and secure detention, and disaggregated by the following factors:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "age;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "gender;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "race;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "zip code of residence;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "for youth remanded to a detention facility by a court, the most serious charged offense on the court petition, complaint, or indictment at the time ACS assumed custody;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "f",
+      "text": "for youth brought to detention by police, the top arrest charge at the time ACS assumed custody; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "g",
+      "text": "whether such youth is in foster care."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "During the prior quarter, the average and median bail amounts imposed by the criminal court on youth in ACS custody and the percentage of youth in ACS custody who were remanded by the criminal court to detention without the imposition of bail, disaggregated by juvenile and adolescent offenders; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The number of adolescent offenders in the facility on the last day of the reporting period who are serving a sentence in specialized secure detention, further disaggregated by top charge at sentencing, age, gender, and race."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Admissions to placement facilities."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The number of placement admissions during the previous quarter in the following facilities:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "non-secure placement facilities, in total; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "limited-secure placement facilities, in total."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The data provided pursuant to paragraph 1 of this subdivision shall be disaggregated by the following factors:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "age;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "gender;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "race;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "zip code of residence;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "youth who were detained at a detention facility immediately prior to being ordered to a placement facility by a court pursuant to the family court act;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "f",
+      "text": "youth who were not detained at a detention facility immediately prior to being ordered to a placement facility by a court pursuant to the family court act;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "g",
+      "text": "youth who were transferred to an ACS placement facility from the custody of the New York state office of children and family services in accordance with subdivision 6 of section 404 of the social services law;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "h",
+      "text": "for youth ordered to a placement facility by a court, the most serious offense adjudicated against such youth by the court; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "i",
+      "text": "whether such youth is in foster care."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Demographic data for placement facilities."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The average daily population during the previous quarter in the following facilities:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "non-secure placement facilities, in total; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "limited-secure placement facilities, in total."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The number of youth admitted to a placement facility during the previous quarter who spent time either in non-secure placement only, limited secure placement only, or both non-secure and limited secure placement, disaggregated by the following factors:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "age;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "gender;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "race;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "zip code of residence;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "for youth remanded to a detention facility by a court, the most serious offense adjudicated against such youth by the court; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "f",
+      "text": "whether such youth is in foster care."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Data on transfers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The number of youth who have been transferred during the previous quarter from:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "a non-secure detention facility to a secure detention facility;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "a secure and specialized secure detention facility to a non-secure detention facility;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "a non-secure placement facility to a limited secure placement facility;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "a non-secure placement facility to a secure placement facility;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "a limited secure placement facility to a non-secure placement facility;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "f",
+      "text": "a limited secure placement facility to a secure placement facility;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "g",
+      "text": "a secure placement facility to a limited secure placement facility; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "h",
+      "text": "a secure placement facility to a non-secure placement facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The data provided pursuant to paragraph 1 of this subdivision shall be disaggregated by the following factors:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "age;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "gender; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "race."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Pre-sentence data."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The number of youth housed in non-secure, secure, and specialized secure juvenile detention facilities pre-sentencing, in total and disaggregated by the following factors, as defined in the New York state family court act and criminal procedure law:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "juvenile delinquents, in total and disaggregated by secure detention facility or non-secure facility;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "juvenile offenders, in total and disaggregated by facility; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "adolescent offenders, in total and disaggregated by facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The data provided pursuant to paragraph 1 of this subdivision shall be disaggregated by the following factors:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "age;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "gender;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "race;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "zip code of residence;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "the most serious charged offense on the court petition, complaint, or indictment, or top arrest charge at the time ACS assumed custody; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "f",
+      "text": "the average, median, minimum, and maximum length of detention, as well as the standard deviation for pre-sentencing or pre-disposition youth."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "No information that is otherwise required to be reported pursuant to this section shall be reported in a manner that would violate any applicable provision of federal, state or local law related to the privacy of information. If any category requested contains between 1 and 5 youth, the number shall be replaced with a symbol."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2013/044."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2024,
+      "number": 112,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-01-01",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2024,
+          "number": 112,
+          "state": false
+        },
+        "date": "2024-11-22",
+        "effective": "2025-01-01"
+      }
+    ],
+    "note": "(Am. L.L. 2024/112, 11/22/2024, eff. 1/1/2025)"
+  },
+  "source": {
+    "file": "0-0-0-209312.xml",
+    "record_id": "0-0-0-205403",
+    "sequence": 49056,
+    "version": "2143"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/1613.3.5.1",
+  "code": "administrative code",
+  "cite": "1613.3.5.1",
+  "citation": "NYC Admin. Code § 1613.3.5.1",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1613/1613.3.5.1.json",
+  "heading": "Alternative seismic design category determination.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1613",
+      "heading": "Earthquake Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The seismic design category is permitted to be determined from Table 11.6-1 of ASCE 7 alone, except for Risk Category IV structures for which Table 1613.3.5 of this code shall be used, when all of the following apply:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "In each of the two orthogonal directions, the approximate fundamental period of the structure, T a , in each of the two orthogonal directions determined in accordance with Section 12.8.2.1 of ASCE 7, is less than 0.8 T s determined in accordance with Section 111.4.6 of ASCE 7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "In each of the two orthogonal directions, the fundamental period of the structure used to calculate the story drift is less than T s ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Equation 12.8-2 of ASCE 7 is used to determine the seismic response coefficient, C s ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The diaphragms are rigid or are permitted to be idealized as rigid in accordance with Section 12.3.1 of ASCE 7 or, for diaphragms permitted to be idealized as flexible in accordance with Section 12.3.1 of ASCE 7, the distances between vertical elements of the seismic force-resisting system do not exceed 40 feet (12 192 mm)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177885",
+    "sequence": 99544,
+    "version": "1254"
+  }
+}

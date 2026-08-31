@@ -1,0 +1,120 @@
+{
+  "id": "administrative-code/510.9",
+  "code": "administrative code",
+  "cite": "510.9",
+  "citation": "NYC Admin. Code § 510.9",
+  "file": "title-28/chapter-8/article-801/subarticle-5/section-mc-510/510.9.json",
+  "heading": "Duct construction.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Exhaust Systems"
+    },
+    {
+      "level": "section",
+      "designator": "MC 510",
+      "heading": "Hazardous Exhaust Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Ducts used to convey hazardous exhaust shall be constructed of materials approved for installation in such an exhaust system and shall comply with one of the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Ducts shall be constructed of approved G90 galvanized sheet steel, with a minimum nominal thickness as specified in Table 510.9."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Ducts used in systems exhausting nonflammable corrosive fumes or vapors shall be constructed of nonmetallic materials that exhibit a flame spread index of 25 or less and a smoke-developed index of 50 or less when tested in accordance with ASTM E 84 or UL 723 and that are listed and labeled the application."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Where the products being exhausted are detrimental to the duct material, the ducts shall be constructed of alternative materials that are compatible with the exhaust."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 510.9 Minimum Duct Thickness"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Diameter of Duct or Maximum Side Dimension",
+          "Minimum Nominal Thickness"
+        ],
+        [
+          "Nonabrasive Materials",
+          "Nonabrasive/abrasive Materials",
+          "Abrasive Materials"
+        ],
+        [
+          "0 - 8 inches",
+          "0.028 inch (No. 24 gage)",
+          "0.034 inch (No. 22 gage)",
+          "0.040 inch (No. 20 gage)"
+        ],
+        [
+          "9 - 18 inches",
+          "0.034 inch (No. 22 gage)",
+          "0.040 inch (No. 20 gage)",
+          "0.052 inch (No. 18 gage)"
+        ],
+        [
+          "19 - 30 inches",
+          "0.040 inch (No. 20 gage)",
+          "0.052 inch (No. 18 gage)",
+          "0.064 inch (No. 16 gage)"
+        ],
+        [
+          "Over 30 inches",
+          "0.052 inch (No. 18 gage)",
+          "0.064 inch (No. 16 gage)",
+          "0.079 inch (No. 14 inch)"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-194107",
+    "sequence": 116288,
+    "version": "1254"
+  }
+}

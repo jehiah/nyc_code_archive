@@ -1,0 +1,106 @@
+{
+  "id": "administrative-code/1811.6.3.2.1",
+  "code": "administrative code",
+  "cite": "1811.6.3.2.1",
+  "citation": "NYC Admin. Code § 1811.6.3.2.1",
+  "file": "title-28/chapter-7/article-701/subarticle-18/section-bc-1811/1811.6.3.2.1.json",
+  "heading": "Design in Seismic Design Category C.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "18",
+      "heading": "Soils and Foundations"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1811",
+      "heading": "Driven Deep Foundations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where a structure is assigned to Seismic Design Category C in accordance with Section 1613, precast prestressed concrete piles shall have transverse reinforcement in accordance with this section. The minimum volumetric ratio of spiral reinforcement shall not be less than the amount required by the following formula for the upper 20 feet (6096 mm) of the precast prestressed concrete pile."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(Equation 18-1)"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq18-1",
+      "src": "BCEq18-1"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A g = Pile cross-sectional area square inches (mm 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "f ' c = Specified compressive strength of concrete, psi (MPa)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "f yh = Yield strength of spiral reinforcement £ 85,000 psi (586 MPa)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "P = Axial load on pile, pounds (kN), as determined from Equations 16-5 and 16-7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "r s = Spiral reinforcement index (vol. spiral/vol. core)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Not less than one-half the volumetric ratio required by Equation 18-1 shall be provided below the upper 20 feet (6096 mm) of the pile."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: The minimum spiral reinforcement index required by Equation 18-1 shall not apply in cases where the design includes full consideration of load combinations specified in ASCE 7, Section 2.3.6 and the applicable overstrength factor, W 0 . In such cases, minimum spiral reinforcement index shall be as specified in Section 1811.6.1.2 of this code."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-179501",
+    "sequence": 101203,
+    "version": "1254"
+  }
+}

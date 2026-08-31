@@ -1,0 +1,97 @@
+{
+  "id": "rules/62/11-03",
+  "code": "rules",
+  "cite": "11-03",
+  "citation": "62 RCNY § 11-03",
+  "file": "title-62/chapter-11/11-03.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "62",
+      "heading": "City Planning"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "Signage Systems for Privately Owned Public Spaces"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For the purposes of this section, the term \"privately owned public space\" is defined in Local Law 116 of 2017, as amended by Local Law 250 of 2017, as follows: (1) a plaza, residential plaza, urban plaza, public plaza, elevated plaza, arcade, through block arcade, through block galleria, through block connection, open air concourse, covered pedestrian space, publicly accessible space or sidewalk widening provided for in the Zoning Resolution, now or previously in effect; (2) such other privately owned outdoor or indoor space required to be open to the public and for which the Department of City Planning (\"DCP\") maintains a record in the privately owned public space data set accessible through the open data web portal that is linked to nyc.gov or successor website pursuant to New York City Administrative Code § 23-502; and (3) such other privately owned outdoor or indoor spaces required to be open to the public pursuant to any of the following actions occurring on or after January 1, 2001:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A decision, authorization, certification, or special permit issued by the City Planning Commission (the \"Commission\");"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A certification issued by the Chairperson of the Commission (the \"Chair\");"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A variance of the Zoning Resolution or special permit issued by the Board of Standards and Appeals; or"
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Action taken by the City Council pursuant to Section 197-d of the Charter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Such term does not include any waterfront public access areas regulated pursuant to article 6 chapter 2 of the Zoning Resolution."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-02-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-01-06",
+        "effective": "2020-02-05"
+      }
+    ],
+    "note": "(Added City Record 1/6/2020, eff. 2/5/2020)"
+  },
+  "references": [
+    {
+      "code": "external",
+      "cite": "",
+      "url": "nyc.gov"
+    },
+    {
+      "code": "administrative code",
+      "cite": "23-502"
+    },
+    {
+      "code": "charter",
+      "cite": "197-d"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-105918.xml",
+    "record_id": "0-0-0-125319",
+    "sequence": 107662,
+    "version": "1648"
+  }
+}

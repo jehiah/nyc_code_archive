@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/15-154",
+  "code": "administrative code",
+  "cite": "15-154",
+  "citation": "NYC Admin. Code § 15-154",
+  "file": "title-15/chapter-1/15-154.json",
+  "heading": "Report on emergency medical services units.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Fire Prevention and Control"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Fire Department"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definition. As used in this section, the following term has the following meaning:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Emergency medical services unit. The term “emergency medical services unit” has the same meaning as set forth in section 15-137."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Report. No later than 6 months after the effective date of the local law that added this section, and monthly thereafter, the commissioner shall submit to the mayor and the speaker of the council, and post on the department’s website, a report regarding emergency medical services units. Such report shall include the following information for each day of the month preceding the month in which such report is due, disaggregated by emergency medical services unit type and borough:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The daily average number of emergency medical service units scheduled to respond to emergency calls; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The daily average number of emergency medical services units that are unable to respond to emergency calls, disaggregated by the reason for such inability."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2026,
+      "number": 30,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-01-17",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 30,
+          "state": false
+        },
+        "date": "2026-01-17",
+        "effective": "2026-01-17"
+      }
+    ],
+    "note": "(L.L. 2026/030, 1/17/2026, eff. 1/17/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "15-137"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-25608.xml",
+    "record_id": "0-0-0-236615",
+    "sequence": 30594,
+    "version": "2310"
+  }
+}

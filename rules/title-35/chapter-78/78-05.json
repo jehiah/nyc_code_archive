@@ -1,0 +1,373 @@
+{
+  "id": "rules/35/78-05",
+  "code": "rules",
+  "cite": "78-05",
+  "citation": "35 RCNY § 78-05",
+  "file": "title-35/chapter-78/78-05.json",
+  "heading": "Licensing – Specific Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "78",
+      "heading": "Licensing and Rules for Providers of E-Hail Applications"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "E-Hail Application Approval for New License. The Commission will not issue an E-Hail Application Provider License to any Applicant unless the Commission approves the E-Hail Application proposed for sale, lease or use by the Applicant. In determining whether to approve the E-Hail Application, the Commission will consider, in its sole discretion, whether the documentation required to be submitted by the Applicant pursuant to subdivision (b) of this section adequately demonstrates that the E-Hail Application complies with all of the requirements set forth in 35 RCNY § 78-21, or as such requirements may be waived or modified by the Commission pursuant to subdivision (f) of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Documentation for E-Hail Application Approval. The Applicant must submit with its License application a detailed description of its E-Hail Application's functionality and its compliance with the requirements set forth in 35 RCNY § 78-21, as well a list of all third-party designees the E-Hail Application Provider will use in offering E-Hail or E-Payment services. If the Application includes E-Payment, the Applicant must submit with its License application the documentation described in paragraphs (2) and (3) of this subdivision. All documentation pertaining to an independent third party must be accompanied by a signed authorization from the Applicant authorizing the Commission to contact the independent third party directly and authorizing the independent third party to respond to inquiries from the Commission."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Documentation demonstrating that an independent third party that is accredited by the American National Standards Institute-American Society of Quality National Accreditation Board (\"ANAB\") to perform International Organization for Standardization (\"ISO\") 9001 certifications has performed acceptance testing consistent with the acceptance test plan, and the successful results of the acceptance testing; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Documentation demonstrating that an independent third party that is a Qualified Security Assessor (\"QSA\") company has performed security testing of the E-Hail Application and related services to determine compliance with the security standards set forth in 35 RCNY § 78-21(f), or as such standards may be waived or modified by the Commission pursuant to subdivision (f) of this section, and the successful results of the security testing; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Documentation, demonstrating that a qualified, independent third party has performed acceptance testing of the E-Hail company's Application Programming Interface and related services to determine compliance with the standards set forth in 35 RCNY § 78-24(d)(2), or as such standards may be waived or modified by the Commission pursuant to subdivision (e) of this section, and the successful results of such acceptance testing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Information Security and Use of Personal Information Policy. The Applicant must submit with its License application an information security and use of personal information policy that includes, at a minimum, the following information:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "a statement of internal access policies relating to passenger and driver Personal Information for employees, contractors, and third party access, if applicable;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "a statement that, except to the extent necessary to provide credit, debit, and prepaid card services and services for any application that provides for electronic payment, Personal Information will only be collected and used with such passenger's affirmative express consent and that such personal information will not be used, shared, or disclosed, except for lawful purposes;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "procedures for notifying the Commission and affected parties of any breach of the security of the system, pursuant to section 899-aa of the General Business Law;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "a statement that any credit, debit, or prepaid card information collected by the Applicant or a credit, debit, or prepaid card services provider is processed by the Applicant or such provider in compliance with applicable payment card industry standards, and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "a statement of the Applicant's policies regarding the use of passenger geolocation information, which must include, at a minimum, a prohibition on the use, monitoring, or disclosure of trip information, including the date, time, pick-up location, drop-off location, and real-time vehicle location and any retained vehicle location records, without such passenger's affirmative express consent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Modification of E-Hail Application. If after the E-Hail Application Provider License is issued pursuant to this Chapter, the E-Hail Application Provider Licensee wants to implement a Modification, the E-Hail Application Provider Licensee must submit an application for approval of a Modification of E-Hail Application by submitting all documentation required by subdivision (b) of this section and the fee required in 35 RCNY § 78-07(b). The Commission will treat the submission as an application for a new E-Hail Application Provider License. If the Commission approves the Modification, the existing E-Hail Application Provider License will apply to the modified E-Hail Application."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Required Insurance. After submission of an application for a new E-Hail Application Provider License, an Applicant must provide to the Commission proof of the insurance required in this subdivision when the Commission requests it. Upon submission of an application to renew an E-Hail Application Provider License, the E-Hail Application Provider Licensee must provide to the Commission proof of the insurance required in this subdivision."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Commercial General Liability Insurance."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The Applicant must maintain Commercial General Liability (\"CGL\") Insurance covering the Applicant as Named Insured and the City as an Additional Insured in the amount of at least Five Million Dollars ($5,000,000) per occurrence. The insurance must protect the City and the Applicant from claims for property damage and/or bodily injury, including death that may arise from any of the operations performed or to be performed by or on behalf of the Applicant in connection with any of the activities licensed under this Chapter. Coverage under this insurance must be at least as broad as that provided by the most recently issued Insurance Services Office (\"ISO\") Form CG 0001, and must be \"occurrence\" based rather than \"claims-made.\""
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "If the Applicant's subcontractor(s) is/are performing or will perform operations in connection with any of the activities licensed under this Chapter, either the Applicant's CGL Insurance under subparagraph (i) of this paragraph must cover the subcontractor(s) or such subcontractor(s) must maintain its/their own CGL Insurance subject to all other requirements herein."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The CGL Insurance must name the City, together with its officials and employees, as an Additional Insured with coverage at least as broad as the most recently issued ISO Form CG20 10."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Professional Liability Insurance."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "In the Commission's discretion, if professional services will be performed by the Applicant in connection with any of the activities licensed under this Chapter, the Applicant must maintain and submit evidence of Professional Liability (\"PL\") Insurance appropriate to the type(s) of services performed by the Applicant in the amount of at least One Million Dollars ($1,000,000) per claim. The policy or policies must include an endorsement to cover the liability assumed by the Applicant under this Chapter arising out of the negligent performance of professional services or caused by an error, omission or negligent act of the Applicant or anyone employed by the Applicant."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "If the Applicant's subcontractor(s) is/are performing or will perform professional services in connection with any of the activities licensed under this Chapter for which PL Insurance is reasonably commercially available, either the Applicant's PL Insurance under subparagraph (i) of this paragraph must cover the subcontractor(s) or such subcontractor(s) must maintain its/their own PL Insurance subject to all other requirements herein."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Claims-made policies will be accepted for Professional Liability Insurance. The policies must have an extended reporting period option or automatic coverage of not less than two (2) years. If available as an option, the Applicant must purchase extended reporting period coverage effective on cancellation or termination of the insurance unless a new policy is secured with a retroactive date, including at least the last policy year."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Crime Insurance."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The Applicant must maintain crime insurance to protect against employee dishonesty, covering tangible property or moneys against loss, damage or destruction resulting from larceny, theft, embezzlement, forgery, robbery, misappropriation, willful misapplication or other fraudulent or dishonest acts committed by the Applicant's employees or agents. The liability limits under the policy must be at least One Million Dollars ($1,000,000) per occurrence."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "If the Applicant's subcontractor(s) is/are performing or will perform operations in connection with any of the activities licensed under this Chapter, either the Applicant's crime insurance under item (i) above must cover the subcontractor(s) employees or agents or such subcontractor(s) must maintain its/their own crime insurance subject to all other requirements herein."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "General Requirements for Insurance Coverage and Policies."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "All required insurance policies must be maintained with companies that may lawfully issue the required policy and have an A.M. Best rating of at least A- / \"VII\" or a Standard and Poor's rating of at least A, unless prior written approval is obtained from the Commission."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "All insurance policies must be primary (and non-contributing) to any insurance or self-insurance maintained by the City."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The Applicant must be solely responsible for the payment of all premiums for all required insurance policies and all deductibles or self-insured retentions to which the policies are subject, whether or not the City is an insured under the policy."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "There must be no self-insurance program with regard to any insurance required under this subdivision unless approved in writing by the Commission. Any self-insurance program must provide the City with all rights that would be provided by traditional insurance required under this subdivision, including but not limited to the defense obligations that insurers are required to undertake in liability policies."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "The City's limits of coverage for all types of insurance required under this subdivision must be the greater of:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "the minimum limits set forth in this subdivision; or"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "the limits provided to the Applicant as Named Insured under all primary, excess, and umbrella policies of that type of coverage."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Proof of Insurance."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "For each policy required under this subdivision, the Applicant must file with the Commission a Declarations Page issued by the insurer. All Declaration Pages must be:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "in a form acceptable to the Commission and certify the issuance and effectiveness of such policies of insurance, each with the specified minimum limits;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "accompanied by the endorsement in the Applicant's Commercial General Liability Insurance policy by which the City has been made an Additional Insured pursuant to subparagraph (iii) of paragraph (1) of this subdivision; and"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "accompanied by either a duly executed \"Certification by Insurer\" in the form provided by the Commission or copies of all policies referenced in the Declarations Page. If complete policies have not yet been issued, binders are acceptable, until the complete policies have been issued, at which time such policies must be submitted."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The Applicant must provide the Commission with a copy of any policy required under this subdivision upon demand by the Commission or the New York City Law Department."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Acceptance by the Commission of a Declarations Page or a policy does not excuse the E-Hail Application Provider from maintaining policies consistent with all provisions of this subdivision (and ensuring that subcontractors maintain such policies) or from any liability arising from its failure to do so."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "If the E-Hail Application Provider receives notice, from an insurance company or other person, that any insurance policy required under this subdivision will expire, be cancelled, or terminated for any reason, the E-Hail Application Provider must immediately forward a copy of the notice to the Commission and the New York City Comptroller at:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NYC Taxi and Limousine Commission Attn: General Counsel 33 Beaver Street 22nd Floor New York, New York 10004"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "New York City Comptroller Attn: Office of Contract Administration Municipal Building, One Centre Street, Room 1005 New York, New York 10007."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Miscellaneous Insurance Provisions."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Whenever notice of loss, damage, occurrence, accident, claim or suit is required under a Commercial General Liability policy maintained in accordance with this subdivision, the E-Hail Application Provider must provide the insurer with timely notice thereof on behalf of the City. Notice must be given even where the E-Hail Application Provider may not have coverage under such policy (for example, where one of the E-Hail Application Provider's employees was injured). Notice must expressly specify that \"this notice is being given on behalf of the City of New York as Additional Insured\" and contain the following information:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "• the number of the insurance policy;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "• the name of the named insured;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "• the date and location of the damage, occurrence, or accident;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "• the identity of the persons or things injured, damaged, or lost; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "• the title of the claim or suit, if applicable."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The E-Hail Application Provider must simultaneously send a copy of the notice to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The City of New York c/o Insurance Claims Specialist, Affirmative Litigation Division, New York City Law Department, 100 Church Street, New York, New York 10007."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "If the E-Hail Application Provider fails to comply with the requirements of this subparagraph, the E-Hail Application Provider must indemnify the City for all losses, judgments, settlements and expenses, including reasonable attorneys' fees, arising from an insurer's disclaimer of coverage citing late notice by or on behalf of the City."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Insurance coverage in the minimum amounts required in this subdivision shall not relieve the E-Hail Application Provider Licensee of any liability for indemnification under this Chapter."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The E-Hail Application Provider waives all rights against the City, including its officers and employees, for any damages or losses that are covered under any insurance required under this subdivision (whether or not such insurance is actually procured or claims are paid under such insurance) or any other insurance applicable to the activities of the E-Hail Application Provider and/or its subcontractors required to be licensed under this Chapter."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "If the E-Hail Application Provider requires any subcontractor to procure insurance in connection with any of the activities licensed under this Chapter and requires the subcontractor to name the E-Hail Application Provider as an additional insured under such insurance, the E-Hail Application Provider must ensure that such entity also names the City, including its officials and employees, as an additional insured with coverage at least as broad as the most recently issued ISO form CG 20 26."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Renewals of Required Insurance Policies. The E-Hail Application Provider must submit to the Commission Certificates of Insurance confirming renewals of insurance before coverage of insurance policies required under subdivision (d) of this section expires. Certificates of Insurance must comply with the requirements of subparagraph (d)(5)(i) above."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 78-05(e)",
+          "Penalty: $1,500 fine and/or suspension up to 60 days or revocation",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Waivers or Modifications. Except where expressly prohibited by law, the Chairperson may, in his or her discretion, waive or modify any requirements for licensing under this Chapter in the interests of public safety and convenience. Requests for waivers or modifications must be submitted in writing to the Chairperson."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-09-18",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-07-07",
+        "effective": "2016-08-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-19",
+        "effective": "2019-09-18"
+      }
+    ],
+    "note": "(Amended City Record 7/7/2016, eff. 8/6/2016; amended City Record 8/19/2019, eff. 9/18/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "78-21"
+    },
+    {
+      "code": "rules",
+      "cite": "78-07"
+    },
+    {
+      "code": "rules",
+      "cite": "78-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-73797.xml",
+    "record_id": "0-0-0-73885",
+    "sequence": 86364,
+    "version": "3"
+  }
+}

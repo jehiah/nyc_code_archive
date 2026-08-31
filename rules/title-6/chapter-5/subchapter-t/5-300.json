@@ -1,0 +1,226 @@
+{
+  "id": "rules/6/5-300",
+  "code": "rules",
+  "cite": "5-300",
+  "citation": "6 RCNY § 5-300",
+  "file": "title-6/chapter-5/subchapter-t/5-300.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Unfair Trade Practices"
+    },
+    {
+      "level": "subchapter",
+      "designator": "T",
+      "heading": "Automated Employment Decision Tools"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "As used in this subchapter, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Automated Employment Decision Tool . \"Automated employment decision tool\" or \"AEDT\" means \"Automated employment decision tool\" as defined by § 20-870 of the Code where the phrase \"to substantially assist or replace discretionary decision making\" means:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "i. to rely solely on a simplified output (score, tag, classification, ranking, etc.), with no other factors considered; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ii. to use a simplified output as one of a set of criteria where the simplified output is weighted more than any other criterion in the set; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "iii. to use a simplified output to overrule conclusions derived from other factors including human decision-making."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Bias Audit. \"Bias audit\" means \"Bias audit\" as defined by § 20-870 of the Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Candidate for Employment. \"Candidate for employment\" means a person who has applied for a specific employment position by submitting the necessary information or items in the format required by the employer or employment agency."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Category. \"Category\" means any component 1 category required to be reported by employers pursuant to subsection (c) of section 2000e-8 of title 42 of the United States Code as specified in part 1602.7 of title 29 of the Code of Federal Regulations, as designated on the Equal Employment Opportunity Commission Employer Information Report EEO-1 ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Code. \"Code\" means the Administrative Code of the City of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Distribution Date. \"Distribution date\" means the date the employer or employment agency began using a specific AEDT."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Employment Decision . \"Employment decision\" means \"Employment decision\" as defined by § 20-870 of the Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Employment Agency . \"Employment agency\" means \"Employment agency\" as defined by 6 RCNY § 5-249 ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Historical data. \"Historical data\" means data collected during an employer or employment agency's use of an AEDT to assess candidates for employment or employees for promotion."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Independent Auditor. \"Independent auditor\" means a person or group that is capable of exercising objective and impartial judgment on all issues within the scope of a bias audit of an AEDT. An auditor is not an independent auditor of an AEDT if the auditor:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "i. is or was involved in using, developing, or distributing the AEDT;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ii. at any point during the bias audit, has an employment relationship with an employer or employment agency that seeks to use or continue to use the AEDT or with a vendor that developed or distributes the AEDT; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "iii. at any point during the bias audit, has a direct financial interest or a material indirect financial interest in an employer or employment agency that seeks to use or continue to use the AEDT or in a vendor that developed or distributed the AEDT."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Impact Ratio. \"Impact ratio\" means either (1) the selection rate for a category divided by the selection rate of the most selected category or (2) the scoring rate for a category divided by the scoring rate for the highest scoring category."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Impact Ratio =",
+          "selection rate for a category"
+        ],
+        [
+          "selection rate of the most selected category"
+        ],
+        [
+          "OR"
+        ],
+        [
+          "Impact Ratio =",
+          "scoring rate for a category"
+        ],
+        [
+          "scoring rate of the highest scoring category"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Machine learning, statistical modeling, data analytics, or artificial intelligence. \"Machine learning, statistical modeling, data analytics, or artificial intelligence\" means a group of mathematical, computer-based techniques:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "i. that generate a prediction, meaning an expected outcome for an observation, such as an assessment of a candidate's fit or likelihood of success, or that generate a classification, meaning an assignment of an observation to a group, such as categorizations based on skill sets or aptitude; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ii. for which a computer at least in part identifies the inputs, the relative importance placed on those inputs, and, if applicable, other parameters for the models in order to improve the accuracy of the prediction or classification."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Scoring Rate. \"Scoring Rate\" means the rate at which individuals in a category receive a score above the sample's median score, where the score has been calculated by an AEDT."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Screen. \"Screen\" means to make a determination about whether a candidate for employment or employee being considered for promotion should be selected or advanced in the hiring or promotion process."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Selection Rate. \"Selection rate\" means the rate at which individuals in a category are either selected to move forward in the hiring process or assigned a classification by an AEDT. Such rate may be calculated by dividing the number of individuals in the category moving forward or assigned a classification by the total number of individuals in the category who applied for a position or were considered for promotion."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Example: If 100 Hispanic women apply for a position and 40 are selected for an interview after use of an AEDT, the selection rate for Hispanic women is 40/100 or 40%."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Simplified output. \"Simplified output\" means a prediction or classification as specified in the definition for \"machine learning, statistical modelling, data analytics, or artificial intelligence.\" A simplified output may take the form of a score (e.g., rating a candidate's estimated technical skills), tag or categorization (e.g., categorizing a candidate's resume based on key words, assigning a skill or trait to a candidate), recommendation (e.g., whether a candidate should be given an interview), or ranking (e.g., arranging a list of candidates based on how well their cover letters match the job description). It does not refer to the output from analytical tools that translate or transcribe existing text, e.g., convert a resume from a PDF or transcribe a video or audio interview."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Test data. \"Test data\" means data used to conduct a bias audit that is not historical data."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-05-06",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-04-06",
+        "effective": "2023-05-06"
+      }
+    ],
+    "note": "(Added City Record 4/6/2023, eff. 5/6/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-870"
+    },
+    {
+      "code": "rules",
+      "cite": "5-249"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144623.xml",
+    "record_id": "0-0-0-138393",
+    "sequence": 22951,
+    "version": "2427"
+  }
+}

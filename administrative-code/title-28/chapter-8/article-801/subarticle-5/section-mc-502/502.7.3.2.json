@@ -1,0 +1,95 @@
+{
+  "id": "administrative-code/502.7.3.2",
+  "code": "administrative code",
+  "cite": "502.7.3.2",
+  "citation": "NYC Admin. Code § 502.7.3.2",
+  "file": "title-28/chapter-8/article-801/subarticle-5/section-mc-502/502.7.3.2.json",
+  "heading": "Recirculation.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Exhaust Systems"
+    },
+    {
+      "level": "section",
+      "designator": "MC 502",
+      "heading": "Required Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Air exhausted from spraying operations shall not be recirculated."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Air exhausted from spraying operations shall be permitted to be recirculated as makeup air for unmanned spray operations provided that:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.1. The solid particulate has been removed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.2. The vapor concentration is less than 25 percent of the lower flammable limit (LFL)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.3. Approved equipment is used to monitor the vapor concentration."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.4. An alarm is sounded and spray operations are automatically shut down if the vapor concentration exceeds 25 percent of the LFL."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.5. In the event of shutdown of the vapor concentration monitor, 100 percent of the air volume specified in Section 510 is automatically exhausted."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Air exhausted from spraying operations is allowed to be recirculated as makeup air to manned spraying operations where all of the conditions provided in Exception 1 are included in the installation and documents have been prepared to show that the installation does not pose a life safety hazard to personnel inside the spray booth, spraying space or spray room."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193475",
+    "sequence": 115653,
+    "version": "1254"
+  }
+}

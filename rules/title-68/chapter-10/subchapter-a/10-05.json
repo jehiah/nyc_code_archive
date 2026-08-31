@@ -1,0 +1,142 @@
+{
+  "id": "rules/68/10-05",
+  "code": "rules",
+  "cite": "10-05",
+  "citation": "68 RCNY § 10-05",
+  "file": "title-68/chapter-10/subchapter-a/10-05.json",
+  "heading": "Maximum Monthly Rents.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "City Fighting Homelessness and Eviction Prevention Supplement (CityFHEPS)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "A",
+      "heading": "CityFHEPS – Tenant-Based Rental Assistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Except as otherwise provided in 68 RCNY § 10-15(h), the maximum monthly rent for an SRO or apartment towards which CityFHEPS rental assistance under this subchapter may be applied will be set by HRA in accordance with Section 982.503 of Title 24 of the Code of Federal Regulations, at the payment standard adopted by the New York City Housing Authority. For residences outside of New York City, the maximum monthly rent will be set by HRA at the applicable local housing authority standard. When calculating CityFHEPS rental assistance payment amounts, HRA will subtract from such maximum monthly rent a utility allowance set by HRA at the standard adopted by the New York City Housing Authority pursuant to Section 982.517 of Title 24 of the Code of Federal Regulations or, for residences outside of New York City, the utility allowance adopted by the applicable local housing authority. HRA will publish on its website the current CityFHEPS maximum monthly rents and utility allowance schedule."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The maximum monthly rent for a room towards which CityFHEPS rental assistance under this subchapter may be applied during the first year of the rental agreement shall be determined by the Commissioner whenever an adjustment in the payment standard is adopted by the New York City Housing Authority pursuant to Section 982.503 of Title 24 of the Code of Federal Regulations. In making such a determination, the Commissioner shall consult with the Office of Management and Budget and consider the effects that the new payment standard adopted by the New York City Housing Authority may have on the local housing market. The current maximum monthly rent for a room shall be published on HRA's website. For room rentals, it is further provided that:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Where the rental agreement is with a primary tenant who receives PA, the household's monthly rent cannot exceed the difference between the primary tenant's rent obligation to the landlord and the primary tenant's PA shelter allowance under Section 352.3 of Title 18 of the New York Codes, Rules and Regulations at the time of the effective date of the rental agreement."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "No separate room within a rent-stabilized or rent-controlled apartment may be rented directly from the landlord. If a room in a rent-stabilized apartment is rented from a primary tenant, the household's monthly rent cannot exceed the household's proportionate share of the rent under Section 2525.7(b) of Title 9 of the New York Codes, Rules and Regulations. If a room in a rent-controlled apartment is rented from a primary tenant, the household's rent cannot exceed the amount the primary tenant is being charged by the landlord."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The rent for the room must include heat, hot water, electricity and, if the stove is not electric, cooking gas."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-02-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-09-28",
+        "effective": "2018-10-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-02-07",
+        "effective": "2020-02-07"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-28",
+        "effective": "2021-11-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-06",
+        "effective": "2023-02-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-10-06",
+        "effective": "2023-10-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-02-05",
+        "effective": "2024-02-05"
+      }
+    ],
+    "note": "(Added City Record 9/28/2018, eff. 10/28/2018; amended City Record 2/7/2020, eff. 2/7/2020; amended City Record 10/28/2021, eff. 11/28/2021; amended City Record 2/6/2023, eff. 2/6/2023; amended City Record 10/6/2023, eff. 10/6/2023; amended City Record 2/5/2024, eff. 2/5/2024)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-15"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-110020.xml",
+    "record_id": "0-0-0-138954",
+    "sequence": 114147,
+    "version": "2565"
+  }
+}

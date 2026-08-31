@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/605.2.1",
+  "code": "administrative code",
+  "cite": "605.2.1",
+  "citation": "NYC Admin. Code § 605.2.1",
+  "file": "title-28/chapter-8/article-801/subarticle-6/section-mc-605/605.2.1.json",
+  "heading": "Standards for air-handling units.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "6",
+      "heading": "Duct Systems"
+    },
+    {
+      "level": "section",
+      "designator": "MC 605",
+      "heading": "Air Filters"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Air-handling units of mechanical ventilation systems, any portion of which provide outdoor air ventilation, shall be equipped with a particulate matter filtration system in accordance with ASHRAE 62.1 or ASHRAE 62.2 and shall have a minimum efficiency reporting value (MERV) of 11 or greater in accordance with ASHRAE 52.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "This section shall not apply to the alteration or repair of a mechanical ventilation system that was installed prior to January 1, 2013 unless such alteration or repair includes the replacement or addition of an air-handling unit in such system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "This section shall not apply to any air-handling unit with a design capacity of less than 5,000 cfm (2.4 m 3 /s)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "This section shall not apply for combustion outside air, dilution air, ventilation air for mechanical room and spaces not intended for occupancy."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-194414",
+    "sequence": 116600,
+    "version": "1254"
+  }
+}

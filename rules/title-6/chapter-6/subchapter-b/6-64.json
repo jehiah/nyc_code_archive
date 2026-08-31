@@ -1,0 +1,198 @@
+{
+  "id": "rules/6/6-64",
+  "code": "rules",
+  "cite": "6-64",
+  "citation": "6 RCNY § 6-64",
+  "file": "title-6/chapter-6/subchapter-b/6-64.json",
+  "heading": "Carpet Volatile Organic Compound Emissions Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All citations are to Title 17 of the Administrative Code of the City of New York or Title 24 of the Rules of the City of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified, the penalties set forth for each section of law or rule shall also apply to all subdivisions, paragraphs, subparagraphs, clauses, items, or any other provision contained therein. Each subdivision, paragraph, subparagraph, clause, item, or other provision charged in the Notice of Violation shall constitute a separate violation of the law or rule."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified by law, a second or third or subsequent violation means a violation by the same respondent, whether by pleading guilty, being found guilty in a decision, or entering into a settlement agreement for violating the same provision of law or rule, within two years of the prior violation(s)."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Citation",
+          "Violation Description",
+          "First Violation",
+          "First Default",
+          "Second Violation",
+          "Second Default",
+          "Third and Subsequent Violation",
+          "Third and Subsequent Default"
+        ],
+        [
+          "Admin. Code § 17-1402",
+          "Non-compliant carpet or carpet cushion sold, offered for sale, installed, or laid",
+          "$250",
+          "$500",
+          "$500",
+          "$500",
+          "$500",
+          "$500"
+        ],
+        [
+          "Admin. Code § 17-1403",
+          "Non-compliant carpet adhesive installed in building",
+          "$250",
+          "$500",
+          "$500",
+          "$500",
+          "$500",
+          "$500"
+        ],
+        [
+          "Admin. Code § 17-1405",
+          "Required documentation establishing compliance with volatile organic compound (VOC) standards not maintained and available for inspection",
+          "$250",
+          "$250",
+          "$250",
+          "$250",
+          "$250",
+          "$250"
+        ],
+        [
+          "Admin. Code § 17-1407",
+          "Required notice not posted in a conspicuous location, or not provided in written form",
+          "$250",
+          "$250",
+          "$250",
+          "$250",
+          "$250",
+          "$250"
+        ],
+        [
+          ""
+        ],
+        [
+          "24 RCNY § 30-03(c)",
+          "Required documentation establishing compliance with volatile organic compound (VOC) standards not provided within three (3) business days of request",
+          "$250",
+          "$250",
+          "$250",
+          "$250",
+          "$250",
+          "$250"
+        ],
+        [
+          "24 RCNY § 30-03(d)",
+          "Required receipt not provided to consumer or required receipt does not meet specifications",
+          "$150",
+          "$250",
+          "$250",
+          "$250",
+          "$250",
+          "$250"
+        ],
+        [
+          "24 RCNY § 30-04(a)",
+          "Posted sign does not meet required specifications",
+          "$150",
+          "$250",
+          "$250",
+          "$250",
+          "$250",
+          "$250"
+        ],
+        [
+          "24 RCNY § 30-04(b)",
+          "Notice text does not conform to wording requirement",
+          "$150",
+          "$250",
+          "$250",
+          "$250",
+          "$250",
+          "$250"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-09-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-08-22",
+        "effective": "2017-09-21"
+      }
+    ],
+    "note": "(Added City Record 8/22/2017, eff. 9/21/2017)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "17-1402"
+    },
+    {
+      "code": "administrative code",
+      "cite": "17-1403"
+    },
+    {
+      "code": "administrative code",
+      "cite": "17-1405"
+    },
+    {
+      "code": "administrative code",
+      "cite": "17-1407"
+    },
+    {
+      "code": "rules",
+      "cite": "30-03"
+    },
+    {
+      "code": "rules",
+      "cite": "30-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-102098",
+    "sequence": 23457,
+    "version": "645"
+  }
+}

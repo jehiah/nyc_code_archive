@@ -1,0 +1,240 @@
+{
+  "id": "rules/35/78-03",
+  "code": "rules",
+  "cite": "78-03",
+  "citation": "35 RCNY § 78-03",
+  "file": "title-35/chapter-78/78-03.json",
+  "heading": "Definitions Specific to this Chapter.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "78",
+      "heading": "Licensing and Rules for Providers of E-Hail Applications"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Applicant in this Chapter means an Applicant for an original or renewal E-Hail Application Provider License."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Credit, Debit, and Prepaid Card Services. The portion of the E-Hail Application used to process Passenger payment of fare in a Vehicle by credit, debit, or prepaid card as described in 35 RCNY § 78-21(b) and (c)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Database Management System. A software package with computer programs that control the creation, maintenance and use of a database."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Dispatch and Pay has the same meaning as the same term in 35 RCNY § 51-03."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "E-Hail has the same meaning as the same term in 35 RCNY § 51-03."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "E-Hail App Data. All data required to be collected, transmitted and maintained pursuant to this Agreement. E-Hail App Data includes, but is not limited to, Trip Data as described in 35 RCNY § 78-21, data related to credit, debit, and prepaid card transactions, and data relating to E-Hail App usage. Any data that is transferred to the E-Hail App by Technology Systems become E-Hail App Data once received by the E-Hail App."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "E-Hail Application has the same meaning as the same term in 35 RCNY § 51-03."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "E-Hail Application Provider is a person or entity licensed by these Rules to offer an E-Hail Application."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "E-Hail Application Provider License is a license issued to a E-Hail Application Provider pursuant to this Chapter."
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "E-Payment has the same meaning as the same term in 35 RCNY § 51-03."
+    },
+    {
+      "level": "subdivision",
+      "designator": "k",
+      "text": "Hail has the same meaning as the same term in 35 RCNY § 51-03."
+    },
+    {
+      "level": "subdivision",
+      "designator": "l",
+      "text": "Hail and Pay has the same meaning as the same term in 35 RCNY § 51-03."
+    },
+    {
+      "level": "subdivision",
+      "designator": "m",
+      "text": "Information System. An interconnected set of information resources under the same direct management control that shares common functionality."
+    },
+    {
+      "level": "subdivision",
+      "designator": "n",
+      "text": "License. When the term \"License\" is used by itself in this Chapter – and in this Chapter ONLY – it refers to an E-Hail Application Provider License."
+    },
+    {
+      "level": "subdivision",
+      "designator": "o",
+      "text": "Modification of E-Hail Application. Any modification to the E-Hail Application or related services after the Commission has issued a License for such E-Hail Application that would materially alter any of the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "functionality, performance characteristics, security measures, or technical environment of the E-Hail Application or related services;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "interfaces to the Technology System, or to the Software, Hardware, network, or other E-Hail Application components;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "the manner in which the E-Hail Application or related services are provided. The addition or modification of a component allowing payment through the E-Hail Application constitutes a Modification. A Modification of E-Hail Application does not include:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "fixes and/or maintenance patches necessary to conform the E-Hail Application or any of its components or related services to the requirements set forth in 35 RCNY § 78-21; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "security patches to the extent such fixes or patches are necessary in the E-Hail Application Provider's good faith judgment to maintain the continuity of the E-Hail Application or related services or to correct an event or occurrence that would, if uncorrected, substantially prevent, hinder or delay proper operation of the E-Hail Application or related services."
+    },
+    {
+      "level": "subdivision",
+      "designator": "p",
+      "text": "Non-consumer User. Any individual, excluding a cardholder, who accesses Database Management System components, including, but not limited to employees, administrators and third parties."
+    },
+    {
+      "level": "subdivision",
+      "designator": "q",
+      "text": "Pair. The act of an E-Hail Application connecting to a Technology System for the purposes of Hail and Pay."
+    },
+    {
+      "level": "subdivision",
+      "designator": "r",
+      "text": "PCI Standards. The Payment Card Industry Data Security Standards issued by the Payment Card Industry Security Standards Council as they may change from time to time. See www.pcisecuritystandards.org"
+    },
+    {
+      "level": "subdivision",
+      "designator": "s",
+      "text": "Personal Information has the same meaning as the term as it is defined in New York General Business Law § 899-aa(1)(a) and includes such information pertaining to passengers and drivers."
+    },
+    {
+      "level": "subdivision",
+      "designator": "t",
+      "text": "Service Levels. The standards of performance of the E-Hail Application and its components that are described in 35 RCNY §§ 78-17 and 78-21."
+    },
+    {
+      "level": "subdivision",
+      "designator": "u",
+      "text": "Security Incident or Incident means the attempted or successful unauthorized access, use, disclosure, modification, or destruction of information or interference with system operations in an Information System."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "Technology System Data. All data required to be collected, transmitted and maintained pursuant to 35 RCNY § 66-24 and other information assets related to the Technology System Data. Technology System Data includes, but is not limited to, Trip Data, data related to credit, debit and prepaid card transactions, and text messages and the date and time such messages were sent and received. Any data that is transferred to the Technology System by E-Hail Apps that provide E-Payment become Technology System Data once received by the Technology System."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-09-18",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-07-07",
+        "effective": "2016-08-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-09-22",
+        "effective": "2016-10-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-19",
+        "effective": "2019-09-18"
+      }
+    ],
+    "note": "(Amended City Record 7/7/2016, eff. 8/6/2016; amended City Record 9/22/2016, eff. 10/22/2016; amended City Record 5/17/2018, eff. 6/16/2018; amended City Record 8/19/2019, eff. 9/18/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "78-21"
+    },
+    {
+      "code": "rules",
+      "cite": "51-03"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "www.pcisecuritystandards.org"
+    },
+    {
+      "code": "rules",
+      "cite": "78-17"
+    },
+    {
+      "code": "rules",
+      "cite": "66-24"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-73797.xml",
+    "record_id": "0-0-0-73830",
+    "sequence": 86307,
+    "version": "3"
+  }
+}

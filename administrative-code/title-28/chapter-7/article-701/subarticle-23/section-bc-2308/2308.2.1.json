@@ -1,0 +1,93 @@
+{
+  "id": "administrative-code/2308.2.1",
+  "code": "administrative code",
+  "cite": "2308.2.1",
+  "citation": "NYC Admin. Code § 2308.2.1",
+  "file": "title-28/chapter-7/article-701/subarticle-23/section-bc-2308/2308.2.1.json",
+  "heading": "Stories.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "23",
+      "heading": "Wood"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2308",
+      "heading": "Conventional Light-Frame Construction"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Structures of conventional light-frame construction shall be limited in story height in accordance with Table 2308.2.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2308.2.1 Allowable Story Height"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Seismic Design Category",
+          "Allowable Story Above Grade Plane"
+        ],
+        [
+          "A and B",
+          "Three stories"
+        ],
+        [
+          "C",
+          "Two stories"
+        ],
+        [
+          "D a",
+          "One story"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For the purposes of this section, for buildings assigned to Seismic Design Category D cripple walls shall be considered to be a story unless cripple walls are solid blocked and do not exceed 14 inches in height."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-224427",
+    "sequence": 103886,
+    "version": "1848"
+  }
+}

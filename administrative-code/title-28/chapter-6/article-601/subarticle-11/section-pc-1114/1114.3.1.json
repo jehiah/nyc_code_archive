@@ -1,0 +1,182 @@
+{
+  "id": "administrative-code/1114.3.1",
+  "code": "administrative code",
+  "cite": "1114.3.1",
+  "citation": "NYC Admin. Code § 1114.3.1",
+  "file": "title-28/chapter-6/article-601/subarticle-11/section-pc-1114/1114.3.1.json",
+  "heading": "Runoff rate.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "11",
+      "heading": "Storm Drainage"
+    },
+    {
+      "level": "section",
+      "designator": "PC 1114",
+      "heading": "Private On-Site Stormwater Disposal Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The runoff rate shall be calculated using the rational method, Equation 11-1. The calculation shall incorporate the total site area with a rainfall intensity value of I = 5.95 inches per hour. The weighted runoff coefficient shall be calculated using Equation 11-2 and shall incorporate the different combinations of surfaces using the C values listed below."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Q = C w × I × A (Equation 11-1)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Q = developed flow, cubic feet per second"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C w = weighted runoff coefficient"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "I = the rainfall intensity value, 5.95 in/hr"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A = the total site area, acres (ac)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C w = (1/ A ) S ( A k × C k ) (Equation 11-2)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C w = weighted runoff coefficient"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A = The total site area, acres (ac)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A k = The area of each surface coverage type, acres (ac)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C k = The runoff coefficient associated with each surface coverage type"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The following C -values shall be used for calculating a site's weighted runoff coefficient:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "0.95 = roof/concrete"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "0.85 = asphalt"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "0.7 = porous asphalt/concrete or permeable pavers"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "0.7 = green roof with four or more inches of growing media"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "0.65 = gravel parking lot"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "0.3 = undeveloped areas"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "0.2 = grass areas"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "0.2 = rain gardens, vegetated swales and other surface green infrastructure practices"
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-163547",
+    "sequence": 85018,
+    "version": "1254"
+  }
+}

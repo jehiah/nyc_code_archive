@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/1603.1.5",
+  "code": "administrative code",
+  "cite": "1603.1.5",
+  "citation": "NYC Admin. Code § 1603.1.5",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1603/1603.1.5.json",
+  "heading": "Wind design data.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1603",
+      "heading": "Construction Documents"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The following information related to wind loads shall be shown, regardless of whether wind loads govern the design of the lateral force-resisting system of the structure:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Basic design wind speed, V, miles per hour (km/hr) and/or allowable stress design wind speed, V asd , as determined in accordance with Section 1609.3 and 1609.3.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Risk category."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Wind exposure. Applicable wind direction if more than one wind exposure is utilized."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Applicable internal pressure coefficient."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Design wind pressures to be used for exterior component and cladding materials not specifically designed by the registered design professional responsible for the design of the structure, psf (kN/m 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Design base shear."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177165",
+    "sequence": 98811,
+    "version": "1254"
+  }
+}

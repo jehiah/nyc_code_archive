@@ -1,0 +1,182 @@
+{
+  "id": "rules/35/67-12",
+  "code": "rules",
+  "cite": "67-12",
+  "citation": "35 RCNY § 67-12",
+  "file": "title-35/chapter-67/67-12.json",
+  "heading": "Requirements for Hack-up – In-Vehicle Camera System (\"IVCS\").",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "67",
+      "heading": "Rules for Taxicab Hack-up and Maintenance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Requirement. When an existing IVCS is required to be replaced or when an IVCS system is installed (including, but not limited to, at Hack-up), it must be functioning and in good working order and meet the specifications and installation requirements below."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Technical Specifications."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Frequency. The IVCS must capture at least one image per second, or capture video, while the engine is running and for at least ten (10) minutes after the engine is shut off."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Quality. The IVCS must record sharp, undistorted, and clear images or video to enable the viewer to identify all passengers under all lighting conditions, including but not limited to dark and bright light, daylight, and backlight."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Scope. The IVCS must be able to capture the full face of all occupants of the vehicle, including the driver."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Stamping. The IVCS must record the following information on each image or video frame:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Date and time,"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Vehicle license number, and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "IVCS serial number."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Indicator. The IVCS must indicate when the camera is operational and when there is a malfunction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Retention. The IVCS must retain images or video for at least thirty (30) days."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Stability. The IVCS must be fastened securely with tamper-resistant hardware."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Installation and repairs. Installations and repairs of IVCS may be performed only by:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Installers currently licensed by the Department of Consumer and Worker Protection or successor agency, or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Taximeter Businesses."
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "Access. The IVCS must be accessible in the following ways:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The IVCS and its contents, including image or video, may only be accessible to the Vehicle Owner and the Taximeter Business or licensed installer that installed the IVCS."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The Taximeter Business or licensed installer must provide image or video access to law enforcement agencies, including the New York City Police Department, the Vehicle Owner, and the Vehicle Driver, upon request, in standard digital formats."
+    },
+    {
+      "level": "paragraph",
+      "designator": "10",
+      "text": "Inspection and approval. Only IVCS models approved by TLC may satisfy the requirements of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "After an approved IVCS model is installed, the Vehicle Owner must provide for inspection a notarized affidavit that includes images taken by the camera within 14 calendar days after installation, or after repair or modification after an approved IVCS model is installed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "11",
+      "text": "Recordkeeping. IVCS manufacturers must keep a record of the IVCS installed in each TLC licensed vehicle with the following information:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The name of the camera model,"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The name of the licensed installer,"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The date of installation, and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "TLC vehicle license number."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "The data must be made available to the Commission on a regular basis as determined by the TLC’s Division of Safety and Emissions, and on demand."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-10-22",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-09-22",
+        "effective": "2023-10-22"
+      }
+    ],
+    "note": "(Amended City Record 9/22/2023, eff. 10/22/2023)"
+  },
+  "source": {
+    "file": "0-0-0-150442.xml",
+    "record_id": "0-0-0-72199",
+    "sequence": 85674,
+    "version": "3"
+  }
+}

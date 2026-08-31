@@ -1,0 +1,70 @@
+{
+  "id": "administrative-code/909.12.1",
+  "code": "administrative code",
+  "cite": "909.12.1",
+  "citation": "NYC Admin. Code § 909.12.1",
+  "file": "title-28/chapter-7/article-701/subarticle-9/section-bc-909/909.12.1.json",
+  "heading": "Verification.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    },
+    {
+      "level": "section",
+      "designator": "BC 909",
+      "heading": "Smoke Control Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Control systems for mechanical smoke control systems shall include provisions for verification. Verification shall include positive confirmation of actuation, testing, manual override, the presence of power downstream of all disconnects. A preprogrammed weekly test sequence shall report, abnormal conditions audibly, visually and by printed report. The preprogrammed weekly test shall operate all devices, equipment and components used for smoke control."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Where verification of individual components tested through the preprogrammed weekly testing sequence will interfere with, and produce unwanted effects to, normal building operation, such individual components are permitted to be bypassed from the preprogrammed weekly testing, where approved by the Fire Department and in accordance with both of the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Where the operation of components is bypassed from the preprogrammed weekly test, presence of power downstream of all disconnects shall be verified weekly by a listed control unit."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Testing of all components bypassed from the preprogrammed weekly test shall be tested semi-annually, and be tested under standby power conditions in accordance with Section 909 of the New York City Fire Code."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-172301",
+    "sequence": 93879,
+    "version": "1254"
+  }
+}

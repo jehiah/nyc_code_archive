@@ -1,0 +1,95 @@
+{
+  "id": "administrative-code/722.5.1.3",
+  "code": "administrative code",
+  "cite": "722.5.1.3",
+  "citation": "NYC Admin. Code § 722.5.1.3",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.5.1.3.json",
+  "heading": "Spray-applied fire-resistant materials.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The fire resistance of wide-flange structural steel columns protected with spray-applied fire-resistant materials, as illustrated in Figure 722.5.1(5), shall be permitted to be determined from the following expression:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = [C 1 (W/D) + C 2 ] h (Equation 7-13)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = Fire resistance (minutes)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "h = Thickness of spray-applied fire-resistant material (inches)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D = Heated perimeter of the structural steel column (inches)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C 1 and C 2 = Material-dependent constants."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "W = Weight of structural steel column (pounds per linear foot)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: The fire resistance of structural steel columns protected with intumescent or mastic fire-resistant coatings shall be determined on the basis of fire-resistance tests in accordance with Section 703.2."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170686",
+    "sequence": 92248,
+    "version": "1254"
+  }
+}

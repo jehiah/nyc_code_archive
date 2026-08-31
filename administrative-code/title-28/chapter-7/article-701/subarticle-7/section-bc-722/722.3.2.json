@@ -1,0 +1,185 @@
+{
+  "id": "administrative-code/722.3.2",
+  "code": "administrative code",
+  "cite": "722.3.2",
+  "citation": "NYC Admin. Code § 722.3.2",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.3.2.json",
+  "heading": "Concrete masonry walls.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The fire-resistance rating of walls and partitions constructed of concrete masonry units shall be determined from Table 722.3.2. The rating shall be based on the equivalent thickness of the masonry and type of aggregate used."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.3.2 Minimum Equivalent Thickness (inches) of Bearing or Nonbearing Concrete Masonry Walls a, b, c, d"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Aggregate",
+          "Fire-Resistance Rating (hours)"
+        ],
+        [
+          "1/2",
+          "3/4",
+          "1",
+          "1 1/4",
+          "1 1/2",
+          "1 3/4",
+          "2",
+          "2 1/4",
+          "2 1/2",
+          "2 3/4",
+          "3",
+          "3 1/4",
+          "3 1/2",
+          "3 3/4",
+          "4"
+        ],
+        [
+          "Pumice or expanded slag",
+          "1.5",
+          "1.9",
+          "2.1",
+          "2.5",
+          "2.7",
+          "3.0",
+          "3.2",
+          "3.4",
+          "3.6",
+          "3.8",
+          "4.0",
+          "4.2",
+          "4.4",
+          "4.5",
+          "4.7"
+        ],
+        [
+          "Expanded shale, clay or slate",
+          "1.8",
+          "2.2",
+          "2.6",
+          "2.9",
+          "3.3",
+          "3.4",
+          "3.6",
+          "3.8",
+          "4.0",
+          "4.2",
+          "4.4",
+          "4.6",
+          "4.8",
+          "4.9",
+          "5.1"
+        ],
+        [
+          "Limestone, cinders or unexpanded slag",
+          "1.9",
+          "2.3",
+          "2.7",
+          "3.1",
+          "3.4",
+          "3.7",
+          "4.0",
+          "4.3",
+          "4.5",
+          "4.8",
+          "5.0",
+          "5.2",
+          "5.5",
+          "5.7",
+          "5.9"
+        ],
+        [
+          "Calcareous or siliceous gravel",
+          "2.0",
+          "2.4",
+          "2.8",
+          "3.2",
+          "3.6",
+          "3.9",
+          "4.2",
+          "4.5",
+          "4.8",
+          "5.0",
+          "5.3",
+          "5.5",
+          "5.8",
+          "6.0",
+          "6.2"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Values between those shown in the table can be determined by direct interpolation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Where combustible members are framed into the wall, the thickness of solid material between the end of each member and the opposite face of the wall, or between members set in from opposite sides, shall be not less than 93 percent of the thickness shown in the table."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Requirements of ASTM C 55, ASTM C 73, ASTM C 90 or ASTM C 744 shall apply."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Minimum required equivalent thickness corresponding to the hourly fire-resistance rating for units with a combination of aggregate shall be determined by linear interpolation based on the percent by volume of each aggregate used in manufacture."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170471",
+    "sequence": 92031,
+    "version": "1254"
+  }
+}

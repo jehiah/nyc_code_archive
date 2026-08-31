@@ -1,0 +1,79 @@
+{
+  "id": "administrative-code/23-806",
+  "code": "administrative code",
+  "cite": "23-806",
+  "citation": "NYC Admin. Code § 23-806",
+  "file": "title-23/chapter-8/23-806.json",
+  "heading": "Online payment grace period.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "23",
+      "heading": "Communications"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "City Websites"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For the purposes of this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Electronic system. The term \"electronic system\" means any website, network, online infrastructure or internally or externally accessible electronic systems constructed or maintained by or on behalf of the city."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Electronic system failure. The term \"electronic system failure\" means a malfunction, or unauthorized denial of service, in an electronic system that makes it impossible for one or more persons to make payments to a city agency."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "In the event that an electronic system failure disables, for 24 hours or more, an electronic system used by persons to make payments to an agency, such affected agency shall establish a 48-hour grace period after such system is restored, during which no late payment fees or interest will be incurred for any payment due in the time period during which such electronic system failure disabled such system, provided that if only certain persons owing payments to such affected agency are unable to make such payments due to an electronic system failure, such affected agency shall allow such persons to file claims to forgive late payment fees and interest accrued during such electronic system failure. Nothing in this section shall be construed to require such affected agency to establish a grace period in addition to any grace period separately required by law or rule unless an electronic system failure extends to or beyond the end of such separately required grace period."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "When an agency is required to establish a 48-hour grace period pursuant to this section, the agency head shall have the discretion to extend such grace period to a period not exceeding seven days; provided that for mayoral agencies such discretion shall be exercised by the mayor; and further provided that for boards and commissions such discretion shall be exercised by the chair of such board or commission."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2021,
+      "number": 106,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-02-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 106,
+          "state": false
+        },
+        "date": "2021-10-10",
+        "effective": "2022-02-07"
+      }
+    ],
+    "note": "(L.L. 2021/106, 10/10/2021, eff. 2/7/2022)"
+  },
+  "source": {
+    "file": "0-0-0-42808.xml",
+    "record_id": "0-0-0-124403",
+    "sequence": 55272,
+    "version": "1009"
+  }
+}

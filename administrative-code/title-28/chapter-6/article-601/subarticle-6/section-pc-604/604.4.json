@@ -1,0 +1,154 @@
+{
+  "id": "administrative-code/604.4",
+  "code": "administrative code",
+  "cite": "604.4",
+  "citation": "NYC Admin. Code § 604.4",
+  "file": "title-28/chapter-6/article-601/subarticle-6/section-pc-604/604.4.json",
+  "heading": "Maximum flow and water consumption.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "6",
+      "heading": "Water Supply and Distribution"
+    },
+    {
+      "level": "section",
+      "designator": "PC 604",
+      "heading": "Design of Building Water Distribution System"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The maximum water consumption flow rates and quantities for all plumbing fixtures and fixture fittings shall be in accordance with Table 604.4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Blowout design water closets having a water consumption not greater than 3 1/2 gallons (13 L) per flushing cycle."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Vegetable sprays."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Clinical sinks having a water consumption not greater than 4 1/2 gallons (17 L) per flushing cycle."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Service sinks."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Emergency showers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 604.4 Maximum Flow Rates and Consumption for Plumbing Fixtures and Fixture Fittings"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Plumbing Fixture or Fixture Fitting",
+          "Maximum Flow Rate or Quantity b"
+        ],
+        [
+          "Lavatory, private",
+          "1.5 gpm at 60 psi"
+        ],
+        [
+          "Lavatory, public (metering)",
+          "0.25 gallon per metering cycle"
+        ],
+        [
+          "Lavatory, public (other than metering)",
+          "0.5 gpm at 60 psi"
+        ],
+        [
+          "Shower head a",
+          "2.0 gpm at 80 psi d"
+        ],
+        [
+          "Sink faucet",
+          "2.2 gpm at 60 psi"
+        ],
+        [
+          "Urinal",
+          "0.5 gallon per flushing cycle"
+        ],
+        [
+          "Water closet",
+          "1.28 gallons per flushing cycle or equivalent dual flush c"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 gallon = 3.785 L, 1 gallon per minute = 3.785 L/m, 1 pound per square inch = 6.895 kPa."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A hand-held shower spray or body spray is a shower head."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Consumption tolerances shall be determined from referenced standards."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A dual flush water closet where one third of the sum of the high flush volume plus twice the low flush volume is less than or equal to 1.28 gallons per flush."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The total flow of all shower heads in each shower compartment or bathing unit, in residential occupancies, shall be limited to 3 gpm operating simultaneously."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-161979",
+    "sequence": 83425,
+    "version": "1254"
+  }
+}

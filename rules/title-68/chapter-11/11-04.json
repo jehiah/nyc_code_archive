@@ -1,0 +1,81 @@
+{
+  "id": "rules/68/11-04",
+  "code": "rules",
+  "cite": "11-04",
+  "citation": "68 RCNY § 11-04",
+  "file": "title-68/chapter-11/11-04.json",
+  "heading": "Calculation of Monthly Pathway Home Payments to Host Families.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "Pathway Home"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Except as provided in subdivisions (b) and (c) of this section or where the host family has requested to receive a lower monthly payment, HRA shall pay the host family for up to one year for as long as the household continues to reside in the residence in accordance with the Pathway Home maximum monthly rent amounts published on HRA’s website."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Where the primary occupant receives PA, the Pathway Home payments shall not exceed the difference between the primary occupant's payment obligation for the residence and the primary occupant's shelter allowance under Section 352.3 of Title 18 of the New York Codes, Rules and Regulations at the time of the effective date of the household's lease or rental agreement."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Where the host family resides in a rent-stabilized apartment, the Pathway Home payments shall not exceed what the household's proportionate share of the rent would be under Section 2525.7 of Title 9 of the New York Code of Rules and Regulations. Where the host family resides in a rent-controlled apartment, the Pathway Home payments shall not exceed the amount the primary tenant is being charged by the landlord."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-09-13",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-10-16",
+        "effective": "2018-11-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-08-14",
+        "effective": "2025-09-13"
+      }
+    ],
+    "note": "(Added City Record 10/16/2018, eff. 11/15/2018; amended City Record 8/14/2025, eff. 9/13/2025)"
+  },
+  "source": {
+    "file": "0-0-0-144707.xml",
+    "record_id": "0-0-0-110728",
+    "sequence": 114410,
+    "version": "1216"
+  }
+}

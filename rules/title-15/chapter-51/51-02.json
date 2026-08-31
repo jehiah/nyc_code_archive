@@ -1,0 +1,77 @@
+{
+  "id": "rules/15/51-02",
+  "code": "rules",
+  "cite": "51-02",
+  "citation": "15 RCNY § 51-02",
+  "file": "title-15/chapter-51/51-02.json",
+  "heading": "Best Available Retrofit Technology in Heavy Duty Trade Waste Hauling Vehicles.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "51",
+      "heading": "[Retrofit Technology in Heavy Duty Trade Waste Hauling Vehicles]"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Pursuant to § 24-163.11 of the Administrative Code, any heavy duty trade waste hauling vehicle shall use the BART as defined in 15 RCNY § 51-01. Owners and operators of these vehicles shall consult the EPA and CARB verified lists at https://www.epa.gov/verified-diesel-tech/verified-technologies-list-clean-diesel and https://www.arb.ca.gov/diesel/verdev/vt/cvt.htm."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-08-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-07-10",
+        "effective": "2018-08-09"
+      }
+    ],
+    "note": "(Added City Record 7/10/2018, eff. 8/9/2018)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-163.11"
+    },
+    {
+      "code": "rules",
+      "cite": "51-01"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "https://www.epa.gov/verified-diesel-tech/verified-technologies-list-clean-diesel"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "https://www.arb.ca.gov/diesel/verdev/vt/cvt.htm"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-108394.xml",
+    "record_id": "0-0-0-108416",
+    "sequence": 36446,
+    "version": "954"
+  }
+}

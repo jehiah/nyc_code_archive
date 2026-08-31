@@ -1,0 +1,172 @@
+{
+  "id": "administrative-code/2304.6.1",
+  "code": "administrative code",
+  "cite": "2304.6.1",
+  "citation": "NYC Admin. Code § 2304.6.1",
+  "file": "title-28/chapter-7/article-701/subarticle-23/section-bc-2304/2304.6.1.json",
+  "heading": "Wood structural panel sheathing.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "23",
+      "heading": "Wood"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2304",
+      "heading": "General Construction Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where wood structural panel sheathing is used as the exposed finish on the outside of exterior walls, it shall have an exterior exposure durability classification. Where wood structural panel sheathing is used elsewhere, but not as the exposed finish, it shall be of a type manufactured with exterior glue (Exposure 1 or Exterior). Wood structural panel sheathing, connections and framing spacing shall be in accordance with Table 2304.6.1 for the applicable wind speed and exposure category where used in enclosed buildings with a mean roof height not greater than 30 feet (9144 mm) and a topographic factor (K zt ) of 1.0."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2304.6.1 Maximum Allowable Stress Design Wind Speed V asd Permitted for Wood Structural Panel Wall Sheathing Used to Resist Wind Pressures a, b, c"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Minimum Nail",
+          "Minimum Wood Structural Panel Span Rating",
+          "Minimum Nominal Panel Thickness (inches)",
+          "Maximum Wall Stud Spacing (inches)",
+          "Panel Nail Spacing",
+          "Maximum Allowable Stress Design Wind Speed, V asd d (mph)"
+        ],
+        [
+          "Size",
+          "Penetration (inches)",
+          "Edges (inches o.c.)",
+          "Field (inches o.c.)",
+          "Wind exposure category"
+        ],
+        [
+          "B",
+          "C",
+          "D"
+        ],
+        [
+          "6d common (2.0\" × 0.113\")",
+          "1.5",
+          "24/0",
+          "3/8",
+          "16",
+          "6",
+          "12",
+          "110",
+          "90",
+          "85"
+        ],
+        [
+          "24/16",
+          "7/16",
+          "16",
+          "6",
+          "12",
+          "110",
+          "100",
+          "90"
+        ],
+        [
+          "6",
+          "150",
+          "125",
+          "110"
+        ],
+        [
+          "8d common (2.5\" × 0.131\")",
+          "1.75",
+          "24/16",
+          "7/16",
+          "16",
+          "6",
+          "12",
+          "130",
+          "110",
+          "105"
+        ],
+        [
+          "6",
+          "150",
+          "125",
+          "110"
+        ],
+        [
+          "24",
+          "6",
+          "12",
+          "110",
+          "90",
+          "85"
+        ],
+        [
+          "6",
+          "110",
+          "90",
+          "85"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 mile per hour = 0.447 m/s."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Panel strength axis shall be parallel or perpendicular to supports. Three-ply plywood sheathing with studs spaced more than 16 inches on center shall be applied with panel strength axis perpendicular to supports."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The table is based on wind pressures acting toward and away from building surfaces in accordance with Section 30.6 of ASCE 7. Lateral requirements shall be in accordance with Section 2305 or 2308."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Wood structural panels with span ratings of wall-16 or wall-24 shall be permitted as an alternative to panels with a 24/0 span rating. Plywood siding rated 16 on center or 24 on center shall be permitted as an alternative to panels with a 24/16 span rating. Wall-16 and plywood siding 16 on center shall be used with studs spaced not more than 16 inches on center."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "V asd shall be determined in accordance with Section 1609.3.1."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-181739",
+    "sequence": 103482,
+    "version": "1254"
+  }
+}

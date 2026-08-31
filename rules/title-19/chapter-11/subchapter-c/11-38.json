@@ -1,0 +1,84 @@
+{
+  "id": "rules/19/11-38",
+  "code": "rules",
+  "cite": "11-38",
+  "citation": "19 RCNY § 11-38",
+  "file": "title-19/chapter-11/subchapter-c/11-38.json",
+  "heading": "Determination of Business and Investment Capital.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "General Corporation Tax"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Computation of Tax"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "(§ 11-604(2), Administrative Code.)"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The amount of the business capital of the taxpayer is determined by taking the total average fair market value, during the period covered by the report, of all the assets of the taxpayer which constitute business capital, less certain current liabilities (19 RCNY § 11-36 \"investment capital,\" supra)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The amount of the investment capital of the taxpayer is determined as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "ascertain the average value of each item of investment capital (including cash, where the election described in paragraph (2) of subdivision (a) of 19 RCNY § 11-37 is made);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "ascertain the net value of each such item by subtracting from the average value of each such item average liabilities that are directly or indirectly attributable to that item; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "add the net values so arrived at. The average value of a marketable security included in investment capital is its average fair market value, and the average value of an item of investment capital that is not a marketable security is the average value shown (or which should have been shown, if not so shown) on the books and records of the taxpayer in accordance with generally accepted accounting principles."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-604"
+    },
+    {
+      "code": "rules",
+      "cite": "11-36"
+    },
+    {
+      "code": "rules",
+      "cite": "11-37"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-36570.xml",
+    "record_id": "0-0-0-36911",
+    "sequence": 44154,
+    "version": "3"
+  }
+}

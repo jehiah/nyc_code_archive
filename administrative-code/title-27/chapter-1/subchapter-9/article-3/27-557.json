@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/27-557",
+  "code": "administrative code",
+  "cite": "27-557",
+  "citation": "NYC Admin. Code § 27-557",
+  "file": "title-27/chapter-1/subchapter-9/article-3/27-557.json",
+  "heading": "Floor live loads.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Loads"
+    },
+    {
+      "level": "article",
+      "designator": "3",
+      "heading": "Live Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Uniformly distributed live loads. The minimum design values established in reference standard RS 9-2 for various occupancies or uses shall be used subject to the provisions of subdivision (d) of this section. Where the occupancy or use of a space does not conform to any of those listed, the design load shall be determined by the architect or engineer subject to approval by the commissioner."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Concentrated live loads."
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "The building framing shall be capable of supporting the concentrated live loads established in reference standard RS 9-2, placed so as to produce maximum stress."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Floors that support any items of machinery, electrical or mechanical equipment, or other concentrated live load in excess of one thousand pounds (including the weights of pads or bases) shall be designed to support such weight as a concentrated load or group of concentrated loads."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Nonconcurrence."
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "When a concentrated live load is present, the uniformly distributed load may be considered to be omitted in the area occupied by the concentrated load."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Where reference standard RS 9-2 indicates that the concentrated live load is nonconcurrent with the uniform live load, it may be assumed that the total concentrated load is to be omitted when the uniform load is present and that the total uniform load is to be omitted when the concentrated load is present."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "Conformance. For purposes of determining that the magnitude of the actual live load conforms to or is less than the minimum design live load established in this section, the actual uniform live load shall be approximated by averaging the total load actually applied over a rectangular area of one hundred fifty square feet having no side less than eight feet."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-50630",
+    "sequence": 64893,
+    "version": "3"
+  }
+}

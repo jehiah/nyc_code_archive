@@ -1,0 +1,101 @@
+{
+  "id": "administrative-code/412.3.1",
+  "code": "administrative code",
+  "cite": "412.3.1",
+  "citation": "NYC Admin. Code § 412.3.1",
+  "file": "title-28/chapter-7/article-701/subarticle-4/section-bc-412/412.3.1.json",
+  "heading": "Type of construction.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Special Detailed Requirements Based on Use and Occupancy"
+    },
+    {
+      "level": "section",
+      "designator": "BC 412",
+      "heading": "Aircraft-Related Occupancies"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Airport traffic control towers shall be constructed to comply with the height limitations of Table 412.3.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 412.3.1 Height Limitations for Airport Traffic Control Towers"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Construction",
+          "Height a (feet)"
+        ],
+        [
+          "IA",
+          "Unlimited"
+        ],
+        [
+          "IB",
+          "240"
+        ],
+        [
+          "IIA",
+          "100"
+        ],
+        [
+          "IIB",
+          "85"
+        ],
+        [
+          "IIIA",
+          "65"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 square foot = 0.0929 m 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Height to be measured from grade plane to cab floor."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-167513",
+    "sequence": 89037,
+    "version": "1254"
+  }
+}

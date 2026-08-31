@@ -1,0 +1,266 @@
+{
+  "id": "administrative-code/27-588",
+  "code": "administrative code",
+  "cite": "27-588",
+  "citation": "NYC Admin. Code § 27-588",
+  "file": "title-27/chapter-1/subchapter-10/article-1/27-588.json",
+  "heading": "Use of used and unidentified materials.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "10",
+      "heading": "Structural Work"
+    },
+    {
+      "level": "article",
+      "designator": "1",
+      "heading": "Scope and General Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The utilization of used materials and unidentified or ungraded materials shall be limited to non-structural elements, except:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Such materials (or elements) may be reused, or continued in use, at stress levels to which the materials or elements were subjected in the previous construction, or at load capacity as demonstrated by load test procedures as described in subdivision (a) of section 27-599 of article three of this subchapter."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Unidentified materials may be graded by the recovery and test of representative samples, or by other means satisfactory to the commissioner."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Used materials shall be considered to be graded where the grade is clearly indicated on the approved plans for the existing construction and may be used at the allowable stress levels for that grade of like material as established in the building code in force at the time the plans for the existing construction were approved."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "TABLE 10-1 Inspection of Materials and Assemblies"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Materials",
+          "Elements That Shall Be Subject to Controlled Inspection a, b, d",
+          "Elements That Are Not Subject to Controlled Inspection a, c, d"
+        ],
+        [
+          "Steel",
+          "None",
+          "All structural elements and connections"
+        ],
+        [
+          "Concrete",
+          "Materials for all structural elements proportioned on the basis of calculated stresses seventy per cent or greater, of basic allowable values. See article five for specific requirements relating to \"quality control of materials and batching.\"",
+          "(1) All materials for structural elements proportioned on the basis of calculated stresses less than seventy per cent of basic allowable values.(2) Concrete materials for:(a) Short span floor and roof construction proportioned as per section 27-610.(b) Walls and footings for buildings in occupancy group J-3.(3) Metal reinforcement."
+        ],
+        [
+          "Aluminum",
+          "None",
+          "All structural elements and connections."
+        ],
+        [
+          "Wood",
+          "None",
+          "All structural elements and connections."
+        ],
+        [
+          "Reinforced gypsum concrete",
+          "None",
+          "All structural elements."
+        ],
+        [
+          "Masonry",
+          "None",
+          "All structural elements."
+        ],
+        [
+          "Other",
+          "Requirements as may be established in other subchapters of this code or by the commissioner."
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Notes for Table 10-1:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "a For general provisions relating to inspection see section 27-132."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b All structural materials and assemblies subject to controlled inspection shall be tested and/or inspected at their place of manufacture and evidence of compliance with the provisions of this subchapter shall be provided as stipulated in articles four through twelve."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "c Mill, manufacturer's and supplier's inspection and test reports will be accepted as evidence of compliance with the provisions of this code for all structural materials and assemblies not subject to controlled inspection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d Basic allowable stress values as referenced herein shall denote allowable stress value without increase for infrequent stress conditions as established in this code or in the applicable reference standard for the material or element in its proposed use."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "TABLE 10-2 Inspection of Methods of Construction"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Materials",
+          "Operations on Structural Elements That Shall Be Subject to Controlled Inspection a, b, d",
+          "Operations on Structural Elements That Are Not Subject to Controlled Inspection a, c, d"
+        ],
+        [
+          "Steel",
+          "(1) Welding operations and the tensioning of high strength bolts in connections where the calculated stresses in the welds or bolts are fifty per cent or more of basic allowable values.",
+          "(1) Welding operations and the tensioning of high strength bolts in connections where the calculated stresses in the welds or bolts are less than fifty per cent of basic allowable values."
+        ],
+        [
+          "",
+          "(2) Connection of fittings to wire cables for suspended structures, except where cables together with their attached fittings are proof-loaded to not less than fifty-five per cent of ultimate capacity.",
+          "(2) All other fabrication and erection operations not designated for controlled inspection."
+        ],
+        [
+          "Concrete",
+          "Except for those operations specifically designated in this table are not subject to controlled inspection, for all concrete, the operations described in subdivision (a) of section 27-607 shall be subject to controlled inspection.",
+          "(1) All operations relating to the construction of members and assemblies (other than pre-stressed members) which involve the placement of a total of less than fifty cubic yards of concrete and wherein said concrete is used at levels of calculated stress seventy per cent or less of basic allowable values."
+        ],
+        [
+          "(2) Placing and curing of concrete for all:(a) Short span floor and roof construction as per section 27-610(b) Walls and footings for buildings in occupancy group J-3."
+        ],
+        [
+          "(3) Size and location of reinforcement for walls and footings for buildings in occupancy group J-3.(4) All other operations not described in subdivision (a) of section 27-607."
+        ],
+        [
+          "Aluminum",
+          "Welding operations in connections where the calculated stresses in the welds are fifty per cent or more of the basic allowable values.",
+          "(1) Welding operations in connections where the calculated stresses in the welds are less than fifty per cent of basic allowable values."
+        ],
+        [
+          "(2) All other fabrication and erection operations not designated for controlled inspection."
+        ],
+        [
+          "Wood",
+          "Fabrication of glued-laminated assemblies and of plywood components.",
+          "All other operations not designated for controlled inspection."
+        ],
+        [
+          "Reinforced Gypsum Concrete",
+          "None",
+          "All operations incident to the fabrication and placement of structural elements."
+        ],
+        [
+          "Reinforced Masonry",
+          "(1) Fabrication of prefabricated units.",
+          "(1) All masonry work for buildings in occupancy group J-3."
+        ],
+        [
+          "(2) Placement and bedding of units; sizes of members, including thickness of walls and wythes; sizes of columns; the size and position of reinforcement, in place, and provisions for curing and protection against freezing for all reinforced masonry construction unless such operations are specifically not designated for controlled inspection.",
+          "(2) All mixing of mortar."
+        ],
+        [
+          "(3) All other operations not designated for controlled inspection."
+        ],
+        [
+          "Unreinforced Masonry",
+          "Placement and bedding of units and sizes of members including thickness of walls and wythes; sizes of columns; cleanouts; and provisions for curing and protection against freezing for all masonry construction proportioned on the basis of structural analysis as described in section four of reference standard RS 10-1B, unless such operations are specifically not designated for controlled inspection.",
+          "(1) All masonry work for buildings in occupancy group J-3."
+        ],
+        [
+          "(2) All mixing of mortar."
+        ],
+        [
+          "(3) All other operations not designated for controlled inspection."
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Notes for Table 10-2:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "a For general provisions relating to inspection see section 27-132."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b All construction operations designated for controlled inspection shall be inspected by the architect or engineer designated for controlled inspection during the performance of such operation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "c Certification by the fabricator or erector, as applicable, will be accepted as evidence of compliance with the provisions of this code for all construction operations not subject to controlled inspection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d Basic allowable stress values as referenced herein shall denote allowable stress value without increase for infrequent stress conditions as established in this code or in the applicable reference standard for the material or element in its proposed use."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1995/017."
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-599"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-610"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-132"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-607"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-50797",
+    "sequence": 65061,
+    "version": "3"
+  }
+}

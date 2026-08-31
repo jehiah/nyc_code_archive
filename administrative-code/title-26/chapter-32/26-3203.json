@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/26-3203",
+  "code": "administrative code",
+  "cite": "26-3203",
+  "citation": "NYC Admin. Code § 26-3203",
+  "file": "title-26/chapter-32/26-3203.json",
+  "heading": "Penalties.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "26",
+      "heading": "Housing and Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "32",
+      "heading": "Requirements for Booking Services with Respect to Short-Term Rentals"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For each transaction in which a booking service charges, collects or receives a fee, directly or indirectly, for activity described in the definition of booking service in relation to a short-term rental in violation of subdivision a of section 26-3202, such booking service shall be liable for a civil penalty of not more than $1,500; provided that if such booking service can establish the amount of such fee, such civil penalty shall be not more than three times such fee."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "If a booking service fails to provide information in compliance with subdivision b of section 26-3202, such booking service shall be liable for a civil penalty to be assessed once per reporting period for each transaction the booking service has failed to report. The civil penalty shall not be more than the greater of $1,500 or the total fees collected during the preceding year by the booking service for transactions related to the registration number or uniform resource locater."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Civil penalties for violations of this chapter and rules of the administering agency promulgated pursuant to this chapter may be recovered in proceedings before an administrative tribunal within the jurisdiction of the office of administrative trials and hearings in accordance with the rules of such tribunal or in an action in a court of competent jurisdiction. Notices of violation, administrative summonses and appearance tickets for violations may be issued by officers and employees of the administering agency or other city agencies designated by such administering agency."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The administering agency shall be authorized to conduct investigations, to issue subpoenas, to receive evidence, to hear complaints regarding activities subject to this section, to hold public hearings, to take testimony and to promulgate, amend and modify procedures and practices governing such proceedings."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2022,
+      "number": 18,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-05-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2022,
+          "number": 18,
+          "state": false
+        },
+        "date": "2022-01-09",
+        "effective": "2023-05-09"
+      }
+    ],
+    "note": "(L.L. 2022/018, 1/9/2022, eff. 5/9/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "26-3202"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-137273.xml",
+    "record_id": "0-0-0-137347",
+    "sequence": 62092,
+    "version": "1117"
+  }
+}

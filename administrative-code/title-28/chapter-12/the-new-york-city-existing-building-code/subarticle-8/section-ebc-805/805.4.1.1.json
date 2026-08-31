@@ -1,0 +1,106 @@
+{
+  "id": "administrative-code/805.4.1.1",
+  "code": "administrative code",
+  "cite": "805.4.1.1",
+  "citation": "NYC Admin. Code § 805.4.1.1",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-8/section-ebc-805/805.4.1.1.json",
+  "heading": "Required number of exits and exit access doorways in prior code buildings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "8",
+      "heading": "Alterations – Level 1"
+    },
+    {
+      "level": "section",
+      "designator": "EBC 805",
+      "heading": "Means of Egress"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "In any work areas in prior code buildings, all rooms and spaces having an occupant load not greater than specified in Table 805.4.1.1 shall be permitted to have 1 exit access doorway. In work areas in prior code buildings, rooms and spaces having an occupant load greater than specified by Table 805.4.1.1 shall have a minimum of 2 exit access doorways."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 805.4.1.1 Maximum Occupant Load for Spaces with One Exit Access Door in Prior Code Buildings"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "OCCUPANCY GROUP CLASSIFICATION",
+          "MAXIMUM OCCUPANT LOAD WITH 1 EXIT ACCESS DOOR"
+        ],
+        [
+          "H",
+          "10"
+        ],
+        [
+          "S",
+          "50"
+        ],
+        [
+          "M",
+          "74"
+        ],
+        [
+          "F",
+          "50"
+        ],
+        [
+          "B",
+          "74"
+        ],
+        [
+          "A",
+          "74"
+        ],
+        [
+          "E",
+          "74"
+        ],
+        [
+          "I-1, I-2, I-3, I-4",
+          "15"
+        ],
+        [
+          "R-1, R-2, R-3",
+          "20"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-241970",
+    "sequence": 127276,
+    "version": "2416"
+  }
+}

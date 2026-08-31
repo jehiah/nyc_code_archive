@@ -1,0 +1,144 @@
+{
+  "id": "administrative-code/3-119.3",
+  "code": "administrative code",
+  "cite": "3-119.3",
+  "citation": "NYC Admin. Code § 3-119.3",
+  "file": "title-3/chapter-1/subchapter-1/3-119.3.json",
+  "heading": "Study on notification of public assistance eligibility.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Elected officials"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Mayor"
+    },
+    {
+      "level": "subchapter",
+      "designator": "1",
+      "heading": "[No Title]"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For the purposes of this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Notice. The term \"notice\" means a written communication sent through the mail or by electronic means."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Public assistance. The term \"public assistance\" means all forms of public benefits provided by the federal government, state of New York, or city of New York for which an individual may apply through the city including but not limited to: cash assistance; the home energy assistance program; medicaid; rent increase exemptions; child care subsidies; and the supplemental nutrition assistance program."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Renewal. The term \"renewal\" means the automatic or affirmative act of recertifying or re-applying for public assistance, as may be required on a periodic basis, for an individual already receiving such public assistance."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "City administrative data. The term \"administrative data\" means data, including but not limited to individually identifiable data, that is maintained in databases managed by the city of New York, including but not limited to those maintained by the department of social services, the department of finance, the administration for children's services, the department of small business services and the department of housing preservation and development."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Office. The term \"office\" means the office of operations established pursuant to section 15 of the charter or any other office or agency designated by the mayor."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "By December 31, 2018, the office, in collaboration with relevant agencies, shall complete a study regarding the feasibility and cost to the city of utilizing city administrative data to identify individuals who are likely eligible for public assistance and providing notice to such individuals of their likely eligibility. Such study shall include, but need not be limited to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Assessing the city's technical ability to collect, disclose, and electronically transmit city administrative data, in a manner that complies with applicable law and city and agency policies, including data provided by every individual who submits an application for public assistance or is in receipt of public assistance, in order to determine likely qualification for additional public assistance using eligibility screening tool(s);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Identifying and assessing the means available to provide notice to an individual of any public assistance or additional public assistance for which an the individual may qualify. Such notice may include a copy of the relevant applications and instructions on how to apply for such public assistance. In instances where public assistance may be applied for or renewed online, the office shall consider how notice may include a link to access the application or renewal online, and the option for individuals to decline receiving applications or renewals in paper form;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Assessing the technical ability to provide pre-filled applications with information obtained from an individual's initial public assistance application or other existing city administrative data, in a manner that complies with applicable law and city and agency policies, such assessment considering: (i) renewal applications where an individual is already receiving such public assistance, (ii) in instances where public assistance may be applied for or renewed online, how an individual may be provided with a link to securely access the applicable public benefit application online that has been pre-filled with information obtained from such individual's last public benefit application along with instructions, and (iii) the implications of enabling individuals to decline receiving applications or renewals in paper form;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Considering the implications of notifying individuals of their likely eligibility for certain public assistance benefits that, if claimed, may affect their eligibility for existing or other public assistance benefits;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Identifying additional options for the city to provide individuals with assistance in completing public assistance applications, including but not limited to online, over the phone through 311 and at a city agency accepting public assistance applications."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2021/046."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2018,
+      "number": 60,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": {
+      "type": "local law",
+      "year": 2021,
+      "number": 46,
+      "state": false
+    },
+    "repealed": false,
+    "effective": "2022-01-20",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 60,
+          "state": false
+        },
+        "date": "2018-01-19",
+        "effective": "2018-01-19"
+      },
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 46,
+          "state": false
+        },
+        "date": "2021-04-25",
+        "effective": "2022-01-20"
+      }
+    ],
+    "note": "(L.L. 2018/060, 1/19/2018, eff. 1/19/2018; renumbered from former § 3-120, L.L. 2021/046, 4/25/2021, eff. 1/20/2022)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "15"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-108.xml",
+    "record_id": "0-0-0-402",
+    "sequence": 336,
+    "version": "911"
+  }
+}

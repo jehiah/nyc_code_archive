@@ -1,0 +1,169 @@
+{
+  "id": "rules/16/20-56",
+  "code": "rules",
+  "cite": "20-56",
+  "citation": "16 RCNY § 20-56",
+  "file": "title-16/chapter-20/subchapter-d/20-56.json",
+  "heading": "Telematics Systems in Commercial Waste Vehicles",
+  "path": [
+    {
+      "level": "title",
+      "designator": "16",
+      "heading": "Department of Sanitation"
+    },
+    {
+      "level": "chapter",
+      "designator": "20",
+      "heading": "Commercial Waste Zones"
+    },
+    {
+      "level": "subchapter",
+      "designator": "D",
+      "heading": "Safety Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "An awardee must ensure that each commercial waste vehicle is equipped with a telematics system that meets the requirements of this section and such other specifications as set forth in the awardee's agreement with the Department. Such system must be approved by the Department prior to the implementation start date of the zone in which such vehicle is authorized to operate pursuant to such agreement, or prior to the date that the vehicle is first used as a commercial waste vehicle, whichever is later. Such system must also be approved prior to the date the vehicle is returned to use as a commercial waste vehicle following any replacement of or material alterations to such system."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The telematics system must transmit vehicle location information to both the awardee and the Department in real time, via cellular connection. Awardees must also make vehicle location information available to the Department upon request."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The telematics system must transmit in real time via cellular connection the following information to the awardee and the Department:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Vehicle speed;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Each instance when the vehicle travels at a speed above the applicable speed limit;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Each instance of sudden acceleration by the vehicle;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Each instance when the vehicle engages in a hard stop;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Vehicle miles traveled; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Odometer readings."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "On a monthly basis, the awardee must submit to the Department the information collected pursuant to paragraphs two through six of subdivision c of this section for each commercial waste vehicle, disaggregated by vehicle and, where applicable, by zone, for the previous month."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The awardee must ensure that the telematics system installed in each commercial waste vehicle is constantly maintained and is in good working order."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "(1) If any material feature of the telematics system is not functioning, an incident report must be filed by the designated carter with the Department within two hours following the discovery of the malfunction or at such time as the designated carter reasonably should have known of the malfunction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If any material feature of the telematics system of a commercial waste vehicle is not functioning, the commercial waste vehicle must not operate for more than 7 days following the start of the malfunction or the timely filing of an incident report, whichever is later, until the system is repaired. Any commercial waste vehicle in which there is a malfunction of a material feature of the telematics system more than once in a 30 day period shall be removed from service immediately until the system is repaired."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "During the period the telematics system is malfunctioning and the commercial waste vehicle is permitted by this subdivision to operate, the vehicle operator or operators must record the following trip record information by hand at the end of each route:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Vehicle miles traveled;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Route start and stop locations; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "A list of stops on each route."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "In the case of a partial malfunction of the telematics system, the information required pursuant to paragraph 3 of this subdivision need not be recorded by hand if the telematics system is capable of collecting and transmitting such data in real time in accordance with subdivision b of this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Trip records required pursuant to paragraph 3 of this subdivision must be submitted to the Department in the monthly report required pursuant to subdivision d of this section."
+    }
+  ],
+  "notes": [
+    "* Editor's note: For specific effective date provisions, see the editor's note at 16 RCNY Ch. 20."
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-07-26",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-11-16",
+        "effective": "2021-12-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-06-26",
+        "effective": "2024-07-26"
+      }
+    ],
+    "note": "(Added City Record 11/16/2021, eff. 12/16/2021*; amended City Record 6/26/2024, eff. 7/26/2024)"
+  },
+  "source": {
+    "file": "0-0-0-130034.xml",
+    "record_id": "0-0-0-130568",
+    "sequence": 39752,
+    "version": "2126"
+  }
+}

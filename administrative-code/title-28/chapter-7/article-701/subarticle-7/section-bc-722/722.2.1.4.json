@@ -1,0 +1,233 @@
+{
+  "id": "administrative-code/722.2.1.4",
+  "code": "administrative code",
+  "cite": "722.2.1.4",
+  "citation": "NYC Admin. Code § 722.2.1.4",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.2.1.4.json",
+  "heading": "Walls with gypsum wallboard or plaster finishes.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The fire-resistance rating of cast-in-place or precast concrete walls with finishes of gypsum wallboard or plaster applied to one or both sides shall be permitted to be calculated in accordance with the provisions of this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.2.1.4(1) Multiplying Factor for Finishes on Nonfire-Exposed Side of Wall"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Finish Applied to Concrete or Concrete Masonry Wall",
+          "Type of Aggregate Used in Concrete or Concrete Masonry"
+        ],
+        [
+          "Concrete: siliceous or carbonate Concrete Masonry: siliceous or carbonate; solid clay brick",
+          "Concrete: sand- lightweight Concrete Masonry: clay tile; hollow clay brick; concrete masonry units of expanded shale and <20% sand",
+          "Concrete: lightweight Concrete Masonry: concrete masonry units of expanded shale, expanded clay, expanded slag, or pumice < 20% sand",
+          "Concrete Masonry: concrete masonry units of expanded slag, expanded clay, or pumice"
+        ],
+        [
+          "Portland cement-sand plaster",
+          "1.00",
+          "0.75 a",
+          "0.75 a",
+          "0.50 a"
+        ],
+        [
+          "Gypsum-sand plaster",
+          "1.25",
+          "1.00",
+          "1.00",
+          "1.00"
+        ],
+        [
+          "Gypsum-vermiculite or perlite plaster",
+          "1.75",
+          "1.50",
+          "1.25",
+          "1.25"
+        ],
+        [
+          "Gypsum wallboard",
+          "3.00",
+          "2.25",
+          "2.25",
+          "2.25"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For Portland cement-sand plaster 5/8 inch or less in thickness and applied directly to the masonry on the nonfire-exposed side of the wall, the multiplying factor shall be 1.00."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.2.1.4(2) Time Assigned to Finish Materials on Fire-Exposed Side of Wall"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Finish Description",
+          "Time (minute)"
+        ],
+        [
+          "Gypsum wallbound",
+          ""
+        ],
+        [
+          "3/8 inch",
+          "10"
+        ],
+        [
+          "1/2 inch",
+          "15"
+        ],
+        [
+          "5/8 inch",
+          "20"
+        ],
+        [
+          "2 layers of 3/8 inch",
+          "25"
+        ],
+        [
+          "1 layer of 3/8 inch, 1 layer of 1/2 inch",
+          "35"
+        ],
+        [
+          "2 layers of 1/2 inch",
+          "40"
+        ],
+        [
+          "Type X gypsum wallboard",
+          ""
+        ],
+        [
+          "1/2 inch",
+          "25"
+        ],
+        [
+          "5/8 inch",
+          "40"
+        ],
+        [
+          "Portland cement-sand plaster applied directly to concrete masonry",
+          "See Note a"
+        ],
+        [
+          "Portland cement-sand plaster on metal lath",
+          ""
+        ],
+        [
+          "3/4 inch",
+          "20"
+        ],
+        [
+          "7/8 inch",
+          "25"
+        ],
+        [
+          "1 inch",
+          "30"
+        ],
+        [
+          "Gypsum sand laster on 3/8-inch gypsum lath",
+          ""
+        ],
+        [
+          "1/2 inch",
+          "35"
+        ],
+        [
+          "5/8 inch",
+          "40"
+        ],
+        [
+          "3/4 inch",
+          "50"
+        ],
+        [
+          "Gypsum sand plaster on metal lath",
+          ""
+        ],
+        [
+          "3/4 inch",
+          "50"
+        ],
+        [
+          "7/8 inch",
+          "60"
+        ],
+        [
+          "1 inch",
+          "80"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The actual thickness of portland cement-sand plaster, provided it is 5/8 inch or less in thickness, shall be permitted to be included in determining the equivalent thickness of the masonry for use in Table 722.3.2."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170329",
+    "sequence": 91889,
+    "version": "1254"
+  }
+}

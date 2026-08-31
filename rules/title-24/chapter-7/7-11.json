@@ -1,0 +1,83 @@
+{
+  "id": "rules/24/7-11",
+  "code": "rules",
+  "cite": "7-11",
+  "citation": "24 RCNY § 7-11",
+  "file": "title-24/chapter-7/7-11.json",
+  "heading": "Acceptance of Proof of Correction for Eligible First-Time Violations.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Adjudicatory Hearings and Violation Fines and Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Department must accept proof of correction if it determines that the proof is adequately documented and submitted timely in accordance with 24 RCNY § 7-10. Acceptance of proof of correction constitutes a cure and an admission of the violation for all purposes, except as provided in subdivision (b) of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A first-time violation whose proof of correction has been accepted by the Department will not be subject to a civil penalty."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The determination of whether a violation is a first-time violation shall be based solely on the records of the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The Department may require further documentation in addition to the proof of correction and may inspect the establishment or take any other action as it deems necessary before acceptance or rejection of such proof."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Nothing in this Chapter limits the authority of the Department to conduct other inspections or take any other action it deems necessary to enforce any provision of law within the jurisdiction of the Department."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-03",
+        "effective": "2023-03-05"
+      }
+    ],
+    "note": "(Added City Record 2/3/2023, eff. 3/5/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "7-10"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42685.xml",
+    "record_id": "0-0-0-136888",
+    "sequence": 51910,
+    "version": "2381"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "rules/15/51-04",
+  "code": "rules",
+  "cite": "51-04",
+  "citation": "15 RCNY § 51-04",
+  "file": "title-15/chapter-51/51-04.json",
+  "heading": "Record Submittal Documentation.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "51",
+      "heading": "[Retrofit Technology in Heavy Duty Trade Waste Hauling Vehicles]"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Any heavy duty trade waste hauling vehicle that meets the definition set forth in 15 RCNY § 51-01 shall utilize BART and the vehicle owner or operator must identify in list form and submit to the department all types of pollution control technology devices utilized for such vehicle as set forth in 15 RCNY § 51-03. In order to meet this certification requirement, evaluation documents from the vendor/installer including a data logging record must be submitted to the department by the owner and operator of these vehicles."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-08-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-07-10",
+        "effective": "2018-08-09"
+      }
+    ],
+    "note": "(Added City Record 7/10/2018, eff. 8/9/2018)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "51-01"
+    },
+    {
+      "code": "rules",
+      "cite": "51-03"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-108394.xml",
+    "record_id": "0-0-0-108414",
+    "sequence": 36454,
+    "version": "954"
+  }
+}

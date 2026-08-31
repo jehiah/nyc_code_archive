@@ -1,0 +1,152 @@
+{
+  "id": "rules/1/103-18",
+  "code": "rules",
+  "cite": "103-18",
+  "citation": "1 RCNY § 103-18",
+  "file": "title-1/chapter-100/subchapter-c/103-18.json",
+  "heading": "Upgrades of Lighting Systems and Installation of Electrical Sub-meters in Tenant Spaces.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "100",
+      "heading": "[Administration; Enforcement; Maintenance of Buildings; Licensing; Miscellaneous Provisions]"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Maintenance of Buildings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. Terms defined in Article 310 and 311 of Title 28 of the Administrative Code have the same meanings in this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Report for required upgrades of lighting systems. No later than May 1, 2025, the owner of a covered building must submit a report, in a form and manner determined by the Department, in accordance with § 28-310.3 of the Administrative Code. Such report must include an attestation by a registered design professional, a licensed master electrician, or a licensed special electrician certifying that the lighting system of the entire building has been inspected and upgrades have been implemented, pursuant to lighting power allowances and controls requirements for each of the spaces, in compliance with the New York City Energy Conservation Code that was in effect at the time of such implementation, provided that the lighting system must comply with a version of the New York City Energy Conservation Code in effect on or after July 1, 2010."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Penalty for failure to file a lighting upgrade report. An owner of a covered building shall be liable for a civil penalty in the amount of $1,500 for failing to file a report in accordance with § 28-310.3 of the Administrative Code and subdivision (b) of this section. Such penalty will be assessed annually until the compliance report is filed."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Report for required installation of electrical sub-meters in tenant spaces. No later than May 1, 2025, the owner of a covered building must submit a report, in a form and manner determined by the Department, in accordance with § 28-311.5 of the Administrative Code. Such report must include:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A list of all covered tenant spaces in such covered building; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "An attestation by a registered design professional, a licensed master electrician, or a licensed special electrician certifying that sub-meters have been installed for all covered tenant spaces in accordance with Article 311 of Title 28 of the Administrative Code; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A sample monthly statement in accordance with § 28-311.4 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Penalty for failure to demonstrate installation of electrical sub-meters in tenant spaces."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "An owner of a covered building shall be liable for a civil penalty in the amount of $1,500 for failing to file a report in accordance with § 28-311.5 of the Administrative Code and subdivision (d) of this section. Such penalty will be assessed annually until the compliance report is filed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Failing to install a sub-meter in a covered tenant space in accordance with § 28-311.3 of the Administrative Code and subdivision (d) of this section shall be classified as a lesser violation. An owner of a covered building shall be liable for a civil penalty for such violation. Such penalty will be in the amount of $500 for each covered tenant space where a sub-meter has not been installed as required and will be assessed annually until all required sub-meters are installed."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Procedures for penalties imposed under this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Where a civil penalty is imposed for failure to file a report required by subdivision (b) or (d) of this section, the owner may request review of such determination by the department. A request for such review shall be submitted in writing within 30 days in a form and manner determined by the Department. The Department shall review such request and provide a response within 60 days."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A civil penalty imposed for failing to install a sub-meter pursuant to paragraph (2) of subdivision (e) of this section will be processed in accordance with 1 RCNY § 102-01."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-01-20",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-12-21",
+        "effective": "2024-01-20"
+      }
+    ],
+    "note": "(Added City Record 12/21/2023, eff. 1/20/2024)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-310"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-311"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-310.3"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-311.5"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-311.4"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-311.3"
+    },
+    {
+      "code": "rules",
+      "cite": "102-01"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-2190.xml",
+    "record_id": "0-0-0-145081",
+    "sequence": 3900,
+    "version": "2655"
+  }
+}

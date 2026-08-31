@@ -1,0 +1,125 @@
+{
+  "id": "rules/6/6-81",
+  "code": "rules",
+  "cite": "6-81",
+  "citation": "6 RCNY § 6-81",
+  "file": "title-6/chapter-6/subchapter-b/6-81.json",
+  "heading": "Automated Employment Decision Tools Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All citations are to Title 20 of the Administrative Code of the City of New York or Title 6 of the Rules of the City of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified, the penalties set forth for each section of law or rule shall also apply to all subdivisions, paragraphs, subparagraphs, clauses, items, or any other provision contained therein. Each subdivision, paragraph, subparagraph, clause, item, or other provision charged in the Notice of Violation shall constitute a separate violation of the law or rule."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified by law, a second, or third and subsequent violation means a violation by the same respondent, whether by pleading guilty, being found guilty in a decision, or entering into a settlement agreement for violating the same provision of law or rule, within two years of the prior violation(s)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Each day on which an automated employment decision tool is used in violation of this section gives rise to a separate violation of subdivision a of section 20-871 of the Administrative Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Failure to provide any notice to a candidate or an employee in violation of paragraphs 1, 2 or 3 of subdivision b of section 20-871 of the Administrative Code shall constitute a separate violation."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Citation",
+          "Violation Description",
+          "First Violation",
+          "First Default",
+          "Second Violation",
+          "Second Default",
+          "Third and Subsequent Violation",
+          "Third and Subsequent Default"
+        ],
+        [
+          "Admin. Code § 20-871(a)",
+          "Failure to comply with requirements for use of an automated employment decision tool",
+          "$375",
+          "$500",
+          "$1,350",
+          "$1,500",
+          "$1,500",
+          "$1,500"
+        ],
+        [
+          "Admin. Code § 20-871(b)",
+          "Failure to comply with notice requirements related to automated employment decision tools",
+          "$375",
+          "$500",
+          "$1,350",
+          "$1,500",
+          "$1,500",
+          "$1,500"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-08-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-07-06",
+        "effective": "2022-08-05"
+      }
+    ],
+    "note": "(Added City Record 7/6/2022, eff. 8/5/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-871"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-134007",
+    "sequence": 23572,
+    "version": "2371"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "administrative-code/403.3.1.1.2.3.2",
+  "code": "administrative code",
+  "cite": "403.3.1.1.2.3.2",
+  "citation": "NYC Admin. Code § 403.3.1.1.2.3.2",
+  "file": "title-28/chapter-8/article-801/subarticle-4/section-mc-403/403.3.1.1.2.3.2.json",
+  "heading": "System ventilation efficiency.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Ventilation"
+    },
+    {
+      "level": "section",
+      "designator": "MC 403",
+      "heading": "Mechanical Ventilation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The system ventilation efficiency (E v ) shall be determined using Table 403.3.1.1.2.3.2 or Appendix A of ASHRAE 62.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 403.3.1.1.2.3.2 System Ventilation Efficiency a, b"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Max (Z P )",
+          "E v"
+        ],
+        [
+          "£ 0.15",
+          "1"
+        ],
+        [
+          "£ 0.25",
+          "0.9"
+        ],
+        [
+          "£ 0.35",
+          "0.8"
+        ],
+        [
+          "£ 0.45",
+          "0.7"
+        ],
+        [
+          "£ 0.55",
+          "0.6"
+        ],
+        [
+          "£ 0.65",
+          "0.5"
+        ],
+        [
+          "£ 0.75",
+          "0.4"
+        ],
+        [
+          "> 0.75",
+          "0.3"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Max (Z p ) is the largest value of Z p calculated using Equation 4-5 among all the zones served by the system."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Interpolating between table values shall be permitted."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193301",
+    "sequence": 115479,
+    "version": "1254"
+  }
+}

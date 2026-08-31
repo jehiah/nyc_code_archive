@@ -1,0 +1,104 @@
+{
+  "id": "administrative-code/695",
+  "code": "administrative code",
+  "cite": "695",
+  "citation": "NYC Admin. Code § 695",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-695/695-3.json",
+  "heading": "4",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "695",
+      "heading": "Fire Pumps"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 695.4(B)(2)(a)(1) – Revise Section 695.4(B)(2)(a)(1) to read as follows:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "Overcurrent protective device(s) shall be rated to carry indefinitely the sum of the locked-rotor current of the largest fire pump motor and the pressure maintenance pump motor(s) and the full-load current of all of the other pump motors and associated fire pump accessory equipment when connected to this power supply. Where the locked-rotor current value does not correspond to a standard overcurrent device size, the next standard overcurrent device size shall be used in accordance with 240.6. The requirement to carry the locked-rotor currents indefinitely shall not apply to conductors or devices other than overcurrent devices in the fire pump motor circuit(s). {20:9.2.3.4}"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The provisions of this section shall be used for sizing overcurrent protective devices for a Limited Service Fire Pump."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Section 695.4(B)(2)(b) – Revise Section 695.4(B)(2)(b) to read as follows:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "On-Site Standby Generators. Overcurrent protective devices between an on-site standby generator and a fire pump controller shall be selected and sized to allow for instantaneous pickup of the full pump room load but shall not be larger than the value selected to comply with 430.62 to provide short-circuit protection only. {20:9.6.1.1}"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Informational Note: The provisions of this section shall be permitted to be used for sizing overcurrent protective devices for a Limited Service Fire Pump."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Section 695.4(B)(3) – Revise Section 695.4 (B)(3) to read as follows:"
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "Disconnecting Means. All disconnecting devices that are unique to the fire pump loads shall be red in color and comply with items 695.4(B)(3)(a) through 695.4(B)(3)(e)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Section 695.4(B)(3)(e) – Revise Section 695.4 (B)(3)(e) to read as follows:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "Supervision. The power continuity shall be supervised by 1 of the following:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "Central station signals confirming power source availability and pump running where central station connection is provided as required by building occupancy or use."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Local signaling device, audible and visual, for power source availability and pump running that is activated at a continuously attended location where central station connection is not otherwise required."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-232649",
+    "sequence": 124857,
+    "version": "2186"
+  }
+}

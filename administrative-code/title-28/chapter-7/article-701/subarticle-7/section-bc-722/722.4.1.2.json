@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/722.4.1.2",
+  "code": "administrative code",
+  "cite": "722.4.1.2",
+  "citation": "NYC Admin. Code § 722.4.1.2",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.4.1.2.json",
+  "heading": "Plaster finishes.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where plaster is applied to the wall, the total fire-resistance rating shall be determined by the formula:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = (R n 0.59 + pl) 1.7 (Equation 7-9)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = The fire-resistance of the assembly (hours)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R n = The fire-resistance of the individual wall (hours)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "pl = Coefficient for thickness of plaster."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Values for R n 0.59 for use in Equation 7-9 are given in Table 722.4.1(3). Coefficients for thickness of plaster shall be selected from Table 722.4.1(4) based on the actual thickness of plaster applied to the wall or partition and whether one or two sides of the wall are plastered."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170552",
+    "sequence": 92112,
+    "version": "1254"
+  }
+}

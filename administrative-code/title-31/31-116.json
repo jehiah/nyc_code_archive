@@ -1,0 +1,98 @@
+{
+  "id": "administrative-code/31-116",
+  "code": "administrative code",
+  "cite": "31-116",
+  "citation": "NYC Admin. Code § 31-116",
+  "file": "title-31/31-116.json",
+  "heading": "Online resource tool and pamphlet for veterans.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "31",
+      "heading": "Department of Veterans' Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For purposes of this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Veteran. The term “veteran” has the same meaning as set forth in section 3101 of the charter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Veteran service organization. The term “veteran service organization” means an organization, recognized by the United States department of veterans affairs pursuant to section 5902 of title 38 of the United States code, for the purpose of assisting with the claims for benefits provided by such department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall maintain and operate an online resource tool to enable a veteran or a member of their household to request assistance with accessing resources and obtaining services for veterans, including, but not limited to, services and resources provided by veteran service organizations, community based organizations, the department, or federal, state or local government agencies."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department shall provide a link to the online resource tool described in subdivision b of this section on the website of the department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The city shall ensure that a link to such online resource tool is provided on any online platform through which the city disseminates information on social services and benefits."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The department shall develop a pamphlet that provides information about resources and services provided by the department. Such pamphlet shall include, but need not be limited to, information about the online resource tool described in subdivision b of this section, the veteran resource guide required by section 31-108, and the locations of veteran resource centers as described in section 31-106. The department shall distribute copies of such pamphlet to agencies that provide social services, council member district offices, and community board offices."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2024,
+      "number": 40,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-07-18",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2024,
+          "number": 40,
+          "state": false
+        },
+        "date": "2024-01-20",
+        "effective": "2024-07-18"
+      }
+    ],
+    "note": "(L.L. 2024/040, 1/20/2024, eff. 7/18/2024)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "3101"
+    },
+    {
+      "code": "administrative code",
+      "cite": "31-108"
+    },
+    {
+      "code": "administrative code",
+      "cite": "31-106"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-231691.xml",
+    "record_id": "0-0-0-227056",
+    "sequence": 144216,
+    "version": "2004"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "administrative-code/9-308",
+  "code": "administrative code",
+  "cite": "9-308",
+  "citation": "NYC Admin. Code § 9-308",
+  "file": "title-9/chapter-3/9-308.json",
+  "heading": "Office of special enforcement reporting.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "9",
+      "heading": "Criminal Justice"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Office of Criminal Justice"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Within one month after the calendar year quarter ending December 31, 2019, and within one month of each quarter thereafter, the office shall ensure that the office of special enforcement submits to the council and posts to its website, in a machine readable format, a report on inspections of nightlife establishments overseen by the office of special enforcement. Such reports shall include the following information for each such inspection during the previous quarter:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The borough and council district of the inspection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The conduct or complaint that resulted in the inspection, including any relevant 311, 911, department of building, fire department, finance department's sheriff's office, or other form of complaint."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The duration of the inspection, including the time the inspection commenced and the time spent inside the establishment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The agencies present for the inspection, including the number of personnel from each agency."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Any civil or criminal summonses issued or criminal complaints filed, as defined in section 14-101, as a result of the inspection, as well as the agency responsible for issuing each such summons."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Whether the targeted establishment was ordered to cease operations during such inspection, and the duration of such closure."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The term \"office of special enforcement\" means the office of special enforcement, as established under executive order number 96 for the year 2006, or such other agency as the mayor may designate by executive order."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2019,
+      "number": 220,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 92,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-01-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 220,
+          "state": false
+        },
+        "date": "2019-12-15",
+        "effective": "2020-04-13"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 92,
+          "state": false
+        },
+        "date": "2023-07-09",
+        "effective": "2024-01-05"
+      }
+    ],
+    "note": "(L.L. 2019/220, 12/15/2019, eff. 4/13/2020; Am. L.L. 2023/092, 7/9/2023, eff. 1/5/2024)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "14-101"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-229316.xml",
+    "record_id": "0-0-0-128567",
+    "sequence": 8159,
+    "version": "1885"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "administrative-code/4003.3",
+  "code": "administrative code",
+  "cite": "4003.3",
+  "citation": "NYC Admin. Code § 4003.3",
+  "file": "title-29/chapter-2/subchapter-40/section-fc-4003/4003.3.json",
+  "heading": "Maximum still capacity and maximum allowable quantity.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "40",
+      "heading": "Distilleries"
+    },
+    {
+      "level": "section",
+      "designator": "FC 4003",
+      "heading": "Design and Installation Requirements for Distillery Facilities"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Maximum still capacities shall be based upon distillery size, as set forth in FC Table 4003.3. The maximum allowable quantity of alcohol, of any type, shall not exceed the amounts set forth in FC Table 4003.3 and FC 4003.3.1 through 4003.3.3, except as authorized by the department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 4003.3 Maximum Still Capacities and Maximum Allowable Quantities"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Distillery Size",
+          "Maximum Individual Still Capacity",
+          "Aggregate Maximum Still Capacity",
+          "Maximum Allowable Quantity per Control Area a",
+          "Aggregate Maximum Allowable Quantity b",
+          "Additional Storage Allowance per Control Area for Beverage Alcohol and Precursors £ 20% ABV c",
+          "Maximum Aggregate Allowable Quantity of Beverage Alcohol and Precurso rs £ 20% ABV d"
+        ],
+        [
+          "Small distillery",
+          "125 gallons (473 L)",
+          "250 gallons (946 L)",
+          "750 gallons (2839 L)",
+          "1,500 gallons (5678 L)",
+          "750 gallons (2839 L)",
+          "1,500 gallons (5678 L)"
+        ],
+        [
+          "Medium distillery",
+          "750 gallons (2839 L)",
+          "1,500 gallons (5678 L)",
+          "2,000 gallons (7570 L)",
+          "6,000 gallons (22 710 L)",
+          "4,000 gallons (15 140 L)",
+          "8,000 gallons (30 280 L)"
+        ],
+        [
+          "Large distillery",
+          "2,000 gallons (7570 L)",
+          "8,000 gallons (30 280 L)",
+          "4,000 gallons (15 140 L)",
+          "20,000 gallons (75 700 L)",
+          "8,000 gallons (30 280 L)",
+          "16,000 gallons (60 560 L)"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The maximum allowable quantity per control area comprises all raw alcohol and distilled spirits stored on the premises, excluding the amounts of finished goods allowed by FC 4005.2.5."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The aggregate maximum allowable quantity comprises all raw alcohol and distilled spirits stored on the premises, excluding the amounts of finished goods allowed by FC 4005.2.5. These amounts are reduced in a combined fire area pursuant to FC 4003.4.2 to 1,000 gallons (small distillery); 2,000 gallons (medium distillery); and 4,000 gallons (large distillery)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Additional allowance per control area applies to beverage alcohol and flammable beverage alcohol precursors, up to a maximum of 20% alcohol content by volume (ABV), clearly labelled as such in accordance with Federal or other applicable regulations."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Maximum aggregate allowable quantity stored on the premises of beverage alcohol and flammable beverage alcohol precursors, up to a maximum 20% alcohol content by volume (ABV), clearly labelled as such in accordance with Federal or other applicable regulations. These amounts are reduced in a combined fire area pursuant to FC 4003.4.2 to 1,000 gallons (small distillery); 4,000 gallons (medium distillery); and 8,000 gallons (large distillery)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-148296",
+    "sequence": 137907,
+    "version": "1184"
+  }
+}

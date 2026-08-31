@@ -1,0 +1,78 @@
+{
+  "id": "rules/24/1-01",
+  "code": "rules",
+  "cite": "1-01",
+  "citation": "24 RCNY § 1-01",
+  "file": "title-24/chapter-1/1-01.json",
+  "heading": "Vendors of alcoholic beverages.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Required Signs"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. Words and terms used in this section have the same meaning as in § 17-173(a) of the Administrative Code, except that terms not defined in such § 17-173(a) have the same meaning as terms defined in the Alcoholic Beverage Control Law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Applicability. This section applies to owners, operators, and other persons in control of any business establishment that, pursuant to the Alcoholic Beverage Control Law, is required to obtain a license for the retail sale of alcoholic beverages for (i) consumption on the premises, or (ii) for consumption off the premises excluding grocery stores or supermarkets where the primary business purpose is the sale of foods, dry goods, household supplies, and beverages other than alcoholic beverages."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Posting. Owners, operators and other persons described in subdivision (b) of this section must post in each applicable business establishment a sign, provided by the Department, in a conspicuous place visible to patrons, with the following text:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "WARNING: Drinking alcoholic beverages during pregnancy can cause birth defects."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-02-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-01-15",
+        "effective": "2016-02-14"
+      }
+    ],
+    "note": "(Added City Record 1/15/2016, eff. 2/14/2016)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "17-173"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42409.xml",
+    "record_id": "0-0-0-42411",
+    "sequence": 51338,
+    "version": "3"
+  }
+}

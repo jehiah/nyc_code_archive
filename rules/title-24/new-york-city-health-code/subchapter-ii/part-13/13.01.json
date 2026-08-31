@@ -1,0 +1,108 @@
+{
+  "id": "rules/24/13.01",
+  "code": "rules",
+  "cite": "13.01",
+  "citation": "24 RCNY § 13.01",
+  "file": "title-24/new-york-city-health-code/subchapter-ii/part-13/13.01.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "II",
+      "heading": "Control of Disease"
+    },
+    {
+      "level": "part",
+      "designator": "13",
+      "heading": "Laboratories"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "When used in this article:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "\"Laboratory\" or \"clinical laboratory\" means a facility, including a blood bank, regulated pursuant to Title 5 of Article 5 of the Public Health Law holding a permit issued by the New York State Department of Health, and operating in the City or testing a specimen taken from a City resident."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "\"Research laboratory\" means a laboratory used primarily for research, development, storage, examination or testing of one or more biological agents by or under the direct supervision of a technically qualified individual, but does not include: (i) clinical laboratories and blood banks holding permits issued pursuant to Title 5 of Article 5 of the Public Health Law; (ii) laboratories where recombinant DNA experiments are conducted pursuant to Article 32-A of the Public Health Law; (iii) tissue or organ banks holding permits issued pursuant to Article 43-B of the Public Health Law; and (iv) laboratory facilities operated by New York State or federal governments."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "\"Biological agent\" means an infectious microorganism or hazardous biological material, such as a bacterium, virus, fungus, parasite, or biological toxin that is associated with human disease."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "\"High-containment research laboratory\" means any research laboratory that operates at biosafety level 3 or biosafety level 4, as defined by the Centers for Disease Control and Prevention and National Institutes for Health in Biosafety in Microbiological and Biomedical Laboratories, or successor document available at http://www.cdc.gov/biosafety/publications/bmbl5/BMBL.pdf."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "\"High-risk agent\" means Middle East respiratory coronavirus (MERS-CoV), all Mycobacterium tuberculosis strains and any other biological agent that the Commissioner, upon notice, determines would be a severe risk to public health if released into the environment and could result in severe morbidity or high mortality."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "\"Select agent\" means a biological agent or toxin listed in 42 C.F.R. §§ 73.3 or 73.4 or 9 C.F.R. § 121.4, or any successor provisions, which requires laboratories that possess, use or transfer such agent to register with the Federal Select Agent Program, as described in 42 C.F.R. Part 73, 9 C.F.R. Part 121 and 7 C.F.R. Part 331."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "\"Exposure\" means the ingestion, inhalation, inoculation, or contamination of skin or mucous membranes with a biological agent."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-12-12",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-06-15",
+        "effective": "2016-12-12"
+      }
+    ],
+    "note": "(Amended City Record 6/15/2016, eff. 12/12/2016)"
+  },
+  "references": [
+    {
+      "code": "external",
+      "cite": "",
+      "url": "http://www.cdc.gov/biosafety/publications/bmbl5/BMBL.pdf"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-44470",
+    "sequence": 54130,
+    "version": "3"
+  }
+}

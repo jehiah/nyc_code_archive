@@ -1,0 +1,88 @@
+{
+  "id": "administrative-code/503.5.6.4",
+  "code": "administrative code",
+  "cite": "503.5.6.4",
+  "citation": "NYC Admin. Code § 503.5.6.4",
+  "file": "title-28/chapter-9/article-901/subarticle-5/section-fgc-503/503.5.6.4.json",
+  "heading": "Test run.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Chimneys and Vents"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 503",
+      "heading": "Venting of Appliances"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All new chimneys shall be test run by the registered design professional responsible for the testing under operating conditions to demonstrate fire safety and the complete exhausting of smoke and the products of combustion to the outer air. The results of such test run shall be certified as correct by the registered design professional responsible for the test and shall be submitted in writing to the department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: A test run in accordance with this section may be conducted and certified to the department by the permit-holder when the work is performed as part of a limited alteration application, as defined in Section 28-101.5 of the Administrative Code. The test run shall not require a registered design professional or special inspector."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-101.5"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-198623",
+    "sequence": 120886,
+    "version": "1254"
+  }
+}

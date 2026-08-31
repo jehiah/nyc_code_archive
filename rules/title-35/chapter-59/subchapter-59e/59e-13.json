@@ -1,0 +1,104 @@
+{
+  "id": "rules/35/59E-13",
+  "code": "rules",
+  "cite": "59E-13",
+  "citation": "35 RCNY § 59E-13",
+  "file": "title-35/chapter-59/subchapter-59e/59e-13.json",
+  "heading": "Business Requirements – Mailing and Email Address.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "59",
+      "heading": "For-Hire Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "59E",
+      "heading": "Interior Advertising Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Each Interior Advertising Provider must designate and provide to the Commission the street address of its primary Interior Advertising Provider location as its Mailing Address."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "An Interior Advertising Provider must have and provide to the Commission at all times a working Email Address and telephone number."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "An Interior Advertising Provider must report any change of Mailing Address, Email Address, and telephone number to the Commission in a form acceptable to the Commission."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59E-13(a) - (c)",
+          "Penalty: $100 fine.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Any communication from the Commission is sufficient if sent to the last Mailing Address or email address provided by the Interior Advertising Provider."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Any communication from the Commission, except notices and summonses for which the manner of service is specified in 35 RCNY § 68-05, is sufficient if sent by email to the last Email Address provided to the Commission by the Interior Advertising Provider."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-03-06",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-02-04",
+        "effective": "2025-03-06"
+      }
+    ],
+    "note": "(Added City Record 2/4/2025, eff. 3/6/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "59E-13"
+    },
+    {
+      "code": "rules",
+      "cite": "68-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-68003.xml",
+    "record_id": "0-0-0-149556",
+    "sequence": 82207,
+    "version": "2848"
+  }
+}

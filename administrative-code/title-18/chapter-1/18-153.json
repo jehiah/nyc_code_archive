@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/18-153",
+  "code": "administrative code",
+  "cite": "18-153",
+  "citation": "NYC Admin. Code § 18-153",
+  "file": "title-18/chapter-1/18-153.json",
+  "heading": "Notice of changes to capital projects.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "18",
+      "heading": "Parks"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Parks and Recreation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For the purposes of this section, the term \"capital project\" shall have the meaning ascribed to such term in section 5-101 of the code. Within 30 days after the registration of a capital project change order that satisfies each of the following conditions, the department shall provide written notification of such change order by facsimile, regular mail, electronic mail or by personal delivery to each council member, if any, who allocated funds for such capital project:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The capital project to which such change order applies is under the jurisdiction of the department and has an original registered construction contract value of more than $500,000; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Such change order has a value greater than 10 percent of such original registered construction contract value."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2017,
+      "number": 129,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-11-06",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2017,
+          "number": 129,
+          "state": false
+        },
+        "date": "2017-08-08",
+        "effective": "2017-11-06"
+      }
+    ],
+    "note": "(L.L. 2017/129, 8/8/2017, eff. 11/6/2017)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "5-101"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-29901.xml",
+    "record_id": "0-0-0-30375",
+    "sequence": 37007,
+    "version": "3"
+  }
+}

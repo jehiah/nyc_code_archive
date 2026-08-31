@@ -1,0 +1,73 @@
+{
+  "id": "administrative-code/17-366",
+  "code": "administrative code",
+  "cite": "17-366",
+  "citation": "NYC Admin. Code § 17-366",
+  "file": "title-17/chapter-3/subchapter-8/17-366.json",
+  "heading": "Proof of vaccination required.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "17",
+      "heading": "Health"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Licenses and Permits"
+    },
+    {
+      "level": "subchapter",
+      "designator": "8",
+      "heading": "Boarding Kennel Regulation Act"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "No dog shall be accepted at a boarding kennel, business or establishment unless the owner of such dog is in compliance with section 161.15(e) of the New York city health code."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2005/067."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2019,
+      "number": 206,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-02-23",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 206,
+          "state": false
+        },
+        "date": "2019-11-25",
+        "effective": "2020-02-23"
+      }
+    ],
+    "note": "(Am. L.L. 2019/206, 11/25/2019, eff. 2/23/2020)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "161.15"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-28228.xml",
+    "record_id": "0-0-0-209512",
+    "sequence": 34873,
+    "version": "1468"
+  }
+}

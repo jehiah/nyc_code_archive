@@ -1,0 +1,81 @@
+{
+  "id": "rules/16/20-50",
+  "code": "rules",
+  "cite": "20-50",
+  "citation": "16 RCNY § 20-50",
+  "file": "title-16/chapter-20/subchapter-d/20-50.json",
+  "heading": "Safety Records",
+  "path": [
+    {
+      "level": "title",
+      "designator": "16",
+      "heading": "Department of Sanitation"
+    },
+    {
+      "level": "chapter",
+      "designator": "20",
+      "heading": "Commercial Waste Zones"
+    },
+    {
+      "level": "subchapter",
+      "designator": "D",
+      "heading": "Safety Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "An awardee must maintain accurate time records for each vehicle operator and worker who handles commercial waste. Such time records must identify the worker by name and job title, and for each day reflect the time the worker reported to work; the route, truck number or other information used to identify the worker's daily work assignment; any off-duty breaks; the time the worker was released from duty; and the total number of hours worked per week."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "An awardee must maintain copies of all inspection and certification of repair forms required by subdivision a of 16 RCNY § 20-52 for at least five years, and copies of such forms (paper or electronic) must be available in the corresponding vehicles at all times for 6 months."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "An awardee must maintain copies of all daily inspection reports required by subdivision b of 16 RCNY § 20-52 for at least five years, and copies of such reports (paper or electronic) must be available in the corresponding vehicles at all times for 14 days."
+    }
+  ],
+  "notes": [
+    "* Editor's note: For specific effective date provisions, see the editor's note at 16 RCNY Ch. 20."
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-12-16",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-11-16",
+        "effective": "2021-12-16"
+      }
+    ],
+    "note": "(Added City Record 11/16/2021, eff. 12/16/2021*)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "20-52"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-130034.xml",
+    "record_id": "0-0-0-130502",
+    "sequence": 39702,
+    "version": "2126"
+  }
+}

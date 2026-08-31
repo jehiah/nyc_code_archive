@@ -1,0 +1,249 @@
+{
+  "id": "administrative-code/1613.3.4.1",
+  "code": "administrative code",
+  "cite": "1613.3.4.1",
+  "citation": "NYC Admin. Code § 1613.3.4.1",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1613/1613.3.4.1.json",
+  "heading": "Site classification for seismic design.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1613",
+      "heading": "Earthquake Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Site classification for Site Class C, D or E shall be determined from Table 1613.3.4.1. The notations presented below apply to only materials encountered above rock meeting Class 1a, 1b, or 1c as defined in Section 1803 or rock with shear wave velocity greater than 2,500 feet per second (762 meters per second) to a maximum depth of 100 feet (30 480 mm). Profiles containing distinctly different soil and rock layers shall be subdivided into those layers designated by a number that ranges from 1 to n at the bottom where there is a total of n distinct layers in the upper 100 feet (30 480 mm). The symbol i then refers to any one of the layers between 1 and n. For situations in which site investigations, performed in accordance with Chapter 20 of ASCE 7, reveal rock conditions consistent with Site Class B, but site-specific velocity measurements are not made, the site coefficients F a , F v , and F PGA shall be taken as unity (1.0)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "v si",
+          "=",
+          "The shear wave velocity in feet per second (m/s)."
+        ],
+        [
+          "d I",
+          "=",
+          "The thickness of any layer between 0 and 100 feet (30 480 mm)."
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "v si = The shear wave velocity in feet per second (m/s)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d i = The thickness of any layer between 0 and 100 feet (30 480 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(Equation 16-48)"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq16-48",
+      "src": "BCEq16-48"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where: N i is the Standard Penetration Resistance (ASTM D 1586) not to exceed 100 blows/foot (328 blows/m) as directly measured in the field without corrections. When refusal is met for a rock layer of Class 1d, N i shall be less than or equal to 100 blows/foot (328 blows/m) provided that the extent of the Class 1d material is confirmed by a boring to a depth where Class 1c or better rock is determined, not to exceed 100 feet (30 480 mm). Alternatively, if this boring is not performed, site classification should be based on all soil material that is above the Class 1d layer."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(Equation 16-49)"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq16-49",
+      "src": "BCEq16-49"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(Equation 16-50)"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq16-50",
+      "src": "BCEq16-50"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq16-50_1",
+      "src": "BCEq16-50_1"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Use only d i and N i for cohesionless soil layers only in Equation 16-50."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d s = The total thickness of cohesionless soil layers in the top 100 feet (30 480 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "m = The number of cohesionless soil layers in the top 100 feet (30 480 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "S ui = The undrained shear strength in psf (kPa), not to exceed 5,000 psf (240 kPa), ASTM D 2166 or ASTM D 2850."
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq16-50_2",
+      "src": "BCEq16-50_2"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq16-50_3",
+      "src": "BCEq16-50_3"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d c = The total thickness (100-d s ) (For SI: 30 480-d s ) of cohesive soil layers in the top 100 feet (30 480 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "k = The number of cohesive soil layers in the top 100 feet (30 480 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "PI = The plasticity index, ASTM D 4318."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "w = The moisture content in percent, ASTM D 2216."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Where a site does not qualify under the criteria for Site Class F and there is a total thickness of soft clay greater than 10 feet (3048 mm) where a soft clay layer is defined by s u < 500 psf (24 kPa), w ³ 40 percent, and PI < 20, it shall be classified as Site Class E. The shear wave velocity for rock, Site Class B, shall be either measured on site or estimated by a geotechnical engineer or engineering geologist/seismologist for competent rock with moderate fracturing and weathering. Softer and more highly fractured and weathered rock shall either be measured on site for shear wave velocity or classified as Site Class C. The hard rock category, Site Class A, shall be supported by shear wave velocity measurements either on site or on profiles of the same rock type in the same formation with an equal or greater degree of weathering and fracturing. Where hard rock conditions are known to be continuous to a depth of 100 feet (30 480 mm), surficial shear wave velocity measurements are permitted to be extrapolated to assess v s . The rock categories, Site Classes A and B, shall not be used if there is more than 10 feet (3048 mm) of soil between the rock surface and the bottom of the spread footing or mat foundation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1613.3.4.1 Site Classification a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Site Class",
+          "v s",
+          "N or N ch",
+          "s v"
+        ],
+        [
+          "E",
+          "< 600 ft/s",
+          "< 15",
+          "< 1,000 psf"
+        ],
+        [
+          "D",
+          "600 to 1,200 ft/s",
+          "15 to 50",
+          "1,000 to 2,000 psf"
+        ],
+        [
+          "C",
+          "1,200 to 2,500 ft/s",
+          "> 50",
+          "> 2,000"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot per second = 304.8 mm per second, 1 pound per square foot = 0.0479 kN/m 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "If the s v method is used and the N ch and s v criteria differ, select the category with the softer soils (for example, use Site Class E instead of D)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177844",
+    "sequence": 99503,
+    "version": "1254"
+  }
+}

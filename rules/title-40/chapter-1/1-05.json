@@ -1,0 +1,151 @@
+{
+  "id": "rules/40/1-05",
+  "code": "rules",
+  "cite": "1-05",
+  "citation": "40 RCNY § 1-05",
+  "file": "title-40/chapter-1/1-05.json",
+  "heading": "Lock-in.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "40",
+      "heading": "Board of Correction"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Correctional Facilities"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Policy."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The time spent by people confined to their cells should be kept to a minimum and required only when necessary for the safety and security of the facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Out-of-cell time must take place in a space outside of, and in an area away from a cell, in a group setting with other people all in the same shared space, without physical barriers separating such people, that is conducive to meaningful and regular social interaction and activity, or in any space while such incarcerated person receives medical treatment, individual one-on-one counseling, or an attorney visit or participates in a court appearance."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Incarcerated persons may congregate with others and move about their housing area freely during out-of-cell time and have access to education and programming pursuant to § 9-110 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Involuntary lock-in."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "All incarcerated persons must have access to at least 14 out-of-cell hours every day. People shall not be required to remain confined to their cells except for the following purposes:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "At night for count or sleep, not to exceed eight hours in any 24-hour period;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "During the day for count or required facility business that can only be carried out while people are locked in, not to exceed two hours in any 24-hour period."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The provisions of this section apply to people confined in all housing units, except:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "During emergency lock-ins, subject to the requirements of 40 RCNY § 6-06;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "De-escalation confinement units, subject to the requirements of 40 RCNY § 6-05."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Optional lock-in."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "People shall have the option of being locked in their cells during lock-out periods. Individuals choosing to lock in at the beginning of a lock-out period of two (2) hours or more shall be locked out upon request after one-half of the period. At this time, people who have been locked out shall be locked in upon request."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The Department may deny optional lock-in to a person in mental observation status if a psychiatrist or psychologist determines in writing that optional lock-in poses a serious threat to the safety of that person. A decision to deny optional lock-in must be reviewed every ten (10) days, including a written statement of findings, by a psychiatrist or psychologist. Decisions made by a psychiatrist or psychologist pursuant to this subdivision must be based on personal consultation with the person in custody."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Schedule. Each facility shall maintain and distribute to all people in custody or post in each housing area its lock-out schedule, including the time during each lock-out period when people may exercise the options provided by paragraph (c)(1) of this subdivision."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-07-28",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-06-09",
+        "effective": "2021-07-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-06-28",
+        "effective": "2024-07-28"
+      }
+    ],
+    "note": "(Amended City Record 6/9/2021, eff. 7/9/2021; amended City Record 6/28/2024, eff. 7/28/2024)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "9-110"
+    },
+    {
+      "code": "rules",
+      "cite": "6-06"
+    },
+    {
+      "code": "rules",
+      "cite": "6-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-78855.xml",
+    "record_id": "0-0-0-79007",
+    "sequence": 91382,
+    "version": "3"
+  }
+}

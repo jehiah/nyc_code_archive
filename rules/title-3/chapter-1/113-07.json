@@ -1,0 +1,669 @@
+{
+  "id": "rules/3/113-07",
+  "code": "rules",
+  "cite": "113-07",
+  "citation": "3 RCNY § 113-07",
+  "file": "title-3/chapter-1/113-07.json",
+  "heading": "Refrigerating System Operating Engineer Training Courses.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Fire Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Administration"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Scope. This section sets forth the minimum hours of classroom instruction and topics required for Department accreditation of training courses for certificate of qualification for refrigerating system operating engineer."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "General Provisions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "General accreditation requirements. Refrigerating system operating engineer training courses shall comply with the general training school accreditation procedures, standards and requirements set forth in 3 RCNY § 113-04."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Required Hours and Topics of Instruction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Training courses shall, at a minimum, provide not less than 200 hours of instructional training, of which not less than 25 hours shall consist of practical skill exercise/hands-on demonstration in which each student must personally perform the functions set forth in 3 RCNY § 113-07(c)(2)(U)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Training courses shall provide instruction in the following topics:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Definitions and terminology."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "British thermal unit"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Specific heat"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Latent heat"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Sensible heat"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Refrigeration effect"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Humidity"
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Absolute zero"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Calculations with refrigeration formulas."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Refrigeration effect"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Compressor displacement/capacity"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Compression ratio"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Horsepower requirements"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Refrigerant circulation requirements"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Thermodynamics principles of refrigeration."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Temperature scales"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Nature of heat and heat flow"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Conductors and insulators"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Effects of heat energy"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Molecular theory of heat"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Temperature and heat"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Pressure-temperature relationships"
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Physical changes of state"
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Calculations for heat conduction"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Basic refrigeration cycles."
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "Absorption systems."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Ammonia systems"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Lithium bromide systems"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Purgers"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Two stage steam absorption"
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "Steam jet and thermocouple systems."
+    },
+    {
+      "level": "item",
+      "designator": "G",
+      "text": "Compression systems."
+    },
+    {
+      "level": "item",
+      "designator": "H",
+      "text": "Multiple systems."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Cascade"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Multi-temperature"
+    },
+    {
+      "level": "item",
+      "designator": "I",
+      "text": "Refrigerants."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Primary and secondary"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Qualities and properties"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Tables and data"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "CFC and environmental issues"
+    },
+    {
+      "level": "item",
+      "designator": "J",
+      "text": "Evaporators."
+    },
+    {
+      "level": "item",
+      "designator": "K",
+      "text": "Metering devices and automatic controls."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "High and low-side floats"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Automatic expansion valves"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Thermostatic expansion valves"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Manual expansion valves"
+    },
+    {
+      "level": "item",
+      "designator": "L",
+      "text": "Condensers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Construction and operation of air-cooled condensers"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Theory, operation and maintenance of water-cooled condensers"
+    },
+    {
+      "level": "item",
+      "designator": "M",
+      "text": "Receivers and accessories."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Filters and driers"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Vibration isolators"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Distribution headers"
+    },
+    {
+      "level": "item",
+      "designator": "N",
+      "text": "Cooling towers, and spray ponds."
+    },
+    {
+      "level": "item",
+      "designator": "O",
+      "text": "Compressors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Reciprocating"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Open type"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Serviceable and non-serviceable hermetic units"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Vertical and horizontal ammonia compressors"
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "High Speed freon compressors"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Rotary"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Centrifugal"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Hermetic and non-hermetic types"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Capacity control"
+    },
+    {
+      "level": "item",
+      "designator": "P",
+      "text": "Prime movers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Steam turbines"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Electric motors"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Absorber generators"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Steam powered"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Direct fired – combustion principles"
+    },
+    {
+      "level": "item",
+      "designator": "Q",
+      "text": "Operation of valves and gauges."
+    },
+    {
+      "level": "item",
+      "designator": "R",
+      "text": "Refrigerating systems oils and lubrication."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Qualities and characteristics"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Methods of compressor lubrication"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Lubricating system components"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Filters"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Pumps"
+    },
+    {
+      "level": "item",
+      "designator": "S",
+      "text": "Secondary refrigerating systems."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Holdover tanks"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Congealing tanks"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Circulating pumps"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Operation and maintenance of brine system"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Significance of pH"
+    },
+    {
+      "level": "item",
+      "designator": "T",
+      "text": "Regulatory and safety requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Department permit and operator requirements, including FC 606"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Building Code and Mechanical Code requirements, including ASHRAE Standard 15"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Clean Air Act Amendments and United States Environmental Protection Agency regulations"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "OSHA regulations"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Impact of Local Law Nos. 5 of 1973, 16 of 1984, 41 of 1978, 58 of 1987, 26 of 2004 and 26 of 2008 on the operation of refrigerating systems"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Amendments to any of the foregoing"
+    },
+    {
+      "level": "item",
+      "designator": "U",
+      "text": "Refrigerating system servicing (practical skills exercise/hands-on demonstrations)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Selection and use of tools for diagnosis and servicing"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Gauges"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Thermometers"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Charging containers"
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Vacuum pumps – system evacuation"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Charging and testing"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Critical charges"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Correct low and high-side operating pressure"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Use of gauge manifolds"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Moisture"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Its effects"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Removal of blotting and/or evacuation"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Use of desiccants and driers"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "System troubleshooting and diagnosis procedures"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Leak repair and component replacement"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Copper tubing – cut, bend, sweat and flare"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Copper tubing and pipe, solder and braze"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Open type compressors"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Replace compressor valves and gaskets"
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Hermetic compressor-motor units"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Testing hermetic-motor units for grounds, shorts, open windings"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Testing power pack components – overload protectors, relays"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Testing wiring harnesses"
+    },
+    {
+      "level": "item",
+      "designator": "V",
+      "text": "Building operation, maintenance and recordkeeping. Building Code, Fire Code and rule requirements for building operation, maintenance and recordkeeping, as set forth in 3 RCNY § 113-12(c)(2)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Course Administration and Completion."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The ratio of students to instructors in the practical skills exercise/hand-on demonstrations shall not exceed 8-to-1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Students must attend at least 25 hours of practical skills exercise/hands-on demonstrations, and not less than 95% of other required instructional training, to be eligible to take the training course final written examination."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "113-04"
+    },
+    {
+      "code": "rules",
+      "cite": "113-07"
+    },
+    {
+      "code": "rules",
+      "cite": "113-12"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-132783.xml",
+    "record_id": "0-0-0-9166",
+    "sequence": 10914,
+    "version": "3"
+  }
+}

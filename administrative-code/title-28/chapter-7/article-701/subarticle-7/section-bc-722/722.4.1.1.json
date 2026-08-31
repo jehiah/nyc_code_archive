@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/722.4.1.1",
+  "code": "administrative code",
+  "cite": "722.4.1.1",
+  "citation": "NYC Admin. Code § 722.4.1.1",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.4.1.1.json",
+  "heading": "Equivalent thickness.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The fire-resistance ratings of walls or partitions constructed of solid or hollow clay masonry units shall be determined from Table 722.4.1(1) or 722.4.1(2). The equivalent thickness of the clay masonry unit shall be determined by Equation 7-8 where using Table 722.4.1(1). The fire-resistance rating determined from Table 722.4.1(1) shall be permitted to be used in the calculated fire-resistance rating procedure in Section 722.4.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "T e = V n / LH (Equation 7-8)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "T e = The equivalent thickness of the clay masonry unit (inches)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "V n = The net volume of the clay masonry unit (inch 3 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L = The specified length of the clay masonry unit (inches)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "H = The specified height of the clay masonry unit (inches)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170538",
+    "sequence": 92098,
+    "version": "1254"
+  }
+}

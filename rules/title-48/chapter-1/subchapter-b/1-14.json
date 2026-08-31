@@ -1,0 +1,87 @@
+{
+  "id": "rules/48/1-14",
+  "code": "rules",
+  "cite": "1-14",
+  "citation": "48 RCNY § 1-14",
+  "file": "title-48/chapter-1/subchapter-b/1-14.json",
+  "heading": "Ex Parte Communications.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "48",
+      "heading": "Office of Administrative Trials and Hearings (OATH)"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Rules of Practice Applicable to Cases at the OATH Trials Division"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Rules of Conduct"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Except for ministerial matters, on consent, in an emergency, or as provided in 48 RCNY § 1-31(a), communications with the administrative law judge concerning a case must only occur with all parties present, either in person or by remote means. If an administrative law judge receives an ex parte communication concerning the merits of a case to which he or she is assigned, then he or she must promptly disclose the communication by placing it on the record, in detail, including all written and oral communications and identifying all individuals with whom he or she has communicated. A party desiring to rebut the ex parte communication will be allowed to do so upon request."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Communications between OATH and a party docketing a case, to the extent necessary to the placement of a case on the trial calendar or conference calendar pursuant to 48 RCNY § 1-26(a), will be deemed to be ministerial communications. Communications between OATH and a party docketing a case, to the extent necessary to a request for expedited calendaring pursuant to 48 RCNY § 1-26(c), will be deemed to be emergency communications."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-10-13",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-07-08",
+        "effective": "2016-08-07"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-13",
+        "effective": "2021-10-13"
+      }
+    ],
+    "note": "(Amended City Record 7/8/2016, eff. 8/7/2016; amended City Record 10/13/2021, eff. 10/13/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "1-31"
+    },
+    {
+      "code": "rules",
+      "cite": "1-26"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-83290.xml",
+    "record_id": "0-0-0-83353",
+    "sequence": 98862,
+    "version": "3"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "id": "administrative-code/503.5.4",
+  "code": "administrative code",
+  "cite": "503.5.4",
+  "citation": "NYC Admin. Code § 503.5.4",
+  "file": "title-28/chapter-9/article-901/subarticle-5/section-fgc-503/503.5.4.json",
+  "heading": "Chimney termination.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Chimneys and Vents"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 503",
+      "heading": "Venting of Appliances"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Chimneys serving gas-fired equipment shall comply with the appliance listing, the manufacturer's instructions, Figure 503.5.4 and the following requirements:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Chimneys, vents and flues serving appliances or fireplaces with outlet temperatures less than 600°F (315.6 °C) shall extend not less than 3 feet (914.4 mm) above the highest construction, such as a roof ridge, parapet wall, or penthouse within 10 feet (3048 mm) of the chimney, vent or flue outlet, whether the construction is on the same building as the chimney or on another building. However, such constructions do not include other chimneys, vents, or open structural framing. Any chimneys, vents or flues located beyond 10 feet (3048 mm) from such construction, but not more than the distance determined by Equation 5-1, shall be at least as high as the construction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Chimneys serving appliances or fireplaces with outlet temperatures between 600°F (315.6°C) and 1,000°F (537.8°C) shall extend not less than 10 feet (3048 mm) above the highest construction, such as a roof ridge, or parapet wall or penthouse within 20 feet (6096 mm) of the chimney outlet, whether the construction is on the same building as the chimney or on another building. However, such constructions do not include other chimneys, and vents or open structural framing. Any chimneys located beyond 20 feet (6096 mm) from such construction, but not more than the distance determined by Equation 5-1, shall be at least as high as the construction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Chimneys serving appliances or fireplaces with outlet temperatures greater than 1,000°F (537.8°C) shall extend not less than 20 feet (6096 mm) above the highest construction, such as roof ridge, parapet wall, penthouse, or other obstruction within 50 feet (15 240 mm) of the chimney outlet, whether the construction is on the same building as the chimney or in another building. However, such constructions do not include other chimneys, vents, or open structural framing. Any chimneys located beyond 50 feet (15 240 mm) from such construction, but not more than the distance determined by Equation 5-1, shall be at least as high as the construction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Termination caps shall not be permitted. A drain shall be installed in accordance with Section 801.22 of the New York City Mechanical Code. A positive means shall be provided to prevent water from entering the appliance."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Termination caps shall be permitted on listed factory-built chimneys unless otherwise prohibited by the New York City Air Pollution Control Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Decorative shrouds shall not be installed at the termination of factory-built chimneys except where such shrouds are listed and labeled for use with the specific factory-built chimney system and are installed in accordance with the manufacturers' instructions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The following equation shall be used for determining the distances referred to in Items 1, 2 and 3 of this section."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "D = F x ÖA",
+          "(Equation 5-1)"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "D",
+          "=",
+          "Distance, in feet, measured from the center of the chimney, vent or flue outlet to the nearest edge of the construction. If a single chimney is divided into multiple smaller flues or chimneys, measure from the center of the chimney outlet that is closest to the nearest edge of the construction."
+        ],
+        [
+          "F",
+          "=",
+          "Value determined from table below"
+        ],
+        [
+          "A",
+          "=",
+          "Free area, in square inches, of chimney flue space outlet. If a single chimney is divided into multiple smaller flues or chimneys, the total aggregate free area of such flue and chimney outlets shall be used to calculate \"A\"."
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "\"F\" Factor for Determining Chimney Distances"
+        ],
+        [
+          "Type of Fuel",
+          "\"F\" Factor"
+        ],
+        [
+          "600°F (315.6°C) and less",
+          "600°F (315.6°C) to 1,000°F (537.8°C)",
+          "Greater than 1,000°F (537.8°C)"
+        ],
+        [
+          "Gas",
+          "2",
+          "2",
+          "3"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "FGCFig503-5-4",
+      "src": "FGCFig503-5-4"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Figure 503.5.4 Typical Termination Locations for Chimneys and Single-Wall Metal Pipes Serving Residential-Type and Low-Heat Appliances"
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-198591",
+    "sequence": 120852,
+    "version": "1254"
+  }
+}

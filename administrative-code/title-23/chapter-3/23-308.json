@@ -1,0 +1,84 @@
+{
+  "id": "administrative-code/23-308",
+  "code": "administrative code",
+  "cite": "23-308",
+  "citation": "NYC Admin. Code § 23-308",
+  "file": "title-23/chapter-3/23-308.json",
+  "heading": "Data on wait times for interpreters.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "23",
+      "heading": "Communications"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Non-Emergency City Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. As used in this section, the term \"wait time\" means the time, in number of seconds, from when an individual who calls the 311 customer service center requests an interpreter to when such individual is connected to an interpreter."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Beginning February 15, 2023, and updated no less than once each month thereafter, the commissioner of information technology and telecommunications shall make publicly available a dataset on the wait times experienced by individuals who request an interpreter during their calls to the 311 customer service center."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Such dataset shall be available on the city's website, and shall include, but need not be limited to, the following information for each such call made on or after January 1, 2023:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The date and time of the call;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The language requested for interpretation services; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The wait time during the call."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2022,
+      "number": 96,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-10-30",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2022,
+          "number": 96,
+          "state": false
+        },
+        "date": "2022-10-30",
+        "effective": "2022-10-30"
+      }
+    ],
+    "note": "(L.L. 2022/096, 10/30/2022, eff. 10/30/2022)"
+  },
+  "source": {
+    "file": "0-0-0-42650.xml",
+    "record_id": "0-0-0-155381",
+    "sequence": 54992,
+    "version": "1250"
+  }
+}

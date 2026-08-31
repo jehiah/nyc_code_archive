@@ -1,0 +1,86 @@
+{
+  "id": "rules/68/10-16",
+  "code": "rules",
+  "cite": "10-16",
+  "citation": "68 RCNY § 10-16",
+  "file": "title-68/chapter-10/subchapter-b/10-16.json",
+  "heading": "Subchapter B Units.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "City Fighting Homelessness and Eviction Prevention Supplement (CityFHEPS)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "CityFHEPS – Project-Based Rental Assistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "HRA will designate certain housing units in New York City as Subchapter B units towards which rental assistance under this subchapter may be applied. Subchapter B units will be operated by not-for-profit providers pursuant to contracts with the City and will be targeted to specific populations within DHS shelters who meet the requirements set forth in 68 RCNY § 10-03(a)(1) - (6) or 68 RCNY § 10-04(a). Subchapter B units may comprise an entire building or a substantial number of units within a building. HRA will designate Subchapter B units based on factors including the provider's capacity, geographic location and demonstrated level of organizational capability, and the best interests of the City. Prior to a CityFHEPS participant moving in, each Subchapter B unit must pass a safety and habitability assessment performed by DSS or another public agency approved by DSS."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Tenants of Subchapter B units must have either an occupancy agreement or a rent-stabilized lease with a Subchapter B provider. The rents shall be set by contract and be equal to the lesser of the legal rent for the unit or the maximum rent set by HRA pursuant to 68 RCNY § 10-05."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Subchapter B providers must make case management services available to tenants of Subchapter B units."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-11-28",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-28",
+        "effective": "2021-11-28"
+      }
+    ],
+    "note": "(Added City Record 10/28/2021, eff. 11/28/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-03"
+    },
+    {
+      "code": "rules",
+      "cite": "10-04"
+    },
+    {
+      "code": "rules",
+      "cite": "10-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-110020.xml",
+    "record_id": "0-0-0-130696",
+    "sequence": 114291,
+    "version": "2132"
+  }
+}

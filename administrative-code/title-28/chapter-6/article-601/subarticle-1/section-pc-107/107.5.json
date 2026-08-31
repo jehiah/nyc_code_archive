@@ -1,0 +1,138 @@
+{
+  "id": "administrative-code/107.5",
+  "code": "administrative code",
+  "cite": "107.5",
+  "citation": "NYC Admin. Code § 107.5",
+  "file": "title-28/chapter-6/article-601/subarticle-1/section-pc-107/107.5.json",
+  "heading": "Plumbing plans.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "1",
+      "heading": "Administration"
+    },
+    {
+      "level": "section",
+      "designator": "PC 107",
+      "heading": "Construction Documents"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Construction documents for plumbing work shall contain plans which include the following data and information. Such plans shall not be required in connection with applications for limited plumbing alterations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Riser diagrams showing the story heights, all plumbing fixtures with diagrammatic arrangement of their connections to soil, waste, and vent piping, all soil, waste, and vent stacks from the point of connection with the building drain to their termination above the roof, all leader and storm water piping from the point of connection with the building drain to the roof drain, and all risers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Diagrammatic floor plans showing the location, layout, and spacing of all plumbing fixtures, the summation of plumbing loads, the size, location, and material for all building sewers and drains, and the soil, waste, vent, water, and gas distribution piping."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Floor plans showing typical layouts; and stack details shown on one drawing, provided that such details are clearly identified as to location and stack number."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Plans clearly indicating all appurtenant equipment, including, but not limited to, pumps, ejectors, water tanks, and piping."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "In the case of plans for new plumbing systems, and alterations of existing plumbing systems, plans indicating:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "5.1. The relative elevation of the lowest fixture referred to the city datum provided in Section 28-104.7.6 of the Administrative Code and the approximate inside top of the public sewers;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "5.2. The number, size, and location of all proposed sewer connections and relative location and size of all water mains, leaders, and risers; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "5.3. A statement from the Department of Environmental Protection, giving the minimum water pressure in the main serving the building."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Seismic protection and restraint details for piping and equipment as required by Chapter 16 of the New York City Building Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Details showing structural supports for water tanks where required."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "In flood hazard areas, construction documents shall comply with Appendix G of the New York City Building Code ."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-104.7.6"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-224138",
+    "sequence": 82169,
+    "version": "1836"
+  }
+}

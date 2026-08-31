@@ -1,0 +1,73 @@
+{
+  "id": "rules/35/67-03",
+  "code": "rules",
+  "cite": "67-03",
+  "citation": "35 RCNY § 67-03",
+  "file": "title-35/chapter-67/67-03.json",
+  "heading": "Definitions Specific to this Chapter.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "67",
+      "heading": "Rules for Taxicab Hack-up and Maintenance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Clean Air Taxicab is a Clean Air Vehicle, as defined in 35 RCNY § 51-03, that has been Hacked-Up."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Rooftop Advertising Fixture means a device that incorporates the functions of a Roof Light with the displaying of advertising."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Rooftop Advertising Fixture Provider means the entity responsible for supplying the Rooftop Advertising Fixture to the Medallion Owner and maintaining the advertising material."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-06-13",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-14",
+        "effective": "2018-06-13"
+      }
+    ],
+    "note": "(Amended City Record 5/14/2018, eff. 6/13/2018)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "51-03"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-150442.xml",
+    "record_id": "0-0-0-71979",
+    "sequence": 85538,
+    "version": "3"
+  }
+}

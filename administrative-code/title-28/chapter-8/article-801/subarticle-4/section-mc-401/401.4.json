@@ -1,0 +1,112 @@
+{
+  "id": "administrative-code/401.4",
+  "code": "administrative code",
+  "cite": "401.4",
+  "citation": "NYC Admin. Code § 401.4",
+  "file": "title-28/chapter-8/article-801/subarticle-4/section-mc-401/401.4.json",
+  "heading": "Intake opening location.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Ventilation"
+    },
+    {
+      "level": "section",
+      "designator": "MC 401",
+      "heading": "General"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Ventilation air intake openings shall comply with all of the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Intake openings shall be located not less than 10 feet (3048 mm) from lot lines or buildings on the same lot. For buildings on lots measuring less than 20 feet (6096 mm) in width, intake openings shall be located at the centerline between lot lines. Where openings front on a street or public way, the distance shall be measured to the centerline of the street or public way."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Outdoor air intakes for office occupancies having occupied floors located more than 75 feet (22 860 mm) above the lowest level of fire department vehicle access serving spaces above the second story and serving spaces greater than 10,000 square feet (929 m 2 ) of floor area shall be located at least 20 feet (6096 mm) above ground level, at least 30 feet (9144 mm) from exhaust outlets and other exhaust discharges, and at least 20 feet (6096 mm) from areas that may collect vehicular exhaust, such as off street loading bays."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Mechanical and gravity outdoor air intake openings shall be located not less than 10 feet (3048 mm) horizontally from any hazardous or noxious contaminant source, such as vents, exhausts (including but not limited to exhaust from dry cleaning establishments, spray booths, and cooling towers), streets, alleys, parking lots and loading docks, except as specified in Item 3 of Section 501.3.1. Outdoor air intake openings shall be permitted to be located less than 10 feet (3048 mm) horizontally from streets, alleys, parking lots and loading docks provided that the openings are located not less than 25 feet (7620 mm) vertically above such locations. Where openings front on a street or public way, the distance shall be measured to the centerline of the street or public way."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Where the requirements of Item 3 above cannot be achieved, intake openings shall be located not less than 3 feet (914.4 mm) below contaminant sources where such sources are located within 10 feet (3048 mm) of the opening."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Intake openings in Group I occupancies shall comply with ANSI/ASHRAE/ASHE 170, as required."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Intake openings on structures in flood hazard areas shall comply with the additional requirements of Appendix G of the New York City Building Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Group R-3 occupancies are not required to comply with Section 401.4."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193192",
+    "sequence": 115367,
+    "version": "1254"
+  }
+}

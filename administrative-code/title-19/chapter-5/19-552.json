@@ -1,0 +1,69 @@
+{
+  "id": "administrative-code/19-552",
+  "code": "administrative code",
+  "cite": "19-552",
+  "citation": "NYC Admin. Code § 19-552",
+  "file": "title-19/chapter-5/19-552.json",
+  "heading": "Risk of loss on trip payments.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Transportation"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Transportation of Passengers for Hire by Motor Vehicles"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Notwithstanding any inconsistent regulations, provisions of law or provisions of any contract entered into after the effective date of the local law that added this section, if a payment transaction for a completed trip dispatched by a high-volume for-hire service fails, such high-volume for-hire service shall ensure that the driver receives the entire amount owed to such driver for such completed trip."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Notwithstanding subdivision a of this section, a high-volume for-hire service may refuse to deposit funds to a driver for rendering services upon a reasonable belief that the driver's account is associated with fraudulent activity."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Any high-volume for-hire service that violates this section is liable for a civil penalty of not less than $250 nor more than $500 for each offense."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2018,
+      "number": 217,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-04-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 217,
+          "state": false
+        },
+        "date": "2018-12-15",
+        "effective": "2019-04-14"
+      }
+    ],
+    "note": "(L.L. 2018/217, 12/15/2018, eff. 4/14/2019)"
+  },
+  "source": {
+    "file": "0-0-0-31545.xml",
+    "record_id": "0-0-0-128170",
+    "sequence": 39885,
+    "version": "475"
+  }
+}

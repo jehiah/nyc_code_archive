@@ -1,0 +1,82 @@
+{
+  "id": "rules/24/38-02",
+  "code": "rules",
+  "cite": "38-02",
+  "citation": "24 RCNY § 38-02",
+  "file": "title-24/chapter-38/38-02.json",
+  "heading": "Eligibility.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "38",
+      "heading": "Program to Cancel Medical Debt"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "To be eligible for cancellation of medical debt, an individual must meet the following criteria:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "be a resident of New York City according to records of mailing address;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "have terminal bad medical debt incurred at a hospital or other health care provider, provided that such debt was not incurred at a hospital operated by the New York City health and hospitals corporation or for transport by an ambulance operated by the New York City fire department; and"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "meet one of the following income criteria:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The individual’s annual modified adjusted gross household income does not exceed 400% of the federal poverty level as determined by the U.S. Department of Health and Human Services at the time eligibility is assessed; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The individual’s annual modified adjusted gross household income exceeds 400% of the federal poverty level but is under 1000% of the federal poverty level as determined by the U.S. Department of Health and Human Services at the time eligibility is assessed, and such individual’s medical debt equals or exceeds 5% of such individual’s annual modified adjusted gross household income."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-10-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-09-27",
+        "effective": "2024-10-27"
+      }
+    ],
+    "note": "(Added City Record 9/27/2024, eff. 10/27/2024)"
+  },
+  "source": {
+    "file": "0-0-0-146690.xml",
+    "record_id": "0-0-0-147731",
+    "sequence": 53438,
+    "version": "2780"
+  }
+}

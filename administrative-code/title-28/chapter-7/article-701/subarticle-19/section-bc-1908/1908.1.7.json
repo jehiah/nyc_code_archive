@@ -1,0 +1,105 @@
+{
+  "id": "administrative-code/1908.1.7",
+  "code": "administrative code",
+  "cite": "1908.1.7",
+  "citation": "NYC Admin. Code § 1908.1.7",
+  "file": "title-28/chapter-7/article-701/subarticle-19/section-bc-1908/1908.1.7.json",
+  "heading": "ACI 318, Section 18.2.1.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "19",
+      "heading": "Concrete"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1908",
+      "heading": "Modifications to ACI 318"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Modify ACI 318 Sections 18.2.1.2 and 18.2.1.6 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "18.2.1.2 – Structures assigned to Seismic Design Category A shall satisfy requirements of Chapters 1 through 17 and 19 through 26; Chapter 18 does not apply. Structures assigned to Seismic Design Category B, C, or D also shall satisfy 18.2.1.3 through 18.2.1.7, as applicable. Except for structural elements of plain concrete complying with Section 1908.1.2 of the New York City Building Code, structural elements of plain concrete are prohibited in structures assigned to Seismic Design Category C or D."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "18.2.1.6 – Structural systems designated as part of the seismic force-resisting system shall be restricted to those permitted by ASCE 7 as modified by Chapter 16 of the New York City Building Code. Except for Seismic Design Category A, for which Chapter U8 does not apply, the following provisions shall be satisfied for each structural system designated as part of the seismic force-resisting system, regardless of the Seismic Design Category:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Ordinary moment frames shall satisfy 18.3."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Ordinary reinforced concrete structural walls and ordinary precast structural walls need not satisfy any provisions in Chapter 18."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Intermediate moment frames shall satisfy 18.4."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "Intermediate precast structural walls shall satisfy 18.5."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "Special moment frames shall satisfy 18.6 through 18.9."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "f",
+      "text": "Special structural walls shall satisfy 18.10."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "g",
+      "text": "Special structural walls constructed using precast concrete shall satisfy 18.11."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "All special moment frames and special structural walls shall also satisfy 18.2.4 through 18.2.8."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-180564",
+    "sequence": 102294,
+    "version": "1254"
+  }
+}

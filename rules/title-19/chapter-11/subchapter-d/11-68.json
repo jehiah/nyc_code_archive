@@ -1,0 +1,240 @@
+{
+  "id": "rules/19/11-68",
+  "code": "rules",
+  "cite": "11-68",
+  "citation": "19 RCNY § 11-68",
+  "file": "title-19/chapter-11/subchapter-d/11-68.json",
+  "heading": "Investment Allocation Percentage.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "General Corporation Tax"
+    },
+    {
+      "level": "subchapter",
+      "designator": "D",
+      "heading": "Allocation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Use of investment allocation percentage."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A taxpayer, irrespective of whether it has a regular place of business outside New York City, may allocate its investment income and capital within and without New York City by the investment allocation percentage."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "There are taxpayers which need to determine only an investment allocation percentage, and need not be concerned with a business allocation percentage. Thus, a taxpayer which has only investment income and investment capital allocates its entire net income and capital by the investment allocation percentage."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "(i) For tax years beginning before January 1, 1989, if the investment income (before allowance of any net operating loss deduction) of a taxpayer not reporting on a combined basis is more than 85 percent of its entire net income (before allowance of any net operating loss deduction) and its investment capital is more than 85 percent of its total business and investment capital, it may elect to allocate its entire net income and total business and investment capital by the investment allocation percentage."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Except as provided in subparagraph (i) of this subdivision, if a taxpayer has both business and investment capital, but has only investment income or has investment income and a business loss, the taxpayer must allocate its entire net income and its investment capital by the investment allocation percentage. Its business capital is allocated by the business allocation percentage."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Computation of investment allocation percentage. (§ 11-604(3)(b), Administrative Code.)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The investment allocation percentage is computed as follows:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Ascertain the average net value of each stock, bond or other security, other than governmental securities, included in the taxpayer's investment capital, pursuant to subdivision (b) of 19 RCNY § 11-38. The phrase \"stock, bond or other security\" as used in this paragraph does not include cash, even if treated as investment capital pursuant to 19 RCNY § 11-37(a)(2) of these regulations."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Multiply the net value of each such stock, bond or other security by its issuer's allocation percentage."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Add all the products determined in paragraph (ii) of this subdivision."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Divide the sum obtained in paragraph (iii) of this subdivision by the net value of the taxpayer's total investment capital, exclusive of cash even if such cash is treated as investment capital pursuant to 19 RCNY § 11-37(a)(2)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "(i) The issuer's allocation percentage of an issuer of or obligor (other than an issuer or obligor subject to tax under Title 11, Chapter 6, Subchapter 3, Part 4 of the Administrative Code and other than in the case of an option on a stock or bond index or an option on a futures contract on such an index) on a stock, bond or other security constituting investment capital is computed as follows:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Tax Applicable to Issuer or Obligor:",
+          "Issuer's Allocation Percentage:"
+        ],
+        [
+          "Administrative Code Title 11, Chapter 6, Subchapter 4 (Transportation Corporation Tax)",
+          "percentage of issued capital stock required to be allocated within New York City on its report for the preceding year"
+        ],
+        [
+          "Administrative Code Title 11, Chapter 11 (Utility Tax)",
+          "percentage equal to a fraction, the numerator of which is the gross income of a utility corporation included on its New York City Utility Tax reports for periods during the preceding year, and the denominator of which is the gross income of the corporation as defined in Title 11, Chapter 11 of the Code for such periods, except that it shall include income from sources within and without the City."
+        ],
+        [
+          "Administrative Code Title 11, Chapter 6, Subchapter 2 (General Corporation Tax)",
+          "percentage of entire capital required to be allocated within New York City on its report for the preceding year (equal to the sum of allocated business capital, allocated investment capital and allocated subsidiary capital divided by the sum of business capital, investment capital and subsidiary capital)."
+        ]
+      ]
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "In the case of an issuer or obligor subject to tax under Title 11, Chapter 6, Subchapter 3, Part 4 of the Administrative Code, the issuer's allocation percentage shall be determined as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "In the case of a banking corporation described in § 11-640(a)(1) - (8) of the Administrative Code that is organized under the laws of the United States, this state or any other state of the United States, the issuer's allocation percentage shall be its alternative entire net income allocation percentage, as defined in § 11-642(c) of the Administrative Code, for the preceding year. In the case of such a banking corporation whose alternative entire net income for the preceding year is derived exclusively from business carried on within the city, its issuer's allocation percentage shall be 100 percent."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "In the case of a banking corporation described in § 11-640(a)(2) of the Administrative Code that is organized under the laws of a country other than the United States, the issuer's allocation percentage shall be determined by dividing (i) the amount described in § 11-642(a)(2)(A)(i) of the Administrative Code with respect to such issuer or obligor for the preceding year, by (ii) the gross income of such issuer or obligor from all sources within and without the United States, for such preceding year whether or not included in alternative entire net income for such year."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "In the case of an issuer or obligor described in § 11-640(a)(9) or 11-640(d)(2) of the Administrative Code, the issuer's allocation percentage shall be determined by dividing the portion of the entire capital of the issuer or obligor allocable to the city for the preceding year by the entire capital, wherever located, of the issuer or obligor for the preceding year."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "For purposes of paragraphs (i) and (ii) of this subdivision, in determining an issuer's allocation percentage, the term \"preceding year\" means the taxable year of the issuer or obligor ending during the taxpayer's immediately prior taxable year. In general, if no taxable year of the issuer or obligor ends within the taxpayer's immediately prior taxable year, then the term \"preceding year\" means the latest taxable year of the issuer or obligor ending before the taxpayer's immediately prior taxable year. If an issuer or obligor was not required to file a report or return for the preceding year, as defined above, the issuer's allocation percentage is zero. The taxable year of an issuer or obligor that is a utility corporation subject to tax under Title 11, Chapter 11 of the Administrative Code is the utility's federal taxable year."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "If a report or reports for the preceding year are required but not filed, or if filed do not contain information that would permit the determination of such issuer's allocation percentage, then, at the discretion of the Department of Finance, the issuer's allocation percentage to be used shall be either (A) the issuer's allocation percentage derived from the most recently filed report or return of the issuer or obligor, or (B) a percentage calculated by the Department of Finance to reasonably indicate the degree of economic presence in the City of the issuer or obligor during the preceding year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "The issuer's allocation percentage of an option on a stock or bond index, or an option on a futures contract on such an index, will be calculated by the Department of Finance in such a manner as to reasonably indicate the economic presence in the City of the issuers of and obligors on the stocks, bonds or other securities included in the computation of the indexes."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "Issuers or obligors."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The issuer of stock is the corporation a portion of the equity of which is represented by such stock. Thus, the issuer of X Corporation stock is X Corporation; the issuer of Federal National Mortgage Association stock is the Federal National Mortgage Association."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "The issuer of, or obligor on, a bond or note is the maker of the instrument. A guarantor of a bond or note is not the issuer or obligor."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "The issuer of, or obligor on, a banker's acceptance is the accepting bank, irrespective of endorsements by other banks. Where banker's acceptances have been acquired in aggregate form, as in round lot trading, each banker's acceptance shall be treated separately for purposes of this paragraph."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "The issuer of, or obligor on, a trade acceptance is the party that has accepted the draft."
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "The issuer of, or obligor on, an option is the entity which is the issuer of, or obligor on, the item that is the subject of the option unless the subject of the option is a stock or bond index or a futures contract on such an index. For the computation of the issuer's allocation percentage of an option on a stock or bond index or of an option on a stock or bond index or of an option on a futures contract on such an index, see § 11-68(2)(v) of these regulations."
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "The issuer of, or obligor on, a stock which may be acquired when such right or warrant is exercised."
+    },
+    {
+      "level": "item",
+      "designator": "G",
+      "text": "The issuer of assets reflected in the taxpayer's books and records in connection with futures or forward contracts that constitute investment capital is the issuer of the asset, the taxpayer's position in which is hedged by the contract."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The issuer's allocation percentage with respect to any stock, bond or other security may be obtained from the Department of Finance upon the written request of any corporation subject to tax under Subchapter 2 of Chapter 6 of Title 11 of the Administrative Code. The request must be in duplicate and specify the correct name of each entity for which an issuer's allocation percentage is needed."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Discretionary adjustment of investment allocation percentage. (§ 11-604(8), Administrative Code.)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Where it appears to the Commissioner of Finance that the investment allocation percentage, computed in the manner prescribed by paragraph (b) of subdivision 3 of § 11-604 of the Administrative Code does not properly reflect the investment activity, business, income or capital of the taxpayer within New York City, the Commissioner of Finance, in his discretion, may adjust such investment allocation percentage by excluding any asset therefrom, provided the income from such asset is also excluded in determining entire net income."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Rulings of general public interest will be published by the Commissioner of Finance from time to time, indicating the circumstances under which, and the manner in which, such adjustments will be made."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-604"
+    },
+    {
+      "code": "rules",
+      "cite": "11-38"
+    },
+    {
+      "code": "rules",
+      "cite": "11-37"
+    },
+    {
+      "code": "administrative code",
+      "cite": "11-640"
+    },
+    {
+      "code": "administrative code",
+      "cite": "11-642"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-36570.xml",
+    "record_id": "0-0-0-37218",
+    "sequence": 44462,
+    "version": "3"
+  }
+}

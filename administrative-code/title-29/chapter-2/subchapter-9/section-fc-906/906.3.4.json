@@ -1,0 +1,158 @@
+{
+  "id": "administrative-code/906.3.4",
+  "code": "administrative code",
+  "cite": "906.3.4",
+  "citation": "NYC Admin. Code § 906.3.4",
+  "file": "title-29/chapter-2/subchapter-9/section-fc-906/906.3.4.json",
+  "heading": "Class D fire hazards.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    },
+    {
+      "level": "section",
+      "designator": "FC 906",
+      "heading": "Portable Fire Extinguishers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The minimum size, number and placement of portable fire extinguishers in occupancies in which there is a Class D fire hazard risk (combustible metals) shall be in accordance with NFPA 10."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 906.3.1 Portable Fire Extinguishers for Class a Fire Hazards"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "",
+          "Light (Low) Hazard Occupancy d",
+          "Ordinary (Moderate) Hazard Occupancy d",
+          "Extra (High) Hazard Occupancy d"
+        ],
+        [
+          "Minimum Rated Single Extinguisher",
+          "2-A c",
+          "2-A",
+          "4-A a"
+        ],
+        [
+          "Maximum Floor Area Per Unit of A",
+          "3,000 square feet e",
+          "1,500 square feet",
+          "1,000 square feet"
+        ],
+        [
+          "Maximum Travel Distance to Extinguisher",
+          "75 feet",
+          "75 feet",
+          "75 feet"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 square foot = 0.0929 m 2 , 1 gallon = 3.785 L."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Two 2 1/2-gallon water-type extinguishers shall be deemed the equivalent of one 4-A rated extinguisher."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Reserved."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Two water-type extinguishers each with a 1-A rating shall be deemed the equivalent of one 2-A rated extinguisher for Light (Low) Hazard Occupancies."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "For the purposes of FC Table 906.3.1, the terms \"Light (Low) Hazard\", \"Ordinary (Moderate) Hazard\" and \"Extra (High) Hazard\" shall be as defined in NFPA 10."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "In occupancies classified as Groups A-3, B, or E which are protected throughout by a sprinkler system, the maximum floor area per unit of A may be doubled."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 906.3.2 Flammable or Combustible Liquids with Depths of less than or Equal to 0.25-inch a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Hazard",
+          "Basic Minimum Portable Fire Extinguisher Rating",
+          "Maximum Travel Distance to Portable Fire Extinguishers (feet)"
+        ],
+        [
+          "Light (Low)",
+          "5-B 10-B",
+          "30 50"
+        ],
+        [
+          "Ordinary (Moderate)",
+          "10-B 20-B",
+          "30 50"
+        ],
+        [
+          "Extra (High)",
+          "40-B 80-B",
+          "30 50"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For requirements on water-soluble flammable liquids and alternative sizing criteria, see NFPA 10."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-144270",
+    "sequence": 133880,
+    "version": "1184"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "rules/24/47.07",
+  "code": "rules",
+  "cite": "47.07",
+  "citation": "24 RCNY § 47.07",
+  "file": "title-24/new-york-city-health-code/subchapter-iii/part-47/47.07.json",
+  "heading": "Permit: Required Approvals and Clearances.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "III",
+      "heading": "Maternal, Infant, Child and School Health Services"
+    },
+    {
+      "level": "part",
+      "designator": "47",
+      "heading": "Child Care Programs and Family Shelter-Based Drop-Off Child Supervision Programs"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "No permit shall be issued unless the permit applicant has obtained and submitted to the Department:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Certificate of occupancy. A Certificate of occupancy, or a statement of approval that the premises comply with all applicable building laws and codes and may be used as a child care or child supervision facility, issued by DOB or, if applicable, another government entity with the authority to issue a certificate of occupancy to the facility. Where a certificate of occupancy is not required by law, the permit applicant shall submit a current inspection report issued by DOB or, if applicable, an appropriate state or federal government entity certifying that there are no outstanding uncorrected violations of the applicable building code(s). Such documentation shall be kept on site and made available to the Department upon request."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Fire safety statement. A statement or report from the New York City Fire Department (FDNY) or, if applicable, the appropriate state or federal government entity, that the premises have been inspected and currently comply with all applicable laws and regulations pertaining to fire control and prevention. A permit shall not be issued or renewed, unless a statement or report is submitted demonstrating compliance with such laws, based upon FDNY's or, if applicable, the appropriate state or federal government entity's, determination on an inspection made within 12 months of the date of submitting the permit renewal application. Such documentation shall be kept on site and made available to the Department upon request."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Criminal justice and child abuse screening. Documentation satisfactory to the Department that the permit applicant has submitted all necessary forms and requests for all persons requiring criminal justice and Statewide Central Register of Child Abuse and Maltreatment (SCR) screening in accordance with 24 RCNY Health Code § 47.19. Such documentation must be kept on site and made available to the Department upon request."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-01-25",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-09-20",
+        "effective": "2017-10-10"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-06-12",
+        "effective": "2018-07-12"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-12-26",
+        "effective": "2020-01-25"
+      }
+    ],
+    "note": "(Amended City Record 9/20/2017, eff. 10/10/2017; amended City Record 6/12/2018, eff. 7/12/2018; amended City Record 12/26/2019, eff. 1/25/2020)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "47.19"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-102897",
+    "sequence": 54646,
+    "version": "1946"
+  }
+}

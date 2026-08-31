@@ -1,0 +1,87 @@
+{
+  "id": "administrative-code/903.3.1.1.1",
+  "code": "administrative code",
+  "cite": "903.3.1.1.1",
+  "citation": "NYC Admin. Code § 903.3.1.1.1",
+  "file": "title-28/chapter-7/article-701/subarticle-9/section-bc-903/903.3.1.1.1.json",
+  "heading": "Exempt locations protected by other means.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    },
+    {
+      "level": "section",
+      "designator": "BC 903",
+      "heading": "Automatic Sprinkler Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "When approved by the Fire Department, automatic sprinklers shall not be required in the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "In rooms or areas protected with an approved automatic fire detection system in accordance with Section 907.2 that will respond to visible or invisible particles of combustion, and an alternative automatic fire-extinguishing system in accordance with this code and the New York City Fire Code. Sprinklers shall not be omitted from any room merely because it is of fire-resistance-rated construction or contains electrical equipment. This exemption shall not apply to a generator or transformer room unless, in addition to the above requirements, such room is separated from the remainder of the building by walls and floor/ceiling or roof/ceiling assemblies having a fire-resistance rating of not less than 2 hours, and the generator in such room shall not use high pressure flammable gas in excess of 15 psig (103.4 kPa gauge)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Machine rooms, machinery spaces, control rooms and control spaces associated with occupant evacuation elevators designed in accordance with Section 3008."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2018/195."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2018,
+      "number": 195,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-05-30",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 195,
+          "state": false
+        },
+        "date": "2018-12-01",
+        "effective": "2019-05-30"
+      }
+    ],
+    "note": "(Am. L.L. 2018/195, 12/1/2018, eff. 5/30/2019)"
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-224265",
+    "sequence": 92955,
+    "version": "1842"
+  }
+}

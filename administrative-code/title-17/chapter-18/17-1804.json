@@ -1,0 +1,81 @@
+{
+  "id": "administrative-code/17-1804",
+  "code": "administrative code",
+  "cite": "17-1804",
+  "citation": "NYC Admin. Code § 17-1804",
+  "file": "title-17/chapter-18/17-1804.json",
+  "heading": "Health information exchange for incarcerated individuals.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "17",
+      "heading": "Health"
+    },
+    {
+      "level": "chapter",
+      "designator": "18",
+      "heading": "Police and Correctional Healthcare Evaluation and Sharing"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The department or its designee shall establish procedures to obtain the pre-arraignment screening record created pursuant to section 17-1802 and any medical records created and maintained by any hospital in connection with treatment provided to an arrestee who subsequently enters the custody of the department of correction, at the request of any health care provider conducting a health evaluation of such incarcerated individual."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2016,
+      "number": 124,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-08-02",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2016,
+          "number": 124,
+          "state": false
+        },
+        "date": "2016-10-18",
+        "effective": "2017-04-18"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 190,
+          "state": false
+        },
+        "date": "2019-11-17",
+        "effective": "2020-03-16"
+      },
+      {
+        "action": "amended",
+        "date": "2021-08-02",
+        "effective": "2021-08-02"
+      }
+    ],
+    "note": "(L.L. 2016/124, 10/18/2016, eff. 4/18/2017; Am. L.L. 2019/190, 11/17/2019, eff. 3/16/2020; Am. 2021 N.Y. Laws Ch. 322, 8/2/2021, eff. 8/2/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "17-1802"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-130173.xml",
+    "record_id": "0-0-0-29897",
+    "sequence": 36365,
+    "version": "292"
+  }
+}

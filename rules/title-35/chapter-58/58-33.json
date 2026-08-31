@@ -1,0 +1,95 @@
+{
+  "id": "rules/35/58-33",
+  "code": "rules",
+  "cite": "58-33",
+  "citation": "35 RCNY § 58-33",
+  "file": "title-35/chapter-58/58-33.json",
+  "heading": "Vehicles – Items Required in Vehicle.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "58",
+      "heading": "Medallion Taxicab Service"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The following must be present in the Taxicab while it is in operation for hire:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The Rate Card, in the Driver's License frame."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "An insurance card or photocopy, unless the Owner is self insured and has noted this fact on the Rate Card along with any other information required by the Commission."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "All other notices required to be posted in the Taxicab."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 58-33(a)(1)-(3)",
+          "Fine: $25 for each not in vehicle, not to exceed $75 in the aggregate",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "A means of collecting and recording all of the Trip Sheet data."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-10-22",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-09-22",
+        "effective": "2016-10-22"
+      }
+    ],
+    "note": "(Amended City Record 9/22/2016, eff. 10/22/2016)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "58-33"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-66497.xml",
+    "record_id": "0-0-0-67552",
+    "sequence": 79199,
+    "version": "94"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "administrative-code/28-318.3.1",
+  "code": "administrative code",
+  "cite": "28-318.3.1",
+  "citation": "NYC Admin. Code § 28-318.3.1",
+  "file": "title-28/chapter-3/article-318/28-318.3.1.json",
+  "heading": "Inspection entity.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Maintenance of Buildings"
+    },
+    {
+      "level": "article",
+      "designator": "318",
+      "heading": "Periodic Inspection of Gas Piping Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Inspections of gas piping systems shall be conducted on behalf of the building owner by a licensed master plumber or by an individual holding a journeyman plumber registration issued in accordance with article 409 of chapter 4 of title 28 and working under the direct and continuing supervision of a licensed master plumber, with appropriate qualifications as prescribed by department rule but shall include successful completion of a training program acceptable to the department. The department shall require proof of such qualifications on any report and certification as required under section 28-318.3.3."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2016,
+      "number": 152,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 142,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-02-22",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2016,
+          "number": 152,
+          "state": false
+        },
+        "date": "2016-12-06",
+        "effective": "2016-12-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 142,
+          "state": false
+        },
+        "date": "2025-10-25",
+        "effective": "2026-02-22"
+      }
+    ],
+    "note": "(L.L. 2016/152, 12/6/2016, eff. 12/6/2016; Am. L.L. 2025/142, 10/25/2025, eff. 2/22/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-409"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-318.3.3"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-231478.xml",
+    "record_id": "0-0-0-158826",
+    "sequence": 79821,
+    "version": "1254"
+  }
+}

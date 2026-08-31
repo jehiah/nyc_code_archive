@@ -1,0 +1,144 @@
+{
+  "id": "administrative-code/1406.2.1.1.2",
+  "code": "administrative code",
+  "cite": "1406.2.1.1.2",
+  "citation": "NYC Admin. Code § 1406.2.1.1.2",
+  "file": "title-28/chapter-7/article-701/subarticle-14/section-bc-1406/1406.2.1.1.2.json",
+  "heading": "Fire separation greater than 5 feet.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "14",
+      "heading": "Exterior Walls"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1406",
+      "heading": "Combustible Materials on the Exterior Side of Exterior Walls"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For fire separation distances greater than 5 feet (1524 mm), any exterior wall covering shall be permitted that has been exposed to a reduced level of incident radiant heat flux in accordance with the NFPA 268 test method without exhibiting sustained flaming. The minimum fire separation distance required for the exterior wall covering shall be determined from Table 1406.2.1.1.2 of this code based on the maximum tolerable level of incident radiant heat flux that does not cause sustained flaming of the exterior wall covering."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1406.2.1.1.2 Minimum Fire Separation for Combustible Exterior Wall Coverings"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Fire Separation Distance (feet)",
+          "Tolerable Level Incident Radiant Heat Energy (kW/m 2 )",
+          "Fire Separation Distance (feet)",
+          "Tolerable Level Incident Radiant Heat Energy (kW/m 2 )"
+        ],
+        [
+          "5",
+          "12.5",
+          "16",
+          "5.9"
+        ],
+        [
+          "6",
+          "11.8",
+          "17",
+          "5.5"
+        ],
+        [
+          "7",
+          "11.0",
+          "18",
+          "5.2"
+        ],
+        [
+          "8",
+          "10.3",
+          "19",
+          "4.9"
+        ],
+        [
+          "9",
+          "9.6",
+          "20",
+          "4.6"
+        ],
+        [
+          "10",
+          "8.9",
+          "21",
+          "4.4"
+        ],
+        [
+          "11",
+          "8.3",
+          "22",
+          "4.1"
+        ],
+        [
+          "12",
+          "7.7",
+          "23",
+          "3.9"
+        ],
+        [
+          "13",
+          "7.2",
+          "24",
+          "3.7"
+        ],
+        [
+          "14",
+          "6.7",
+          "25",
+          "3.5"
+        ],
+        [
+          "15",
+          "6.3",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 Btu/H 2 × °F = 0.0057 kW/m 2 × K."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-176337",
+    "sequence": 97974,
+    "version": "1254"
+  }
+}

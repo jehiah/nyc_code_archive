@@ -1,0 +1,84 @@
+{
+  "id": "administrative-code/25-116",
+  "code": "administrative code",
+  "cite": "25-116",
+  "citation": "NYC Admin. Code § 25-116",
+  "file": "title-25/chapter-1/25-116.json",
+  "heading": "Community gardens.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "25",
+      "heading": "Land Use"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "City Planning"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For the purposes of this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Community garden. The term \"community garden\" means a tax lot where a garden registered with the department of parks and recreation is located."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Land use category. The term \"land use category\" means a value assigned by the department of city planning to each tax lot in the primary land use tax lot output database that describes how such tax lot is primarily used."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Primary land use tax lot output database. The term \"primary land use tax lot output database\" means the publicly accessible data file compiled and maintained by the department of city planning that contains land use and geographic data at the tax lot level, or any successor data file that is similar in form or function."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department of city planning shall assign a land use category to a community garden, in accordance with its methodology for classifying such a lot, that describes such garden in the primary land use tax lot output database as open space, outdoor recreation, a community garden, or other similar description. The department shall not assign a community garden a land use category in such database that describes such garden as vacant."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department of city planning shall include a statement in the primary land use tax lot output database that the assignment of a land use category to any tax lot in such database is solely informational and does not confer or change a legal status for such tax lot."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2020,
+      "number": 46,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-09-25",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2020,
+          "number": 46,
+          "state": false
+        },
+        "date": "2020-03-29",
+        "effective": "2020-09-25"
+      }
+    ],
+    "note": "(L.L. 2020/046, 3/29/2020, eff. 9/25/2020)"
+  },
+  "source": {
+    "file": "0-0-0-45639.xml",
+    "record_id": "0-0-0-45712",
+    "sequence": 58825,
+    "version": "295"
+  }
+}

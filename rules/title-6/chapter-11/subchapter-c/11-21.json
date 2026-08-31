@@ -1,0 +1,73 @@
+{
+  "id": "rules/6/11-21",
+  "code": "rules",
+  "cite": "11-21",
+  "citation": "6 RCNY § 11-21",
+  "file": "title-6/chapter-11/subchapter-c/11-21.json",
+  "heading": "Petition.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "Living Wage Law"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Enforcement"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Charges in Petition. The Department shall commence Cases by service and filing of a Petition in accordance with 48 RCNY § 1-23. The Department shall concurrently serve a copy of the Petition on any Employee complainants."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Delivery of Complaint. Concurrent with service of a Petition, the Department shall deliver copies to the Respondent of any Employee complaints concerning the Respondent's alleged non-compliance with the Living Wage Law."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-10-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-09-15",
+        "effective": "2016-10-15"
+      }
+    ],
+    "note": "(Added City Record 9/15/2016, eff. 10/15/2016)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "1-23"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98203.xml",
+    "record_id": "0-0-0-98131",
+    "sequence": 24653,
+    "version": "155"
+  }
+}

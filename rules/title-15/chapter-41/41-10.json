@@ -1,0 +1,92 @@
+{
+  "id": "rules/15/41-10",
+  "code": "rules",
+  "cite": "41-10",
+  "citation": "15 RCNY § 41-10",
+  "file": "title-15/chapter-41/41-10.json",
+  "heading": "Risk Assessment Program.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "41",
+      "heading": "Community Right-to-Know Regulations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The risk management plan shall include a risk assessment program."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The risk assessment program shall include the following components:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Identification of the maximum amount of an EHS and/or regulated toxic substance that would be released to an off-site area during a worst-case release. To determine a worst-case release scenario, a responsible party shall examine each covered process and assume that all mitigation systems fail to minimize the consequences of the release."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Evaluation of the possibility and effects of a significant accidental release. A responsible party must examine each covered process and identify the circumstances that may cause a significant accidental release (e.g., pump failure, failure of controls, or operator error), evaluate the likelihood that such a release could occur, and perform a general evaluation of the effects that a significant accidental release would have on public health and the environment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Submission of a form, prescribed by the Department, that lists each EHS and/or regulated toxic substance at or above its TPQ present at a facility, the amount of each substance, and the physical storage conditions for each substance."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "A hazard analysis of all equipment and covered processes, which shall include but not be limited to:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "the identification of all significant accidental release(s) that occurred over the last five years;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "identification of all engineering and administrative controls applicable to the hazards of a covered process, including the application of detection methods that provide early warning release."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-02-04",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-01-05",
+        "effective": "2018-02-04"
+      }
+    ],
+    "note": "(Amended City Record 1/5/2018, eff. 2/4/2018)"
+  },
+  "source": {
+    "file": "0-0-0-29919.xml",
+    "record_id": "0-0-0-30110",
+    "sequence": 34981,
+    "version": "3"
+  }
+}

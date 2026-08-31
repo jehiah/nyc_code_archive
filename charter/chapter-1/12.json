@@ -1,0 +1,160 @@
+{
+  "id": "charter/12",
+  "code": "charter",
+  "cite": "12",
+  "citation": "New York City Charter § 12",
+  "file": "chapter-1/12.json",
+  "heading": "Mayor's management report.",
+  "path": [
+    {
+      "level": "title",
+      "heading": "NEW YORK CITY CHARTER"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Mayor"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Not later than January thirtieth in each year, or in any calendar year immediately following the election of a mayor, fourteen days after the mayor’s submission of the preliminary budget pursuant to section 236, the mayor shall make public and submit to the council a preliminary management report of the city and not later than September seventeenth in each year the mayor shall make public and submit to the council a management report."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The preliminary management report shall contain for each city agency"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "a statement of actual performance for the first four months of the current fiscal year relative to the program performance goals and measures established for such year;"
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "proposed program performance goals and measures for the next fiscal year reflecting budgetary decisions made as of the date of submission of the preliminary budget;"
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "an explanation in narrative and/or tabular form of significant changes in the program performance goals and measures from the adopted budget condition to the current budget as modified and from said modified budget to the preliminary budget statements; and"
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "an appendix indicating the relationship between the program performance goals and measures included in the management report pursuant to paragraph two of this subdivision and the corresponding appropriations contained in the preliminary budget."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The management report shall include a review of the implementation of the statement of needs as required by subdivision h of section two hundred four and shall contain for each agency"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "program performance goals for the current fiscal year and a statement and explanation of performance measures;"
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "a statement of actual performance for the entire previous fiscal year relative to program performance goals;"
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "a statement of the status of the agency's internal control environment and systems, including a summary of any actions taken during the previous fiscal year, and any actions being taken during the current fiscal year to strengthen the agency's internal control environment and system;"
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "a summary of rulemaking actions undertaken by the agency during the past fiscal year including"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "the number of rulemaking actions taken,"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "the number of such actions which were not noticed in the regulatory agenda prepared for such fiscal year, including a summary of the reasons such rules were not included in such regulatory agenda, and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "the number of such actions which were adopted under the emergency rulemaking procedures;"
+    },
+    {
+      "level": "clause",
+      "designator": "5",
+      "text": "a summary of the procurement actions taken during the previous fiscal year, including: (i) for each of the procurement methods specified in section three hundred twelve, the number and dollar value of the procurement contracts entered into during such fiscal year; and (ii) for all procurement contracts entered into pursuant to a procurement method other than that specified in paragraph one of subdivision a of section three hundred twelve, the number and dollar value of such procurement contracts by each of the reasons specified in paragraph one of subdivision b of section three hundred twelve; and"
+    },
+    {
+      "level": "clause",
+      "designator": "6",
+      "text": "an appendix indicating the relationship between the program performance goals included in the management report pursuant to paragraph two of this subdivision and the corresponding expenditures made pursuant to the adopted budget for the previous fiscal year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "For agencies with local service districts or programs within community districts and boroughs, the mayor's preliminary management report and management report insofar as practicable shall include schedules of agency service goals, performance measures and actual performance relative to goals for each such local service district or program."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Prior to April eighth in each year the council shall conduct public hearings on the preliminary management report and on the proposed program and performance goals and measures of city agencies contained in such report. The council shall submit to the mayor and make public not later than April eighth a report or reports of findings and recommendations."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Administrative Code Appendix A at L.L. 2026/049."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 49,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-01-16",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 49,
+          "state": false
+        },
+        "date": "2026-01-17",
+        "effective": "2026-01-16"
+      }
+    ],
+    "note": "(Am. L.L. 2026/049, 1/17/2026, retro eff. 1/16/2026)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "236"
+    },
+    {
+      "code": "charter",
+      "cite": "204"
+    },
+    {
+      "code": "charter",
+      "cite": "312"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-9.xml",
+    "record_id": "0-0-0-5724",
+    "sequence": 117,
+    "version": "406"
+  }
+}

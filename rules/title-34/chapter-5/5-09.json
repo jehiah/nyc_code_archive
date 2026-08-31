@@ -1,0 +1,119 @@
+{
+  "id": "rules/34/5-09",
+  "code": "rules",
+  "cite": "5-09",
+  "citation": "34 RCNY § 5-09",
+  "file": "title-34/chapter-5/5-09.json",
+  "heading": "Annual Fee Rate Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "34",
+      "heading": "Department of Transportation"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Licenses and Revocable Consents for Sidewalk and Roadway Cafes*"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A revocable consent for a sidewalk cafe or a roadway cafe, or a consent to operate a sidewalk cafe located on a sidewalk widening, granted pursuant to this chapter shall provide for compensation to be paid annually to the city during the continuance of the consent. Such annual compensation shall be equivalent to the product of the fee rate and the square footage of such sidewalk cafe or roadway cafe."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "There are 4 sectors, as described on the website of the Department. The fee rate for each sector shall be as follows:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Sector",
+          "Sidewalk Fee Rate (per square foot)",
+          "Roadway Fee Rate (per square foot)"
+        ],
+        [
+          "1",
+          "$6",
+          "$5"
+        ],
+        [
+          "2",
+          "$10",
+          "$8"
+        ],
+        [
+          "3",
+          "$18",
+          "$14"
+        ],
+        [
+          "4",
+          "$31",
+          "$25"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Enclosed Sidewalk Cafes."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A revocable consent for an enclosed sidewalk cafe shall provide for compensation to be paid annually to the city during the continuance of the consent at a rate identical to the rate required to be paid for such cafe as of March 16, 2020 pursuant to the rules of the Department of Consumer and Worker Protection in effect prior to the date these rules take effect, as provided in subparagraphs (i) and (ii) of this paragraph. Such rules establish two zones, and compensation to be paid annually depends on the zone in which an enclosed sidewalk cafe is located. Zone One encompasses all of the area of Manhattan south of, and including both sides of, 96th Street. Zone Two encompasses all of the areas of the City of New York not included within Zone One. The rates in effect as of March 16, 2020 are:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "$5,378.13 for the first seventy (70) square feet plus $42.02 for every additional square foot of sidewalk space occupied by an enclosed sidewalk cafe in Zone One; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "$4,033.60 for the first seventy (70) square feet plus $31.51 for every additional square foot of sidewalk space occupied by an enclosed sidewalk cafe in Zone Two."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "On January 1, 2028, and every 4 years thereafter, the Department may increase or decrease such compensation for an enclosed sidewalk cafe in accordance with increases or decreases in the sector rate."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-03-03",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-02-02",
+        "effective": "2024-03-03"
+      }
+    ],
+    "note": "(Added City Record 2/2/2024, eff. 3/3/2024)"
+  },
+  "source": {
+    "file": "0-0-0-147804.xml",
+    "record_id": "0-0-0-145867",
+    "sequence": 76208,
+    "version": "2677"
+  }
+}

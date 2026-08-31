@@ -1,0 +1,138 @@
+{
+  "id": "administrative-code/E103.2",
+  "code": "administrative code",
+  "cite": "E103.2",
+  "citation": "NYC Admin. Code § E103.2",
+  "file": "title-28/chapter-6/article-601/subarticle-e/section-pc-e103/e103.2.json",
+  "heading": "Pipe sizing.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "E",
+      "heading": "Sizing of Water Piping System"
+    },
+    {
+      "level": "section",
+      "designator": "PC E103",
+      "heading": "Selection of Pipe Size"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "E103.2.1 Pipe sizes can be selected according to the following procedure or by other design methods conforming to acceptable engineering practice and approved by the department. The sizes selected must not be less than the minimum required by this code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "E103.2.2 Water pipe sizing procedures are based on a system of pressure requirements and losses, the sum of which must not exceed the minimum pressure available at the supply source. These pressures are as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Pressure required at fixture to produce required flow. See Sections 604.3 and 604.5."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Static pressure loss or gain (due to head) is computed at 0.433 psi per foot (9.8 kPa/m) of elevation change."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Example: Assume that the highest fixture supply outlet is 20 feet (6096 mm) above or below the supply source. This produces a static pressure differential of 20 feet by 0.433 psi/foot (6096 mm by 9.8 kPa/m), equaling 8.66 psi (59.8 kPa)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Loss through water meter. The friction or pressure loss can be obtained from meter manufacturers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Loss through taps in water main."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Losses through special devices such as filters, softeners, backflow prevention devices and pressure regulators. These values must be obtained from the manufacturers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Loss through valves and fittings. Losses for these items are calculated by converting to equivalent length of piping and adding to the total pipe length."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Loss due to pipe friction can be calculated when the pipe size, the pipe length and the flow through the pipe are known. With these three items, the friction loss can be determined using Figures E103.3(2), E103.3(3), E103.3(5), E103.3(6), and E103.3(7). For piping flow charts not included, use manufacturers' tables and velocity recommendations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1 cubic foot per minute = 0.4719 L/s"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1 square foot = 0.0929 m 2"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1 degree = 0.0175 rad"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1 pound per square inch = 6.895 kPa"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1 inch = 25.4 mm"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1 foot = 304.8 mm"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1 gallon per minute = 3.785 L/m"
+    }
+  ],
+  "notes": [
+    "Note: For the purposes of all examples, the following metric conversions are applicable:"
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-164090",
+    "sequence": 85571,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "administrative-code/E202.1",
+  "code": "administrative code",
+  "cite": "E202.1",
+  "citation": "NYC Admin. Code § E202.1",
+  "file": "title-28/chapter-6/article-601/subarticle-e/section-pc-e202/e202.1.json",
+  "heading": "Determining volume of piping systems.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "E",
+      "heading": "Sizing of Water Piping System"
+    },
+    {
+      "level": "section",
+      "designator": "PC E202",
+      "heading": "Determination of Pipe Volumes"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where required for engineering design purposes, Table E202.1 shall be used to determine the approximate internal volume of water distribution piping."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table E202.1 Internal Volume of Various Water Distribution Tubing"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Ounces of Water Per Foot of Tube"
+        ],
+        [
+          "Size Nominal, Inch",
+          "Copper Type L",
+          "Copper Type K"
+        ],
+        [
+          "3/8",
+          "0.97",
+          "0.84"
+        ],
+        [
+          "1/2",
+          "1.55",
+          "1.45"
+        ],
+        [
+          "3/4",
+          "3.22",
+          "2.90"
+        ],
+        [
+          "1",
+          "5.49",
+          "5.17"
+        ],
+        [
+          "1 1/4",
+          "8.36",
+          "8.09"
+        ],
+        [
+          "1 1/2",
+          "11.83",
+          "11.45"
+        ],
+        [
+          "2",
+          "20.58",
+          "20.04"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 ounce = 0.030 liter."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-164224",
+    "sequence": 85705,
+    "version": "1254"
+  }
+}

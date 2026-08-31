@@ -1,0 +1,122 @@
+{
+  "id": "rules/67/1-02",
+  "code": "rules",
+  "cite": "1-02",
+  "citation": "67 RCNY § 1-02",
+  "file": "title-67/chapter-1/1-02.json",
+  "heading": "Microtrenching Permitted: Notifications to the Department.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "67",
+      "heading": "Department of Information Technology and Telecommunications"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Microtrenching"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "An owner may perform microtrenching to the extent allowed by a permit issued by the Department of Transportation. New microtrenching will not be permitted where sufficient excess capacity is available in existing microtrenching. Before applying to the Department of Transportation for such a permit, the owner must obtain a certification from the Department that no excess capacity is available in the location the owner proposes for microtrenching. The owner must submit that certification to the Department of Transportation as part of the owner's application for a permit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "An owner must install conduit in a way that will readily permit another owner to add length to the microtrenching by connecting its own conduit to the first owner's conduit. Where an owner connects its own conduit to another owner's previously installed conduit, the owner must install conduit that has the same number of pathways or pipes as the previous owner's conduit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Microtrenching will be permitted only for:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "a. fiber-optic service to properties within the following zoning districts as defined pursuant to the New York City Zoning Resolution: R1, R2, R2A, R2X, R3, R3-1, R3-2, R3-A, R3-X, R4, R4-1, R4A, R4B, R5, R5-A, R5-B, R5-D, C1-1, C1-2, C1-4, C1-5, C2-1, C2-2, C2-3, C2-4, C2-5, C-3, C4 (but only to premises with a commercial floor area ratio of 2.0 or less), M-1 (but only to premises with a manufacturing floor area ratio of 2.0 or less), M-2, M-3, and special purpose districts (but only to premises with a floor area ratio of 2.0 or less); and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b. fiber-optic service to telecommunications structures or equipment within the boundaries of streets regardless of zoning."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Before applying for a permit for microtrenching from the Department of Transportation the owner must submit the following documents to the Department:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Proof of security. \"Proof of security\" means proof that the issuer of any bond, insurance, letter of credit or other security issued in connection with the owner's telecommunications franchise agreements has agreed to extend the coverage of such security to the owner's microtrenching, without change to any other terms and conditions of such security that are for the benefit of the Department or the City. The Department will have the right to draw on the security to cover any unpaid fines assessed pursuant to 67 RCNY § 1-07(c), or to cover any unmet obligation to remove conduit pursuant to 67 RCNY § 1-06."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Indemnification. The owner shall execute an indemnification agreement prepared by the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "After obtaining a permit for microtrenching from the Department of Transportation, but before beginning mictrotrenching construction, the owner must notify the Department of the intended dates of the start and completion of microtrenching construction. Notification must be made on a form and in a format prescribed by the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Promptly after completion of microtrenching construction, and at most within 40 calendar days after the Department of Transportation issued the permit for microtrenching, the owner must file a document with the Department, in a format to be prescribed by the Department, containing the following information:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "An \"as-built\" drawing of the conduit installed. The \"as-built\" drawing will be treated as proprietary and confidential, to the extent permitted by law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A map showing the street location of the conduit including the side of the street the conduit is on, the beginning and ending points of the conduit, the number of ducts in the conduit, and the number of ducts of excess capacity in the conduit. The map must accurately reflect the addresses of buildings that are passed by the conduit. The map may be made public, by itself or in aggregation with other maps, at the discretion of the Department."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2015,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2015-08-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2015,
+          "state": false
+        },
+        "date": "2015-07-09",
+        "effective": "2015-08-08"
+      }
+    ],
+    "note": "(Amended City Record 7/9/2015, eff. 8/8/2015)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "1-07"
+    },
+    {
+      "code": "rules",
+      "cite": "1-06"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-93779.xml",
+    "record_id": "0-0-0-93790",
+    "sequence": 112852,
+    "version": "3"
+  }
+}

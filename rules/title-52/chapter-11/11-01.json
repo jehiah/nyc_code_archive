@@ -1,0 +1,110 @@
+{
+  "id": "rules/52/11-01",
+  "code": "rules",
+  "cite": "11-01",
+  "citation": "52 RCNY § 11-01",
+  "file": "title-52/chapter-11/11-01.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "52",
+      "heading": "Campaign Finance Board*"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "Procedural Rules for Formal Adjudications"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Except as otherwise provided, the definitions set forth in 52 RCNY § 1-02 apply in this chapter. In addition, the following terms mean:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\" Case \" means an adjudication pursuant to CAPA, under Section 1046 of the Charter, or an adjudication referred to OATH, pursuant to Section 1048 of the Charter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\" Filing \" means submitting papers to the hearing officer, whether in person, by mail, or by electronic means, for inclusion in the record of proceedings in a case."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\" Petition \" means a document filed by the Board, analogous to a complaint in a civil action, which states the claims to be adjudicated."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\" Petitioner \" means the Board."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\" Respondent \" means a party against whom claims are asserted by the Board."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-02-22",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-16",
+        "effective": "2019-09-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-01-23",
+        "effective": "2026-02-22"
+      }
+    ],
+    "note": "(Added City Record 8/16/2019, eff. 9/15/2019; amended City Record 1/23/2026, eff. 2/22/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "1-02"
+    },
+    {
+      "code": "charter",
+      "cite": "1046"
+    },
+    {
+      "code": "charter",
+      "cite": "1048"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-122459.xml",
+    "record_id": "0-0-0-122460",
+    "sequence": 101910,
+    "version": "1567"
+  }
+}

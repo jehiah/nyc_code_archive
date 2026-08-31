@@ -1,0 +1,152 @@
+{
+  "id": "rules/24/175.21",
+  "code": "rules",
+  "cite": "175.21",
+  "citation": "24 RCNY § 175.21",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-b/part-175/subpart-ii/175.21.json",
+  "heading": "Determination and Records of Prior Occupational Dose.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "B",
+      "heading": "Control of Environment"
+    },
+    {
+      "level": "part",
+      "designator": "175",
+      "heading": "Radiation Control*"
+    },
+    {
+      "level": "subpart",
+      "designator": "II",
+      "heading": "Radiation Equipment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For each individual who is likely to receive, within 1 year, an occupational dose requiring monitoring pursuant to 24 RCNY Health Code § 175.17, the registrant must:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "determine the occupational radiation dose received during the current year; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "request in writing the records of cumulative occupational radiation dose."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "In complying with the requirements of this section, a registrant may:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "accept, as a record of the occupational dose that the individual received during the current year, a written signed statement from the individual, or from the individual's most recent employer for work involving radiation exposure, that discloses the nature and the amount of any occupational dose that the individual received during the current year; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "accept, as the record of cumulative radiation dose, an up-to-date Department form or equivalent, signed by the individual and countersigned by an appropriate official of the most recent employer for work involving radiation exposure, or the individual's current employer, if the individual is not employed by the registrant; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "obtain reports of the individual's dose equivalent from the most recent employer for work involving radiation exposure, or the individual's current employer, if the individual is not employed by the registrant, by telephone, telegram, facsimile, other electronic media or letter. The registrant must request a written verification of the dose data if the authenticity of the transmitted report cannot be established."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The registrant must record the exposure history, with all the following required information:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "the form or record must show each period in which the individual received occupational exposure to radiation or radioactive material and must be signed by the individual who received the exposure. For each period for which the registrant obtains reports, the registrant must use the dose shown in the report. For any period in which the registrant does not obtain a report, the registrant must place a notation in the record or equivalent indicating the periods of time for which data are not available."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "for the purposes of complying with this requirement, registrants are not required to partition historical dose between external dose equivalent and internal committed dose equivalent. Occupational exposure histories that do not include effective dose equivalent may be used in the absence of specific information on the intake of radionuclides by the individual."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "If the registrant is unable to obtain a complete record of an individual's current and previously accumulated occupational dose, the registrant shall assume:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "in establishing administrative controls for the current year, that the allowable dose limit for the individual is reduced by 12.5 millisievert (1.25 rem) for each quarter for which records were unavailable and the individual was engaged in activities that could have resulted in occupational radiation exposure; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "that the individual is not available for planned special exposures."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The registrant must retain the records required by this section until the Department terminates each pertinent registration requiring this record. This includes records required under the standards for protection against radiation in effect prior to January 1, 1994."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Upon termination of the registration, the registrant must permanently store such records, or must make provision with the Department for transfer of such records to the Department."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-05-24",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-04-24",
+        "effective": "2019-05-24"
+      }
+    ],
+    "note": "(Added City Record 4/24/2019, eff. 5/24/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "175.17"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-117097",
+    "sequence": 59236,
+    "version": "1949"
+  }
+}

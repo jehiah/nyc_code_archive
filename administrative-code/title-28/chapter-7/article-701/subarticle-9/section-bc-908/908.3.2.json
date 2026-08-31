@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/908.3.2",
+  "code": "administrative code",
+  "cite": "908.3.2",
+  "citation": "NYC Admin. Code § 908.3.2",
+  "file": "title-28/chapter-7/article-701/subarticle-9/section-bc-908/908.3.2.json",
+  "heading": "Shutoff of gas supply.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    },
+    {
+      "level": "section",
+      "designator": "BC 908",
+      "heading": "Emergency Alarm Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The gas detection system shall automatically close the shutoff valve at the source on gas supply piping and tubing related to the system being monitored for whichever gas is detected."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Automatic shutdown is not required for reactors utilized for the production of highly toxic or toxic compressed gases where such reactors are:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Operated at pressures less than 15 pounds per square inch gauge (psig) (103.4 kPa);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Constantly attended; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Provided with readily accessible emergency shutoff valves."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-172128",
+    "sequence": 93702,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "rules/24/10-05",
+  "code": "rules",
+  "cite": "10-05",
+  "citation": "24 RCNY § 10-05",
+  "file": "title-24/chapter-10/10-05.json",
+  "heading": "Enclosed Rooms for Patients of Certain Residential Health Care Facilities and Day Treatment Programs.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "Smoking Under the New York City Smoke-Free Air Act"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Smoking, and using electronic cigarettes, may be permitted in an enclosed room, as defined in 24 RCNY § 10-01(h), in certain residential health care facilities offering health related services, as defined in § 17-502(q) and (dd) of the Act, and facilities providing day treatment programs, as defined in § 17-502(cc) of the Act, which room has been designated for smoking, and using electronic cigarettes, by patients, in accordance with the following terms and conditions:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Smoking, and electronic cigarette use, rooms shall comply with all applicable Building Code and Fire Code requirements."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Smoking rooms shall have the prior approval of the New York City Fire Department and, on request of any person authorized to enforce the Act, the operator or person in charge of the facility shall make available for inspection the most recent inspection report from the Fire Department showing such approval."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "No persons other than patients of such facilities shall be allowed to smoke or use electronic cigarettes in such rooms."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Signs shall be posted in accordance with 24 RCNY § 10-12 and shall contain one of the following messages:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "\"SMOKING PERMITTED. IN ACCORDANCE WITH THE NEW YORK CITY SMOKE-FREE AIR ACT, ONLY PATIENTS OF THIS FACILITY MAY SMOKE IN THIS ROOM.\""
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "\"ELECTRONIC CIGARETTE USE PERMITTED, IN ACCORDANCE WITH THE NEW YORK CITY SMOKE-FREE AIR ACT, ONLY PATIENTS OF THIS FACILITY MAY USE ELECTRONIC CIGARETTES IN THIS ROOM.\""
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "\"SMOKING AND ELECTRONIC CIGARETTE USE PERMITTED. IN ACCORDANCE WITH THE NEW YORK CITY SMOKE-FREE AIR ACT, ONLY PATIENTS OF THIS FACILITY MAY SMOKE OR USE ELECTRONIC CIGARETTES IN THIS ROOM.\""
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-05-12",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-04-12",
+        "effective": "2024-05-12"
+      }
+    ],
+    "note": "(Amended City Record 4/12/2024, eff. 5/12/2024)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-01"
+    },
+    {
+      "code": "administrative code",
+      "cite": "17-502"
+    },
+    {
+      "code": "rules",
+      "cite": "10-12"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42856.xml",
+    "record_id": "0-0-0-134139",
+    "sequence": 52174,
+    "version": "2259"
+  }
+}

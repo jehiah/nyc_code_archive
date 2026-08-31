@@ -1,0 +1,243 @@
+{
+  "id": "rules/6/2-233b",
+  "code": "rules",
+  "cite": "2-233b",
+  "citation": "6 RCNY § 2-233b",
+  "file": "title-6/chapter-2/subchapter-w/2-233b.json",
+  "heading": "Electronic Record of Service / GPS Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Licenses"
+    },
+    {
+      "level": "subchapter",
+      "designator": "W",
+      "heading": "Process Servers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "General Requirements for GPS. A process server licensed pursuant to this subchapter must comply with the requirement of § 20-410 of the Administrative Code to carry at all times during the commission of their licensed activities, and operate at the time process is served or attempted, a device to establish electronically and record the time, date, and location of service or attempted service as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Equipment."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The process server must obtain a mobile device, such as a telephone or personal digital assistant, that utilizes the software necessary to make an electronic record of the location where, and the time and date when, the record is made as determined by Global Positioning System (\"GPS\") technology or Assisted-Global Positioning System (\"A-GPS\") technology, and labels the record with the network date and time maintained by the mobile device, the DCWP license number of the process server, the DCWP license number of the process serving agency that has distributed the process for service, the name of the plaintiff or petitioner, the name of the defendant or respondent, the docket number (if any), the name of the person to whom process is delivered and a unique file identifier of the process being served."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The mobile device must be equipped with the software necessary to make an electronic record of the location where and time and date when the record is made, as determined by triangulated cell tower signals, if at the time of the effected or attempted service of process a GPS signal is not available."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The mobile device software must automatically add that location, time and date information to the electronic record as soon as a GPS or cellular signal reaches the device if neither a GPS nor a cellular signal is present at the time the process server causes the electronic record to be made."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Operation of Equipment."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "On every occasion that a process server attempts or effects service of process, the process server must ensure that the mobile device makes an electronic record of the GPS location, time and date of the attempted or effected service immediately after attempting or effecting service. If no GPS signal is available at the time of attempted or effected service of process, the location, time and date will be determined by triangulated cell tower signals. The process server is not in compliance with this provision if its electronic record was made before the time of attempted or effected service. There shall be a rebuttable presumption that the process server was not in compliance with this provision if its electronic record is made more than five minutes after the time of attempted or effected service."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Reserved."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Each electronic record must include, at a minimum, the following information:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "a unique file identifier of the process being served;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "the name of the plaintiff or petitioner;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "the name of the defendant or respondent;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "the full index number, entered with all information necessary to identify the case, such as XXXXXX/XX, unless the case is a Civil Local matter, in which case, it will include the prefix of CV, CC, LT, MI, NC, RE, SC, or TS;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "the date that service was effected or attempted according to GPS or cellular signals, entered as MM/DD/YYYY;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "the time that service was effected or attempted according to GPS or cellular signals, entered as military time;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "the location where service was effected or attempted, which must include building number, street name, address details, e.g., apartment, suite, floor or room number, city or borough, ZIP code, which must be five digits, and latitudinal and longitudinal coordinates returned by the GPS device in decimal degree format;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "the name of the person to whom process is delivered;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "the DCWP license number of the process server; and"
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "the DCWP license number of the process serving agency that distributed the process for service."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Contract for Services. The process server must enter into a contract with an independent third party who will provide services and perform functions described in paragraph (4) of this subdivision that enable the process server to meet the data storage and retrieval requirements set forth in such paragraph (\"the GPS Contractor\"), provided, however, that if the process server performs process serving activities distributed to them by a licensed process serving agency, the process server may utilize the device and facilities for the electronic record of service that the process serving agency obtains under a contract with a GPS Contractor."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Data Storage and Retrieval. The electronic record must be automatically transmitted electronically from the mobile device to the GPS Contractor as soon as a GPS or cellular signal is available and location, date and time are entered into the electronic record. The GPS Contractor must store the electronic record according to the following terms:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "the original digital file must be maintained by the GPS Contractor unaltered for a period of not less than seven years;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "neither the process server nor the process serving agency will be permitted to alter the original data, but may obtain copies of the original data file;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "the GPS Contractor must maintain the records in a manner that will permit retrieval by the DCWP license number of the process server, which will be specified as a seven-digit number, where the first number must be zero if the process server's license number is less than seven digits, the DCWP license number of the process serving agency from whom the process served was received, or, if not received from a process serving agency, the name of such other person or firm from whom the process served was received, the name of the plaintiff or petitioner, the name of the defendant or respondent, the docket number (if any), the name of the person to whom process is delivered and a unique file identifier of the process being served;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "the GPS Contractor must maintain the records in a manner that will ensure that their integrity is adequate for admissibility in a judicial proceeding under the rules of evidence applicable in the state of New York;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "the GPS Contractor must produce upon request by the process server or the Department, and to any other party according to an appropriate order or subpoena, a copy of the electronic records, or any reasonably described part involved, certified by the GPS Contractor to be true and accurate;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "the GPS Contractor must provide to the process server or the Department upon request a street map in hard copy format and access to an interactive electronic street map that display the locations where the digital records were recorded with a date and time provided by GPS or cellular date and time;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "the GPS Contractor must provide to the process server or the Department upon request, and to any other party according to an appropriate order or subpoena, the process server’s electronic record in the format provided by the Department on its website."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Provision of Equipment and Services by Process Serving Agency. A process serving agency licensed according to this subchapter may provide to licensed process servers the device and services required by subparagraph (a) according to a contract with an independent third party. For purposes of this Rule, a third party will not be considered independent if any officer or owner of ten percent or more of the shares of the licensed process serving agency has any interest, direct or indirect, in the third party."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Report to Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Within sixty days after the effective date of this Rule a licensed process server must submit to the Department in a form approved by the Commissioner a certification that he or she has secured the contract required by this Rule and identifying the name, address and account number of the GPS Contractor(s) providing the required device and services. After sixty days after the effective date of this Rule, no process server license will be issued or renewed unless the applicant submits such a certificate."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A licensed process server must submit to the Department an amended certification within two days of entering into a contract with a different GPS Contractor."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "In place of submitting the certificates required by the preceding provisions, the licensed process server may submit a certification in a form approved by the Commissioner affirmed by an owner or officer of a licensed process serving agency that the device and services the process server is required to obtain are provided by the agency under a contract with an independent third party."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Compliance with all laws. Compliance with the requirements of this Rule does not relieve a licensed process server of the obligation to make or maintain records required by any other federal, state, or local law, rule or regulation."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-03-01",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-09-23",
+        "effective": "2022-10-23"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-12-31",
+        "effective": "2025-03-01"
+      }
+    ],
+    "note": "(Amended City Record 9/23/2022, eff. 10/23/2022; amended City Record 12/31/2024, eff. 3/1/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-127530.xml",
+    "record_id": "0-0-0-149059",
+    "sequence": 19677,
+    "version": "2828"
+  }
+}

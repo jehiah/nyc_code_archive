@@ -1,0 +1,537 @@
+{
+  "id": "administrative-code/722.2.3",
+  "code": "administrative code",
+  "cite": "722.2.3",
+  "citation": "NYC Admin. Code § 722.2.3",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.2.3.json",
+  "heading": "Concrete cover over reinforcement.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The minimum thickness of concrete cover over reinforcement in concrete slabs, reinforced beams and prestressed beams shall comply with this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.2.3(1) Cover Thickness for Reinforced Concrete Floor or Roof Slabs (inches)"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Concrete Aggregate Type",
+          "Fire-Resistance Rating (hours)"
+        ],
+        [
+          "Restrained",
+          "Unrestrained"
+        ],
+        [
+          "1",
+          "1 1/2",
+          "2",
+          "3",
+          "4",
+          "1",
+          "1 1/2",
+          "2",
+          "3",
+          "4"
+        ],
+        [
+          "Siliceous",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "1",
+          "1 1/4",
+          "1 5/8"
+        ],
+        [
+          "Carbonate",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "1 1/4",
+          "1 1/4"
+        ],
+        [
+          "Sand-lightweight or lightweight",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "1 1/4",
+          "1 1/4"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.2.3(2) Cover Thickness for Prestressed Concrete Floor or Roof Slabs (inches)"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Concrete Aggregate Type",
+          "Fire-Resistance Rating (hours)"
+        ],
+        [
+          "Restrained",
+          "Unrestrained"
+        ],
+        [
+          "1",
+          "1 1/2",
+          "2",
+          "3",
+          "4",
+          "1",
+          "1 1/2",
+          "2",
+          "3",
+          "4"
+        ],
+        [
+          "Siliceous",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "1 1/8",
+          "1 1/2",
+          "1 3/4",
+          "2 3/8",
+          "2 3/4"
+        ],
+        [
+          "Carbonate",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "1",
+          "1 3/8",
+          "1 5/8",
+          "2 1/8",
+          "2 1/4"
+        ],
+        [
+          "Sand-lightweight or lightweight",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "1",
+          "1 3/8",
+          "1 1/2",
+          "2",
+          "2 1/4"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.2.3(3) Minimum Cover for Main Reinforcing Bars of Reinforced Concrete Beams c (Applicable to All Types of Structural Concrete)"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Restrained or Unrestrained a",
+          "Beam Width b (inches)",
+          "Fire-Resistance Rating (hours)"
+        ],
+        [
+          "1",
+          "1 1/2",
+          "2",
+          "3",
+          "4"
+        ],
+        [
+          "Restrained",
+          "5",
+          "3/4",
+          "3/4",
+          "3/4",
+          "1 a",
+          "1 1/4 a"
+        ],
+        [
+          "7",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4"
+        ],
+        [
+          "³10",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4"
+        ],
+        [
+          "Unrestrained",
+          "5",
+          "3/4",
+          "1",
+          "1 1/4",
+          "—",
+          "—"
+        ],
+        [
+          "7",
+          "3/4",
+          "3/4",
+          "3/4",
+          "1 3/4",
+          "3"
+        ],
+        [
+          "³10",
+          "3/4",
+          "3/4",
+          "3/4",
+          "1",
+          "1 3/4"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Tabulated values for restrained assemblies apply to beams spaced more than 4 feet on center. For restrained beams spaced 4 feet or less on center, minimum cover of 3/4 inch is adequate for ratings of 4 hours or less."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For beam widths between the tabulated values, the minimum cover thickness can be determined by direct interpolation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The cover for an individual reinforcing bar is the minimum thickness of concrete between the surface of the bar and the fire-exposed surface of the beam. For beams in which several bars are used, the cover for corner bars used in the calculation shall be reduced to one-half of the actual value. The cover for an individual bar must be not less than one-half of the value given in Table 722.2.3(3) nor less than 3/4 inch."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.2.3(4) Minimum Cover for Prestressed Concrete Beams 8 Inches or Greater in Width"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Restrained or Unrestrained a",
+          "Concrete Aggregate Type",
+          "Beam Width b (inches)",
+          "Fire-Resistance Rating (hours)"
+        ],
+        [
+          "1",
+          "1 1/2",
+          "2",
+          "3",
+          "4"
+        ],
+        [
+          "Restrained",
+          "Carbonate or siliceous",
+          "8",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "1 3/4 a",
+          "2 1/2 a"
+        ],
+        [
+          "Carbonate or siliceous",
+          "³12",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "1 7/8 a"
+        ],
+        [
+          "Sand-lightweight",
+          "8",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "2 a"
+        ],
+        [
+          "Sand-lightweight",
+          "³12",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "1 5/8 a"
+        ],
+        [
+          "Unrestrained",
+          "Carbonate or siliceous",
+          "8",
+          "1 1/2",
+          "1 3/4",
+          "2 1/2",
+          "5 c",
+          "—"
+        ],
+        [
+          "Carbonate or siliceous",
+          "³12",
+          "1 1/2",
+          "1 1/2",
+          "1 7/8 a",
+          "2 1/2",
+          "3"
+        ],
+        [
+          "Sand-lightweight",
+          "8",
+          "1 1/2",
+          "1 1/2",
+          "2",
+          "3 1/4",
+          "—"
+        ],
+        [
+          "Sand-lightweight",
+          "³12",
+          "1 1/2",
+          "1 1/2",
+          "1 5/8",
+          "2",
+          "2 1/2"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Tabulated values for restrained assemblies apply to beams spaced more than 4 feet on center. For restrained beams spaced 4 feet or less on center, minimum cover of 3/4 inch is adequate for 4-hour ratings or less."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For beam widths between 8 inches and 12 inches, minimum cover thickness can be determined by direct interpolation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Not practical for 8-inch-wide beam but shown for purposes of interpolation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.2.3(5) Minimum Cover for Prestressed Concrete Beams of All Widths"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Restrained or Unrestrained a",
+          "Concrete Aggregate Type",
+          "Beam Area b A (square inches)",
+          "Fire-Resistance Rating (hours)"
+        ],
+        [
+          "1",
+          "1 1/2",
+          "2",
+          "3",
+          "4"
+        ],
+        [
+          "Restrained",
+          "All",
+          "40 £ A £ 150",
+          "1 1/2",
+          "1 1/2",
+          "2",
+          "2 1/2",
+          "—"
+        ],
+        [
+          "Carbonate or siliceous",
+          "150 < A £ 300",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "1 3/4",
+          "2 1/2"
+        ],
+        [
+          "300 < A",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "2"
+        ],
+        [
+          "Sand-lightweight",
+          "150 < A",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "1 1/2",
+          "2"
+        ],
+        [
+          "Unrestrained",
+          "All",
+          "40 £ A £ 150",
+          "2",
+          "2 1/2",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "Carbonate or siliceous",
+          "150 < A £ 300",
+          "1 1/2",
+          "1 3/4",
+          "2 1/2",
+          "—",
+          "—"
+        ],
+        [
+          "300 < A",
+          "1 1/2",
+          "1 1/2",
+          "2",
+          "3 c",
+          "4 c"
+        ],
+        [
+          "Sand-lightweight",
+          "150 < A",
+          "1 1/2",
+          "1 1/2",
+          "2",
+          "3 c",
+          "4 c"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Tabulated values for restrained assemblies apply to beams spaced more than 4 feet on center. For restrained beams spaced 4 feet or less on center, minimum cover of 3/4 inch is adequate for 4-hour ratings or less."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The cross-sectional area of a stem is permitted to include a portion of the area in the flange, provided the width of the flange used in the calculation does not exceed three times the average width of the stem."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "U-shaped or hooped stirrups spaced not to exceed the depth of the member and having a minimum cover of 1 inch shall be provided."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170395",
+    "sequence": 91955,
+    "version": "1254"
+  }
+}

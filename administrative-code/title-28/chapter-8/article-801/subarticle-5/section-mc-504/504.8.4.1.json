@@ -1,0 +1,113 @@
+{
+  "id": "administrative-code/504.8.4.1",
+  "code": "administrative code",
+  "cite": "504.8.4.1",
+  "citation": "NYC Admin. Code § 504.8.4.1",
+  "file": "title-28/chapter-8/article-801/subarticle-5/section-mc-504/504.8.4.1.json",
+  "heading": "Specified length.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Exhaust Systems"
+    },
+    {
+      "level": "section",
+      "designator": "MC 504",
+      "heading": "Clothes Dryer Exhaust"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The maximum length of the exhaust duct shall be 35 feet (10 668 mm) from the connection to the transition duct from the dryer to the outlet terminal or to a common or central exhaust system. Where fittings are used, the maximum length of the exhaust duct shall be reduced in accordance with Table 504.8.4.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 504.8.4.1 Dryer Exhaust Duct Fitting Equivalent Length a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Dryer Exhaust Duct Fitting Type",
+          "Equivalent Length"
+        ],
+        [
+          "4\" radius mitered 45-degree elbow",
+          "2 feet 6 inches"
+        ],
+        [
+          "4\" radius mitered 90-degree elbow",
+          "5 feet"
+        ],
+        [
+          "6\" radius smooth 45-degree elbow",
+          "1 foot"
+        ],
+        [
+          "6\" radius smooth 90-degree elbow",
+          "1 foot 9 inches"
+        ],
+        [
+          "8\" radius smooth 45-degree elbow",
+          "1 foot"
+        ],
+        [
+          "8\" radius smooth 90-degree elbow",
+          "1 foot 7 inches"
+        ],
+        [
+          "10\" radius smooth 45-degree elbow",
+          "9 inches"
+        ],
+        [
+          "10\" radius smooth 90-degree elbow",
+          "1 foot 6 inches"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm, 1 degree = 0.0175 rad."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The equivalent length column of the table indicates how much length must be added to the exhaust duct total length for each fitting used."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193715",
+    "sequence": 115893,
+    "version": "1254"
+  }
+}

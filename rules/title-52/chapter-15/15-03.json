@@ -1,0 +1,154 @@
+{
+  "id": "rules/52/15-03",
+  "code": "rules",
+  "cite": "15-03",
+  "citation": "52 RCNY § 15-03",
+  "file": "title-52/chapter-15/15-03.json",
+  "heading": "Expenditures.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "52",
+      "heading": "Campaign Finance Board*"
+    },
+    {
+      "level": "chapter",
+      "designator": "15",
+      "heading": "Special Elections"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Limit. The expenditure limit for a special election is the same as the limit for a primary or general election."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Expenditures are presumed to be subject to the special election expenditure limit on and after the date a special election was first reasonably anticipated, as determined by the Board. Expenditures incurred prior to the date such election was reasonably anticipated may also be presumed to be subject to the special election expenditure limit beginning when a candidate committee has already registered for the covered office that is the subject of such special election, or has begun raising or spending funds."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Candidates may present evidence to the Board demonstrating the date a special election was first reasonably anticipated."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Candidates who have received public funds for a special election may not make expenditures after such election, except for narrowly defined purposes as provided in 52 RCNY § 9-02(c), until any required public funds repayments are made to the Board. Expenditures made after a special election by the special election committee are presumed to be for the next election and are covered by the expenditure limit applicable to such election, pursuant to 52 RCNY § 6-01(h)(i)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Qualified expenditures."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Public funds received for a special election to fill a vacancy may be used only for expenditures made by a candidate to further the candidate's nomination or election to fill such vacancy, and may not be used for any expenditure that is not qualified as defined in § 3-704 of the Code and 52 RCNY § 6-02(a). An expenditure made prior to the date on which a vacancy was proclaimed shall be presumed not to be in furtherance of the candidate's nomination or election, unless the candidate provides evidence demonstrating that the vacancy was reasonably anticipated when the expenditure was made."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Expenditures incurred outside of the calendar year in which the special election is held are presumed not to be qualified, unless the proclamation and the special election occur in different calendar years."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "It is presumed that the following bills for goods and services are not qualified campaign expenditures:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "bills for a special election that are first reported in a disclosure statement submitted later than the first post-election disclosure statement applicable to that special election; and"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "bills first reported in an amendment to a disclosure statement that is made after the special election."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-02-22",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-16",
+        "effective": "2019-09-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-05-22",
+        "effective": "2020-06-21"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-15",
+        "effective": "2023-03-17"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-01-23",
+        "effective": "2026-02-22"
+      }
+    ],
+    "note": "(Added City Record 8/16/2019, eff. 9/15/2019; amended City Record 5/22/2020, eff. 6/21/2020; amended City Record 2/15/2023, eff. 3/17/2023; amended City Record 1/23/2026, eff. 2/22/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "9-02"
+    },
+    {
+      "code": "rules",
+      "cite": "6-01"
+    },
+    {
+      "code": "administrative code",
+      "cite": "3-704"
+    },
+    {
+      "code": "rules",
+      "cite": "6-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-122849.xml",
+    "record_id": "0-0-0-122875",
+    "sequence": 102316,
+    "version": "1568"
+  }
+}

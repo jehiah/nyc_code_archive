@@ -1,0 +1,103 @@
+{
+  "id": "administrative-code/22-1008",
+  "code": "administrative code",
+  "cite": "22-1008",
+  "citation": "NYC Admin. Code § 22-1008",
+  "file": "title-22/chapter-10/22-1008.json",
+  "heading": "Provision of regulatory education assistance.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "22",
+      "heading": "Economic Affairs"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "Small Businesses"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "No later than January 1, 2027 and annually thereafter, the department shall coordinate with any other agency to develop and deliver services to educate small businesses within each borough regarding regulatory requirements. Such services shall include but not be limited to outreach and education specific to similarly situated small businesses within each borough, and may include other appropriate assistance as determined by the department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Any services developed pursuant to subdivision a of this section shall be made available as appropriate on the portal created pursuant to subdivision a of section 22-1002. Such services may also be provided as part of a business education event organized and conducted pursuant to section 20-706.2."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department shall include information on the services for small businesses provided pursuant to subdivision a of this section in the annual report required by subdivision c of section 22-1003. Such information shall include:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The total number of services offered regarding regulatory requirements, disaggregated by borough;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The primary sector or industry of businesses to which the services were provided pursuant to subdivision a of this section, if practicable;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Any other agency with which the department coordinated to develop and deliver such services; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "A list and short description of the services offered and the languages in which each such service was offered."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2025,
+      "number": 165,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-05-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 165,
+          "state": false
+        },
+        "date": "2025-11-28",
+        "effective": "2026-05-27"
+      }
+    ],
+    "note": "(L.L. 2025/165, 11/28/2025, eff. 5/27/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "22-1002"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-706.2"
+    },
+    {
+      "code": "administrative code",
+      "cite": "22-1003"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42569.xml",
+    "record_id": "0-0-0-225894",
+    "sequence": 54735,
+    "version": "2269"
+  }
+}

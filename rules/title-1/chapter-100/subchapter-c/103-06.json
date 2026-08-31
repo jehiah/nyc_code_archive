@@ -1,0 +1,388 @@
+{
+  "id": "rules/1/103-06",
+  "code": "rules",
+  "cite": "103-06",
+  "citation": "1 RCNY § 103-06",
+  "file": "title-1/chapter-100/subchapter-c/103-06.json",
+  "heading": "Benchmarking Energy and Water Use.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "100",
+      "heading": "[Administration; Enforcement; Maintenance of Buildings; Licensing; Miscellaneous Provisions]"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Maintenance of Buildings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Purpose. This section establishes the procedures for benchmarking certain buildings."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "References. Article 309 of Chapter 3 of Title 28 of the New York City Administrative Code (\"Article 309\")."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Requirement. Owners of covered buildings, as defined in Article 309, must benchmark their whole buildings using the online Portfolio Manager tool of the United States Environmental Protection Agency (\"EPA\")."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Definitions. Terms defined in Article 309 of Title 28 have the same meanings in this section. For the purposes of this section, the following additional terms are defined as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ACTUAL ENERGY DATA: Actual energy data is data taken directly from 1) utility meters or billing information, or data for the entire building provided by the utility; and/or 2) sub-meters for entire buildings that share heating, cooling and/or service (domestic) hot water systems with other buildings; and/or 3) extrapolated energy data calculated in accordance with clause (A) of subparagraph (ii) of paragraph (2) of subdivision (g) of this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "AGGREGATED ENERGY DATA: Aggregated energy data means total energy data for a specified period as provided by the utility company for the building for a given energy type."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ENERGY TYPE: Energy type is electricity, natural gas, steam, and/or fuel oil. Energy type for a building may take the form of chilled or hot water when heating, cooling and/or service (domestic) hot water systems are shared by multiple buildings."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "GROSS FLOOR AREA: Gross floor area is the total number of square feet measured between the exterior surfaces of the enclosing fixed walls. It includes vent shafts, elevator shafts, flues, pipe shafts, vertical ducts, stairwells, light wells, basement space, mechanical/electrical rooms, and interior parking. It excludes unroofed courtyards and unroofed light wells. For atria, gross floor area only includes the area of atrium floors. For tenant spaces, interior demising walls should be measured to the centerline of the wall."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "GROSS SQUARE FEET (GROSS SQUARE FOOTAGE): Gross square feet or gross square footage means a building's total square footage as provided in Department of Finance records."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NEW YORK CITY BENCHMARKING COMPLIANCE REPORT (\"COMPLIANCE REPORT\"): The New York City Benchmarking Compliance Report is an electronic report generated from the benchmarking data in Portfolio Manager."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "PORTFOLIO MANAGER: Portfolio Manager is the benchmarking tool as defined in § 28-309.2 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Requirement to calculate gross floor area. The owner must calculate the gross floor area and enter it into Portfolio Manager. All space areas entered into Portfolio Manager for a building must add up to the building's gross floor area. Gross floor areas as calculated by the owner under this provision are not related to the Department of Finance records that determine whether a building or buildings qualify as covered buildings under § 28-309 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Period of benchmarking. The owner must enter energy consumption data into Portfolio Manager for the period covering January 1 through December 31 of the year being benchmarked for each energy type."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Energy data entry into Portfolio Manager. In accordance with § 28-309.4 of the Administrative Code, the owner of a covered building must enter energy data for each applicable energy type into Portfolio Manager."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception for energy data entry. Covered buildings that exceed 25,000 gross square feet but do not exceed 50,000 gross square feet, shall not be required to directly enter energy data into Portfolio Manager and, per § 28-309.4 of the Administrative Code, may rely on their utility company to directly upload their building's energy data into Portfolio Manager, based on the owner's request, and in accordance with § 28-309.5 of the Administrative Code. The failure of the owner to either request upload of the energy data by their utility, per § 28-309.5 of the Administrative Code, or upload the data themselves, may result in a violation per § 28-309.4.3 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Common area energy: For each energy type, the owner must enter actual energy data for common areas, and all common or central systems, including but not limited to heating, cooling, lighting and/or service (domestic) water heating as applicable."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Tenant energy data – residential: Where energy use data is unavailable for some or all dwelling units in a building, the owner must use one of the following methods to determine energy use for dwelling units. For the purpose of this subparagraph, \"apartment\" means \"dwelling unit.\""
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Actual-energy data – Extrapolation method",
+          "When an owner obtains representative billing or meter data as described below for a given energy type from tenants, the owner may extrapolate such information for the building and enter it into Portfolio Manager as actual energy data. Extrapolation may be used only as follows: A. The owner must obtain all meter data for such energy type for a minimum of ten percent (10%) of apartments in each apartment line in the building. Apartments are considered in the same line if they have similar shape and square footage and are stacked one above another. B. For a given energy type, extrapolation must be performed each month as follows: Total energy use = [(E 1 /N 1 ) * T 1 ] + [(E 2 /N 2 ) * T 2 ] + [(E 3 /N 3 ) * T 3 ]...[(E n /N n ) * T n ], where: E is the total energy collected by the owner for the month for 10% or more of the apartments in the specified apartment line for a given energy type; N is the number of apartments in the specified apartment line for which the energy was collected; T is the total number of apartments in the specified apartment line; 1 refers to apartment line 1; 2 refers to apartment line 2; n refers to the total number of apartment lines in the building, or the final apartment line under consideration in the building."
+        ]
+      ]
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Tenant energy data – non-residential: The owner must use one of the following methods to determine non-residential tenant energy use, as applicable, and must enter the energy data into Portfolio Manager."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Actual energy data",
+          "The building owner must request information from his or her non-residential tenants on the non-residential tenant information collection form. This form is available at the Mayor's Office of Sustainability website: www.nyc.gov/ggbp. If the building owner has access to aggregated energy data, the owner does not need to collect energy meter information on this form; all other information requested on the form must be completed, including, but not limited to, the service address and other information affecting energy use in the building. If the building owner does not have access to aggregated energy data, the owner must use the non-residential tenant information collection form to collect separately metered energy information from the non-residential tenants. In either case, the building owner must enter this information in Portfolio Manager as actual energy data."
+        ]
+      ]
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Non-residential vacant space: The owner must account for non-residential vacant space in Portfolio Manager as directed by the EPA."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Water data entry into Portfolio Manager. Buildings provided with automatic meter-reading equipment by the Department of Environmental Protection (\"DEP\") for the entire calendar year will be benchmarked by DEP in accordance with § 28-309.5.2 of the Administrative Code. Building owners are not required to enter such data."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Special conditions. The following special conditions must be addressed in the following ways:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Space use attributes for multi-family housing spaces. Building owners must enter all optional space use attributes for multi-family housing spaces as such attributes are defined in Portfolio Manager. Optional space use attributes for multi-family housing spaces include, but are not limited to: number of occupied and unoccupied apartment units in building, number of bedrooms in building, and maximum number of floors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Multiple buildings on a tax lot. Multiple buildings on a tax lot must be benchmarked as a covered building, as defined in § 28-309.2 of the Administrative Code, and that covered building must provide an aggregate number to represent the energy and water usage of all buildings comprising that covered building."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Buildings on multiple tax lots that share systems. Buildings on multiple lots that share systems must be benchmarked as follows:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Buildings that are separately metered or are sub-metered for a given energy type must be benchmarked individually for that energy type."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "For buildings that are neither separately metered nor sub-metered for a given energy type, the owner(s) must provide an aggregate number to represent the energy and water usage of all buildings that share systems."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "New buildings. Owners of new buildings must begin benchmarking such buildings in the first full calendar year following the year the building receives its first Temporary Certificate of Occupancy. Energy use for unused spaces or incomplete tenant areas must be estimated in accordance with subparagraph (iv) of paragraph (2) of subdivision (g) of this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Buildings with change in ownership. When a building changes ownership, the new owner must benchmark such building for the first full calendar year following transfer of ownership and must submit the Compliance Report by May 1 of the following year and by the same date every year thereafter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Demolished buildings. Buildings for which a full demolition permit has been issued are not required to benchmark for the prior calendar year, provided that demolition work has commenced, some energy-related systems have been compromised and legal occupancy is no longer possible prior to May 1 of the year the benchmarking report is due."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Exemptions. The owner shall not be required to include the following in a building's benchmarking:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Broadcast antennas, when metered or sub-metered separately from the building;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Cellular towers, when metered or sub-metered separately from the building;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Illuminated signs required by Section 81-732 of the New York City Zoning Resolution, when metered or sub-metered separately from the building;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Natural gas, when separately metered for kitchens in apartments."
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "Submission to the City of New York. By May 1 following each benchmarked year, the owner must submit the Compliance Report to the Department of Finance. Submission must be made through a web-link provided by the Mayor's Office of Long-Term Planning and Sustainability at their website: www.nyc.gov/ggbp."
+    },
+    {
+      "level": "subdivision",
+      "designator": "k",
+      "text": "Required records. Owners of covered buildings as defined in § 28-309.2 of the Administrative Code must maintain the following records as proof of benchmarking of energy and water use as required in Article 309:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The confirmation email from EPA for proof of submission date;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Proof of request to non-residential tenants for information related to the non-residential tenant's separately metered energy use;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Back-up information regarding energy use inputs, including, but not limited to, utility bills, fuel oil bills, calculations, and correspondence; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "A copy of water and energy input data entered into Portfolio Manager. Such records must be retained for three (3) years from the required submission date of May 1 and must be made available to the Department and/or the Mayor's Office of Long Term Planning and Sustainability upon request."
+    },
+    {
+      "level": "subdivision",
+      "designator": "l",
+      "text": "Violations and penalties."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Failure to benchmark energy and water use for the prior calendar year by May 1 may result in a penalty of $500. Continued failure to benchmark may result in additional violations on a quarterly basis and an additional penalty of $500 per violation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Failure to annually post the energy efficiency grade and the energy efficiency score for the building within thirty (30) days after October 1, the date upon which the energy efficiency grade will be available, in accordance with the requirement of § 28-309.12.3 of the Administrative Code, may result in a penalty of $1,250."
+    },
+    {
+      "level": "subdivision",
+      "designator": "m",
+      "text": "Challenge to violations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "An owner may challenge a violation for failure to benchmark issued pursuant to paragraph (1) of subdivision (l) of this section. Proof in support of any such challenge may include, but need not be limited to:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Proof from the Department of Finance that the building in question is not a covered building as defined in § 28-309.2 of the Administrative Code;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Proof of timely benchmarking as indicated by a confirmation email from the EPA that includes a date-stamped copy of data released to the city;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Proof of change in ownership during the year in question;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Proof of each factor listed in the \"Exception\" provision of § 28-309.4.3 of the Administrative Code, including proof of a request for benchmarking assistance, as defined in § 28-309.11 of the Administrative Code. Such proof shall consist of a completed copy of the submitted Department form for requesting benchmarking assistance; or"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "Proof of owner's request to their utility company, no later than fourteen days prior to the benchmarking due date, to directly upload information necessary to benchmark energy use for such building, as described in § 28-309.4 of the Administrative Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "An owner may challenge a violation for failure to post issued pursuant to paragraph (2) of subdivision (l) of this section. Proof in support of such challenge may include, but not be limited to, photographic proof of timely posting of the energy efficiency grade and the energy efficiency score, as directed in § 28-309.12.3 of the Administrative Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Such challenge must be made in writing to the Department within thirty (30) days from the postmark date of the violation served by the Department."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-02-20",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-07",
+        "effective": "2018-06-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-01-21",
+        "effective": "2020-02-20"
+      }
+    ],
+    "note": "(Amended City Record 5/7/2018, eff. 6/6/2018; amended City Record 1/21/2020, eff. 2/20/2020)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-309"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-309.2"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-309.4"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-309.5"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-309.4.3"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "www.nyc.gov/ggbp"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-309.5.2"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-309.12.3"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-309.11"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-2190.xml",
+    "record_id": "0-0-0-131596",
+    "sequence": 2832,
+    "version": "2179"
+  }
+}

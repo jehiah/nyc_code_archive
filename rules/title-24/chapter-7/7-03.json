@@ -1,0 +1,68 @@
+{
+  "id": "rules/24/7-03",
+  "code": "rules",
+  "cite": "7-03",
+  "citation": "24 RCNY § 7-03",
+  "file": "title-24/chapter-7/7-03.json",
+  "heading": "Mandatory Fines and Penalties.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Adjudicatory Hearings and Violation Fines and Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Fixed penalties. When a monetary fine or penalty for a violation enforced by the Department is specified in the Health Code, a rule of the Department, including in Appendix 7-A of this Chapter, or in any other applicable law, a hearing officer must impose that fine or penalty if the hearing officer sustains the violation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Other Health Code violations. Fines imposed for Health Code violations that are not specified in Appendix 7-A of this Chapter or in another law or rule must be within the range provided in 24 RCNY Health Code § 3.11 or a successor provision."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-12-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-11-09",
+        "effective": "2018-12-09"
+      }
+    ],
+    "note": "(Added City Record 11/9/2018, eff. 12/9/2018)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "3.11"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42685.xml",
+    "record_id": "0-0-0-42697",
+    "sequence": 51876,
+    "version": "1942"
+  }
+}

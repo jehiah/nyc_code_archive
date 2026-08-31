@@ -1,0 +1,117 @@
+{
+  "id": "rules/15/64-05",
+  "code": "rules",
+  "cite": "64-05",
+  "citation": "15 RCNY § 64-05",
+  "file": "title-15/chapter-64/64-05.json",
+  "heading": "Testing Requirements for Certification.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "64",
+      "heading": "Emissions Reduction Technologies for Existing Under-Fired Commercial Char Broilers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Test Methods. Testing for filterable and condensable particulate matter must be performed following Environmental Protection Agency Method 5, Appendix A-3 to 40 C.F.R. Part 60, or South Coast Air Quality Management District Method 5.1."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Test Conditions. Tests pursuant to this section must be administered under the following test conditions derived from ASTM International Standard Test Method F 1695-20. Other provisions contained within ASTM F 1695-20, but not listed here, may be used for guidance. It is recommended that the full provisions of ASTM F 1695-20 be consulted prior to testing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The Emissions Control Device must have been installed per manufacturer specifications."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The Emissions Control Device must be tested using the heavy load cooking test specifications from ASTM F 1695-20."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The exhaust hood must have the capacity to operate at a nominal net exhaust ventilation rate of 400 CFM for each linear foot of active hood length. The hood must extend over the surface of the under-fired commercial char broiler by at least 6 inches in the front and sides."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The under-fired commercial char broiler must be warmed up for a minimum of 30 minutes before testing and the char broiler controls must be set such that the broiling area does not exceed 600 degrees Fahrenheit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Pure beef finished grind hamburgers of 0.33 lbs each must be cooked on the under-fired commercial char broiler during testing. The patties must be shaped into 0.625-inch thick round patties of 5-inch diameter."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The patties must consist of 18 - 22% fat by weight and 58 - 62% moisture."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Hamburger patties must be loaded, cooked, and removed in accordance with Section 10 of ASTM International Test Method F 1695-20 using heavy load conditions."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Reporting. The results of the testing required by this section must be submitted on forms prescribed by the Department available on the Department’s website and must include the following information:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Name and address of the manufacturer of the under-fired commercial char broiler, brand name, trade name, model number of the under-fired commercial char broiler, any accoutrements installed to enhance or support the operation of the Emissions Control Device, the maximum air flow rate, and other relevant operating conditions during the test, as specified by the Department."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "A description of the certified Emissions Control Device used on the under-fired commercial char broiler model."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "A statement that testing has been conducted in accordance with the requirements of this section."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-11-20",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-05-20",
+        "effective": "2025-11-20"
+      }
+    ],
+    "note": "(Added City Record 5/20/2025, eff. 11/20/2025)"
+  },
+  "source": {
+    "file": "0-0-0-150568.xml",
+    "record_id": "0-0-0-150638",
+    "sequence": 36921,
+    "version": "2875"
+  }
+}

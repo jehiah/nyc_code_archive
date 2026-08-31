@@ -1,0 +1,92 @@
+{
+  "id": "rules/19/11-44",
+  "code": "rules",
+  "cite": "11-44",
+  "citation": "19 RCNY § 11-44",
+  "file": "title-19/chapter-11/subchapter-c/11-44.json",
+  "heading": "Minimum Tax of $25.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "General Corporation Tax"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Computation of Tax"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Minimum tax of $25. In no event is the tax for any period (exclusive of the tax measured by subsidiary capital) less than $25."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Minimum tax on combined reports."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Where the tax as computed on a combined report is measured by combined entire net income (19 RCNY § 11-26, supra), or combined entire net income plus compensation (19 RCNY § 11-34, supra), or combined business and investment capital (19 RCNY § 11-35, supra), or is measured by the minimum tax (19 RCNY § 11-44(a), supra), each corporation included in the combined report except:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "the corporation paying the combined tax, and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "any corporation described in subdivision (b) of this section is required to pay a minimum tax of $125. The corporation paying the combined tax will pay the minimum tax when the minimum tax is the greater of the alternative taxes."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A corporation which is not subject to tax pursuant to 19 RCNY § 11-03, supra, is not required to pay a minimum tax when included in a combined report."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "11-26"
+    },
+    {
+      "code": "rules",
+      "cite": "11-34"
+    },
+    {
+      "code": "rules",
+      "cite": "11-35"
+    },
+    {
+      "code": "rules",
+      "cite": "11-44"
+    },
+    {
+      "code": "rules",
+      "cite": "11-03"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-36570.xml",
+    "record_id": "0-0-0-36952",
+    "sequence": 44195,
+    "version": "3"
+  }
+}

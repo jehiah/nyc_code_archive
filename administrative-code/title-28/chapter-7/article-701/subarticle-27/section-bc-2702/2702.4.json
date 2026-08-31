@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/2702.4",
+  "code": "administrative code",
+  "cite": "2702.4",
+  "citation": "NYC Admin. Code § 2702.4",
+  "file": "title-28/chapter-7/article-701/subarticle-27/section-bc-2702/2702.4.json",
+  "heading": "Required loads for optional standby power systems.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "27",
+      "heading": "Electrical"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2702",
+      "heading": "Emergency and Standby Power Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "In addition to any other loads, optional standby power systems shall be capable of providing power to the following standby and emergency power loads upon failure of the normal power supply:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Emergency lighting;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Fire alarm systems; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Elevators as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3.1. For Groups R-2 occupancies in buildings greater than 125 feet (38 100 mm) in height, at least one elevator serving all floors, or one elevator per bank where different banks serve different portions of the building; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3.2. For all other buildings having occupied floors located more than 75 feet (22 860 mm) above the lowest level of fire department vehicle access, at least one elevator that serves all floors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Backup power systems that provide backup power for non-accessory public telecommunications equipment, such as rooftop telecommunications antennas, cooling equipment, routers, etc., need not provide power to the standby and emergency power loads listed in this section."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-183588",
+    "sequence": 105372,
+    "version": "1254"
+  }
+}

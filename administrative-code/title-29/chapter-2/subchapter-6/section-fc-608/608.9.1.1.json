@@ -1,0 +1,105 @@
+{
+  "id": "administrative-code/608.9.1.1",
+  "code": "administrative code",
+  "cite": "608.9.1.1",
+  "citation": "NYC Admin. Code § 608.9.1.1",
+  "file": "title-29/chapter-2/subchapter-6/section-fc-608/608.9.1.1.json",
+  "heading": "Indoor systems.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "6",
+      "heading": "Building Services and Systems"
+    },
+    {
+      "level": "section",
+      "designator": "FC 608",
+      "heading": "Stationary Energy Storage Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The aggregate rated energy capacity per control area of indoor systems shall not exceed the limitations set forth in FC Table 608.9.1.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 608.9.1.1 Maximum Aggregate Rated Energy Capacity of Indoor Stationary Energy Storage Systems"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Storage Battery",
+          "Maximum Aggregate Rated Energy Capacity (kWh) per Control Area a, b"
+        ],
+        [
+          "Lead-acid, all types",
+          "600 c"
+        ],
+        [
+          "Nickel, all types except sodium nickel chloride",
+          "600 c"
+        ],
+        [
+          "Lithium-ion, all types",
+          "400"
+        ],
+        [
+          "Sodium nickel chloride",
+          "400"
+        ],
+        [
+          "Flow",
+          "400"
+        ],
+        [
+          "Other",
+          "As prescribed by rules or approved by the department"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Subject to the control area limitations set forth in FC Table 5003.8.3.3"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The control areas on a floor of a dedicated use building, other than on a high-rise floor, may be combined or otherwise modified, provided that the total maximum aggregate rated energy capacity of indoor systems allowed per floor is not exceeded."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Except where a greater maximum aggregate rated capacity is allowed per floor by FC 608.9.4.1.10."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-143297",
+    "sequence": 132905,
+    "version": "1184"
+  }
+}

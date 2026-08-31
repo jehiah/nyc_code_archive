@@ -1,0 +1,101 @@
+{
+  "id": "rules/1/103-16",
+  "code": "rules",
+  "cite": "103-16",
+  "citation": "1 RCNY § 103-16",
+  "file": "title-1/chapter-100/subchapter-c/103-16.json",
+  "heading": "Initial Observation of Parking Structures.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "100",
+      "heading": "[Administration; Enforcement; Maintenance of Buildings; Licensing; Miscellaneous Provisions]"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Maintenance of Buildings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Prior to the first required condition assessment of a parking structure required by Article 323 of Chapter 3 of Title 28 of the Administrative Code and 1 RCNY § 103-13, the owner of the building in which a parking structure is located and whose condition assessment report is due as set forth in item (B) or (C) of subparagraph (v) of paragraph (4) of subdivision (c) of 1 RCNY § 103-13, must have a one-time initial observation of the parking structure performed by or under the direct supervision of a qualified parking structure inspector (“QPSI”), as defined in 1 RCNY § 101-07. The results of such initial observation must be filed with the Department by August 1, 2024 on a form provided by the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Owners whose report is due as set forth in item (B) as previously referenced in this paragraph and who file an acceptable report by August 1, 2024 need not have this initial observation performed."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The QPSI must apply a professional standard of care to assess the parking structure’s condition and the individual building systems that comprise the parking structure including, but not limited to, the building’s structural components, waterproofing systems, fire proofing and fire stopping systems, and wearing surfaces. The QPSI’s observation must be based on the considerations of the type of construction of the parking structure, age of the material components, the parking structure’s specific exposure to environmental conditions and the presence of specific details and appurtenances. The QPSI’s observation must also take into account the structure’s history of maintenance and repairs."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The methods used to evaluate the parking structure in question must permit a complete examination of the parking structure."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The QPSI must identify the most deleterious locations and perform examinations at those locations. If the QPSI finds any deficiencies, he/she must ascertain the cause of these and any other possible building defects detected and immediately notify the Department and the owner of the building in which the parking structure is located of any unsafe conditions."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The results of this initial observation must be filed with the Department in a form and manner acceptable to the commissioner."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-11-23",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-10-24",
+        "effective": "2023-11-23"
+      }
+    ],
+    "note": "(Added City Record 10/24/2023, eff. 11/23/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-323"
+    },
+    {
+      "code": "rules",
+      "cite": "103-13"
+    },
+    {
+      "code": "rules",
+      "cite": "101-07"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-2190.xml",
+    "record_id": "0-0-0-144424",
+    "sequence": 3791,
+    "version": "2622"
+  }
+}

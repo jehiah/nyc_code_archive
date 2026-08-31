@@ -1,0 +1,84 @@
+{
+  "id": "administrative-code/20-563.7",
+  "code": "administrative code",
+  "cite": "20-563.7",
+  "citation": "NYC Admin. Code § 20-563.7",
+  "file": "title-20/chapter-2/subchapter-36/20-563.7.json",
+  "heading": "Customer data.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "20",
+      "heading": "Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Licenses"
+    },
+    {
+      "level": "subchapter",
+      "designator": "36",
+      "heading": "Third-Party Food Delivery Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A food service establishment may request customer data from a third-party food delivery service. Upon such a request, a third-party food delivery service shall provide to the food service establishment all applicable customer data, until such food service establishment requests to cease receiving such customer data."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Notwithstanding the requirements of subdivision a of this section, a third-party food delivery service shall not share customer data applicable to an online order pursuant to subdivision a of this section if such customer requests that such data not be shared in relation to such online order. The customer shall be presumed to have consented to the sharing of such customer data applicable to all online orders unless such customer has made such a request in relation to a specific online order. The third-party food delivery service shall provide in a conspicuous manner on its website, in a style and form required by the commissioner, a means for a customer to make such request. To assist its customers with deciding whether their data should be shared, a third-party food delivery service shall clearly and conspicuously disclose to the customer the customer data that may be shared with the food service establishment and shall identify the food service establishment fulfilling such customer's online order as a recipient of such data."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Third-party food delivery services that share customer data pursuant to this section shall provide such data in a machine-readable format, disaggregated by customer, on an at least monthly basis. Third-party food delivery services shall not limit the ability of food service establishments to download and retain such data, nor limit their use of such data for marketing or other purposes outside of the third-party food delivery service website, mobile application or other internet service."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Food service establishments that receive customer data pursuant to this section shall not sell, rent, or disclose such customer data to any other party in exchange for financial benefit, except with the express consent of the customer from whom the customer data was collected; shall enable a customer to withdraw their consent to use of their data by the food service establishment; and shall delete any such customer data upon request by a customer."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Nothing in this section shall prevent a third-party food delivery service or a food service establishment from complying with any other law or rule."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2021,
+      "number": 100,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-01-24",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 100,
+          "state": false
+        },
+        "date": "2021-09-26",
+        "effective": "2022-01-24"
+      }
+    ],
+    "note": "(L.L. 2021/100, 9/26/2021, eff. 1/24/2022)"
+  },
+  "source": {
+    "file": "0-0-0-135587.xml",
+    "record_id": "0-0-0-135076",
+    "sequence": 43197,
+    "version": "1017"
+  }
+}

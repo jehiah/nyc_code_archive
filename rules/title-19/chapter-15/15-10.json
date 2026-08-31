@@ -1,0 +1,83 @@
+{
+  "id": "rules/19/15-10",
+  "code": "rules",
+  "cite": "15-10",
+  "citation": "19 RCNY § 15-10",
+  "file": "title-19/chapter-15/15-10.json",
+  "heading": "Ineligible Funding Amount.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "15",
+      "heading": "Treatment of an International Banking Facility for Purposes of the Financial Corporation Tax"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "(§ 11-641(f)(5), Administrative Code)"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The ineligible funding amount of the IBF is determined by multiplying eligible net income (See: 19 RCNY § 15-03(a), supra) by the following fraction:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The numerator of the fraction is the average aggregate amount of all liabilities and other sources of funds of the IBF for the taxable year which were not owed to or received from foreign persons (the term \"foreign person\" is defined in 19 RCNY § 15-01, supra)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The denominator of the fraction is the average aggregate amount of all liabilities and other sources of funds of the IBF for the taxable year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "\"All liabilities and other sources of funds of the IBF\" includes deposits, advances from the head office or other places of business of the taxpayer, accounts payable, notes and bonds payable, accrued expenses, deferred income, contingent liabilities, taxes payable, appropriated retained earnings (such as reserve for deferred taxes, dividends payable, etc.), unappropriated retained earnings, etc. Certain liabilities that are determined not to be sources of funds may be excluded with the permission of the Commissioner of Finance. The average aggregate amount of all liabilities and other sources of funds of the IBF for the taxable year must be computed on a quarterly basis or, at the option of the taxpayer, on a more frequent basis such as monthly, weekly, or daily. When the taxpayer's usual accounting practice does not permit a quarterly or more frequent computation of the average aggregate amount of all liabilities and other sources of funds, a semi-annual or annual computation may be allowed when it appears that no distortion of the average aggregate amount of all liabilities and other sources of funds will result. Different periods of averaging may be used for different classes of liabilities. If, because of variations in the amount or value of any class of liabilities or other sources of funds, it appears to the Commissioner of Finance that averaging on an annual, semi-annual, or quarterly basis does not properly reflect the average aggregate amount of all liabilities and other sources of funds, the Commissioner of Finance may require averaging on a more frequent basis. The method of determining the average aggregate amount of all liabilities and other sources of funds must be consistent and may not be changed on any subsequent return without the written consent of the Commissioner of Finance."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The principles of separate accounting must be applied in determining the amount of liabilities and other sources of funds, including retained earnings, which were not owed to or received from foreign persons. Unless the taxpayer can substantiate that liabilities and other sources of funds, including retained earnings, were owed to or received from foreign persons, they are deemed to be owed to or received from other than foreign persons and included in the numerator described in 19 RCNY § 15-10(a)(1)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-641"
+    },
+    {
+      "code": "rules",
+      "cite": "15-03"
+    },
+    {
+      "code": "rules",
+      "cite": "15-01"
+    },
+    {
+      "code": "rules",
+      "cite": "15-10"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-37851.xml",
+    "record_id": "0-0-0-37971",
+    "sequence": 45219,
+    "version": "3"
+  }
+}

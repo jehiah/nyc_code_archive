@@ -1,0 +1,108 @@
+{
+  "id": "rules/24/6-07",
+  "code": "rules",
+  "cite": "6-07",
+  "citation": "24 RCNY § 6-07",
+  "file": "title-24/chapter-6/6-07.json",
+  "heading": "Green Carts.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Mobile Food Vending"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Foods offered. Green carts may offer only the following foods:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Unprocessed, unfrozen, raw fruits and vegetables that have not been combined with other ingredients."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Prepackaged raw, cut or sliced fruits or vegetables, which may include dried herbs and spices and which do not contain added sodium or added natural or artificial sweeteners."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Prepackaged, still or carbonated water, which may contain flavoring or minerals but does not contain sodium or natural or artificial sweeteners and must have zero calories."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Raw, single-ingredient nuts. Shelled nuts must be prepackaged."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "All packaged foods must be labeled in accordance with NYS Department of Agriculture and Markets regulations."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Exemption of police precincts where green carts may vend. Notwithstanding any provision in § 17-307(b)(4)(b) of the Administrative Code, no fresh fruits and vegetables permit may be designated for use within either the 45th or 72nd police precincts of the City of New York."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Additional police precincts where green carts may vend. Notwithstanding any provision in § 17-307(b)(4)(b) of the Administrative Code, fresh fruits and vegetables permits may be used within the 63rd and 69th police precincts of the City of New York."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-08-27",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-11-09",
+        "effective": "2018-12-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-07-28",
+        "effective": "2022-08-27"
+      }
+    ],
+    "note": "(Amended City Record 11/9/2018, eff. 12/9/2018; amended City Record 7/28/2022, eff. 8/27/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "17-307"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-155091.xml",
+    "record_id": "0-0-0-42614",
+    "sequence": 51650,
+    "version": "1942"
+  }
+}

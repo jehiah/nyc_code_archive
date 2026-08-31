@@ -1,0 +1,80 @@
+{
+  "id": "rules/35/60B-30",
+  "code": "rules",
+  "cite": "60B-30",
+  "citation": "35 RCNY § 60B-30",
+  "file": "title-35/chapter-60/subchapter-60b/60b-30.json",
+  "heading": "Vehicle – Equipment.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "60",
+      "heading": "Paratransit Vehicles and Bases"
+    },
+    {
+      "level": "subchapter",
+      "designator": "60B",
+      "heading": "Paratransit Base Station Owners"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Two-way Radio. If a Base Owner uses a radio system, the Base Owner must only permit a Paratransit Vehicle to be dispatched and operated when it has a two-way radio in the vehicle."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 60B-30(a)",
+          "Fine: $15",
+          "Appearance NOT required"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "FCC Compliant Two-way Radio. A Base Owner operating a two-way radio service must instruct the Drivers and other employees on the two-way radio service rules of the Federal Communications Commission."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 60B-30(b)",
+          "Fine: $50 - $250",
+          "Appearance REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "60B-30"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-149432.xml",
+    "record_id": "0-0-0-70347",
+    "sequence": 83112,
+    "version": "3"
+  }
+}

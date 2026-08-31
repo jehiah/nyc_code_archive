@@ -1,0 +1,188 @@
+{
+  "id": "administrative-code/2705.2.2",
+  "code": "administrative code",
+  "cite": "2705.2.2",
+  "citation": "NYC Admin. Code § 2705.2.2",
+  "file": "title-29/chapter-2/subchapter-27/section-fc-2705/2705.2.2.json",
+  "heading": "Maximum aggregate quantities in fabrication areas.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "27",
+      "heading": "Semiconductor Fabrication Facilities"
+    },
+    {
+      "level": "section",
+      "designator": "FC 2705",
+      "heading": "Handling and Use"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The aggregate quantities of hazardous materials in a single fabrication area shall comply with the requirements of FC 2704.2.2, and FC Table 2704.2.2.1. The quantity of HPM in use at a workstation shall not exceed the quantities listed in FC Table 2705.2.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 2705.2.2 Maximum Quantities of Hpm at a Workstation d"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "HPM Classification",
+          "State",
+          "Maximum Quantity"
+        ],
+        [
+          "Flammable, highly toxic, pyrophoric and toxic combined",
+          "Gas",
+          "Combined aggregate volume of all containers at a workstation shall not exceed an internal container volume of 39.6 gallons or 5.29 cubic feet"
+        ],
+        [
+          "Flammable",
+          "Liquid",
+          "15 gallons a, b"
+        ],
+        [
+          "",
+          "Solid",
+          "5 pounds a, b"
+        ],
+        [
+          "Corrosive",
+          "Gas",
+          "Combined aggregate volume of all containers at a workstation shall not exceed an internal container volume of 39.6 gallons or 5.29 cubic feet"
+        ],
+        [
+          "Liquid",
+          "Use - Open System: 25 gallons b Use - Closed System: 150 gallons b, e"
+        ],
+        [
+          "Solid",
+          "20 pounds a, b"
+        ],
+        [
+          "Highly toxic",
+          "Liquid",
+          "15 gallons a"
+        ],
+        [
+          "Solid",
+          "5 pounds a"
+        ],
+        [
+          "Oxidizer",
+          "Gas",
+          "Combined aggregate volume of all containers at a workstation shall not exceed an internal container volume of 39.6 gallons or 5.29 cubic feet"
+        ],
+        [
+          "Liquid",
+          "Use - open system: 12 gallons b Use - closed system: 60 gallons b"
+        ],
+        [
+          "Solid",
+          "20 pounds a, b"
+        ],
+        [
+          "Pyrophoric",
+          "Liquid",
+          "1/2 gallon c, f"
+        ],
+        [
+          "Solid",
+          "See FC Table 2704.2.2.1"
+        ],
+        [
+          "Toxic",
+          "Liquid",
+          "Use - open system: 15 gallons b Use - closed system: 60 gallons b"
+        ],
+        [
+          "Solid",
+          "5 pounds a, b"
+        ],
+        [
+          "Unstable reactive Class 3",
+          "Liquid",
+          "1/2 gallon a, b"
+        ],
+        [
+          "Solid",
+          "5 pounds a, b"
+        ],
+        [
+          "Water-reactive Class 3",
+          "Liquid",
+          "1/2 gallon c, f"
+        ],
+        [
+          "Solid",
+          "See FC Table 2704.2.2.1"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 pound = 0.454 kg, 1 gallon = 3.785 L."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Maximum allowable quantities may be increased 100 percent for closed systems operations. When Note b applies, the quantities increased may be as set forth in both notes."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Quantities may be increased 100 percent when workstations are internally protected throughout by a fire extinguishing system complying with the requirements of FC Chapter 9. When Note a applies, the quantities increased may be as set forth in both notes. When Note e applies, the maximum increase authorized by both Notes b and e shall not exceed 100 percent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Allowed only in workstations that are internally protected throughout by a fire extinguishing system compatible with the reactivity of materials in use at the workstation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The quantity limits apply only to materials classified as HPM."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Quantities may be increased 100 percent for nonflammable, noncombustible corrosive liquids when the materials of construction for workstations are listed or approved for use without internal fire extinguishing system protection. When Note b applies, the maximum increase authorized by both Notes b and e shall not exceed 100 percent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "A maximum quantity of 5.3 gallons shall be allowed at a workstation when in accordance with FC 2705.2.3.4."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-146743",
+    "sequence": 136354,
+    "version": "1184"
+  }
+}

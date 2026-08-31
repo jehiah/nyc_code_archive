@@ -1,0 +1,79 @@
+{
+  "id": "administrative-code/27-964",
+  "code": "administrative code",
+  "cite": "27-964",
+  "citation": "NYC Admin. Code § 27-964",
+  "file": "title-27/chapter-1/subchapter-17/article-4/27-964.json",
+  "heading": "Sprinkler booster pumps.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "17",
+      "heading": "Fire Alarm, Detection and Extinguishing Equipment"
+    },
+    {
+      "level": "article",
+      "designator": "4",
+      "heading": "Automatic Sprinkler Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where the pressure from the city water main is insufficient to comply with the requirements of section 27-963 of this article but is sufficient to give at least five psig at the highest line of sprinklers as determined by test, an automatic, electrically driven pump installed for the purpose of boosting or increasing the city water pressure in the sprinkler system may be accepted subject to the following requirements:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Pumps shall be of approved centrifugal type, capable of delivering at least two hundred gpm, and shall be capable of supplying twenty-five per cent of the heads, in the largest area supplied, at twenty gpm, at a pressure of at least twenty-five psig at the top of the highest sprinkler riser."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Pumps shall be maintained under approved automatic control with closed circuit supervisory attachment. The supervisory attachments shall be directly connected to an office where maintenance personnel are in attendance twenty-four hours a day; or, in lieu thereof, the supervisory attachment may be directly connected to the central station of an approved operating fire alarm company. The supervisory alarm services shall be arranged so as to provide positive indication at an approved central office or sprinkler alarm panel board that the pump has operated or that the source of electrical supply has failed."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Such pumps shall also comply with the applicable provisions of sections 27-946 and 27-947 of article three of this subchapter, except that only one supply shall be required and no enclosure shall be required."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-963"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-946"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-947"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-214373",
+    "sequence": 67663,
+    "version": "1537"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "administrative-code/6404.2.1",
+  "code": "administrative code",
+  "cite": "6404.2.1",
+  "citation": "NYC Admin. Code § 6404.2.1",
+  "file": "title-29/chapter-2/subchapter-64/section-fc-6404/6404.2.1.json",
+  "heading": "Distance from storage to exposures.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "64",
+      "heading": "Pyrophoric Materials"
+    },
+    {
+      "level": "section",
+      "designator": "FC 6404",
+      "heading": "Storage"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The separation of pyrophoric solids, liquids and gases from buildings, lot lines, public streets, private roads or means of egress shall be in accordance with the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Solids and liquids. Two times the separation required by FC Chapter 57 for Class IB flammable liquids."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Gases. The location and maximum amount of pyrophoric gas per storage area shall be in accordance with FC Table 6404.2.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 6404.2.1 Pyrophoric Gases – Distance from Storage to Exposures a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Maximum Amount per Storage Area (cubic feet)",
+          "Minimum Distance Between Storage Areas (feet)",
+          "Minimum Distance to Lot Lines (feet)",
+          "Minimum Distance to Public Streets and Private Roads (feet)",
+          "Minimum Distance to Buildings on the Same Property"
+        ],
+        [
+          "Nonrated construction or openings within 25 feet",
+          "Two-hour construction and no openings within 25 feet",
+          "Four-hour construction and no openings within 25 feet"
+        ],
+        [
+          "250",
+          "5",
+          "25",
+          "5",
+          "5",
+          "0",
+          "0"
+        ],
+        [
+          "2,500",
+          "10",
+          "50",
+          "10",
+          "10",
+          "5",
+          "0"
+        ],
+        [
+          "7,500",
+          "20",
+          "100",
+          "20",
+          "20",
+          "10",
+          "0"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 cubic foot = 0.02832 m 3 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The minimum required distances shall be reduced to 5 feet when protective structures having a minimum fire resistance of 2 hours interrupt the line of sight between the container and the exposure. The protective structure shall be at least 5 feet from the exposure. The configuration of the protective structure shall allow natural ventilation to prevent the accumulation of hazardous gas concentrations."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-153527",
+    "sequence": 143138,
+    "version": "1184"
+  }
+}

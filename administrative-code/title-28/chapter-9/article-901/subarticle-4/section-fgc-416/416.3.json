@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/416.3",
+  "code": "administrative code",
+  "cite": "416.3",
+  "citation": "NYC Admin. Code § 416.3",
+  "file": "title-28/chapter-9/article-901/subarticle-4/section-fgc-416/416.3.json",
+  "heading": "Devices.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Gas Piping Installations"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 416",
+      "heading": "Overpressure Protection Devices"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Pressure-relieving or pressure-limiting devices shall be one of the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Pressure relief valve."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Monitoring regulator."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Series regulator installed upstream from the line regulator and set to continuously limit the pressure on the inlet of the line regulator to the maximum values specified by Section 416.2.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Automatic shutoff device installed in series with the line pressure regulator and set to shut off when the pressure on the downstream piping system reaches the maximum values specified by Section 416.2.1. This device shall be designed so that it will remain closed until manually reset."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The devices specified in this section shall be installed either as an integral part of the service or line pressure regulator or as separate units. Where separate pressure-relieving or pressure-limiting devices are installed, they shall comply with Sections 416.3.1 through 416.3.6."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-198348",
+    "sequence": 120608,
+    "version": "1254"
+  }
+}

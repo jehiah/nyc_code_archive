@@ -1,0 +1,100 @@
+{
+  "id": "administrative-code/709.2",
+  "code": "administrative code",
+  "cite": "709.2",
+  "citation": "NYC Admin. Code § 709.2",
+  "file": "title-28/chapter-6/article-601/subarticle-7/section-pc-709/709.2.json",
+  "heading": "Fixtures not listed in Table 709.1.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Sanitary Drainage"
+    },
+    {
+      "level": "section",
+      "designator": "PC 709",
+      "heading": "Fixture Units"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Fixtures not listed in Table 709.1 shall have a drainage fixture unit load based on the outlet size of the fixture in accordance with Table 709.2. The minimum trap size for unlisted fixtures shall be the size of the drainage outlet but not less than 1 1/4 inches (32 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 709.2 Drainage Fixture Units for Fixture Drains or Traps"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Fixture Drain or Trap Size (inches)",
+          "Drainage Fixture Unit Value"
+        ],
+        [
+          "1 1/4",
+          "1"
+        ],
+        [
+          "1 1/2",
+          "2"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "2 1/2",
+          "4"
+        ],
+        [
+          "3",
+          "5"
+        ],
+        [
+          "4",
+          "6"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-162739",
+    "sequence": 84204,
+    "version": "1254"
+  }
+}

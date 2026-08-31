@@ -1,0 +1,109 @@
+{
+  "id": "rules/35/56-20",
+  "code": "rules",
+  "cite": "56-20",
+  "citation": "35 RCNY § 56-20",
+  "file": "title-35/chapter-56/56-20.json",
+  "heading": "Operations – Refusing Passengers.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "56",
+      "heading": "Paratransit Drivers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Must Not Refuse. Unless justified, a Driver who is dispatched must not refuse by words, gestures or any other means, to transport a person who has prearranged the trip with a destination within the City of New York. This includes a passenger accompanied by a service animal."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 56-20(a)",
+          "MANDATORY PENALTIES: See 35 RCNY § 56-02",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Justification for Refusal. The following are justifiable grounds for refusing to provide transportation services:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The passenger has a weapon."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The passenger has a package or some article that the Driver reasonably believes could injure others or damage the Paratransit Vehicle."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The passenger is intoxicated or disorderly. (A Driver will not, however, refuse to provide service solely because of behavior caused by a person's disability.)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The passenger is accompanied by an animal which is not properly or adequately secured in a kennel case or other suitable container. This provision will not apply to service animals accompanying people with disabilities."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The passenger is in need of emergency medical assistance."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-01-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-12-09",
+        "effective": "2021-01-08"
+      }
+    ],
+    "note": "(Amended City Record 12/9/2020, eff. 1/8/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "56-20"
+    },
+    {
+      "code": "rules",
+      "cite": "56-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-65747.xml",
+    "record_id": "0-0-0-66093",
+    "sequence": 77778,
+    "version": "3"
+  }
+}

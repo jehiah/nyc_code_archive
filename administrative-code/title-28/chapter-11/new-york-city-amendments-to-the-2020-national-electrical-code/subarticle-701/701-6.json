@@ -1,0 +1,139 @@
+{
+  "id": "administrative-code/701",
+  "code": "administrative code",
+  "cite": "701",
+  "citation": "NYC Admin. Code § 701",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-701/701-6.json",
+  "heading": "12",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "701",
+      "heading": "Legally Required Standby Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 701.12 – Add an Informational Note at the end of Section 701.12(C) to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Informational Note: See Chapter 27 of the New York City Building Code, New York City Fire Code, and Articles 480 and 706 for additional requirements for storage batteries."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Section 701.12 – Revise Section 701.12(D)(2) to read as follows:"
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Internal Combustion Engines as Prime Mover. Where internal combustion engines are used as the prime mover, an on-site fuel supply shall be provided with an on-premises fuel supply sufficient for not less than 6 hours of full-demand operation of the system. Where power is needed for the operation of the fuel transfer pumps to deliver fuel to a generator set day tank, the pumps shall be connected to the legally required standby power system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Informational Note: Operational requirements in other codes and regulations may specify fuel supplies that support longer durations of operation for some occupancies. See Articles 517 and 708."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Section 701.12 – Revise Exception in Section 701.12(D)(3) to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Legally required standby generators relying on natural gas as a fuel supply where allowed by the New York City Building Code shall not be required to maintain an on-site fuel supply."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Section 701.12 – Add a new Section 701.12(D)(6) to read as follows:"
+    },
+    {
+      "level": "clause",
+      "designator": "6",
+      "text": "Grounding of Temporary Generators Connected to Building Wiring System. Temporary generators used to supply building wiring systems shall comply with 250.35(A) for separately derived systems or 250.35(B) for non-separately derived systems."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Section 701.12 – Revise Section 701.12(F) to read as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "DELETED."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Section 701.12 – Revise Section 701.12(G) to read as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "G",
+      "text": "DELETED."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Section 701.12 – Revise Section 701.12(H) to read as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "H",
+      "text": "Fuel Cell System. Fuel cell systems used as a source of power for legally required standby systems shall be of suitable rating and capacity to supply and maintain the total load for not less than 6 hours of full-demand operation. Installation of a fuel cell system shall meet the requirements of Parts II through VIII of Article 692. Where a single fuel cell system serves as the normal supply for the building or group of buildings concerned, it shall not serve as the sole source of power for the legally required standby system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Section 701.12 – Revise Section 701.12(I) to read as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "I",
+      "text": "DC Microgrid Systems. Microgrid systems shall not be permitted unless approved by the AHJ. Sources connected to a DC microgrid system shall be permitted where the system is capable of being isolated from all sources that are not legally required."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A DC microgrid system used as a source of power for legally required systems shall be of suitable rating and capacity to supply and maintain the total legally required load for not less than 6 hours of full-demand operation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Where a DC microgrid system source serves as the normal supply for the building or group of buildings concerned, it shall not serve as the sole source of power for the legally required standby system."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-232771",
+    "sequence": 124979,
+    "version": "2186"
+  }
+}

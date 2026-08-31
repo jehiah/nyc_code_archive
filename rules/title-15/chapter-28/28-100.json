@@ -1,0 +1,76 @@
+{
+  "id": "rules/15/28-100",
+  "code": "rules",
+  "cite": "28-100",
+  "citation": "15 RCNY § 28-100",
+  "file": "title-15/chapter-28/28-100.json",
+  "heading": "General Construction Noise Mitigation Plan.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "28",
+      "heading": "Citywide Construction Noise Mitigation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "In accordance with § 24-219 and § 24-220 of the New York City Noise Control Code, every construction site where construction activities take place shall have, conspicuously posted and filed with the Department of Environmental Protection (DEP), a complete and accurate Construction Noise Mitigation Plan, except such sites that will have emergency work completed within three days or less, shall not be required to file the plan. An after hours variance, pursuant to § 24-223 of the Noise Control Code may be applied for if work is not possible during otherwise allowable hours. Such plan must be readily available for inspection at the construction site. The Construction Noise Mitigation Plan Form is available at: http://www.nyc.gov/html/dep/html/noise/construction-noise.shtml."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-10-18",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-09-18",
+        "effective": "2018-10-18"
+      }
+    ],
+    "note": "(Amended City Record 9/18/2018, eff. 10/18/2018)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-219"
+    },
+    {
+      "code": "administrative code",
+      "cite": "24-220"
+    },
+    {
+      "code": "administrative code",
+      "cite": "24-223"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "http://www.nyc.gov/html/dep/html/noise/construction-noise.shtml"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-29013.xml",
+    "record_id": "0-0-0-29014",
+    "sequence": 33668,
+    "version": "3"
+  }
+}

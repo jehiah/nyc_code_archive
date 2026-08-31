@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/1010.1.9.8",
+  "code": "administrative code",
+  "cite": "1010.1.9.8",
+  "citation": "NYC Admin. Code § 1010.1.9.8",
+  "file": "title-28/chapter-7/article-701/subarticle-10/section-bc-1010/1010.1.9.8.json",
+  "heading": "Sensor release of electrically locked egress doors.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "10",
+      "heading": "Means of Egress"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1010",
+      "heading": "Doors, Gates and Turnstiles"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The electric locks on sensor released doors located in a means of egress in buildings with an occupancy in Group A, B, E, M, R-1 or R-2 and entrance doors to tenant spaces in occupancies in Group A, B, E, M, R-1 or R-2 are permitted where installed and operated in accordance with all of the following criteria:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The sensor shall be installed on the egress side, arranged to detect an occupant approaching the doors. The doors shall be arranged to unlock by a signal from or loss of power to the sensor."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Loss of power to the lock or locking system shall automatically unlock the doors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The doors shall be arranged to unlock from a manual unlocking device located 40 inches to 48 inches (1016 mm to 1220 mm) vertically above the floor and within 5 feet (1524 mm) of the secured doors. Ready access shall be provided to the manual unlocking device and the device shall be clearly identified by a sign that reads \"PUSH TO EXIT.\" When operated, the manual unlocking device shall result in direct interruption of power to the lock-independent of other electronics-and the doors shall remain unlocked for not less than 30 seconds."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Activation of the building fire alarm system, where provided, shall automatically unlock the doors, and the doors shall remain unlocked until the fire alarm system has been reset."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Activation of the building automatic sprinkler system or fire detection system, where provided, shall automatically unlock the doors. The doors shall remain unlocked until the fire alarm system has been reset."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The door locking system units shall be listed in accordance with UL 294."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-173505",
+    "sequence": 95096,
+    "version": "1254"
+  }
+}

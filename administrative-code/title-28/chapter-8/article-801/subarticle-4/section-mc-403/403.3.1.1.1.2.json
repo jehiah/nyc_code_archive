@@ -1,0 +1,130 @@
+{
+  "id": "administrative-code/403.3.1.1.1.2",
+  "code": "administrative code",
+  "cite": "403.3.1.1.1.2",
+  "citation": "NYC Admin. Code § 403.3.1.1.1.2",
+  "file": "title-28/chapter-8/article-801/subarticle-4/section-mc-403/403.3.1.1.1.2.json",
+  "heading": "Zone air distribution effectiveness.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Ventilation"
+    },
+    {
+      "level": "section",
+      "designator": "MC 403",
+      "heading": "Mechanical Ventilation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The zone air distribution effectiveness (E z ) shall be determined using Table 403.3.1.1.1.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 403.3.1.1.1.2 Zone Air Distribution Effectiveness a, b, c, d"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Air Distribution Configuration",
+          "E z"
+        ],
+        [
+          "Ceiling or floor supply of cool air",
+          "1.0 e"
+        ],
+        [
+          "Ceiling or floor supply of warm air and floor return",
+          "1.0"
+        ],
+        [
+          "Ceiling supply of warm air and ceiling return",
+          "0.8 f"
+        ],
+        [
+          "Floor supply of warm air and ceiling return",
+          "0.7"
+        ],
+        [
+          "Makeup air drawn in on the opposite side of the room from the exhaust and/or return",
+          "0.8"
+        ],
+        [
+          "Makeup air drawn in near to the exhaust and/or return location",
+          "0.5"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 foot per minute = 0.00506 m/s, °C = ((°F) - 32) /1.8."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "\"Cool air\" is air cooler than space temperature."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "\"Warm air\" is air warmer than space temperature."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "\"Ceiling\" includes any point above the breathing zone."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "\"Floor\" includes any point below the breathing zone."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Zone air distribution effectiveness of 1.2 shall be permitted for systems with a floor supply of cool air and ceiling return, provided that low-velocity displacement ventilation achieves unidirectional flow and thermal stratification."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Zone air distribution effectiveness of 1.0 shall be permitted for systems with a ceiling supply of warm air, provided that supply air temperature is less than 15°F above space temperature and provided that the 150 foot-per-minute supply air jet reaches to within 4 1/2 feet of floor level."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193272",
+    "sequence": 115450,
+    "version": "1254"
+  }
+}

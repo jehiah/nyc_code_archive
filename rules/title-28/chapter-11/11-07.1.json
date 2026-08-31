@@ -1,0 +1,114 @@
+{
+  "id": "rules/28/11-07.1",
+  "code": "rules",
+  "cite": "11-07.1",
+  "citation": "28 RCNY § 11-07.1",
+  "file": "title-28/chapter-11/11-07.1.json",
+  "heading": "Challenges to Violations Based on Certain X-Ray Fluorescence Readings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "[Lead-based Paint Abatement; Dwellings; Children]"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "(1) A violation issued pursuant to § 27-2056.6 or § 27-2056.6.1 of the Administrative Code of the city of New York based on a positive XRF reading for lead-based paint in accordance with the PCS and where the XRF test was taken on a surface with a metal or ceramic substrate may only be challenged by the registered owner, registered officer or director of a corporate owner or by a registered managing agent of such multiple dwelling by submitting to the department not later than the date set for correction in the notice of violation:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "a sworn written statement by the person who performed the paint chip sampling stating the date, time and location at which the sampling was conducted and stating that such testing was performed in accordance with 40 CFR § 745.227(a) and (b), or successor provisions, and the United States Department of Housing and Urban Development (“HUD”) Guidelines for the Evaluation and Control of Lead-Based Paint in Housing, and that such person is not an agent of the owner of such multiple dwelling or of any contractor hired by such owner to perform work related to the remediation of lead-based paint hazards of such multiple dwelling;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "a copy of such person’s certificate of training as a certified lead-based paint inspector or risk assessor, in accordance with subparts L and Q of 40 CFR part 745 or successor provisions;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "a copy of the inspection report provided by such person who performed the paint chip sampling which shall include a description of the surfaces in each room where such paint chip sampling was performed; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "a copy of the results of such laboratory tests of paint chip samples performed by an independent laboratory certified by the state of New York where such paint chip sampling has been performed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Where laboratory sampling is performed to challenge a violation, as permitted in this section, the performance of such testing or sampling shall be in accordance with the applicable definition for lead-based paint established in 28 RCNY § 11-01(t) and § 27-2056.2(7) of Article 14 of the Housing Maintenance Code. Laboratory tests of paint chip samples, where performed, shall be reported in mg/cm 2 , unless the surface area of a paint chip sample cannot be accurately measured, or if an accurately measured paint chip sample cannot be removed, in which circumstance the laboratory test may be reported in percent by weight as provided in such applicable lead-based paint definition."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-12-29",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-11-06",
+        "effective": "2026-02-02"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-12-29",
+        "effective": "2025-12-29"
+      }
+    ],
+    "note": "(Added City Record 11/6/2025, eff. 2/2/2026; amended City Record 12/29/2025, eff. 12/29/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2056.6"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2056.6.1"
+    },
+    {
+      "code": "rules",
+      "cite": "11-01"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2056.2"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-55737.xml",
+    "record_id": "0-0-0-153970",
+    "sequence": 64217,
+    "version": "2972"
+  }
+}

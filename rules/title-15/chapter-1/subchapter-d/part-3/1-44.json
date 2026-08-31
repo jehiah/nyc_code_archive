@@ -1,0 +1,97 @@
+{
+  "id": "rules/15/1-44",
+  "code": "rules",
+  "cite": "1-44",
+  "citation": "15 RCNY § 1-44",
+  "file": "title-15/chapter-1/subchapter-d/part-3/1-44.json",
+  "heading": "Analysis and Reporting Results.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Asbestos Control Program"
+    },
+    {
+      "level": "subchapter",
+      "designator": "D",
+      "heading": "Air and Bulk Sampling, Monitoring and Analysis"
+    },
+    {
+      "level": "part",
+      "designator": "3",
+      "heading": "Monitoring Procedures"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Laboratory analyses and reporting shall be considered evidence of compliance with this chapter only if they conform to the following requirements:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "PCM area air samples shall be analyzed and reported in accordance with the NIOSH 7400 method using \"A\" Counting Rules."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "TEM area air samples must be analyzed and reported in accordance with the mandatory or non-mandatory Electron Microscopy Methods set forth at 40 C.F.R. Part 763, Subpart E."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Bulk samples must be analyzed and reported in accordance with analytical methods approved by ELAP and the Method for the Determination of Asbestos in Bulk Building Materials found in 40 C.F.R. Part 763, Subpart E, or other methods approved by the National Institute of Standards and Technology, the National Institute of Occupational Safety and Health, or the United States Environmental Protection Agency."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Bulk and air sampling results/reports shall be submitted directly to the Department upon request within 72 hours."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-02-14",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-12-07",
+        "effective": "2019-01-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-01-15",
+        "effective": "2025-02-14"
+      }
+    ],
+    "note": "(Amended City Record 12/7/2018, eff. 1/6/2019; amended City Record 1/15/2025, eff. 2/14/2025)"
+  },
+  "source": {
+    "file": "0-0-0-23189.xml",
+    "record_id": "0-0-0-23688",
+    "sequence": 27840,
+    "version": "3"
+  }
+}

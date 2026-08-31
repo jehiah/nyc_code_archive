@@ -1,0 +1,102 @@
+{
+  "id": "administrative-code/705.2",
+  "code": "administrative code",
+  "cite": "705.2",
+  "citation": "NYC Admin. Code § 705.2",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-705/705.2.json",
+  "heading": "Projections.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 705",
+      "heading": "Exterior Walls"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Cornices, eave overhangs, exterior balconies and similar projections, including but not limited to, fascias, belt courses, pilasters, surrounds, gutters, leaders, half-timber work, shutters, and trellises, extending beyond the exterior wall shall conform to the requirements of this section and Section 1406, provided that any such projection, if removed, altered or destroyed, will not reduce the structural stability of the building enclosure, and that such projection is installed so as not to reduce the required fire-resistance rating of the building enclosure. Exterior egress balconies and exterior exit stairways and ramps shall comply with the requirements of this section and Sections 1021 and 1027, respectively. Projections shall not extend any closer to the line used to determine the fire separation distance than shown in Table 705.2. Exterior wall coverings and cladding at exterior balconies and similar projections shall comply with Section 1406.3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Buildings on the same tax lot and considered as portions of one building in accordance with Section 705.3 are not required to comply with this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 705.2 Minimum Setback Distance of Projection"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Fire Separation Distance (FSD) a",
+          "Minimum Distance from Line Used to Determine FSD"
+        ],
+        [
+          "0 feet to 2 feet",
+          "Projections not permitted"
+        ],
+        [
+          "Greater than 2 feet to less than or equal to 3 feet",
+          "24 inches"
+        ],
+        [
+          "Greater than 3 feet to less than 30 feet",
+          "24 inches plus 8 inches for every foot of FSD beyond 3 feet or fraction thereof"
+        ],
+        [
+          "30 feet or greater",
+          "20 feet"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm; 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Distance to be measured from the lot line, or lot line equivalent to the exterior wall."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-169064",
+    "sequence": 90611,
+    "version": "1254"
+  }
+}

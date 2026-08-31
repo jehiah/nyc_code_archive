@@ -1,0 +1,92 @@
+{
+  "id": "rules/19/39-14",
+  "code": "rules",
+  "cite": "39-14",
+  "citation": "19 RCNY § 39-14",
+  "file": "title-19/chapter-39/39-14.json",
+  "heading": "Computing Times.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "39",
+      "heading": "Parking Violations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Computation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "In computing the period of time to perform any act under these rules, the first day on which an act may be performed, e.g. the date of issuance of the notice of violations (summons) shall not be included but the last day of the period shall be included unless it is a Saturday, Sunday, or holiday, in which event the period shall be extended until the next business day."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A holiday is any day appointed as such by the President or Congress of the United States, the Governor or Legislature of the State of New York or the Mayor or Council of the City of New York."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Additional period for mailing. In computing any times under this chapter, an additional three days shall be added if mail is used."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Notwithstanding subdivisions (a) and (b) of this 19 RCNY § 39-14, the payment or response required by 19 RCNY § 39-04(a) must be received by the due date."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Extensions. The period of time in which any act required by this chapter is to be performed, may be extended by the Director or thier designees for good cause, prior to the expiration of the original time period."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-04-12",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-03-13",
+        "effective": "2024-04-12"
+      }
+    ],
+    "note": "(Amended City Record 3/13/2024, eff. 4/12/2024)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "39-14"
+    },
+    {
+      "code": "rules",
+      "cite": "39-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-40773.xml",
+    "record_id": "0-0-0-41086",
+    "sequence": 48847,
+    "version": "3"
+  }
+}

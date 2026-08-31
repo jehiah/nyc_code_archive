@@ -1,0 +1,86 @@
+{
+  "id": "rules/52/15-07",
+  "code": "rules",
+  "cite": "15-07",
+  "citation": "52 RCNY § 15-07",
+  "file": "title-52/chapter-15/15-07.json",
+  "heading": "Transition and Inauguration Entities.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "52",
+      "heading": "Campaign Finance Board*"
+    },
+    {
+      "level": "chapter",
+      "designator": "15",
+      "heading": "Special Elections"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A special election TIE must not make expenditures after 30 days following the candidate's inauguration, except for expenditures related to fundraising to satisfy liabilities incurred within 30 days of inauguration, or expenditures related to terminating the entity or responding to the post-election audit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Unless permitted by subdivision (a) above, any donation or other receipt received after 30 days following the date of the elected candidate's inauguration by a TIE shall be presumed to be for the next election in which the elected candidate is a candidate following the day that it is received, and not received for the purposes of transition or inauguration."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Unless permitted by subdivision (a) above, any expenditure incurred after 30 days following the date of the elected candidate's inauguration by a TIE shall be presumed to be for the next election in which the elected candidate is a candidate following the day that it is incurred, and not incurred for the purposes of transition or inauguration."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The TIE must be terminated after it has paid all liabilities and otherwise disposed of all funds pursuant to the requirements set forth in this chapter and, in any event, no later than 60 days after inauguration."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-17",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-16",
+        "effective": "2019-09-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-15",
+        "effective": "2023-03-17"
+      }
+    ],
+    "note": "(Added City Record 8/16/2019, eff. 9/15/2019; amended City Record 2/15/2023, eff. 3/17/2023)"
+  },
+  "source": {
+    "file": "0-0-0-122849.xml",
+    "record_id": "0-0-0-122904",
+    "sequence": 102350,
+    "version": "1568"
+  }
+}

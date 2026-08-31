@@ -1,0 +1,241 @@
+{
+  "id": "administrative-code/1006.3.2",
+  "code": "administrative code",
+  "cite": "1006.3.2",
+  "citation": "NYC Admin. Code § 1006.3.2",
+  "file": "title-28/chapter-7/article-701/subarticle-10/section-bc-1006/1006.3.2.json",
+  "heading": "Single exits.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "10",
+      "heading": "Means of Egress"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1006",
+      "heading": "Number of Exits and Exit Access Doorways"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A single exit or access to a single exit shall be permitted from any story or occupied roof designed for human occupancy or use where one of the following conditions exists:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The occupant load, number of dwelling units and exit access travel distance do not exceed the values in Table 1006.3.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Rooms, areas and spaces complying with Section 1006.2.1 with exits that discharge directly to the exterior at the level of exit discharge are permitted to have one exit or access to a single exit."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Open or enclosed parking garages where vehicles are mechanically parked shall be permitted to have one exit provided such exit shall not be a vehicle ramp."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Group R-3 occupancies shall be permitted to have one exit or access to a single exit."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Individual single-story or multistory dwelling units shall be permitted to have a single exit or access to a single exit from the dwelling unit provided that both of the following criteria are met:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "5.1. The dwelling unit complies with Section 1006.2.1 as a space with one means of egress."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "5.2. Either the exit from the dwelling unit discharges directly to the exterior at the level of exit discharge, or the exit access outside the dwelling unit's entrance door provides access to not less than two approved independent exits."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Buildings of Occupancy Group R-2 where all of the following conditions are met:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6.1. The building does not exceed four stories;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6.2. The building contains not more than three dwelling units per story;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6.3. The building is of construction Type I or II;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6.4. The building does not exceed 2,500 square feet (232.3 m 2 ) per story;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6.5. Each dwelling unit has at least one window facing the street, or facing a lawful yard with open, unobstructed, and direct access to the street. Such yard or direct access shall be a minimum width equal to 25 percent of the vertical distance from the windowsill of the highest operable window, facing such yard or direct access, to the grade of such yard or direct access directly below such window, but shall in no case be less than 36 inches (914.4 mm) wide;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6.6. The stairway extends to the roof surface through a stairway bulkhead complying with Section 1509.2, provided the roof has a slope not steeper than 20 degrees (0.35 rad), or the stairway is constructed against the street wall, with one window facing the street at each landing and access to the roof is provided via a scuttle with a stationary, noncombustible access ladder;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6.7. The stairway is enclosed in 2-hour fire-rated walls with all exit doors leading into the stairway having at least 1 1/2-hour fire rating; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6.8. The building is equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Buildings of Occupancy Group R-2 of construction Type I or II not exceeding six stories and not exceeding 2,000 square feet (185.8 m 2 ) per story."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1006.3.2 Stories with One Exit or Access to One Exit"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Story",
+          "Occupancy",
+          "Maximum Occupant Load per Floor",
+          "Maximum Travel Distance (feet)"
+        ],
+        [
+          "First story above grade plane or cellar f",
+          "A, B b , E c , F b , M, U, S b",
+          "49",
+          "75"
+        ],
+        [
+          "H-2, H-3",
+          "3",
+          "25"
+        ],
+        [
+          "H-4, H-5, I, R e",
+          "10",
+          "75"
+        ],
+        [
+          "S a",
+          "29",
+          "100"
+        ],
+        [
+          "Second story above grade plane",
+          "B, F, M, S a",
+          "29",
+          "75"
+        ],
+        [
+          "R-2 d, e",
+          "NA",
+          "50"
+        ],
+        [
+          "Third story above grade plane",
+          "R-2 d, e",
+          "NA",
+          "50"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NP = Not Permitted."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NA = Not Applicable."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For the required number of exits for open or enclosed parking garages, see Section 1006.3.2, Item 3."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Group B, F and S occupancies in buildings equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1 shall have a maximum travel distance of 100 feet."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Day care occupancies shall have a maximum occupant load of 10."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Maximum four dwelling units per floor."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Buildings classified as Occupancy Group R-2 equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1 or 903.3.1.2 and provided with emergency escape and rescue openings in accordance with Section 1030."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Limited to the cellar closest to grade plane."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-173087",
+    "sequence": 94674,
+    "version": "1254"
+  }
+}

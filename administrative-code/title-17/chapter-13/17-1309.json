@@ -1,0 +1,129 @@
+{
+  "id": "administrative-code/17-1309",
+  "code": "administrative code",
+  "cite": "17-1309",
+  "citation": "NYC Admin. Code § 17-1309",
+  "file": "title-17/chapter-13/17-1309.json",
+  "heading": "Child care directory.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "17",
+      "heading": "Health"
+    },
+    {
+      "level": "chapter",
+      "designator": "13",
+      "heading": "Availability of Information Regarding Day Care Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. As used in this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Child care program. The term \"child care program\" means any program that meets the definition provided in subdivision d of section 47.01 of the health code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Child day care. The term \"child day care\" means any program that meets the definition provided in paragraph (a), (d), (e) or (f) of subdivision 1 of section 390 of the social services law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Designated citywide language. The term \"designated citywide language\" has the same meaning ascribed to such term in subdivision a of section 23-1101."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Directory requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "By July 1, 2023, the department shall coordinate, as necessary, with the department of information technology and telecommunications and any other relevant agency or office to create and maintain a directory of all child care programs located within the city. Such directory shall be publicly accessible on a website or online portal. The directory shall be available in the designated citywide languages and include, but not be limited to, the following features:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "For each child care program:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "i",
+      "text": "The name, address, telephone number and program type;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The age groups served by such child care program; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(iii) The status of any permit or license required to operate such child care program;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "A search function that allows a search of child care programs by key words, name or location, including by borough and zip code; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "A clear and conspicuous link to a webpage that provides information on the child day cares located within the city, and a description of the types of child day cares."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Notwithstanding the requirements of this section, the directory shall not include the address or telephone number of a child care program located in a domestic violence shelter as designated by the department of social services."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2022,
+      "number": 101,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-12-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2022,
+          "number": 101,
+          "state": false
+        },
+        "date": "2022-11-09",
+        "effective": "2022-12-09"
+      }
+    ],
+    "note": "(L.L. 2022/101, 11/9/2022, eff. 12/9/2022)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "47.01"
+    },
+    {
+      "code": "administrative code",
+      "cite": "23-1101"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-29538.xml",
+    "record_id": "0-0-0-201742",
+    "sequence": 36002,
+    "version": "1267"
+  }
+}

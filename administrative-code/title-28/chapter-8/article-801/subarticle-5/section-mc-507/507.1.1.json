@@ -1,0 +1,60 @@
+{
+  "id": "administrative-code/507.1.1",
+  "code": "administrative code",
+  "cite": "507.1.1",
+  "citation": "NYC Admin. Code § 507.1.1",
+  "file": "title-28/chapter-8/article-801/subarticle-5/section-mc-507/507.1.1.json",
+  "heading": "Operation.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Exhaust Systems"
+    },
+    {
+      "level": "section",
+      "designator": "MC 507",
+      "heading": "Commercial Kitchen Hoods"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Commercial kitchen exhaust hood systems shall operate while cooking equipment is in operation. The hood exhaust rate shall comply with the listing of the hood or shall comply with Section 507.5. The exhaust fan serving a Type I hood shall have automatic controls that will activate the fan when any appliance that requires such Type I Hood is turned on, or a means of interlock shall be provided that will prevent operation of such appliances when the exhaust fan is not turned on. Where one or more temperature or radiant energy sensors are used to activate a Type I hood exhaust fan, the fan shall activate not more than 15 minutes after the first appliance served by that hood has been turned on. A method of interlock between an exhaust hood system and appliances equipped with standing pilot burners shall not cause the pilot burners to be extinguished. A method of interlock between an exhaust hood system and cooking appliances shall not involve or depend upon any component of a fire-extinguishing system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Hood exhaust volumes may be reduced during part-load cooking conditions only for listed hoods that are provided with variable speed or multispeed controls from or as approved by the hood manufacturer. Such controls shall automatically operate the exhaust system to maintain capture and removal of cooking effluents as required by this section. Reduced volumes shall maintain capture and removal of effluents from the idle cooking appliances that are operating in a standby mode. Minimum duct velocities shall be maintained during part load operation. The replacement air system shall be operated in coordination with the variable flow operation of the exhausts."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193944",
+    "sequence": 116124,
+    "version": "1254"
+  }
+}

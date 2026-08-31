@@ -1,0 +1,88 @@
+{
+  "id": "rules/45/4-10",
+  "code": "rules",
+  "cite": "4-10",
+  "citation": "45 RCNY § 4-10",
+  "file": "title-45/chapter-4/subchapter-c/4-10.json",
+  "heading": "Schedule of Fees.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "45",
+      "heading": "Borough Presidents"
+    },
+    {
+      "level": "chapter",
+      "designator": "4",
+      "heading": "President of the Borough of Queens"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Topographical Bureau Fees for Certain Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The fees for the processing of the below-listed applications and requests submitted to the Topographical Bureau shall be as follows:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "(1) Alteration Map Preparation",
+          "$12,000.00 for up to two map sheets and $2,500.00 for each additional map sheet, not to exceed a total charge of $18,000.00"
+        ],
+        [
+          "(2) Alteration Map Review",
+          "$6,000.00 for up to two map sheets and $1,500.00 for each additional map sheet, not to exceed a total charge of $9,000.00"
+        ],
+        [
+          "(3) New Building Certification",
+          "$100.00"
+        ],
+        [
+          "(4) Building Alteration Certification",
+          "$75.00"
+        ],
+        [
+          "(5) Detailed Grade Study",
+          "$40.00"
+        ],
+        [
+          "(6) House Number Issuance",
+          "$50.00"
+        ],
+        [
+          "(7) Non-refundable Vanity Address Application Fee",
+          "$1,500"
+        ],
+        [
+          "(8) Vanity Address",
+          "$10,500"
+        ],
+        [
+          "(9) Annual Vanity Address Inspection Fee",
+          "$500"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-83024.xml",
+    "record_id": "0-0-0-83084",
+    "sequence": 98000,
+    "version": "3"
+  }
+}

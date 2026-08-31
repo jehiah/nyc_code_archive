@@ -1,0 +1,132 @@
+{
+  "id": "rules/1/102-08",
+  "code": "rules",
+  "cite": "102-08",
+  "citation": "1 RCNY § 102-08",
+  "file": "title-1/chapter-100/subchapter-b/102-08.json",
+  "heading": "Cease Use Orders for Elevators, Personnel Hoists, Escalators and Moving Walks.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "100",
+      "heading": "[Administration; Enforcement; Maintenance of Buildings; Licensing; Miscellaneous Provisions]"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Enforcement"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A cease use order will be issued for all elevators, personnel hoists, escalators, and moving walks pursuant to § 28-207.5 of the New York City Administrative Code whenever any service equipment is or may be dangerous to life, health or safety. In addition, the device will be tagged as unsafe. This tag may not be removed without prior approval from the department. The equipment may not be returned to service until a fee of $65 is paid and the department has rescinded the cease use order upon application from the owner in accordance with § 28-207.5.1 of the Administrative Code. Such dangerous conditions include, but are not limited to:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Elevator running with an open hoistway door or car gate/door."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Elevator running with broken or non-functioning upper or lower final hoistway or machine limit switches."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Hoistway or car door vision glass and grille guard missing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Unraveling or broken hoist, counterweight, governor or compensation cables."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Missing hoistway door or car door gibs."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Inoperable governor."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Elevator running with non-functioning interlock."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Emergency top exit cover missing (passenger elevator)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Side emergency exit door open (passenger elevator)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "Emergency stop switch not working (automatic elevator, escalator or moving walk)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "k",
+      "text": "Directional switch not working (escalator or moving walk)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "l",
+      "text": "Other dangerous conditions as observed by the inspector."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-06-11",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-05-12",
+        "effective": "2026-06-11"
+      }
+    ],
+    "note": "(Added City Record 5/12/2026, eff. 6/11/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-207.5"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-207.5.1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-2190.xml",
+    "record_id": "0-0-0-155303",
+    "sequence": 2496,
+    "version": "3040"
+  }
+}

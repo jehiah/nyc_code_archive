@@ -1,0 +1,294 @@
+{
+  "id": "administrative-code/3206.3.2.2",
+  "code": "administrative code",
+  "cite": "3206.3.2.2",
+  "citation": "NYC Admin. Code § 3206.3.2.2",
+  "file": "title-29/chapter-2/subchapter-32/section-fc-3206/3206.3.2.2.json",
+  "heading": "Multiclass high-piled storage areas.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "32",
+      "heading": "High-Piled Combustible Storage"
+    },
+    {
+      "level": "section",
+      "designator": "FC 3206",
+      "heading": "General Fire Protection and Life Safety Features"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "High-piled storage areas classified as Class I through Class IV not separated from high-piled storage areas classified as high hazard shall utilize the aggregate of all high-piled storage areas as high hazard for purposes of application of FC Table 3206.2. To be considered as separated, 1-hour fire-resistance-rated fire barrier walls shall be constructed in accordance with the construction codes, including the Building Code. Openings in such walls shall be protected by opening protective assemblies having a 1-hour fire protection rating."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: As provided for in FC 3204.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 3206.2 General Fire Protection and Life Safety Requirements"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Commodity Class",
+          "Size of High-Piled Storage Area a (square feet) (see FC 3206.2 and 3206.4)",
+          "All Storage Areas (See FC 3206, 3207 and 3208) b",
+          "Solid-Piled Storage, Shelf Storage and Palletized Storage (see FC 3207.3)"
+        ],
+        [
+          "Automatic fire- extinguishing system (see FC 3206.4)",
+          "Fire detection system (see FC 3206.5)",
+          "Building Access (see FC 3206.6)",
+          "Smoke and heat removal (see FC 3206.7)",
+          "Draft curtains (see FC 3206.7)",
+          "Maximum pile dimension c (feet)",
+          "Maximum permissible storage height d (feet)",
+          "Maximum pile volume (cubic feet)"
+        ],
+        [
+          "I-IV",
+          "0 - 500",
+          "Not Required a",
+          "Not Required",
+          "Not Required e",
+          "Not Required",
+          "Not Required",
+          "Not Required",
+          "Not Required",
+          "Not Required"
+        ],
+        [
+          "501 - 2,500",
+          "Not Required a",
+          "Yes i",
+          "Not Required e",
+          "Not Required",
+          "Not Required",
+          "100",
+          "40",
+          "100,000"
+        ],
+        [
+          "2,501 - 12,000 Public accessible",
+          "Yes",
+          "Not Required",
+          "Not Required e",
+          "Not Required",
+          "Not Required",
+          "100",
+          "40",
+          "400,000"
+        ],
+        [
+          "2,501 - 12,000 Nonpublic accessible (Option 1)",
+          "Yes",
+          "Not Required",
+          "Not Required e",
+          "Not Required",
+          "Not Required",
+          "100",
+          "40",
+          "400,000"
+        ],
+        [
+          "2,501 - 12,000 Nonpublic accessible (Option 2)",
+          "Not Required a",
+          "Yes",
+          "Yes",
+          "Yes j",
+          "Yes j",
+          "100",
+          "30 f",
+          "200,000"
+        ],
+        [
+          "12,001 - 20,000",
+          "Yes",
+          "Not Required",
+          "Yes",
+          "Yes j",
+          "Not Required",
+          "100",
+          "40",
+          "400,000"
+        ],
+        [
+          "20,001 - 500,000",
+          "Yes",
+          "Not Required",
+          "Yes",
+          "Yes j",
+          "Not Required",
+          "100",
+          "40",
+          "400,000"
+        ],
+        [
+          "Greater than 500,000 g",
+          "Yes",
+          "Not Required",
+          "Yes",
+          "Yes j",
+          "Not Required",
+          "100",
+          "40",
+          "400,000"
+        ],
+        [
+          "High hazard",
+          "0 - 500",
+          "Not Required a",
+          "Not Required",
+          "Not Required e",
+          "Not Required",
+          "Not Required",
+          "50",
+          "Not Required",
+          "Not Required"
+        ],
+        [
+          "501 - 2,500 Public accessible",
+          "Yes",
+          "Not Required",
+          "Not Required e",
+          "Not Required",
+          "Not Required",
+          "50",
+          "30",
+          "75,000"
+        ],
+        [
+          "501 - 2,500 Nonpublic accessible (Option 1)",
+          "Yes",
+          "Not Required",
+          "Not Required e",
+          "Not Required",
+          "Not Required",
+          "50",
+          "30",
+          "75,000"
+        ],
+        [
+          "501 - 2,500 Nonpublic accessible (Option 2)",
+          "Not Required a",
+          "Yes",
+          "Yes",
+          "Yes j",
+          "Yes j",
+          "50",
+          "20",
+          "50,000"
+        ],
+        [
+          "2,501 - 300,000",
+          "Yes",
+          "Not Required",
+          "Yes",
+          "Yes j",
+          "Not Required",
+          "50",
+          "30",
+          "75,000"
+        ],
+        [
+          "300,001 - 500,000 g, h",
+          "Yes",
+          "Not Required",
+          "Yes",
+          "Yes j",
+          "Not Required",
+          "50",
+          "30",
+          "75,000"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 cubic foot = 0.02832 m 3 , 1 square foot = 0.0929 m 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "When sprinkler systems are required for reasons other than those in FC Chapter 32, the portion of the sprinkler system protecting the high-piled storage area shall be designed and installed in accordance with FC 3207 and 3208."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For aisles, see FC 3206.9."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Piles shall be separated by aisles complying with the requirements of FC 3206.9."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "For storage in excess of the height indicated, special fire protection shall be provided in accordance with Note g when required by the commissioner. See also FC Chapters 51 and 57 for special limitations for aerosols and flammable and combustible liquids."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "FC 503 shall apply for fire apparatus access."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "For storage exceeding 30 feet in height, Option 1 shall be used."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Special fire protection provisions including fire protection of exposed steel columns; increased sprinkler density; additional in-rack sprinklers, without associated reductions in ceiling sprinkler density; or additional fire department hose connections shall be provided when required by the commissioner."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "High-piled storage areas shall not exceed 500,000 square feet. A 2-hour fire wall constructed in accordance with the construction codes, including the Building Code shall be used to divide high-piled storage exceeding 500,000 square feet in area."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Not required when a fire extinguishing system is designed and installed to protect the high-piled storage area in accordance with FC 3207 and 3208."
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "Not required when storage areas are protected throughout by early suppression fast response (ESFR) sprinkler systems installed in accordance with NFPA 13, as modified by FC Appendix B."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-147404",
+    "sequence": 137015,
+    "version": "1184"
+  }
+}

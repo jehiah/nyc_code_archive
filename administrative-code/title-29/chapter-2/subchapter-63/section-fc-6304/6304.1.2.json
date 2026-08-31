@@ -1,0 +1,125 @@
+{
+  "id": "administrative-code/6304.1.2",
+  "code": "administrative code",
+  "cite": "6304.1.2",
+  "citation": "NYC Admin. Code § 6304.1.2",
+  "file": "title-29/chapter-2/subchapter-63/section-fc-6304/6304.1.2.json",
+  "heading": "Distance from detached storage buildings to exposures.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "63",
+      "heading": "Oxidizers, Oxidizing Gases and Oxidizing Cryogenic Fluids"
+    },
+    {
+      "level": "section",
+      "designator": "FC 6304",
+      "heading": "Storage"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "In addition to the requirements of the construction codes, including the Building Code, detached storage buildings shall be located in accordance with FC Table 6304.1.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 6304.1.2 Oxidizer (Liquids and Solids) – Distance from Detached Storage Buildings and Outdoor Storage Areas to Exposures"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Oxidizer Class",
+          "Weight (pounds)",
+          "Minimum Distance to Buildings, Lot Lines, Public Streets, Private Roads or Building Exits (feet)"
+        ],
+        [
+          "1",
+          "Note a",
+          "Not Required"
+        ],
+        [
+          "2",
+          "Note a",
+          "35"
+        ],
+        [
+          "3",
+          "Note a",
+          "50"
+        ],
+        [
+          "4",
+          "Up to 10",
+          "50"
+        ],
+        [
+          "greater than 10 up to 100",
+          "75"
+        ],
+        [
+          "greater than 100 up to 500",
+          "100"
+        ],
+        [
+          "greater than 500 up to 1,000",
+          "125"
+        ],
+        [
+          "greater than 1,000 up to 3,000",
+          "200"
+        ],
+        [
+          "greater than 3,000 up to 5,000",
+          "300"
+        ],
+        [
+          "greater than 5,000 up to 10,000",
+          "400"
+        ],
+        [
+          "over 10,000",
+          "As required by the commissioner"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 pound = 0.454 kg."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Any quantity over the amount required for detached storage in accordance with FC 5003.8.2, or over the outdoor maximum allowable quantity for outdoor control areas."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-153384",
+    "sequence": 142995,
+    "version": "1184"
+  }
+}

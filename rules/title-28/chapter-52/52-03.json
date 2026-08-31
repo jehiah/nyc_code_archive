@@ -1,0 +1,78 @@
+{
+  "id": "rules/28/52-03",
+  "code": "rules",
+  "cite": "52-03",
+  "citation": "28 RCNY § 52-03",
+  "file": "title-28/chapter-52/52-03.json",
+  "heading": "Criteria for Removal.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "52",
+      "heading": "Speculation Watch List"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A Listed Building shall be removed from the List if, subsequent to the Qualified Transaction:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "it begins providing Affordable Housing subject to Local Supervision;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "it receives a full or partial exemption from real property taxation pursuant to Article 2, 4, 5, or 11 of the Private Housing Finance Law or Section 420-c of the Real Property Tax Law; or"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "it receives benefits pursuant to § 11-243 of the Administrative Code of the City of New York for any eligible work that was carried out with the substantial assistance of grants, loans or subsidies from any Federal, State, or local governmental agency or instrumentality."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-10-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-09-19",
+        "effective": "2018-10-19"
+      }
+    ],
+    "note": "(Added City Record 9/19/2018, eff. 10/19/2018)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-243"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-109975.xml",
+    "record_id": "0-0-0-109986",
+    "sequence": 68048,
+    "version": "1952"
+  }
+}

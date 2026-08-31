@@ -1,0 +1,203 @@
+{
+  "id": "administrative-code/1006.2.1",
+  "code": "administrative code",
+  "cite": "1006.2.1",
+  "citation": "NYC Admin. Code § 1006.2.1",
+  "file": "title-28/chapter-7/article-701/subarticle-10/section-bc-1006/1006.2.1.json",
+  "heading": "Egress based on occupant load and common path of egress travel distance.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "10",
+      "heading": "Means of Egress"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1006",
+      "heading": "Number of Exits and Exit Access Doorways"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Two exits or exit access doorways from any space shall be provided where the design occupant load or the common path of egress travel distance exceeds the values listed in Table 1006.2.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Care suites in Group I-2 occupancies complying with Section 407.4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1006.2.1 Spaces with One Exit or Exit Access Doorway"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Occupancy",
+          "Maximum Occupant Load of Space",
+          "Maximum Common Path of Egress Travel Distance (feet)"
+        ],
+        [
+          "Without Sprinkler System (feet)",
+          "With Sprinkler System (feet)"
+        ],
+        [
+          "Occupant Load"
+        ],
+        [
+          "OL £ 30",
+          "OL > 30"
+        ],
+        [
+          "A c , E f , M",
+          "74",
+          "75",
+          "75",
+          "75 a"
+        ],
+        [
+          "B",
+          "74",
+          "100",
+          "75",
+          "100 a"
+        ],
+        [
+          "F",
+          "49",
+          "75",
+          "75",
+          "100 a"
+        ],
+        [
+          "H-1, H-2, H-3",
+          "3",
+          "NP",
+          "NP",
+          "25 b"
+        ],
+        [
+          "H-4 b , H-5 b , I-1, I-3, I-4",
+          "10",
+          "NP",
+          "NP",
+          "75 a"
+        ],
+        [
+          "I-2 d",
+          "See Section 407",
+          "NP",
+          "NP",
+          "75 a"
+        ],
+        [
+          "R-1",
+          "20",
+          "NP",
+          "NP",
+          "75 a"
+        ],
+        [
+          "R-2",
+          "20 g",
+          "NP",
+          "NP",
+          "125 a"
+        ],
+        [
+          "S",
+          "29",
+          "100",
+          "75 e",
+          "100 a"
+        ],
+        [
+          "U",
+          "74",
+          "100",
+          "75",
+          "75 a"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NP = Not Permitted."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Buildings equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1 or 903.3.1.2. See Section 903 for occupancies where automatic sprinkler systems are permitted in accordance with Section 903.3.1.2."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Group H occupancies equipped throughout with an automatic sprinkler system in accordance with Section 903.2.5."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "For a room or space used for assembly purposes having fixed seating, see Section 1029.8."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "For the travel distance limitations in Group I-2, see Section 407.4."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The length of common path of egress travel distance in a Group S-2 open parking garage shall be not more than 100 feet (30 480 mm)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Day care maximum occupant load is 10."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Rooms, areas, or spaces that are accessory to a Group R-2 occupancy may have a maximum occupant load of 49."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-173045",
+    "sequence": 94632,
+    "version": "1254"
+  }
+}

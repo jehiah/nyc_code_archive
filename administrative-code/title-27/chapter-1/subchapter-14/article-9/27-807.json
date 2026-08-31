@@ -1,0 +1,65 @@
+{
+  "id": "administrative-code/27-807",
+  "code": "administrative code",
+  "cite": "27-807",
+  "citation": "NYC Admin. Code § 27-807",
+  "file": "title-27/chapter-1/subchapter-14/article-9/27-807.json",
+  "heading": "Air supply.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "14",
+      "heading": "Heating and Combustion Equipment"
+    },
+    {
+      "level": "article",
+      "designator": "9",
+      "heading": "Combustion Air"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Oil fuels. The air supply for equipment burning fuel oil shall comply with the requirements in applicable standards in reference standard RS-14. Ventilation shall be capable of providing at least thirty-six cfm of air for each gallon of oil per hour required to fire the equipment to gross output."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Gas fuels. The air supply for equipment burning gas shall comply with the requirements of article sixteen of this subchapter."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Solid fuels. The air supply for equipment burning solid fuels shall comply with those required for burning fuel oil based on Btu equivalent of the solid fuel."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "Mechanical ventilation. If the ventilation for the purpose of combustion is supplied mechanically, the ventilating system shall be electrically interlocked with the burner so that when the burner is in operation, the ventilating system shall maintain the room in which the equipment is located at a pressure not less than the outdoor atmospheric pressure."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-52148",
+    "sequence": 66416,
+    "version": "3"
+  }
+}

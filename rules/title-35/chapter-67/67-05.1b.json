@@ -1,0 +1,62 @@
+{
+  "id": "rules/35/67-05.1B",
+  "code": "rules",
+  "cite": "67-05.1B",
+  "citation": "35 RCNY § 67-05.1B",
+  "file": "title-35/chapter-67/67-05.1b.json",
+  "heading": "Official Taxicab Vehicle for use with Unrestricted Medallions Effective On Official Taxicab Vehicle Activation Date. [Repealed]",
+  "status": "repealed",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "67",
+      "heading": "Rules for Taxicab Hack-up and Maintenance"
+    }
+  ],
+  "blocks": [],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": true,
+    "effective": "2018-06-13",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-04-28",
+        "effective": "2016-05-28"
+      },
+      {
+        "action": "repealed",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-14",
+        "effective": "2018-06-13"
+      }
+    ],
+    "note": "(Amended City Record 4/28/2016, eff. 5/28/2016; repealed City Record 5/14/2018, eff. 6/13/2018)"
+  },
+  "source": {
+    "file": "0-0-0-150442.xml",
+    "record_id": "0-0-0-72049",
+    "sequence": 85558,
+    "version": "856"
+  }
+}

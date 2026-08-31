@@ -1,0 +1,82 @@
+{
+  "id": "rules/69/2-06",
+  "code": "rules",
+  "cite": "2-06",
+  "citation": "69 RCNY § 2-06",
+  "file": "title-69/chapter-2/subchapter-1/2-06.json",
+  "heading": "Factual Determinations.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "69",
+      "heading": "Department of Aging"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Social Adult Day Care"
+    },
+    {
+      "level": "subchapter",
+      "designator": "1",
+      "heading": "Ombudsperson's Office"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Upon completion of its investigation, the ombudsperson will determine either that there is insufficient evidence or sufficient evidence to substantiate a violation of the provisions of subdivision a of § 21-204 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "If the ombudsperson determines that there is insufficient evidence of a violation, the complaint will be dismissed. The ombudsperson will notify the Complaint Subject, all known MLTCs, and the complainant, by email or first-class mail, that the complaint has been dismissed."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If the ombudsperson determines that there is sufficient evidence of a violation, a factual determination, in writing, describing the violation and the evidence of the violation will be made. The ombudsperson will notify the Complaint Subject, all known MLTCs, and the complainant, by email or first-class mail, of the determination that there is sufficient evidence of a violation. The notice must include the written factual determination. The notice must also include an explanation of the appeals process described in 69 RCNY § 2-07, including that the determination may be modified or overturned upon an appeal."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-02-08",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-01-09",
+        "effective": "2020-02-08"
+      }
+    ],
+    "note": "(Added City Record 1/9/2020, eff. 2/8/2020)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "21-204"
+    },
+    {
+      "code": "rules",
+      "cite": "2-07"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-95504.xml",
+    "record_id": "0-0-0-125409",
+    "sequence": 114592,
+    "version": "1649"
+  }
+}

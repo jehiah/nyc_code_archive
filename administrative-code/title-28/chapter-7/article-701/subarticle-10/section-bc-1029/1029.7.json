@@ -1,0 +1,117 @@
+{
+  "id": "administrative-code/1029.7",
+  "code": "administrative code",
+  "cite": "1029.7",
+  "citation": "NYC Admin. Code § 1029.7",
+  "file": "title-28/chapter-7/article-701/subarticle-10/section-bc-1029/1029.7.json",
+  "heading": "Travel distance.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "10",
+      "heading": "Means of Egress"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1029",
+      "heading": "Assembly"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Exits and aisles shall be so located such that the travel distance to an exit door shall be provided in accordance with Table 1029.7. At least one exit door shall be available from every attached seat or standee space in an assembly space, or from the most remote point in the space when movable seats are provided or, when no seats are provided, within the primary travel distance limitation listed in Table 1029.7. In addition, an alternate exit door shall be available from every attached seat or standee space, or from the most remote point when attached seats are not provided within the secondary travel distance limitation listed in Table 1029.7. Such alternate exit door may serve to satisfy the requirements for primary travel distance for other seats or locations. Exit door satisfying the primary and secondary travel distance requirements for any one seat or location shall be separated in accordance with Section 1007.1. Where aisles are provided for seating, the distance shall be measured along the aisles and aisle accessway without travel over or on the seats."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions: For the purposes of this section, travel distances may be measured in accordance with the following exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Smoke-protected assembly seating: The primary travel distance shall be permitted to be measured from each seat or standee space to the nearest entrance to a vomitory or concourse, and shall not exceed 200 feet (60 960 mm). The secondary travel distance shall be permitted to be measured from each such seat or standee space to an alternate entrance to the vomitory or concourse, and shall not exceed 300 feet (91 440 mm). The travel distance from any such entrances to the vomitory or concourse to a stairway, ramp or walk on the exterior of the building shall not exceed 200 feet (60 960 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Open-air seating served by exit access stairways and ramps: The primary travel distance shall be permitted to be measured from each seat or standee space to the closest riser of an exit access stairway or the closest slope of an exit access ramp that are outside the assembly space. The secondary travel distance shall be permitted to be measured to the closest riser of an alternate exit access stairway or the closest slope of an alternate exit access ramp that are outside the assembly space."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Assembly with safe areas: Where an assembly space is provided with an exit access doorway that opens directly to a safe area in accordance with Section 1029.19, the primary travel distance shall be permitted to be measured to such an exit access doorway. The secondary travel distances shall also be permitted to be measured to an alternate exit access doorway that opens directly to a safe area. The travel distance within safe areas shall be in accordance with Section 1017 based on the occupancy classification of the main occupancy of the building or portion thereof to which the assembly space is ancillary. Where a safe area contains other occupancies, travel distances within such safe area shall comply with Section 1017."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Assembly with open exterior spaces: Where an assembly space is provided with an exit that opens directly to an open exterior space in accordance with Section 1029.19, the primary and secondary travel distances shall be measured to such an exit."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1029.7 Travel Distance"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Occupancy",
+          "Non-Sprinklered",
+          "Sprinklered"
+        ],
+        [
+          "Primary",
+          "Secondary",
+          "Primary",
+          "Secondary"
+        ],
+        [
+          "A-1, A-2,A-3, A-4",
+          "100",
+          "150",
+          "150",
+          "250"
+        ],
+        [
+          "A-5",
+          "200",
+          "300",
+          "200",
+          "300"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-174480",
+    "sequence": 96087,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "rules/6/2-240",
+  "code": "rules",
+  "cite": "2-240",
+  "citation": "6 RCNY § 2-240",
+  "file": "title-6/chapter-2/subchapter-w/2-240.json",
+  "heading": "Audits.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Licenses"
+    },
+    {
+      "level": "subchapter",
+      "designator": "W",
+      "heading": "Process Servers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Pursuant to subdivision c of § 20-406.3 of the Administrative Code, the Department may audit any process server that has served at least one summons, subpoena, notice, citation or other process, directing an appearance or response to a legal action, legal proceeding or administrative proceeding that is subject to the provisions of section 110 of the civil court act. In conducting such an audit, the Department may issue a subpoena by email to a process server for the period identified by the Department in such subpoena for the following records no longer than two months:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Records that a process server is required to maintain pursuant to 6 RCNY § 2-233(a);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Affidavits of service and affirmations of service filed with a court by a process server or on behalf of a process server related to service;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Records of the GPS location, time and date of attempted or effected service of process made pursuant to 6 RCNY § 2-233b(a)(2); and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Documents sufficient to identify all traverse hearings scheduled to occur, whether or not held, by any court, including courts outside of New York City, concerning process served or attempted to be served, and any result of such hearings."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Records described by paragraphs one through three of subdivision a of this section must be produced in electronic form, unless otherwise specified by the Department, and records described by paragraph four of subdivision a of this section may be produced in paper or electronic form. Records described in paragraph two of subdivision a of this section must be produced in chronological order."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A process server must comply with each document production demand in a subpoena from the Department within 20 days of the date on which the subpoena was issued, provided that the monetary penalties authorized by 6 RCNY § 6-30 for violation of 6 RCNY § 2-240 will not apply while such subpoena is the subject of a pending judicial proceeding. Each failure to comply with a document production demand in a subpoena is a separate violation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "By February 1st and August 1st of each calendar year, a process server must submit, by electronic means, a certification to the Department stating whether it has served at least one summons, subpoena, notice, citation or other process, directing an appearance or response to a legal action, legal proceeding or administrative proceeding that is subject to the provisions of section 110 of the civil court act in the most recent six-month period, as follows: the February 1st certification must cover the six-month period from July through December of the previous year; the August 1st certification must cover the six-month period from January through June of the current year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Nothing in this section limits the Department's authority to request or inspect records or information pursuant to any other provisions of law or rule, including, but not limited to, the Commissioner's authority to conduct audits of process servers and process serving agencies pursuant to the first sentence of subdivision c of § 20-406.3 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "A process server or process serving agency must produce each subpoenaed or requested document and record they are required to maintain pursuant to law or rule, even where they maintain their records with a third party. Each failure to comply is a separate violation."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-03-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-05-11",
+        "effective": "2020-06-10"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-09-23",
+        "effective": "2022-10-23"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-12-31",
+        "effective": "2025-03-01"
+      }
+    ],
+    "note": "(Added City Record 5/11/2020, eff. 6/10/2020; amended City Record 9/23/2022, eff. 10/23/2022; amended City Record 12/31/2024, eff. 3/1/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-406.3"
+    },
+    {
+      "code": "rules",
+      "cite": "2-233"
+    },
+    {
+      "code": "rules",
+      "cite": "2-233b"
+    },
+    {
+      "code": "rules",
+      "cite": "6-30"
+    },
+    {
+      "code": "rules",
+      "cite": "2-240"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-127530.xml",
+    "record_id": "0-0-0-149157",
+    "sequence": 19774,
+    "version": "2828"
+  }
+}

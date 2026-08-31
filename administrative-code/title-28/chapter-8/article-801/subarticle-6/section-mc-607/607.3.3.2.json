@@ -1,0 +1,105 @@
+{
+  "id": "administrative-code/607.3.3.2",
+  "code": "administrative code",
+  "cite": "607.3.3.2",
+  "citation": "NYC Admin. Code § 607.3.3.2",
+  "file": "title-28/chapter-8/article-801/subarticle-6/section-mc-607/607.3.3.2.json",
+  "heading": "Smoke damper actuation.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "6",
+      "heading": "Duct Systems"
+    },
+    {
+      "level": "section",
+      "designator": "MC 607",
+      "heading": "Ducts and Air Transfer Openings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The smoke damper shall close upon actuation of a listed smoke detector or detectors installed in accordance with Section 606 of this code and Section 907.3 of the New York City Building Code and one of the following methods, as applicable:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Where a smoke damper is installed within a duct, a smoke detector shall be installed inside the duct or outside the duct with sampling tubes protruding into the duct. The detector or tubes within the duct shall be within 5 feet (1524 mm) of the damper. Air outlets and inlets shall not be located between the detector or tubes and the damper. The detector shall be listed for the air velocity, temperature and humidity anticipated at the point where it is installed. Other than in mechanical smoke control systems, dampers shall be closed upon fan shutdown where local smoke detectors require a minimum velocity to operate."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Duct smoke detectors will not be required at each smoke or combination fire smoke damper provided:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The supply fan shall shut down and all the smoke and combination fire smoke dampers associated with the supply system automatically close upon actuation of any automatic alarm initiating device on the floor(s)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Nonducted return air systems shall have a smoke detector located within 5 feet (1.5 m) upstream of each return air or transfer opening in a fire barrier rated 2-hour or greater."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Ducted return air systems shall have a duct smoke detector located within 5 feet (1.5 m) of a smoke damper; additional smoke detectors are not required at smoke and combination fire smoke dampers located downstream where there are no additional return air inlets."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Where a smoke damper is installed above smoke barrier doors in a smoke barrier, a spot-type detector shall be installed on either side of the smoke barrier door opening. The detector shall be listed for releasing service if used for direct interface with the damper."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Where a smoke damper is installed within an unducted opening in a wall, a spot-type detector shall be installed within 5 feet (1524 mm) horizontally of the damper. The detector shall be listed for releasing service if used for direct interface with the damper."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Where a smoke damper is installed in a corridor wall or ceiling, the damper shall be permitted to be controlled by a smoke detection system installed in the corridor."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Where a smoke detection system is installed in all areas served by the duct in which the damper will be located, the smoke dampers shall be permitted to be controlled by the smoke detection system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Smoke dampers that are part of an engineered smoke control system shall be capable of being positioned manually from a command station. Such positioning devices shall be provided for supply and return/exhaust dampers grouped by floor and by type. Damper switch positions shall indicate whether the related dampers are commanded to be either open or closed. Smoke damper positioning switches shall be located at the Fire Command Station, or in a Mechanical Control Center in buildings without a Fire Command Station."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-194515",
+    "sequence": 116701,
+    "version": "1254"
+  }
+}

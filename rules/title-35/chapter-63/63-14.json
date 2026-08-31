@@ -1,0 +1,200 @@
+{
+  "id": "rules/35/63-14",
+  "code": "rules",
+  "cite": "63-14",
+  "citation": "35 RCNY § 63-14",
+  "file": "title-35/chapter-63/63-14.json",
+  "heading": "Vehicle Equipment – Taxicab Technology System.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "63",
+      "heading": "Taxicab Agent Rules"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Equip Taxicabs with Technology System. An Agent must ensure that each of Agent's Taxicabs is equipped with the Technology System by the compliance date established in 35 RCNY § 58-39. The Technology System must comply with the specifications established in 35 RCNY § 67-15."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 63-14(a)",
+          "Fine: $1,000 and suspension until compliance",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Good Working Order. For any Taxicab that is required to be equipped with the Technology System, the equipment must be in good working order at all times."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 63-14(b)",
+          "Fine: $250 and suspension until compliance",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Malfunction or Failure to Operate."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "If the Technology System malfunctions or fails to operate, the Agent must file an incident report with the licensed Technology System Provider within two hours following the discovery of the malfunction or as soon as the Agent reasonably should have known of such malfunction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If the Driver or Taxicab owner previously filed an incident report, the Agent will not be required to file a separate incident report. The Agent must verify that the report has been filed by obtaining the incident report number from the Driver, owner or Technology System Provider."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Upon instruction from the owner the Agent must meet the appointment for repair scheduled by the Technology System Provider following the incident report."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 63-14(c)(1)-(3)",
+          "Fine: $250 and suspension until compliance",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "48-Hour Repair Deadline. An Agent must not allow a Taxicab in which the Technology System (or any material feature of the Technology System) is not functioning to be operated more than 48 hours following the timely filing of an incident report."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 63-14(d)",
+          "Fine: $250 and suspension until compliance",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "No Driver Lease Payments through the Technology System. An Agent may not require or allow a driver to make a lease payment pursuant to 35 RCNY § 58-21 utilizing the Technology System."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 63-14(e)",
+          "Fine: First violation $500. Second and subsequent violations: $1,000 and/or suspension of the Agent for up to thirty days.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-04",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-09-22",
+        "effective": "2016-10-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-02-12",
+        "effective": "2020-03-13"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-02",
+        "effective": "2023-03-04"
+      }
+    ],
+    "note": "(Amended City Record 9/22/2016, eff. 10/22/2016; amended City Record 5/17/2018, eff. 6/16/2018; amended City Record 2/12/2020, eff. 3/13/2020; amended City Record 2/2/2023, eff. 3/4/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "58-39"
+    },
+    {
+      "code": "rules",
+      "cite": "67-15"
+    },
+    {
+      "code": "rules",
+      "cite": "63-14"
+    },
+    {
+      "code": "rules",
+      "cite": "58-21"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-125636.xml",
+    "record_id": "0-0-0-71480",
+    "sequence": 84428,
+    "version": "3"
+  }
+}

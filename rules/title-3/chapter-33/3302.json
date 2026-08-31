@@ -1,0 +1,52 @@
+{
+  "id": "rules/3/3302",
+  "code": "rules",
+  "cite": "3302",
+  "citation": "3 RCNY § 3302",
+  "file": "title-3/chapter-33/3302.json",
+  "heading": "Reserved.",
+  "status": "reserved",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Fire Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "33",
+      "heading": "Fire Safety During Construction, Alteration, and Demolition"
+    }
+  ],
+  "blocks": [],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-10-20",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-09-20",
+        "effective": "2023-10-20"
+      }
+    ],
+    "note": "(Added City Record 9/20/2023, eff. 10/20/2023)"
+  },
+  "source": {
+    "file": "0-0-0-140634.xml",
+    "record_id": "0-0-0-140234",
+    "sequence": 15100,
+    "version": "2577"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "administrative-code/2305.3",
+  "code": "administrative code",
+  "cite": "2305.3",
+  "citation": "NYC Admin. Code § 2305.3",
+  "file": "title-28/chapter-7/article-701/subarticle-23/section-bc-2305/2305.3.json",
+  "heading": "Shear wall deflection.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "23",
+      "heading": "Wood"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2305",
+      "heading": "General Design Requirements for Lateral Force-Resisting Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The deflection of wood-frame shear walls shall be determined in accordance with AWC SDPWS. The deflection (D sw ) of a blocked wood structural panel shear wall uniformly fastened throughout with staples is permitted to be calculated in accordance with Equation 23-2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(Equation 23-2)"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq23-2",
+      "src": "BCEq23-2"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq23-2_2",
+      "src": "BCEq23-2_2"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A = Area of end-post cross section in square inches (mm 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b Shear wall length, in feet (mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d a = Total vertical elongation of wall anchorage system (including fastener slip, device elongation, rod elongation) at the induced unit shear in the shear wall (v)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "E = Modulus of elasticity of end posts, in pounds per square inch (N/mm 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "e n = Staple slip, in inches (mm) (See Table 2305.2(1))."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Gt = Panel rigidity through the thickness, in pounds per inch (N/mm) of panel width or depth (See Table 2305.2(2))."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "h = Shear wall height, in feet (mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "v = Induced unit shear, in pounds per linear foot (plf) (N/mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D sw = Maximum shear wall deflection determined by elastic analysis, in inches (mm)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-182001",
+    "sequence": 103746,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/1711.1.2",
+  "code": "administrative code",
+  "cite": "1711.1.2",
+  "citation": "NYC Admin. Code § 1711.1.2",
+  "file": "title-28/chapter-7/article-701/subarticle-17/section-bc-1711/1711.1.2.json",
+  "heading": "Vertical load capacity for joist hangers.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "17",
+      "heading": "Special Inspections and Tests"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1711",
+      "heading": "Material and Test Standards"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The vertical load capacity for the joist hanger shall be determined by testing a minimum of three joist hanger assemblies as specified in ASTM D 1761. If the ultimate vertical load for any one of the tests varies more than 20 percent from the average ultimate vertical load, at least three additional tests shall be conducted. The allowable vertical load of the joist hanger shall be the lowest value determined from the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The lowest ultimate vertical load for a single hanger from any test divided by three (where three tests are conducted and each ultimate vertical load does not vary more than 20 percent from the average ultimate vertical load)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The average ultimate vertical load for a single hanger from all tests divided by six (where six or more tests are conducted)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The average from all tests of the vertical loads that produce a vertical movement of the joist with respect to the header is 0.125 inch (3.2 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The sum of the allowable design loads for nails or other fasteners utilized to secure the joist hanger to the wood members and allowable bearing loads that contribute to the capacity of the hanger."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The allowable design load for the wood members forming the connection."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-178821",
+    "sequence": 100519,
+    "version": "1254"
+  }
+}

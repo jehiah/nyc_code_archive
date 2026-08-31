@@ -1,0 +1,99 @@
+{
+  "id": "administrative-code/1202.5",
+  "code": "administrative code",
+  "cite": "1202.5",
+  "citation": "NYC Admin. Code § 1202.5",
+  "file": "title-28/chapter-8/article-801/subarticle-12/section-mc-1202/1202.5.json",
+  "heading": "Pipe fittings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "12",
+      "heading": "Hydronic Piping"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1202",
+      "heading": "Material"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Hydronic pipe fittings shall conform to the respective pipe standards or to the standards listed in Table 1202.5."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1202.5 Hydronic Pipe Fittings"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Material",
+          "Standard (see Chapter 15)"
+        ],
+        [
+          "Copper, brass, and copper alloys",
+          "ASME B16.15; ASME B16.18; ASME B16.22; ASME B16.24; ASME B16.26; ASME B16.51; ASTM F 1974"
+        ],
+        [
+          "Ductile iron and gray iron",
+          "ANSI/AWWA C110/A21.10; AWWA C153/A21.53; ASTM A 126; ASTM A 395; ASTM A 536; ASTM F 1476; ASTM F 1548"
+        ],
+        [
+          "Malleable iron",
+          "ASME B16.3"
+        ],
+        [
+          "PE-RT fittings",
+          "ASTM F 1807; ASTM F 2098; ASTM F 2159; ASTM F 2735; ASTM F 2769"
+        ],
+        [
+          "PEX fittings",
+          "ASTM F 877; ASTM F 1807; ASTM F 2159"
+        ],
+        [
+          "Plastic",
+          "ASTM D 2466; ASTM D 2467; ASTM F 438; ASTM F 439; ASTM F 877; ASTM F 2389; ASTM F 2735"
+        ],
+        [
+          "Steel",
+          "ASME B16.5; ASME B16.9; ASME B16.11; ASME B16.28; ASTM A 53/A 53M; ASTM A 106; ASTM A 234; ASTM A 420; ASTM A 536; ASTM A 395; ASTM F 1476; ASTM F 1548"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-195941",
+    "sequence": 118162,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "id": "administrative-code/3-171",
+  "code": "administrative code",
+  "cite": "3-171",
+  "citation": "NYC Admin. Code § 3-171",
+  "file": "title-3/chapter-1/subchapter-7/3-171.json",
+  "heading": "Pay and employment equity data.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Elected officials"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Mayor"
+    },
+    {
+      "level": "subchapter",
+      "designator": "7",
+      "heading": "Office of Data Analytics"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Within 60 days following the annual receipt of the data from the department of citywide administrative services pursuant to section 12-208, the office, in consultation with the department of information technology and telecommunications, shall permanently make such data available to the council through an application programming interface (API) in a machine-readable format as either comma separated value (CSV) or JavaScript Object Notation (json) for which the office shall provide a key to the council;or a secure virtual machine interface to which authorized users, designated by the council, will be provided access."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b. 1. The office, in consultation with the department of information technology and telecommunications, shall:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Provide data requested by the council and make such data available to the council in a machine-readable format within 7 business days of such request;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Provide an account with access to such data for each individual identified by the council;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Enable data sharing capabilities between all access accounts provided to the council;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "Deliver any external data prepared by the council to all of the accounts requested by the council in the format that such data was prepared in, within 7 business days of such request; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "Install software requested by the council within 7 business days of such request, provided that, if the office determines, in consultation with the department of information technology and telecommunications, that such software presents a security risk, the office shall notify the council and identify in writing the details of such risk and propose alternative software within 7 business days."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If data is not provided or delivered pursuant to subparagraphs (a) or (d) within 7 business days, the office shall provide a detailed explanation to the council and a timeframe when such data will be provided or delivered, as applicable."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Code written and stored by the council shall be saved for 7 years for retrieval and usage by the council in its discretion."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "c. 1. The office shall issue a report to the mayor and speaker of the council no later than May 31, 2020, and no later than May 31 annually thereafter, and shall post such report on the open source analytics library. Such report shall include aggregated data from each agency showing the frequency of full-time, part-time and seasonal employees by agency, EEO-4 job group, pay band, racial group, ethnicity and gender in a format that prevents the disclosure of the racial group, ethnicity and gender of any employee, while maximizing the level of detail at which such data is reported."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Pay bands for such report as required by paragraph 1 of this subdivision shall be for $2,500, $5,000 and $10,000; however, the department of citywide administrative services, in conjunction with the office, may determine by rule other appropriate pay bands, if any, that will maximize the level of detail at which data is reported."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Ninety days after the second annual report is issued pursuant to subdivision c of this section, the office, in conjunction with the department of citywide administrative services, shall conduct an annual analysis of the data collected pursuant to section 12-208, including comparisons with data from previous years, in order to identify potential disparities based on gender, race or other protected classes as identified in section 8-101, in the following areas:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Pay;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Employment rates; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Retention rates."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The office shall conduct further analysis with relevant agencies where instances of disparities exist. Such analysis shall be included in the annual report as required pursuant to subdivision c of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "The department of citywide administrative services shall be required to make recommendations on the development and implementation of pay, employment and retention equity action plans to the mayor and speaker of the council based on disparities identified in subdivision e of this section. Such recommendations shall be included in the annual report as required pursuant to subdivision c of this section."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2019/018."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2019,
+      "number": 18,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 29,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-02-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 18,
+          "state": false
+        },
+        "date": "2019-01-20",
+        "effective": "2019-01-20"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 29,
+          "state": false
+        },
+        "date": "2023-02-21",
+        "effective": "2023-02-21"
+      }
+    ],
+    "note": "(L.L. 2019/018, 1/20/2019, eff. 1/20/2019; Am. L.L. 2023/029, 2/21/2023, eff. 2/21/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "12-208"
+    },
+    {
+      "code": "administrative code",
+      "cite": "8-101"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-108.xml",
+    "record_id": "0-0-0-128242",
+    "sequence": 1146,
+    "version": "1100"
+  }
+}

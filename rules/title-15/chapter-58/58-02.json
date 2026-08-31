@@ -1,0 +1,78 @@
+{
+  "id": "rules/15/58-02",
+  "code": "rules",
+  "cite": "58-02",
+  "citation": "15 RCNY § 58-02",
+  "file": "title-15/chapter-58/58-02.json",
+  "heading": "Conditions that Pose an Immediate Threat of Harm to Any Person or Damage to Property.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "58",
+      "heading": "Notification of Mold Remediation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "To determine if a notification of mold remediation must be filed, pursuant to § 24-154 of the Administrative Code, an immediate risk of harm to any person or damage to property is considered to exist when any of the following are present in the dwelling to be remediated:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "At least 30 square feet or more of visible mold within one room."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Excessive water accumulation or flooding."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Before commencing work, the mold remediation contractor must determine if any of the conditions listed in subdivision (a) exist, and must indicate in the mold remediation notice which, if any of these conditions exist, and attach appropriate documentation of said condition."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-04-18",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-03-19",
+        "effective": "2019-04-18"
+      }
+    ],
+    "note": "(Added City Record 3/19/2019, eff. 4/18/2019)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-154"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-118720.xml",
+    "record_id": "0-0-0-114309",
+    "sequence": 36729,
+    "version": "1408"
+  }
+}

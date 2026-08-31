@@ -1,0 +1,62 @@
+{
+  "id": "rules/15/1",
+  "code": "rules",
+  "cite": "1",
+  "citation": "15 RCNY § 1",
+  "file": "title-15/chapter-42/subchapter-a/part-viii/1.json",
+  "heading": "Customer Account Information",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "42",
+      "heading": "City Environmental Quality Review (CEQR) (City Planning and Department of Environmental Protection)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "A",
+      "heading": "New York City Water Board – Water and Wastewater Rate Schedule"
+    },
+    {
+      "level": "part",
+      "designator": "VIII",
+      "heading": "Customer Account Information and Complaint Resolution"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Customers are advised to review all charges carefully and promptly upon receipt of a bill for service. A Customer may request an explanation of a bill or charge from BCS online at nyc.gov/DEP, by telephone at (718) 595-7000, at a borough office, or by mail to: DEP/BCS Customer Service, P.O. Box 739055, Elmhurst, NY 11373-9055. If a Customer is not satisfied with the explanation, a written complaint must be filed within four years of the Bill Date in accordance with Part VIII – Section 2 below."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Customers are also encouraged to establish a My DEP Account on DEP’s website, which will enable them to manage their account online and sign up for DEP services such as paperless billing and direct debit payments. Customers with an AMR device installed on their meter will also be able to monitor their consumption through a My DEP Account ."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "external",
+      "cite": "",
+      "url": "nyc.gov/DEP"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-30245.xml",
+    "record_id": "0-0-0-153061",
+    "sequence": 35691,
+    "version": "2921"
+  }
+}

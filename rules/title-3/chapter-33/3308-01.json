@@ -1,0 +1,136 @@
+{
+  "id": "rules/3/3308-01",
+  "code": "rules",
+  "cite": "3308-01",
+  "citation": "3 RCNY § 3308-01",
+  "file": "title-3/chapter-33/3308-01.json",
+  "heading": "Construction Site Fire Safety Manager.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Fire Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "33",
+      "heading": "Fire Safety During Construction, Alteration, and Demolition"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Scope. This section sets forth standards, requirements and procedures for the supervision of fire safety at a construction site by a fire safety manager designated pursuant to FC 3308.1."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "General Provisions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Designation of fire safety manager. Pursuant to FC 3308.1, a fire safety manager shall be designated by the owner at any construction site for which the Building Code requires a site safety manager or site safety coordinator pursuant to BC 3310.5. The fire safety manager shall perform the duties and responsibilities set forth in FC 3308.1 and this section. The name and certificate of fitness number of the fire safety manager (and any alternate fire safety managers) shall be entered in the logbook required by FC 3308.1.1 to be maintained at the construction site."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Certificate of fitness. The fire safety manager at a construction site shall hold a certificate of fitness for such purpose."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Supervision of Construction Site Fire Safety."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Fire safety manager duties and responsibilities. Pursuant to FC 3308.1, the fire safety manager is responsible for ensuring that the construction, alteration and demolition work at a construction site is conducted in compliance with the requirements of the Fire Code and the rules. Such supervision shall include, but is not limited to:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "authorizing, supervising and/or monitoring materials, operations and facilities regulated by the Fire Code;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "in accordance with FC 3308.1, regularly inspecting the construction site for fire safety purposes, including compliance with the code and rule provisions set forth in 3 RCNY § 3301-01(c), 3 RCNY § 3303-01 and 3 RCNY § 3305-01;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "performing the duties of the impairment coordinator required by FC 901.7, the responsible person required by FC 3503.2.2, and the Fire Department liaison required by FC 5003.9.1.1, or ensuring that such persons are designated and monitoring the performance of their duties;"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "providing or arranging Department access to the construction site, inspection of the logbook and other records, and communication with the owner or his or her design professionals, managers or contractors, in accordance with 3 RCNY § 3301-01(b)(2); and"
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "taking all other actions that a prudent person trained and knowledgeable in construction site fire safety would take to ensure that fire safety is maintained at the construction site, given site conditions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Presence at construction site. The fire safety manager shall be present at the construction site at all times when construction, alteration and demolition work is being conducted. The fire safety manager shall sign in the logbook required by FC 3308.1.1 at the beginning and end of each workday. An alternate fire safety manager shall assume the duties and responsibilities of the fire safety manager whenever the fire safety manager is required to be present at the construction site but is absent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Obligations of Construction Site Personnel. All persons present on a construction site, including contractors, subcontractors and their employees, shall cooperate with, and comply with the directions of, the fire safety manager in authorizing, supervising and/or monitoring materials, operations and facilities regulated by the Fire Code, or otherwise carrying out the duties and responsibilities of a fire safety manager, as set forth in FC 3308 and this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Recordkeeping. A record of the periodic inspection of the construction site required by FC 3308.1.1, and other duties and responsibilities performed each day by the fire safety manager, shall be maintained in accordance with the provisions of that section. Entries shall be made for any conditions not in compliance with the applicable code and rule requirements, when such conditions could not be timely corrected, and the notifications made. The logbook required by FC 3308.1.1 used to maintain such records shall be separate and distinct from the any log required to be maintained by the Building Code, including BC 3310.8.4."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "repealed": false,
+    "effective": "2023-10-20",
+    "events": [
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-09-20",
+        "effective": "2023-10-20"
+      }
+    ],
+    "note": "(Renumbered and amended City Record 9/20/2023, eff. 10/20/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "3301-01"
+    },
+    {
+      "code": "rules",
+      "cite": "3303-01"
+    },
+    {
+      "code": "rules",
+      "cite": "3305-01"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-140634.xml",
+    "record_id": "0-0-0-140241",
+    "sequence": 15191,
+    "version": "2598"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "administrative-code/11-129.1",
+  "code": "administrative code",
+  "cite": "11-129.1",
+  "citation": "NYC Admin. Code § 11-129.1",
+  "file": "title-11/chapter-1/11-129.1.json",
+  "heading": "Department of finance notification to property owners regarding tax liens.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "11",
+      "heading": "Taxation and Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Finance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "No later than 45 days after the date on which each installment of real property tax is due pursuant to paragraph (b) of subdivision 2 of section 1519-a of the charter, the department of finance shall send a notification to each owner of real property with an assessed value of two hundred fifty thousand dollars or less where the amount of tax liens arising as a result of the nonpayment of taxes on such property exceeds $100."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "No later than 45 days after the date on which each installment of real property tax is due pursuant to paragraph (b) of subdivision 3 of section 1519-a of the charter, the department of finance shall send a notification to each owner of real property with an assessed value of more than two hundred fifty thousand dollars where the amount of tax liens arising as a result of the nonpayment of taxes on such property exceeds $100."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A notification required pursuant to subdivision a or b of this section shall include a summary of all tax liens on such property, other than a tax lien arising as a result of the nonpayment of sewer rents, sewer surcharges, or water rents and interest and penalties thereon, as such terms are defined in section 11-301. Such notification shall advise an owner of real property regarding obtaining information from the department of environmental protection about any such tax lien arising as a result of the nonpayment of sewer rents, sewer surcharges, or water rents."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Each notification required pursuant to this section shall be in writing and sent in the manner provided in section 11-129."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Failure by the department of finance to send a notification as required by this section shall not:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1. create any liability for the city of New York;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2. affect the obligation of an owner to pay any such installment;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3. prevent or otherwise affect the levy, collection and enforcement of taxes on such property; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "4. prevent or otherwise affect the accrual of any interest imposed for the nonpayment of taxes."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2024/082."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2024,
+      "number": 82,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-10-28",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2024,
+          "number": 82,
+          "state": false
+        },
+        "date": "2024-07-30",
+        "effective": "2024-10-28"
+      }
+    ],
+    "note": "(L.L. 2024/082, 7/30/2024, eff. 10/28/2024)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "1519-a"
+    },
+    {
+      "code": "administrative code",
+      "cite": "11-301"
+    },
+    {
+      "code": "administrative code",
+      "cite": "11-129"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-7267.xml",
+    "record_id": "0-0-0-131019",
+    "sequence": 9975,
+    "version": "2081"
+  }
+}

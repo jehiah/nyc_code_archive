@@ -1,0 +1,62 @@
+{
+  "id": "rules/52/5-12",
+  "code": "rules",
+  "cite": "5-12",
+  "citation": "52 RCNY § 5-12",
+  "file": "title-52/chapter-5/5-12.json",
+  "heading": "Court Ordered Rerun Elections.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "52",
+      "heading": "Campaign Finance Board*"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Contributions, Loans, and Other Receipts"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "No contributions may be accepted until court contest has begun. A candidate may not accept contributions for a court-ordered rerun election until a complaint has been filed in a court of competent jurisdiction concerning the canvass of returns or the conduct of the election."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Where rerun election is canceled, contributions must be reasonably related to expenditures. If a rerun election is ordered by a court but subsequently canceled, a candidate who would have been on the ballot has the burden of demonstrating that any portion of contributions raised may be reasonably attributed to expenses incurred for the rerun election before its cancellation."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-09-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-16",
+        "effective": "2019-09-15"
+      }
+    ],
+    "note": "(Added City Record 8/16/2019, eff. 9/15/2019)"
+  },
+  "source": {
+    "file": "0-0-0-121868.xml",
+    "record_id": "0-0-0-122073",
+    "sequence": 101506,
+    "version": "1567"
+  }
+}

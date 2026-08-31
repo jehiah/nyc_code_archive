@@ -1,0 +1,55 @@
+{
+  "id": "administrative-code/6004.2.2.10.1",
+  "code": "administrative code",
+  "cite": "6004.2.2.10.1",
+  "citation": "NYC Admin. Code § 6004.2.2.10.1",
+  "file": "title-29/chapter-2/subchapter-60/section-fc-6004/6004.2.2.10.1.json",
+  "heading": "Alarms.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "60",
+      "heading": "Highly Toxic and Toxic Materials"
+    },
+    {
+      "level": "section",
+      "designator": "FC 6004",
+      "heading": "Highly Toxic and Toxic Compressed Gases"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The gas detection system shall initiate a local alarm and transmit a signal to a continuously attended control station on the premises whenever it detects the presence of the gas in the atmosphere. The alarm shall be both visual and audible and shall provide warning both inside and outside the area where gas is detected."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Signal transmission to a continuously attended control station is not required where not more than one container of highly toxic or toxic gas is stored."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-152948",
+    "sequence": 142559,
+    "version": "1184"
+  }
+}

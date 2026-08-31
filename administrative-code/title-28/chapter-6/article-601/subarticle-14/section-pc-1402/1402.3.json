@@ -1,0 +1,120 @@
+{
+  "id": "administrative-code/1402.3",
+  "code": "administrative code",
+  "cite": "1402.3",
+  "citation": "NYC Admin. Code § 1402.3",
+  "file": "title-28/chapter-6/article-601/subarticle-14/section-pc-1402/1402.3.json",
+  "heading": "Subsurface landscape irrigation site location.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "14",
+      "heading": "Subsurface Landscape Irrigation Systems"
+    },
+    {
+      "level": "section",
+      "designator": "PC 1402",
+      "heading": "System Design and Sizing"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The surface grade of all soil absorption systems shall be located at a point lower than the surface grade of any water well or reservoir on the same or adjoining lot. Where this is not possible, the site shall be located so surface water drainage from the site is not directed toward a well or reservoir. The soil absorption system shall be located with a minimum horizontal distance between various elements as indicated in Table 1402.3 . Private sewage disposal systems in compacted areas, such as parking lots and driveways, are prohibited. Surface water shall be diverted away from any soil absorption site on the same or neighboring lots."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1402.3 Location of Subsurface Irrigation System"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Element",
+          "Minimum Horizontal Distance"
+        ],
+        [
+          "Storage tank (feet)",
+          "Irrigation disposal field (feet)"
+        ],
+        [
+          "Buildings",
+          "5",
+          "10"
+        ],
+        [
+          "Lot line adjoining private property",
+          "5",
+          "5"
+        ],
+        [
+          "Water wells",
+          "50",
+          "100"
+        ],
+        [
+          "Streams and lakes",
+          "50",
+          "50"
+        ],
+        [
+          "Seepage pits",
+          "5",
+          "20"
+        ],
+        [
+          "Septic tanks",
+          "0",
+          "5"
+        ],
+        [
+          "Water service",
+          "5",
+          "5"
+        ],
+        [
+          "Public water main",
+          "10",
+          "10"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-163977",
+    "sequence": 85456,
+    "version": "1254"
+  }
+}

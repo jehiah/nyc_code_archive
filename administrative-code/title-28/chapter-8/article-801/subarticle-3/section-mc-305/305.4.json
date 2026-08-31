@@ -1,0 +1,197 @@
+{
+  "id": "administrative-code/305.4",
+  "code": "administrative code",
+  "cite": "305.4",
+  "citation": "NYC Admin. Code § 305.4",
+  "file": "title-28/chapter-8/article-801/subarticle-3/section-mc-305/305.4.json",
+  "heading": "Interval of support.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "3",
+      "heading": "General Regulations"
+    },
+    {
+      "level": "section",
+      "designator": "MC 305",
+      "heading": "Piping Support"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Piping shall be supported at distances not exceeding the spacing specified in Table 305.4, or in accordance with ANSI/MSS SP-58."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 305.4 Piping Support Spacing a, b, c"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Piping Material",
+          "Maximum Horizontal Spacing (feet)",
+          "Maximum Vertical Spacing (feet)"
+        ],
+        [
+          "ABS pipe",
+          "4",
+          "10 c"
+        ],
+        [
+          "Aluminum pipe and tubing",
+          "10",
+          "15"
+        ],
+        [
+          "Brass pipe",
+          "10",
+          "10"
+        ],
+        [
+          "Brass tubing, 1 1/4-inch diameter and smaller",
+          "6",
+          "10"
+        ],
+        [
+          "Brass tubing, 1 1/2-inch diameter and larger",
+          "10",
+          "10"
+        ],
+        [
+          "Cast-iron pipe b",
+          "5",
+          "15"
+        ],
+        [
+          "Copper or copper-alloy pipe",
+          "12",
+          "10"
+        ],
+        [
+          "Copper or copper-alloy tubing, 1 1/4-inch diameter and smaller",
+          "6",
+          "10"
+        ],
+        [
+          "Copper or copper-alloy tubing, 1 1/2-inch diameter and larger",
+          "10",
+          "10"
+        ],
+        [
+          "CPVC pipe or tubing, 1 inch and smaller",
+          "3",
+          "10 c"
+        ],
+        [
+          "CPVC pipe or tubing 1 1/4-inch and larger",
+          "4",
+          "10 c"
+        ],
+        [
+          "Lead pipe",
+          "Continuous",
+          "4"
+        ],
+        [
+          "PB pipe or tubing",
+          "2 2/3 (32 inches)",
+          "4"
+        ],
+        [
+          "PE-RT < 1 inches",
+          "2 2/3 (32 inches)",
+          "10 c"
+        ],
+        [
+          "PE-RT > 1 1/4 inches",
+          "4",
+          "10 c"
+        ],
+        [
+          "PEX tubing",
+          "2 2/3 (32 inches)",
+          "10 c"
+        ],
+        [
+          "Polypropylene (PP) pipe or tubing, 1 inch or smaller",
+          "2 2/3 (32 inches)",
+          "10 c"
+        ],
+        [
+          "Polypropylene (PP) pipe or tubing, 1 1/4 inches or larger",
+          "4",
+          "10 c"
+        ],
+        [
+          "PVC pipe",
+          "4",
+          "10 c"
+        ],
+        [
+          "Steel tubing",
+          "8",
+          "10"
+        ],
+        [
+          "Steel pipe",
+          "12",
+          "15"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "See Section 301.18."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The maximum horizontal spacing of cast-iron pipe hangers shall be increased to 10 feet where 10 foot lengths of pipe are installed."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Mid-story guide."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193000",
+    "sequence": 115172,
+    "version": "1254"
+  }
+}

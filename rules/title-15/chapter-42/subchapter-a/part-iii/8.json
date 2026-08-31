@@ -1,0 +1,90 @@
+{
+  "id": "rules/15/8",
+  "code": "rules",
+  "cite": "8",
+  "citation": "15 RCNY § 8",
+  "file": "title-15/chapter-42/subchapter-a/part-iii/8.json",
+  "heading": "Steam Condensate Discharges",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "42",
+      "heading": "City Environmental Quality Review (CEQR) (City Planning and Department of Environmental Protection)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "A",
+      "heading": "New York City Water Board – Water and Wastewater Rate Schedule"
+    },
+    {
+      "level": "part",
+      "designator": "III",
+      "heading": "Wastewater Rates and Charges"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A wastewater charge shall be imposed for steam condensate discharges into the Wastewater System related to the distribution and sale of steam as an energy source."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A. Charges for Retail Steam Customer Discharges."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The person or entity who shall be assessed and liable for the payment of wastewater charges for Retail Steam Customer Discharges shall be the Retail Steam Customer purchasing the steam that results in such discharges."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The wastewater rate set forth in Section 2 of this Part III shall be applied to a calculated volume of water consumption that represents steam condensate discharges to the Wastewater System. Such volume shall be determined from steam consumption data of the steam provider, which will be converted from thousand pounds of steam (Mlbs) to one hundred cubic feet equivalent units of water by dividing the Mlbs units of steam consumed by 6.2422 and multiplying by the following percentages based on Retail Steam Customer Classification:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Steam Classification-1 (SC1-Small Users): 90%"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Steam Classification-2 (SC2-Large Commercial): 67%"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Steam Classification-3 (SC3-Large Residential): 76%"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "In cases where the actual discharge of steam condensate to the Wastewater System differs significantly from the proportions established above for each customer’s classification, an application for an alternative allowance may be submitted to DEP under Part III – Section 7.E hereof, Exceptions to Standard Allowances."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "B. Charges for Steam System Discharges. The entity who shall be assessed and liable for the payment of wastewater charges for Steam System Discharges shall be Con Edison. The wastewater charges shall be equal to 6.3% of all charges for Retail Steam Customer Discharges."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-30245.xml",
+    "record_id": "0-0-0-152453",
+    "sequence": 35371,
+    "version": "2918"
+  }
+}

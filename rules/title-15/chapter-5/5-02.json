@@ -1,0 +1,816 @@
+{
+  "id": "rules/15/5-02",
+  "code": "rules",
+  "cite": "5-02",
+  "citation": "15 RCNY § 5-02",
+  "file": "title-15/chapter-5/5-02.json",
+  "heading": "Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Criteria Used For Upgrading Existing Apartment House Incinerators"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "General. These criteria apply to existing incinerators in multiple dwellings. Other designs will be considered if it can be demonstrated that the emission performance requirements of the New York City Air Pollution Control Code can be met, and if such designs comply with the applicable provisions of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Minimum requirements and performance for upgrading."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Incinerator capacity, where feasible, should be adequate to accommodate refuse load based on four burns per day. (See: Table 1 and figure 1.) Grates and brickwork in incinerator and flue must be in good repair."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "grate area shall be at least 50 percent of total burning area, where the existing conditions permit."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "hearths under the charging flue shall be pitched at a 60° angle from the horizontal so that refuse will slide down on to grate."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Auxiliary burner(s) with spark ignited gas pilot, flame failure shutoff (100%), temperature control, temperature indicator, furnace draft and closed damper interlocks shall be installed to provide for ignition of the refuse and maintenance of furnace temperature between 1,400F and 1,600F. (See: Table 1 for gas burner(s) capacity.)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Overfire air fan manifold and nozzles for 25 percent of combustion air requirement shall be installed to assure adequate turbulence and burnout of refuse. Manifold may be located outside furnace as space permits."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Programming electric clock with 24 hour dial, having 15 minute adjustable contact pins, to permit automatic starting and stopping of burner(s) and fans."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Enclosed steel cabinet with locked cover, dust and splash-proof, for housing all control equipment. Located in basement, on wall or steel stand, at least 2 feet from incinerator wall to avoid over-heating. Cabinet shall be prewired."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "By-pass damper shall remain closed when the scrubber is in use, but shall be opened automatically when the scrubber is shut down."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Furnace draft, to assure optimum conditions for control of combustion air, shall be maintained at all times at approximately 0.10 in. of water by automatic control of the ID fan damper."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Hopper door locks, if any, shall be synchronized with incinerator operations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "Overtime burning. If the furnace is too small to hold the refuse accumulated overnight between 5p.m. and 7a.m, and the furnace cannot be enlarged, permission for overtime burning, between 6a.m. and 11p.m., may be granted. The hours for burning shall be shown on the Certificate of Operation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "10",
+      "text": "Every incinerator must meet the particulate emission performance requirements set forth in the New York City Air Pollution Control Code. This may be accomplished by the installation of a scrubber or other control device capable of reducing the uncontrolled particulate emission to a level not exceeding the allowable particulate emission rate. Materials of construction for air cleaners shall provide suitable corrosion and erosion resistance."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Incinerator and flue design. The following are four examples of existing incinerators requiring upgrading:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Single flue, single combustion chamber (Figure 2)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Refuse chute and direct fed multiple chamber (Figure 3)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Single flue, multiple chamber (Figure 4) with bypass flue in basement or at first or second floor."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Double flue, multiple chamber (Figure 5) with one flue extending through roof."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Conversion of single flue incinerators to double flue or separate gas flue incinerators. With scrubber or equivalent air cleaner installed, a separate gas flue may be provided by one of the following designs."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Refractory flue (Figure 6) built alongside charging flue, extending through roof of building."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Use of boiler flue (Figure 7) provided size and combustion controls, etc., are in accordance with following:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Boiler flue must provide sufficient draft under maximum load conditions for natural draft installations."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Both boilers and incinerators are provided with required combustion controls."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Dampers are provided in boiler and incinerator flues to prevent excessive gas cooling during cleaning or shut-down periods."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Connecting flues from oil fired boilers and incinerators are relatively short and are provided with cleanout doors."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Operating cycles."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Single flue, single combustion chamber with air cleaner."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Burning cycle."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Lock hopper doors, if included."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Start air cleaner and automatic draft controller."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Start auxiliary burner to ignite refuse."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Start over fire air fan."
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "Burn for preset interval, usually 30 to 60 minutes."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "At end of burning cycle."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Stop auxiliary burner."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Stop overfire air fan."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Stop air cleaner, close automatic draft controller and open automatic by-pass damper."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Unlock hopper door locks, if included."
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "Remove accumulated residue and siftings from grate and ash pit at least once each day or more frequently."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Refuse chute and direct fed multiple chamber with air cleaner."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Burning cycle."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Charge refuse from charging chute into furnace at set intervals to avoid excess pileup of refuse in chute hopper."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Start air cleaner and automatic draft controller."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Start auxiliary burner and overfire air fan."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Burn down refuse under supervision of operator or by automatic controls."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "At end of burning cycle."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Stop auxiliary burner and overfire air fan."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Stop air cleaner, close automatic draft controller and open automatic by-pass damper."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Remove accumulated residue at least once a day."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Single flue, multiple chamber with by-pass flue at first or second floor."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Burning cycle."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Lock hopper doors, if included."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Close charging flue gate."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Start air cleaner and automatic draft controller."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Start auxiliary burner and overfire air fan."
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "Burn for preset interval."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "At end of burning cycle."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Stop auxiliary burner and over fire air fan."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Stop air cleaner, close automatic draft controller and open automatic by-pass damper."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Unlock hopper doors, if included."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Open charging flue gate briefly to discharge accumulated refuse into furnace. This gate is normally closed."
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "Clean grate and ash pit daily."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Double flue, multiple chamber, with one flue extending through roof."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Between burns. Charging flue gate shall remain closed except for opening briefly at 15 to 30 minute intervals to discharge accumulated refuse. Opening and closing cycle shall continue 24 hours per day."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Burning cycle."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Open and close charging flue gate."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Start air cleaner and automatic draft controller."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Start auxiliary burning and overfire air fan."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Burn for preset period."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "At end of burning cycle."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Stop auxiliary burner and overfire air fan."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Stop air cleaner, close automatic draft controller and open automatic by-pass damper."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Air for incineration. Adequate provisions for admission of air to incinerator room shall be provided. (Figure 8.)"
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Operating instructions. The following precautions should be taken:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "During alteration."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Do not use incinerator for burning construction or other waste. Excessive temperatures may damage the furnace, flues, and other parts."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Be sure that chambers, passages and flues are cleaned of building debris before sealing."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Install controls last to minimize damage during construction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Placing in service."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Unseal incinerator and clean out combustion chamber, ash pit, separation chambers, flues, etc."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Test burners, fans, flue gate, scrubber, dampers, hopper doors, etc., to insure that they work properly."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Start a slow fire to dry out gradually the refractory in the furnace and flues."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Set controls for the operation cycle."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "Set the timing mechanism for 4 or more burns per day: For example: 6 - 7 a.m., 2 - 3 p.m., 7 - 8 p.m., 10 - 11 p.m."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "It may be necessary to make seasonal adjustments in the choice of operating periods."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Maintenance instructions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Daily."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Remove residue and siftings from primary and secondary chambers as well as ash pit."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Inspect for proper operation: gas burner and controls; grates; flue gate; overfire air fan system; air cleaner and pump; cycling clock."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Check all cleanout doors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Weekly."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Remove accumulated fly ash from flues."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Inspect hopper doors for tightness of fit."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Inspect spark arrester for cleanliness and repair."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Remove accumulated fly ash in secondary chambers."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "Remove sludge from scrubber sump."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "Inspect refractory and repair or replace defective brick."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1. Flue Fed Incinerators – 100 to 1,000 Rooms – Manual Grates"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "No. of Rooms or population per incinerator",
+          "",
+          "100",
+          "200",
+          "300",
+          "400",
+          "600",
+          "800",
+          "1,000"
+        ],
+        [
+          "Refuse per day at 1.44 lbs per room",
+          "lbs",
+          "144",
+          "288",
+          "432",
+          "576",
+          "865",
+          "1,152",
+          "1,440"
+        ],
+        [
+          "Volume of refuse per day at 4.1 lbs/cu ft.",
+          "cu ft",
+          "35.1",
+          "70",
+          "105",
+          "141",
+          "211",
+          "282",
+          "351"
+        ],
+        [
+          "Heat input per day at 6,000 Btu/lb",
+          "Btu",
+          "864,000",
+          "1,728,000",
+          "2,590,000",
+          "3,460,000",
+          "5,180,000",
+          "6,912,000",
+          "8,640,000"
+        ],
+        [
+          "Refuse per hourly burn at 25% 4 burns per day",
+          "lbs/hr",
+          "36",
+          "72",
+          "108",
+          "144",
+          "216",
+          "288",
+          "360"
+        ],
+        [
+          "Volume of refuse per hourly burn at 4.1 lbs/cu ft.",
+          "cu ft/hr",
+          "8.8",
+          "17.6",
+          "26.3",
+          "35.2",
+          "52.7",
+          "70.2",
+          "87.8"
+        ],
+        [
+          "Heat input per hourly burn at 6,000 Btu/lb",
+          "Btu/hr",
+          "216,000",
+          "432,000",
+          "648,000",
+          "865,000",
+          "1,300,000",
+          "1,730,000",
+          "2,160,000"
+        ],
+        [
+          "Furnace heat release rate",
+          "Btu/cu ft/hr",
+          "2,800",
+          "4,800",
+          "6,270",
+          "7,600",
+          "9,680",
+          "10,500",
+          "11,400"
+        ],
+        [
+          "Gas weight leaving furnace at 200% excess air",
+          "lbs/hr",
+          "440",
+          "880",
+          "1,323",
+          "1,760",
+          "2,650",
+          "3,520",
+          "4,415"
+        ],
+        [
+          "Gas volume leaving furnace at 1,600F",
+          "CFM",
+          "379",
+          "758",
+          "1,138",
+          "1,515",
+          "2,280",
+          "3,030",
+          "3,900"
+        ],
+        [
+          "Combustion air weight",
+          "lbs/hr",
+          "405",
+          "810",
+          "1,215",
+          "1,620",
+          "2,440",
+          "3,240",
+          "4,050"
+        ],
+        [
+          "Combustion air volume at 80F",
+          "CFM",
+          "90",
+          "180",
+          "276",
+          "367",
+          "554",
+          "735",
+          "920"
+        ],
+        [
+          "Underfire air – 50% of total – at 80F",
+          "CFM",
+          "45",
+          "90",
+          "138",
+          "183",
+          "277",
+          "367",
+          "460"
+        ],
+        [
+          "Adjustable air port area",
+          "Min. sq in",
+          "50",
+          "100",
+          "153",
+          "200",
+          "310",
+          "420",
+          "510"
+        ],
+        [
+          "Overfire air fan at 25% of total at 1\" S.P.",
+          "CFM",
+          "22.5",
+          "45",
+          "69",
+          "92",
+          "139",
+          "184",
+          "230"
+        ],
+        [
+          "Overfire air duct and manifold area at 2,000 FPM",
+          "sq in",
+          "1.62",
+          "3.24",
+          "4.97",
+          "6.62",
+          "10.0",
+          "13.25",
+          "16.5"
+        ],
+        [
+          "Equivalent schedule 40 pipe size",
+          "in",
+          "2",
+          "2",
+          "3",
+          "3",
+          "4",
+          "4",
+          "6"
+        ],
+        [
+          "No. of 1\" pipe nozzles for O.F. air",
+          "No.",
+          "4",
+          "4",
+          "5",
+          "5",
+          "6",
+          "7",
+          "9"
+        ],
+        [
+          "Gas flue and fresh air inlet",
+          "Min. sq ft",
+          "1.0",
+          "1.37",
+          "1.86",
+          "2.36",
+          "3.29",
+          "4.05",
+          "4.86"
+        ],
+        [
+          "Auxiliary burner capacity per hourly burn",
+          "Min. Btu/hr",
+          "72,000",
+          "144,000",
+          "216,000",
+          "288,000",
+          "433,000",
+          "577,000",
+          "720,000"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "15-5-02_1",
+      "src": "15-5-02_1"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "15-5-02_2",
+      "src": "15-5-02_2"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "15-5-02_3",
+      "src": "15-5-02_3"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "15-5-02_4",
+      "src": "15-5-02_4"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "15-5-02_5",
+      "src": "15-5-02_5"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "15-5-02_6",
+      "src": "15-5-02_6"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "15-5-02_7",
+      "src": "15-5-02_7"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "15-5-02_8",
+      "src": "15-5-02_8"
+    }
+  ],
+  "notes": [
+    "Note: Report immediately any malfunctioning or deterioration to owner or agent.",
+    "Editor's note: the image displayed above is the highest quality available to the publisher.",
+    "Editor's note: the image displayed above is the highest quality available to the publisher.",
+    "Editor's note: the image displayed above is the highest quality available to the publisher.",
+    "Editor's note: the image displayed above is the highest quality available to the publisher.",
+    "Editor's note: the image displayed above is the highest quality available to the publisher.",
+    "Editor's note: the image displayed above is the highest quality available to the publisher.",
+    "Editor's note: the image displayed above is the highest quality available to the publisher.",
+    "Editor's note: the image displayed above is the highest quality available to the publisher."
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-24562.xml",
+    "record_id": "0-0-0-24573",
+    "sequence": 28765,
+    "version": "3"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "rules/1/3320-01",
+  "code": "rules",
+  "cite": "3320-01",
+  "citation": "1 RCNY § 3320-01",
+  "file": "title-1/chapter-3300/3320-01.json",
+  "heading": "Cableways",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "3300",
+      "heading": "Safeguards During Construction and Demolition"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Applicability. Cableways subject to the jurisdiction of the department must conform to the requirements in this section and in ASME B30.19."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Definitions. For the purposes of this section, terms defined in Chapter 33 of the New York City Building Code and 1 RCNY § 3319-01 will have the same meaning here."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Permit. No cableway may be installed until a permit has been issued by the commissioner on the basis of construction documents prepared by an engineer. Such construction documents must, at a minimum, include all the items required to be submitted as part of an application for a crane or derrick notice."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Inspection report. Following an installation or reinstallation, no cableway may be used until the engineer who prepared the construction documents required by Subdivision (c) of this section, or a registered design professional working under the direct and continuing supervision of such engineer, has performed an inspection to verify that the cableway was installed in accordance with the construction documents, and such engineer files a report, acceptable to the commissioner, with the Department, attesting to such satisfactory inspection."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Special inspections. Cableways are subject to the same special inspection requirements as cranes and tower cranes in Paragraph (6) of Subdivision (k) of 1 RCNY § 3319-01."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Licensed operator required. Cableways must be operated by a person holding a Class B hoisting machine operator's license."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Rigging. Individuals who attach and detach articles from a cableway, supervisors of such individuals, and signalpersons involved in cableway operations must be trained or certified in accordance with the provisions of Section 3316.9 of the New York City Building Code. The requirements applicable to hoisting equipment set forth in Section 3316.9 of the New York City Building Code are applicable to cableways under this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Lift director. A lift director is required for the use of a cableway. Cableways are subject to the same lift director requirements as cranes and derricks in 1 RCNY § 3319-02. The requirements applicable to certificates of on-site inspection in 1 RCNY § 3319-02 shall apply to permits issued under this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Assembly/disassembly. Cableways are subject to the same assembly/disassembly requirements as cranes and derricks in Paragraphs (6) and (7) of Subdivision (i) of 1 RCNY § 3319-01. The requirements applicable to certificates of on-site inspection in Paragraphs (6) and (7) of Subdivision (i) of 1 RCNY § 3319-01 shall apply to permits issued under this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "Transporting personnel. In addition to the provisions of Section 19-3.2.2 of ASME B30.19, the hoisting and transporting of personnel with a cableway must also comply with the requirements of 1 RCNY § 3319-01(q)(6)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "k",
+      "text": "Referenced standards. The standards referenced in this section are considered part of the requirements of this section to the prescribed extent of each such reference. Where differences occur between provisions of this section and referenced standards, the provisions of this section will apply."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Standard",
+          "Name",
+          "Year"
+        ],
+        [
+          "American Society of Mechanical Engineers (ASME)"
+        ],
+        [
+          "ASME B30.19",
+          "Cableways",
+          "2011"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-11-23",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-10-24",
+        "effective": "2017-11-23"
+      }
+    ],
+    "note": "(Added City Record 10/24/2017, eff. 11/23/2017)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "3319-01"
+    },
+    {
+      "code": "rules",
+      "cite": "3319-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-155357.xml",
+    "record_id": "0-0-0-103807",
+    "sequence": 7278,
+    "version": "735"
+  }
+}

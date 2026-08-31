@@ -1,0 +1,102 @@
+{
+  "id": "rules/24/5-06",
+  "code": "rules",
+  "cite": "5-06",
+  "citation": "24 RCNY § 5-06",
+  "file": "title-24/chapter-5/5-06.json",
+  "heading": "Enforcement.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Pet Shops"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Summons and penalty."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Any person or entity found to be displaying, offering for sale, leasing, delivering, bartering, auctioning, giving away or transferring a dog, cat, rabbit or guinea pig in violation of 24 RCNY § 5-03 will be issued a summons subject to a penalty of $500 per day and per animal."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Any person or entity found to be in violation of 24 RCNY § 5-04(b) shall be issued a summons subject to a penalty of $500."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Seizure. The Department may seize any dog, cat, rabbit or guinea pig found on premises operated as a pet shop or other entity that is prohibited from selling, leasing, offering to sell or lease, barter, auction or otherwise transfer these animals."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Forfeiture. Any dog, cat, rabbit or guinea pig seized pursuant to this section is subject to forfeiture after notice and hearing unless the Department, in its sole discretion, allows the owner to reclaim the animal. If the Department allows the owner to reclaim the animal, it may impose any terms and conditions to reclamation it deems appropriate."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Impoundment and disposition. The Department may provide for the appropriate disposition of any dog, cat, rabbit or guinea pig seized pursuant to this section. Such disposition may include impoundment at an animal shelter or by an animal rescue group."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Expenses. The Department may impose upon the owner of any animal seized pursuant to this section a fee for the Department’s expenses incurred in connection with seizing or impounding such animal."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Authorized agents. Employees or designees of the Department and officers of the NYPD are authorized to enforce the provisions of this Chapter."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-03-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-02-17",
+        "effective": "2026-03-19"
+      }
+    ],
+    "note": "(Added CIty Record 2/17/2026, eff. 3/19/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "5-03"
+    },
+    {
+      "code": "rules",
+      "cite": "5-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-105407.xml",
+    "record_id": "0-0-0-155090",
+    "sequence": 51503,
+    "version": "3025"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "administrative-code/9-137",
+  "code": "administrative code",
+  "cite": "9-137",
+  "citation": "NYC Admin. Code § 9-137",
+  "file": "title-9/chapter-1/9-137.json",
+  "heading": "Jail population statistics.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "9",
+      "heading": "Criminal Justice"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Correction"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Within 45 days of the end of each quarter of the fiscal year, the department shall post a report on its website containing information related to the incarcerated individual population in city jails for the preceding quarter. Such quarterly report shall include the following information based on the number of incarcerated individual admissions during the reporting period, and based on the average daily population of the city's jails for the preceding quarter in total, and as a percentage of the average daily population of incarcerated individuals in the department's custody during the reporting period:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Age, in years, disaggregated as follows: 16-17, 18-21, 22-25, 26-29, 30-39, 40-49, 50-59, 60-69, 70 or older."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Gender, including a separate category for those incarcerated individuals housed in any transgender housing unit."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Race of incarcerated individuals, categorized as follows: African-American, Hispanic, Asian, white, or any other race."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The borough in which the incarcerated individual was arrested."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Educational background as self-reported by incarcerated individuals after admission to the custody of the department, categorized as follows based on the highest level of education achieved: no high school diploma or general education diploma, a general education diploma, a high school diploma, some college but no degree, an associate's degree, a bachelor's degree, or a post-collegiate degree."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The number of incarcerated individuals identified by the department as a member of a security risk group, as defined by the department."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2015,
+      "number": 88,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-08-02",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2015,
+          "number": 88,
+          "state": false
+        },
+        "date": "2015-10-07",
+        "effective": "2016-01-01"
+      },
+      {
+        "action": "amended",
+        "date": "2021-08-02",
+        "effective": "2021-08-02"
+      }
+    ],
+    "note": "(L.L. 2015/088, 10/7/2015, eff. 1/1/2016; Am. 2021 N.Y. Laws Ch. 322, 8/2/2021, eff. 8/2/2021)"
+  },
+  "source": {
+    "file": "0-0-0-5271.xml",
+    "record_id": "0-0-0-5531",
+    "sequence": 7190,
+    "version": "3"
+  }
+}

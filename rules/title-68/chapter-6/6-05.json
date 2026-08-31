@@ -1,0 +1,674 @@
+{
+  "id": "rules/68/6-05",
+  "code": "rules",
+  "cite": "6-05",
+  "citation": "68 RCNY § 6-05",
+  "file": "title-68/chapter-6/6-05.json",
+  "heading": "Proof of Identity.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "IDNYC Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Except as otherwise provided in this chapter, in order to establish identity, an applicant will be required to meet the following criteria:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "An applicant must provide documents from the charts set forth in 68 RCNY § 6-05(c) below that in aggregate total at least three points;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "An applicant must provide photo identification; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "One of the documents submitted must contain the applicant's date of birth."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "HRA may determine in the future that additional documents, including data or electronic versions of documents received from the issuing agency, licensed by the issuing agency, or in an HRA or DHS case record, may be accepted and will be afforded the value of one point toward establishing the identity of the applicant. In the event that HRA exercises its authority pursuant to this subdivision, HRA will publicize its acceptance of new documents or data, including, but not limited to, publication on the IDNYC website."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "(1) The following documents establish the identity of the applicant (3 points):"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Document",
+          "Description",
+          "Acceptable as Photo ID?",
+          "Point Value for Proof of ID",
+          "Acceptable as Proof of Date of Birth?"
+        ],
+        [
+          "U.S. Passport or U.S. Passport Card",
+          "U.S. passport or passport card.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "Foreign Passport (Machine Readable)",
+          "A machine readable Foreign Passport.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "U.S. State Driver's License or Learner's Permit Photo ID",
+          "Photo identification card issued by U.S. state (other than New York State Driver's License with current New York City address) or territory granting driving privileges, with address, date of birth, and expiration date.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "U.S. State Identification Card",
+          "Photo identification card issued by U.S. state (other than New York State Identification Card with current New York City address) or territory with address, date of birth, and expiration date.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "U.S. Permanent Resident Card",
+          "Alien registration card (I-551), also known as a permanent resident or green card. Must include expiration date. Unexpired I-551 stamps in passport also accepted for permanent residents awaiting issuance of their green cards.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "NYS Benefit Card with Photo",
+          "Welfare/Medicaid/NY Food Stamp Card, also known as an Electronic Benefit Transfer (EBT) Card or Common Identification Benefit Card (CBIC), with Photo and date of birth.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "Common Access Card",
+          "Department of Defense (DOD)-issued photo identification card with date of birth, date of issuance, expiration date, blood type, and DOD identification number, issued to active duty, retiree or reservist military personnel only.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "Current U.S. Work Permit",
+          "Employment Authorization Document (EAD) or work permit issued by U.S. Citizenship and Immigration Services (USCIS) that proves that the holder is authorized to work in the U.S. with date of birth and expiration date.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "Certificate of Citizenship/ Naturalization",
+          "U.S. Certificate of Citizenship (N-560 or N-561); Certificate of Naturalization (N-550, N-570 or N-568).",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "U.S. Merchant Mariner Credential",
+          "Photo identification card issued by U.S. Coast Guard National Maritime Center, with address, date of birth, and issue and expiration dates.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "U.S. Department of State Driver's License or Non-Driver Identification Card without Current Home Address",
+          "U.S. Department of State Driver's License or Non-Driver Identification Card with date of birth, photo and expiration date, but without current home address.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "NYS Department of Corrections and Community Supervision (DOCCS) Released Offender Identification Card",
+          "Photo identification card issued by DOCCS, with identification number, date of birth and cardholder release date no more than one year prior to the date submitted. Acceptable even if the card has expired.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "ID Issued by the Eastern District of New York U.S. Pretrial Services Agency",
+          "Photo identification document issued by EDNY Pretrial Services Agency to individuals under federal supervision.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "NYS Unified Court System Attorney Secure Pass ID Card",
+          "Photo identification card issued by the NYS Unified Court System to attorneys. Includes color photo, date of birth, attorney registration number, and expiration date.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "U.S. Tribal ID",
+          "A U.S. Tribal photo ID with photo, address, signature, date of birth, and expiration date.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "IDNYC Card without Current Home Address",
+          "A current or expired IDNYC Card without a current home address. If the card is expired, the card must be within the renewal period.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "I-94 Form with Photo and Fingerprint Issued by U.S. Department of Homeland Security",
+          "I-94 Arrival / Departure Record issued by the U.S. Department of Homeland Security with date of birth, photo, and fingerprint.",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "Global Entry Card",
+          "Global Entry Card issued by the U.S. Customs and Border Protection (CBP).",
+          "Yes",
+          "3",
+          "Yes"
+        ],
+        [
+          "Municipal Identification Cards",
+          "Certain municipal identification cards issued by local governments and approved by HRA.",
+          "Yes",
+          "3",
+          "Yes"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The following documents are worth two points toward establishing the identity of the applicant:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Document",
+          "Description",
+          "Acceptable as Photo ID?",
+          "Point Value for Proof of ID",
+          "Acceptable as Proof of Date of Birth?"
+        ],
+        [
+          "Foreign Passport (Not Machine Readable)",
+          "Foreign Passport that is not machine readable.",
+          "Yes",
+          "2",
+          "Yes"
+        ],
+        [
+          "Expired U.S. Passport or Passport Card",
+          "U.S. Passport or Passport Card that has expired no more than three years prior to the date submitted.",
+          "Yes",
+          "2",
+          "Yes"
+        ],
+        [
+          "Expired Foreign Passport",
+          "Foreign passport that is machine readable and has expired no more than three years prior to the date submitted",
+          "Yes",
+          "2",
+          "Yes"
+        ],
+        [
+          "Expired IDNYC Card",
+          "IDNYC Card that has expired less than three years before the date submitted but is outside the renewal period.",
+          "Yes",
+          "2",
+          "Yes"
+        ],
+        [
+          "Expired New York State (NYS) Department of Motor Vehicles (DMV) Driver’s License",
+          "New York State Driver’s License, including Commercial Driver’s License or Learner’s Permit issued by NYS DMV with current home address, date of birth, photo and expiration date no more than 5 years old.",
+          "Yes",
+          "2",
+          "Yes"
+        ],
+        [
+          "Consular Identification Card",
+          "Photo identification card with address, date of birth, and expiration date, issued by foreign governments recognized by the U.S. to their citizens, who are outside the issuing country.",
+          "Yes",
+          "2",
+          "Yes"
+        ],
+        [
+          "Tibetan Greenbook (Not Machine Readable)",
+          "Official form of identification for Tibetan people, issued by The Central Tibetan Administration (CTA).",
+          "Yes",
+          "2",
+          "Yes"
+        ],
+        [
+          "Veterans Identification Card issued by U.S. Department of Veterans Affairs (VA)",
+          "Must include photo and member ID number.",
+          "Yes",
+          "2",
+          "No"
+        ],
+        [
+          "Veterans Health Identification Card issued by VA",
+          "Must include photo and member ID number.",
+          "Yes",
+          "2",
+          "No"
+        ],
+        [
+          "U.S. Federal, State, or Local Government Employee ID",
+          "Federal, state or local government employee photo ID card.",
+          "Yes",
+          "2",
+          "No"
+        ],
+        [
+          "U.S. Birth Certificate",
+          "Certificate of birth issued by a State or Territory, or a locality of a State or Territory, or by the U.S. State Department, including Consular Report of Birth Abroad. A birth certificate issued in Puerto Rico prior to July 1, 2010 will not be accepted. All birth certificates issued prior to that date have been invalidated by Puerto Rican law.",
+          "No",
+          "2",
+          "Yes"
+        ],
+        [
+          "Visa Issued by U.S. State Department",
+          "U.S. State Department-issued immigrant or non-immigrant visa with photo identification.",
+          "Yes",
+          "2",
+          "Yes"
+        ],
+        [
+          "Foreign Driver's License (Machine Readable)",
+          "Machine readable photo identification card granting driving privileges with address, date of birth, and expiration date.",
+          "Yes",
+          "2",
+          "Yes"
+        ],
+        [
+          "Foreign National Identification Card (Machine Readable)",
+          "Machine readable national identification card with photo and date of birth or age. Must be accepted for purposes of re-entry to issuing country. Includes machine readable voter registration cards that serve as national identification cards.",
+          "Yes",
+          "2",
+          "Yes, if date of birth included."
+        ],
+        [
+          "Social Security Card",
+          "The following types of Social Security Cards (unrestricted and restricted) issued by the U.S. Social Security Administration will be accepted: (i) a card that enables the holder to work without restriction; (ii) a card that permits an individual with authorization from the Department of Homeland Security to work on a temporary basis; and (iii) a card marked \"not valid for employment.\"",
+          "No",
+          "2",
+          "No"
+        ],
+        [
+          "U.S. Individual Taxpayer Identification Number Assignment Letter",
+          "Letter from U.S. Internal Revenue Service (IRS) assigning ITIN number to applicant with date of birth. (IRS Notice CP565)",
+          "No",
+          "2",
+          "No"
+        ],
+        [
+          "U.S. Uniformed Services ID",
+          "Photo identification card with date of birth and expiration date issued to military retiree or military family member to access military service benefits or privileges.",
+          "Yes",
+          "2",
+          "Yes"
+        ],
+        [
+          "NYS Education Department Professional Identification Card",
+          "Photo identification card issued by the NYS Education Department, Office of the Professions, with profession, license number and expiration date.",
+          "Yes",
+          "2",
+          "No"
+        ],
+        [
+          "NYS Interim Driver's License, Learner's Permit, or Non-Driver's Identification Card",
+          "Interim driver's license, learner's permit, or non-driver's identification card, issued by NYS Department of Motor Vehicles.",
+          "No",
+          "2",
+          "Yes"
+        ],
+        [
+          "Approval Notice on Form I-797, I-797A, I-797B or I-797D Issued by U.S. Citizenship and Immigration Services (USCIS)",
+          "Notice from USCIS approving applicant for an immigration benefit that either is currently valid or does not have an expiration date.",
+          "No",
+          "2",
+          "No"
+        ],
+        [
+          "Electronic Verification of Birth Record",
+          "Electronic Verification of Vital Events (EVVE) system, maintained by the National Association for Public Health Statistics and Information Systems (NAPHSIS) which matches information provided by applicants to United States birth certificate databases.",
+          "No",
+          "2",
+          "No"
+        ],
+        [
+          "NYC TLC Driver License",
+          "Photo ID issued by the New York City Taxi and Limousine Commission for authorized taxi and limousine drivers.",
+          "Yes",
+          "2",
+          "No"
+        ],
+        [
+          "Federal Bureau of Prisons Inmate Identification",
+          "Inmate identification issued by the Federal Bureau of Prisons.",
+          "Yes",
+          "2",
+          "Yes"
+        ],
+        [
+          "I-385 Form (Alien Booking Record) Issued by U.S. Immigration and Customs Enforcement (ICE)",
+          "I-385 Alien Booking Record (or booking card) issued by U.S. Immigration and Customs Enforcement (ICE), dated no more than one year prior to the date submitted and including complete name, photo, and fingerprint.",
+          "Yes",
+          "2",
+          "Yes, if date of birth included."
+        ],
+        [
+          "I-220A Form (Order to Release on Recognizance) Issued by U.S. Immigration and Customs Enforcement (ICE) with Photo",
+          "I-220A Order to Release on Recognizance issued by U.S. Immigration and Customs Enforcement (ICE), dated no more than one year prior to the date submitted and including photo, complete name, file number, and official stamp / signature.",
+          "Yes, if photo included.",
+          "2",
+          "No"
+        ],
+        [
+          "I-220B Form (Order of Supervision) Issued by U.S. Immigration and Customs Enforcement (ICE) with Photo",
+          "I-220B Order of Supervision issued by U.S. Immigration and Customs Enforcement (ICE), dated no more than one year prior to the date submitted and including photo, complete name, file number, and official stamp/signature.",
+          "Yes, if photo included.",
+          "2",
+          "No"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The following documents are worth one point toward establishing the identity of the applicant:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Document",
+          "Description",
+          "Acceptable as Photo ID?",
+          "Point Value for Proof of ID",
+          "Acceptable as Proof of Date of Birth?"
+        ],
+        [
+          "Educational Institution ID Card: middle, secondary, post-secondary schools, colleges and universities",
+          "Photo ID issued by an accredited U.S. educational institution, including New York City Department of Education and CUNY schools.",
+          "Yes",
+          "1",
+          "Yes, if date of birth included."
+        ],
+        [
+          "Foreign Driver's License (Not Machine Readable)",
+          "Photo identification card granting driving privileges with address, date of birth, and expiration date, that is not machine readable.",
+          "Yes",
+          "1",
+          "Yes"
+        ],
+        [
+          "Foreign National Identification Card (Not Machine Readable)",
+          "National identification card with photo and date of birth or age, that is not machine readable. Must be accepted for purposes of reentry to issuing country. Includes voter registration cards which are used as national IDs.",
+          "Yes",
+          "1",
+          "Yes, if date of birth included."
+        ],
+        [
+          "Foreign Military Photo Identification Card",
+          "Photo identification card issued to active duty, retiree or reservist military personnel by foreign country.",
+          "Yes",
+          "1",
+          "Yes, if date of birth included."
+        ],
+        [
+          "Foreign Birth Certificate",
+          "Certificate of birth issued by current or former sovereign nation.",
+          "No",
+          "1",
+          "Yes"
+        ],
+        [
+          "U.S. Birth Certificate of Applicant's Child",
+          "Birth certificate of applicant's child, issued by a State or Territory, or a locality of a State or Territory, or by the U.S. State Department, including Consular Report of Birth Abroad listing applicant as birth parent. A birth certificate issued in Puerto Rico prior to July 1, 2010 will not be accepted. All birth certificates issued prior to that date have been invalidated by Puerto Rico law.",
+          "No",
+          "1",
+          "Yes"
+        ],
+        [
+          "NYS Benefit Identification Card without Photo",
+          "Welfare/Medicaid/NY Food Stamp Card, also known as an Electronic Benefit Transfer (EBT) Card or Common Identification Benefit Card (CBIC), without Photo and with date of birth.",
+          "No",
+          "1",
+          "Yes"
+        ],
+        [
+          "NYC Summer Youth Employment Program Identification Card",
+          "Photo identification card issued by a community based organization that administers the NYC Summer Youth Employment Program.",
+          "Yes",
+          "1",
+          "No"
+        ],
+        [
+          "U.S. School Transcript From High School or Post-Secondary School, College, or University",
+          "Official copy of academic transcript, including terms and dates attended or attending, cumulative academic record, and, if applicable, degrees awarded.",
+          "No",
+          "1",
+          "No"
+        ],
+        [
+          "Diploma from a U.S. High School, High School Equivalency Program, or U.S. Post-Secondary School, College, or University",
+          "U.S. High School Diploma, High School Equivalency Diploma granted based on General Educational Development (GED) and Test Assessing Secondary Completion (TASC) exams, or U.S. postsecondary school, college, or university diploma.",
+          "No",
+          "1",
+          "No"
+        ],
+        [
+          "Employee, Consultant or Board Member Identification Card from Organization Located in U.S.",
+          "Photo identification card with organization name and address identifying applicant as employee, consultant, board member or as having another similar position. Includes clergy identification cards issued by a religious organization.",
+          "Yes",
+          "1",
+          "No"
+        ],
+        [
+          "U.S. Union Photo ID",
+          "Card identifying holder as a member of a union that represents employees working in the United States.",
+          "Yes",
+          "1",
+          "No"
+        ],
+        [
+          "Certificate of marriage, domestic partnership, civil union, divorce or dissolution of marriage, domestic partnership or civil union",
+          "Certificate of marriage, domestic partnership, civil union, divorce or dissolution of marriage, domestic partnership or civil union",
+          "No",
+          "1",
+          "Yes"
+        ],
+        [
+          "Reduced Fare MetroCard for Seniors and People with Disabilities",
+          "Must include photo identification and be issued by Metropolitan Transportation Authority.",
+          "Yes",
+          "1",
+          "No"
+        ],
+        [
+          "Access-A-Ride ID Card",
+          "Photo identification card issued by Metropolitan Transportation Authority.",
+          "Yes",
+          "1",
+          "No"
+        ],
+        [
+          "U.S. Voter Registration Card",
+          "Voter registration card issued by any State or Territory.",
+          "Yes, if photo included.",
+          "1",
+          "No"
+        ],
+        [
+          "Selective Service Registration Card",
+          "A card issued by the U.S. Selective Service System to men ages 18 - 25, who have registered with the Selective Service.",
+          "No",
+          "1",
+          "Yes"
+        ],
+        [
+          "Medicare Card",
+          "Medicare identification card with name, Medicare claim number, and signature.",
+          "No",
+          "1",
+          "No"
+        ],
+        [
+          "U.S. Individual Taxpayer Identification Number (ITIN) Card",
+          "ITIN card (IRS Form 9844) from U.S. Internal Revenue Service (IRS), with cardholder's ITIN number, name, and signature.",
+          "No",
+          "1",
+          "No"
+        ],
+        [
+          "NYS Office of Mental Health (NYS OMH) Facility Photo ID Card",
+          "Identification card issued by NYS-OMH operated psychiatric facility, with name and photo.",
+          "Yes",
+          "1",
+          "No"
+        ],
+        [
+          "NYC Care Card",
+          "Card issued by NYC Care program with name, member number, and effective date.",
+          "No",
+          "1",
+          "No"
+        ],
+        [
+          "NYC Department of Correction ID Verification System",
+          "Electronic verification by New York City Department of Correction which contains a photo, name, year of birth, and release date. Acceptable until 5 years after release date.",
+          "Yes",
+          "1",
+          "No"
+        ],
+        [
+          "“Verification of Release” form issued by the U.S. Department of Health and Human Services, Office of Refugee Resettlement, Division of Children’s Services",
+          "“Verification of Release” document from U.S. Department of Health and Human Services, Office of Refugee Resettlement (ORR), including photo, date of birth, and name and address of applicant’s sponsor. Includes Form ORR UAC/R-1, Form ORR R-535, and any form used by ORR for verifying release. Must be dated no more than one year prior to date submitted.",
+          "Yes",
+          "1",
+          "Yes"
+        ],
+        [
+          "“Verification of Release” card issued by the U.S. Department of Health and Human Services, Office of Refugee Resettlement, Division of Children’s Services",
+          "“Verification of Release” card from U.S. Department of Health and Human Services, Office of Refugee Resettlement (ORR), including photo, date of birth, and address. This is the plastic card version of the paper “Verification of Release” document, Form ORR UAC/R-1, Form ORR R-535 and any form used by ORR for verifying release. Must be dated no more than one year prior to date submitted.",
+          "Yes",
+          "1",
+          "Yes"
+        ],
+        [
+          "I-862 Form (Notice to Appear) Issued by U.S. Immigration and Customs Enforcement (ICE)",
+          "I-862 Notice to Appear issued by U.S. Immigration and Customs Enforcement (ICE), dated no more than one year prior to the date submitted and including complete name, file number, and official stamp/signature. May be issued by U.S. ICE as Form I-862.",
+          "No",
+          "1",
+          "No"
+        ],
+        [
+          "Copy of Foreign Birth Certificate",
+          "A copy of a certificate of birth issued by a current or former sovereign nation may be accepted as proof of identity only if accompanied by a U.S. Immigration and Customs Enforcement (ICE) document accepted by IDNYC. Copy must be legible/ readable.",
+          "No",
+          "1",
+          "Yes"
+        ],
+        [
+          "Copy of Foreign Passport",
+          "A copy of a foreign passport may be accepted as proof of identity and photo only if accompanied by a U.S. Immigration and Customs Enforcement (ICE) document accepted by IDNYC.",
+          "Yes",
+          "1",
+          "Yes"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-08-10",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-03-24",
+        "effective": "2016-04-23"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-07-02",
+        "effective": "2018-08-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-09-20",
+        "effective": "2019-12-02"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-07-11",
+        "effective": "2025-08-10"
+      }
+    ],
+    "note": "(Amended City Record 3/24/2016, eff. 4/23/2016; amended City Record 7/2/2018, eff. 8/1/2018; amended City Record 9/20/2019, eff. 12/2/2019; amended City Record 7/11/2025, eff. 8/10/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "6-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-94433.xml",
+    "record_id": "0-0-0-99634",
+    "sequence": 113589,
+    "version": "270"
+  }
+}

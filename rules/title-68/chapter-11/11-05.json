@@ -1,0 +1,68 @@
+{
+  "id": "rules/68/11-05",
+  "code": "rules",
+  "cite": "11-05",
+  "citation": "68 RCNY § 11-05",
+  "file": "title-68/chapter-11/11-05.json",
+  "heading": "Moves.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "Pathway Home"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A household on whose behalf HRA is making Pathway Home payments may not move to a new residence and maintain eligibility for Pathway Home except with the approval of the Commissioner and provided that the move must be to a residence within the City of New York. The program participant must obtain such approval prior to moving to a new residence, provided that the Commissioner may consider a request for approval made after the move if a program participant is unable to obtain such approval prior to the move due to circumstances beyond the program participant's control. If the household is moving with its current host family to a new residence, the Commissioner shall grant approval for the move provided the new residence passes a safety and habitability assessment pursuant to 68 RCNY § 11-07(h). In all other situations, the Commissioner shall grant approval for a move from one residence to another residence only if the program participant shows that there is good cause for the move."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "If the Commissioner has approved a move to a new residence, the Commissioner shall, if applicable, recalculate the Pathway Home payments and the payments shall not change for the remainder of the time the household remains eligible for Pathway Home unless there is another move. Any Pathway Home payments made on the household's behalf shall count towards the household's one year limit in the program."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-11-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-10-16",
+        "effective": "2018-11-15"
+      }
+    ],
+    "note": "(Added City Record 10/16/2018, eff. 11/15/2018)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "11-07"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144707.xml",
+    "record_id": "0-0-0-110727",
+    "sequence": 114415,
+    "version": "1216"
+  }
+}

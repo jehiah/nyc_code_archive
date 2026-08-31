@@ -1,0 +1,82 @@
+{
+  "id": "administrative-code/7-111",
+  "code": "administrative code",
+  "cite": "7-111",
+  "citation": "NYC Admin. Code § 7-111",
+  "file": "title-7/chapter-1/7-111.json",
+  "heading": "Online publication of city laws and rules.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "7",
+      "heading": "Legal Affairs"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Corporation Counsel"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The corporation counsel shall make available through the city's website a true and complete compilation of:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The charter, the administrative code, and the rules of the city of New York; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Unconsolidated local laws enacted after January 1, 1985 that remain in effect, except such compilation shall not include any unconsolidated provision of local law that relates solely to the effective date of such local law or that solely establishes as severable any part or provision of such local law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Such compilation shall include as annotations to relevant sections of the charter and administrative code any unconsolidated portions of local laws enacted after January 1, 1985 that amended such sections."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Such compilation shall be published in a searchable, machine-readable format or formats that are capable of being downloaded in bulk, and which are chosen for the purpose of making such compilations available to the greatest number of users and for the greatest number of applications. Such compilation shall be updated to reflect changes to such compilation no later than four weeks after such changes are made."
+    }
+  ],
+  "notes": [
+    "Editor's note: See Appendix A for unconsolidated local laws compiled pursuant to subdivision b of this section."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2020,
+      "number": 82,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-24",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2020,
+          "number": 82,
+          "state": false
+        },
+        "date": "2020-08-28",
+        "effective": "2023-06-24"
+      }
+    ],
+    "note": "(Am. L.L. 2020/082, 8/28/2020, eff. 6/24/2023)"
+  },
+  "source": {
+    "file": "0-0-0-4081.xml",
+    "record_id": "0-0-0-4104",
+    "sequence": 5327,
+    "version": "1865"
+  }
+}

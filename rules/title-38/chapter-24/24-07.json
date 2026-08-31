@@ -1,0 +1,83 @@
+{
+  "id": "rules/38/24-07",
+  "code": "rules",
+  "cite": "24-07",
+  "citation": "38 RCNY § 24-07",
+  "file": "title-38/chapter-24/24-07.json",
+  "heading": "Penalties.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "38",
+      "heading": "Police Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "24",
+      "heading": "Permits for Take-Off and Landing of Unmanned Aircraft"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Any person subject to this chapter who controls, operates, or otherwise causes an unmanned aircraft to take off or land within New York City without a permit issued pursuant to this chapter, or who violates the terms and conditions of such permit or any provision of this chapter, shall be subject to a civil penalty in an amount as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "For a first violation, $250.00;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For a second violation within a one-year period, $500.00; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "For a third and subsequent violation within a one-year period, $1,000.00."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Notwithstanding subdivision (a) of this section, any person who causes an unmanned aircraft to take off or land in violation of § 10-126 of the Administrative Code may be charged with a misdemeanor pursuant to such section."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-07-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-07-21",
+        "effective": "2023-07-21"
+      }
+    ],
+    "note": "(Added City Record 7/21/2023, eff. 7/21/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "10-126"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-78596.xml",
+    "record_id": "0-0-0-139221",
+    "sequence": 90643,
+    "version": "2528"
+  }
+}

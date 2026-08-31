@@ -1,0 +1,115 @@
+{
+  "id": "administrative-code/1211.2.1",
+  "code": "administrative code",
+  "cite": "1211.2.1",
+  "citation": "NYC Admin. Code § 1211.2.1",
+  "file": "title-28/chapter-8/article-801/subarticle-12/section-mc-1211/1211.2.1.json",
+  "heading": "Design.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "12",
+      "heading": "Hydronic Piping"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1211",
+      "heading": "High-Pressure Steam and High Temperature Hot Water Piping Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The design of new steam piping systems shall be conducted as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The system shall be designed by an engineer. An application and plans shall be filed and the approval of the department obtained. The plans and application shall contain, but not be limited to, the following information:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.1. Size and location of all steam piping."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.2. The operating pressures and temperatures."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.3. The location, type, specifications and details of all expansion joints."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.4. The design, size, material and location of all anchors, guides and auxiliary steel, and the stresses thereon."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Systems using utility street steam shall be designed for a pressure of 200 psig (1379 kPa) and 413°F (211.7°C) up to and including the steam pressure reducing valve or valves which reduce the pressure of 90 psig (620.5 kPa) or below. For steam pressures between 90 psig (620.5 kPa) and 16 psig (110.3 kPa), the system shall be designed for 125 psig (861.8 kPa)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Steam distribution systems utilizing pressure reducing valves."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3.1. Safety Shutoff Valves (SSO) to protect downstream piping from overpressure shall be allowed in lieu of a safety relief valve vented to the outdoors as required by Section 1006.6."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3.2. SSO shall be designed to automatically close at or below the design pressure of the downstream piping system that is being protected, to provide positive shut-off against full upstream pressure. Manual reset shall be required to reopen the SSO."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3.3. SSO shall be designed in accordance with the Steam Distribution Utility System requirements of the utility company having jurisdiction and ASME B31.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Bellows expansion joints shall not be utilized on high pressure steam piping."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Bellows expansion joints shall be permitted for final connection to equipment where readily accessible for inspection and service and within Mechanical Equipment Rooms."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-196219",
+    "sequence": 118444,
+    "version": "1254"
+  }
+}

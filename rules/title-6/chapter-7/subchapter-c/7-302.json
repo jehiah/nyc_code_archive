@@ -1,0 +1,91 @@
+{
+  "id": "rules/6/7-302",
+  "code": "rules",
+  "cite": "7-302",
+  "citation": "6 RCNY § 7-302",
+  "file": "title-6/chapter-7/subchapter-c/7-302.json",
+  "heading": "Determination of Size of Employer.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Office of Labor Policy and Standards"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Transportation Benefits"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "An employer's number of full-time employees is determined by calculating the average number of full-time employees for the most recent consecutive three- month period, provided that for an employer that has operated for less than three months, the number of full-time employees is determined by calculating the average number of full-time employees per week for the period of time in which the employer has been in operation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Full-time employees at all of an employer's or a chain business's locations in New York City shall be counted in determining the number of full-time employees of the employer."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2015,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-09-20",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2015,
+          "state": false
+        },
+        "date": "2015-11-18",
+        "effective": "2016-01-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-08-08",
+        "effective": "2016-09-07"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-08-21",
+        "effective": "2018-09-20"
+      }
+    ],
+    "note": "(Added City Record 11/18/2015, eff. 1/1/2016; amended City Record 8/8/2016, eff. 9/7/2016; amended City Record 8/21/2018, eff. 9/20/2018)"
+  },
+  "source": {
+    "file": "0-0-0-98122.xml",
+    "record_id": "0-0-0-109074",
+    "sequence": 23937,
+    "version": "1018"
+  }
+}

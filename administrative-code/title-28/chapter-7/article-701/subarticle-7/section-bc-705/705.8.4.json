@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/705.8.4",
+  "code": "administrative code",
+  "cite": "705.8.4",
+  "citation": "NYC Admin. Code § 705.8.4",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-705/705.8.4.json",
+  "heading": "Mixed openings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 705",
+      "heading": "Exterior Walls"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where both unprotected and protected openings are located in the exterior wall in any story of a building, the total area of the openings shall be determined in accordance with the following formula:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(A p / a p ) + (A u / a u ) £ 1 (Equation 7-2)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A p = Actual area of protected openings, or the equivalent area of protected openings, A e (see Section 705.7)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "a p = Allowable area of protected openings."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A u = Actual area of unprotected openings."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "a u = Allowable area of unprotected openings."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-169139",
+    "sequence": 90686,
+    "version": "1254"
+  }
+}

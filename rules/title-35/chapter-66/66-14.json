@@ -1,0 +1,92 @@
+{
+  "id": "rules/35/66-14",
+  "code": "rules",
+  "cite": "66-14",
+  "citation": "35 RCNY § 66-14",
+  "file": "title-35/chapter-66/66-14.json",
+  "heading": "Business Requirements – Change in Business Ownership or Application Information.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "66",
+      "heading": "Licensing and Rules for Technology System Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Approval for Transfer of Ownership. A Technology System Provider Licensee must not make any change in the officers, directors, members, partners or general partners or transfer any ownership interest in the Technology System Provider, if such transfer would result in a new principal shareholder, without the prior consent of the Commission. This prohibition includes the transfer of any ownership interest and any agreement to transfer an ownership interest in the future."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-14(a)",
+          "Penalty: $1,000 - $5,000 fine and suspension until consent of Commission is obtained or change in business ownership is withdrawn, or revocation",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Approval for Change to Application Information. A Technology System Provider Licensee must obtain the Commission's approval before making any change in the location of its business premises where it interacts with customers, the location of its facility where installation and/or repairs of Systems are performed, mailing address, corporate name, trade name, or any other material deviation from the description of the Technology System Provider as stated in the original or renewal application."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-14(b)",
+          "Penalty: $500 - $1,000 fine",
+          "Appearance REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-06-16",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      }
+    ],
+    "note": "(Added City Record 5/17/2018, eff. 6/16/2018)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "66-14"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-106509.xml",
+    "record_id": "0-0-0-106731",
+    "sequence": 85190,
+    "version": "848"
+  }
+}

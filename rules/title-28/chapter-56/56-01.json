@@ -1,0 +1,67 @@
+{
+  "id": "rules/28/56-01",
+  "code": "rules",
+  "cite": "56-01",
+  "citation": "28 RCNY § 56-01",
+  "file": "title-28/chapter-56/56-01.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "56",
+      "heading": "Internet Capable Temperature Reporting Devices"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For purposes of this chapter, the following terms have the following meanings:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Heat Season. Heat season means the period of time beginning on October first of one year, and ending on May 31st of the following year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Internet Capable Temperature Reporting Device. Internet Capable Temperature Reporting Device means a device that is capable of measuring the indoor air temperature not less than once per hour and recording such temperature, along with the date and time of such reading, for a period of time not less than the immediately preceding 90 days. Such device must be capable of making such information available through an ordinary internet connection or through other means when no such connection is present. Such information must be accessible to property owners and any tenant of the unit in which such device is placed."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-09-25",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-08-26",
+        "effective": "2020-09-25"
+      }
+    ],
+    "note": "(Added City Record 8/26/2020, eff. 9/25/2020)"
+  },
+  "source": {
+    "file": "0-0-0-98186.xml",
+    "record_id": "0-0-0-127063",
+    "sequence": 68319,
+    "version": "1757"
+  }
+}

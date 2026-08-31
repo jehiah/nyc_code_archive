@@ -1,0 +1,91 @@
+{
+  "id": "administrative-code/18-149",
+  "code": "administrative code",
+  "cite": "18-149",
+  "citation": "NYC Admin. Code § 18-149",
+  "file": "title-18/chapter-1/18-149.json",
+  "heading": "Discounted recreation center fees.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "18",
+      "heading": "Parks"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Parks and Recreation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Annual membership fees for each recreation center under the jurisdiction of the department shall be reduced for persons 62 years of age or older, veterans and persons with disabilities. Such reduced fees shall be no greater than 25 percent of the highest annual membership fee charged at such recreation center."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Annual membership for each recreation center under the jurisdiction of the department shall be free for persons between 18 and 24 years of age."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2016,
+      "number": 18,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 103,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-09-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2016,
+          "number": 18,
+          "state": false
+        },
+        "date": "2016-02-19",
+        "effective": "2016-06-18"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2017,
+          "number": 133,
+          "state": false
+        },
+        "date": "2017-08-08",
+        "effective": "2018-08-08"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 103,
+          "state": false
+        },
+        "date": "2023-07-23",
+        "effective": "2023-09-21"
+      }
+    ],
+    "note": "(L.L. 2016/018, 2/19/2016, eff. 6/18/2016; Am. L.L. 2017/133, 8/8/2017, eff. 8/8/2018; Am. L.L. 2023/103, 7/23/2023, eff. 9/21/2023)"
+  },
+  "source": {
+    "file": "0-0-0-29901.xml",
+    "record_id": "0-0-0-128850",
+    "sequence": 36965,
+    "version": "514"
+  }
+}

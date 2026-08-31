@@ -1,0 +1,292 @@
+{
+  "id": "administrative-code/1705.3",
+  "code": "administrative code",
+  "cite": "1705.3",
+  "citation": "NYC Admin. Code § 1705.3",
+  "file": "title-28/chapter-7/article-701/subarticle-17/section-bc-1705/1705.3.json",
+  "heading": "Concrete construction.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "17",
+      "heading": "Special Inspections and Tests"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1705",
+      "heading": "Required Special Inspections and Tests"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The special inspections and verifications for concrete construction shall be as required by this section and Table 1705.3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Special inspection shall not be required when specifically indicated as not required on the approved construction documents for:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.1. Nonstructural concrete slabs supported directly on the ground, including prestressed slabs on grade, where the effective prestress in the concrete is less than 150 psi (1.03 Mpa)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.2. Concrete foundation(s) for lightweight fences and recreational equipment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.3. Concrete patios, site furnishings, garden walls, driveways, sidewalks and similar construction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Testing required by Table 1705.3, Item 6, may be waived by the registered design professional who prepared the approved structural construction documents when such waiver is specifically indicated on such construction document in the following cases:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.1. Where the total concrete placement on a given project is less than 50 cubic yards (38.2 m 3 )"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.2. Isolated spread concrete footings of R-3 buildings three stories or less above grade plane that are fully supported on earth or rock."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.3. Continuous concrete footings supporting walls of R-3 buildings three stories or less above grade plane that are fully supported on earth or rock where the structural design of the footing is based on a specified compressive strength, f ' c , no greater than 2,500 pounds per square inch (psi) (17.2 Mpa), and the compressive strength used in the footing construction is at least 4,000 psi (27.6 Mpa)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1705.3 Required Special Inspections and Tests of Concrete Construction"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type",
+          "Continuous Special Inspection",
+          "Periodic Special Inspection",
+          "Referenced Standard",
+          "BC Reference",
+          "Concrete Special Inspector (Cast-In-Place, Precast, & Prestressed)",
+          "Licensed Concrete Testing Laboratory"
+        ],
+        [
+          "1. Inspect reinforcement, including prestressing tendons and verify placement.",
+          "—",
+          "X",
+          "ACI 318: 3.5, 7.1 - 7.7",
+          "1903.6, 1907.1, 1907.7, 1911.4",
+          "X",
+          ""
+        ],
+        [
+          "2. Inspection of reinforcing steel welding in accordance with Table 1705.2, Item 5b.",
+          "—",
+          "—",
+          "AWS D1.4 ACI 318: 3.5.2",
+          "1903.6.2",
+          "",
+          ""
+        ],
+        [
+          "3. Inspect anchors cast in concrete.",
+          "X",
+          "—",
+          "ACI 318: 17.8.2",
+          "1901.3",
+          "X",
+          ""
+        ],
+        [
+          "4. Inspect anchors post-installed in hardened concrete members. c",
+          "",
+          "",
+          "ACI 318: 17.8",
+          "",
+          "X",
+          ""
+        ],
+        [
+          "a. Adhesive anchors installed in horizontally or upwardly inclined orientations to resist sustained tension loads.",
+          "X",
+          ""
+        ],
+        [
+          "b. Mechanical anchors and adhesive anchors not defined in 4a.",
+          "",
+          "X"
+        ],
+        [
+          "5. Verifying use of required design mix.",
+          "—",
+          "—",
+          "ACI 318: Ch. 4, 5.2-5.4",
+          "1904, 1905.2 - 1905.4, 1911.3",
+          "",
+          "X"
+        ],
+        [
+          "6. Prior to concrete placement, fabricate specimens for strength tests, perform slump and air content tests, and determine the temperature of the concrete. Determine water content when required.",
+          "—",
+          "—",
+          "ASTM C 172 ASTM C 31 ACI 318: 5.6, 5.8 (Notes a, b)",
+          "1905.6, 1911.10",
+          "",
+          "X"
+        ],
+        [
+          "7.a. Inspect concrete and shotcrete placement for proper application techniques.",
+          "X",
+          "—",
+          "ACI 318: 5.9, 5.10",
+          "1905.9, 1905.10, 1911.6, 1911.7, 1911.8",
+          "X",
+          ""
+        ],
+        [
+          "b. For concrete pumped through a placement boom: Following the lubrication of the concrete placement boom and prior to Contractor's commencement of the concrete pour, observe and document as part of the special inspection of the concrete placement whether the material exiting the hose is concrete exhibiting a uniform matrix of aggregate."
+        ],
+        [
+          "8. Verify maintenance of specified curing temperature and techniques. Monitoring of in-place temperatures per thermal protection plan when required.",
+          "—",
+          "X",
+          "ACI 318: 5.11-5.13",
+          "1905.11, 1905.13, 1911.9",
+          "X",
+          ""
+        ],
+        [
+          "9. Inspect prestressed concrete for:",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "a. Application of prestressing forces; and",
+          "X",
+          "—",
+          "ACI 318: 18.20 ACI 318: 18.18.4",
+          "—",
+          "X",
+          ""
+        ],
+        [
+          "b. Grouting of bonded prestressing tendons.",
+          "X"
+        ],
+        [
+          "10. Inspect erection of precast concrete members.",
+          "—",
+          "X",
+          "ACI 318: Ch. 16",
+          "—",
+          "X",
+          ""
+        ],
+        [
+          "11. Verify in-situ concrete strength, prior to stressing of tendons in post-tensioned concrete and prior to removal of shores and forms from beams and structural slabs.",
+          "—",
+          "X",
+          "ACI 318: 6.2",
+          "1906.2",
+          "—",
+          "X"
+        ],
+        [
+          "12. Inspect formwork for shape, location, and dimensions of the concrete member being formed.",
+          "—",
+          "X",
+          "ACI 318: 6.1.1",
+          "1906.2",
+          "X",
+          ""
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Standard sampling rate shall be in accordance with Section 1905.6.2."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Four-inch by 8-inch cylinders may be accepted in lieu of 6-inch by 12-inch cylinders at the option of the engineer of record."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Specific requirements for special inspection shall be included in the research report for the anchor issued by an approved source in accordance with 17.8.2 in ACI 318, or other qualification procedures. Where specific requirements are not provided, special inspection requirements shall be specified by the registered design professional and shall be approved by the commissioner prior to the commencement of the work."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-178293",
+    "sequence": 99960,
+    "version": "1254"
+  }
+}

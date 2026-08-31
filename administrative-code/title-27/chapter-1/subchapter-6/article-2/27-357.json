@@ -1,0 +1,378 @@
+{
+  "id": "administrative-code/27-357",
+  "code": "administrative code",
+  "cite": "27-357",
+  "citation": "NYC Admin. Code § 27-357",
+  "file": "title-27/chapter-1/subchapter-6/article-2/27-357.json",
+  "heading": "Exit requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "6",
+      "heading": "Means of Egress"
+    },
+    {
+      "level": "article",
+      "designator": "2",
+      "heading": "Determination of Exit Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The determination of exit requirements for a building shall be based upon the occupancy group classification of the building, the number of occupants, the floor area, the travel distance to an exit, and the capacity of the exits, as provided in table 6-1 and herein. Every floor of a building shall be provided with exit facilities for its occupant load. The occupant loads of floors shall not be cumulative for the purpose of designing vertical exits, except where one floor is used by another as a means of egress. Vertical exits provided from any floor above grade may serve simultaneously all floors above grade, and vertical exits provided from any floor below grade may serve simultaneously all floors below grade."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Mixed occupancy. When a building is classified in more than one occupancy group in accordance with the provisions of section 27-239 of article two of subchapter three of this chapter, the exit requirements for the entire building shall be determined on the basis of the occupancy group having the strictest exit requirements, or the exit requirements for each building section shall be determined separately."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Incidental occupancies. When a building contains incidental occupancies classified in occupancy groups other than that under which the building is classified, the exit requirements for the floor on which such occupancies occur shall be based upon those of the occupancy group under which the building is classified; but the access and exit requirements for the incidental occupancy shall be based upon the occupancy group classification of the incidental occupancy."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Multiple occupancy or use. Where a building, floor, or space is used for multiple purposes involving different activities at different times, that occupancy involving the greatest number of occupants shall be used in determining the exit requirements."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "Building access. All buildings classified in other than occupancy groups A, mechanical and electrical equipment rooms and boiler and furnace rooms of D-2 or J-3 shall have at least one primary entrance accessible to and usable by individuals who use wheelchairs. Such entrance shall provide access to a level that makes elevators available in buildings where elevators are provided. Where ramps are used to comply with this requirement, they shall have a slope not greater than one in twelve and shall otherwise conform to the provisions of section 27-377 and reference standard RS 4-6."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The commissioner may waive the requirements of this section in the alteration of buildings existing on the effective date of this code in accordance with section 27-292.6 of this code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 6-1. Determination of Exit and Access Requirements"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Occupancy Group of Building or Space",
+          "Group Designation",
+          "Maximum Travel Distance (ft.) a",
+          "Capacity Number of Persons per Unit of Width",
+          "Corridors i"
+        ],
+        [],
+        [
+          "Unsprinklered",
+          "Sprinklered",
+          "Door Openings m",
+          "Stairs, Escalators k",
+          "Ramps, b Corridors, Exit Passageways, J Horizont. Exits",
+          "Min. Width (in.)",
+          "Max. Dead End h (length in ft.)"
+        ],
+        [
+          "To Outdoors at Grade",
+          "All Other Exit and Corridor Doors"
+        ],
+        [
+          "High Hazard",
+          "A",
+          "N.P.",
+          "150",
+          "50",
+          "40",
+          "30",
+          "50",
+          "36",
+          "N.P."
+        ],
+        [
+          "Storage",
+          "B-1 c",
+          "100",
+          "150",
+          "75",
+          "60",
+          "45",
+          "75",
+          "36",
+          "50"
+        ],
+        [
+          "B-2 c",
+          "125",
+          "175",
+          "75",
+          "60",
+          "45",
+          "75",
+          "36",
+          "N.R."
+        ],
+        [
+          "Mercantile",
+          "C",
+          "150",
+          "200",
+          "100",
+          "80",
+          "60",
+          "100",
+          "36",
+          "50"
+        ],
+        [
+          "Industrial",
+          "D-1",
+          "125",
+          "175",
+          "100",
+          "80",
+          "60",
+          "100",
+          "44",
+          "50"
+        ],
+        [
+          "D-2",
+          "150",
+          "200",
+          "100",
+          "80",
+          "60",
+          "100",
+          "44",
+          "50"
+        ],
+        [
+          "Business",
+          "E",
+          "200",
+          "300",
+          "100",
+          "80",
+          "60",
+          "100",
+          "44",
+          "50"
+        ],
+        [
+          "Assembly*",
+          "F",
+          "150",
+          "200",
+          "100",
+          "80",
+          "60",
+          "100",
+          "44",
+          "30"
+        ],
+        [
+          "Educational",
+          "G",
+          "150",
+          "200",
+          "100",
+          "80",
+          "60",
+          "100",
+          "66 e",
+          "30 d"
+        ],
+        [
+          "Institutional",
+          "H-1",
+          "125",
+          "175",
+          "50",
+          "40",
+          "30",
+          "50",
+          "36",
+          "40"
+        ],
+        [
+          "H-2",
+          "125",
+          "175",
+          "30",
+          "30",
+          "15",
+          "30",
+          "96 f",
+          "30 g"
+        ],
+        [
+          "Residential",
+          "J-1",
+          "150",
+          "200",
+          "50",
+          "40",
+          "30",
+          "50",
+          "36",
+          "40"
+        ],
+        [
+          "J-2",
+          "150",
+          "200",
+          "50",
+          "40",
+          "30",
+          "50",
+          "36",
+          "40"
+        ],
+        [
+          "J-3",
+          "N.R.",
+          "N.R.",
+          "N.R.",
+          "N.R.",
+          "N.R.",
+          "N.R.",
+          "N.R.",
+          "N.R."
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "N.P. – Not permitted. N.R. – No requirements (except as provided in section 27-375). * See Table 8-1 for exit and access requirements applying to places of assembly."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Notes for Table 6-1:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "a For method of measurement see subdivision (c) of section 27-360 of this article."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b Reduce listed capacity of ramps by twenty-five percent when slope exceeds 1 in 10."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "c Except for public garages. (See article ten of subchapter seven of this chapter.)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d There shall not be more than one classroom on each side of a corridor between an exit and the end of the corridor (dead end)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "e Applies to corridors serving classrooms. Other corridors shall have a minimum width of forty-four inches."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "f Applies to corridors serving patients. Other corridors shall have a minimum width of forty-four inches."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "g There shall be no patient bedrooms between an exit and the end of the corridor (dead end)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "h See subdivision (d) of section 27-369 of article five of this subchapter for permissible increase."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "i See section 27-369 of article five of this subchapter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "j See section 27-370 of article five of this subchapter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "k See section 27-378 of article five of this subchapter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "m Where a door opening is divided by mullions into two or more door openings, each such opening shall be measured separately in computing the number of units of exit width."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1987/058."
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-239"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-377"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-292.6"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-375"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-360"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-369"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-370"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-378"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-49407",
+    "sequence": 63646,
+    "version": "3"
+  }
+}

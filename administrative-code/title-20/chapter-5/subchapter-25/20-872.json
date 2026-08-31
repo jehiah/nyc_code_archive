@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/20-872",
+  "code": "administrative code",
+  "cite": "20-872",
+  "citation": "NYC Admin. Code § 20-872",
+  "file": "title-20/chapter-5/subchapter-25/20-872.json",
+  "heading": "Penalties.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "20",
+      "heading": "Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Unfair Trade Practices"
+    },
+    {
+      "level": "subchapter",
+      "designator": "25",
+      "heading": "Automated Employment Decision Tools"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Any person that violates any provision of this subchapter or any rule promulgated pursuant to this subchapter is liable for a civil penalty of not more than $500 for a first violation and each additional violation occurring on the same day as the first violation, and not less than $500 nor more than $1,500 for each subsequent violation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Each day on which an automated employment decision tool is used in violation of this section shall give rise to a separate violation of subdivision a of section 20-871."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Failure to provide any notice to a candidate or an employee in violation of paragraphs 1, 2 or 3 of subdivision b of section 20-871 shall constitute a separate violation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "A proceeding to recover any civil penalty authorized by this subchapter is returnable to any tribunal established within the office of administrative trials and hearings or within any agency of the city designated to conduct such proceedings."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2021,
+      "number": 144,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-01-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 144,
+          "state": false
+        },
+        "date": "2021-12-11",
+        "effective": "2023-01-01"
+      }
+    ],
+    "note": "(L.L. 2021/144, 12/11/2021, eff. 1/1/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-871"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-234799.xml",
+    "record_id": "0-0-0-135842",
+    "sequence": 44942,
+    "version": "1068"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "rules/48/3-119",
+  "code": "rules",
+  "cite": "3-119",
+  "citation": "48 RCNY § 3-119",
+  "file": "title-48/chapter-3/subchapter-g/3-119.json",
+  "heading": "Public Safety Graffiti Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "48",
+      "heading": "Office of Administrative Trials and Hearings (OATH)"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Rules of Practice Applicable to Proceedings Brought Before the Environmental Control Board Pursuant to Section 1049-a of the New York City Charter and Provisions of the New York City Administrative Code or New York State Law"
+    },
+    {
+      "level": "subchapter",
+      "designator": "G",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "PUBLIC SAFETY GRAFFITI PENALTY SCHEDULE"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The following citations are to the NYC Administrative Code. Pursuant to 48 RCNY § 3-81(b), a late admit fee of $30.00 will be added to all the below listed penalties for a failure to submit a payment by mail, as per 48 RCNY § 3-32, within 30 days of the mailing date of the default order issued against respondent."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Section/Rule",
+          "Description",
+          "Penalty",
+          "Default"
+        ],
+        [
+          "Admin. Code § 10-117(a)",
+          "Unlawful defacement of property by graffiti (except with stickers or decals)",
+          "$100",
+          "$500"
+        ],
+        [
+          "Admin. Code § 10-117(b)",
+          "Unlawful possession of aerosol spray paint can/indelible marker",
+          "$100",
+          "$500"
+        ],
+        [
+          "Admin. Code § 10-117(c)",
+          "Offer/sale of aerosol spray paint can/indelible marker to minor",
+          "$100",
+          "$500"
+        ],
+        [
+          "Admin. Code § 10-117(d)",
+          "Unlawful display of aerosol spray paint can/indelible marker",
+          "$100",
+          "$500"
+        ],
+        [
+          "Admin. Code § 29-109.2.4",
+          "Use or discharge of fireworks without permit",
+          "$750",
+          "$750"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-11-14",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-15",
+        "effective": "2021-11-14"
+      }
+    ],
+    "note": "(Amended City Record 10/15/2021, eff. 11/14/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "10-117"
+    },
+    {
+      "code": "administrative code",
+      "cite": "29-109.2.4"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-83579.xml",
+    "record_id": "0-0-0-83773",
+    "sequence": 99232,
+    "version": "1412"
+  }
+}

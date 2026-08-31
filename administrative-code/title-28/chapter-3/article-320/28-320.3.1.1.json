@@ -1,0 +1,145 @@
+{
+  "id": "administrative-code/28-320.3.1.1",
+  "code": "administrative code",
+  "cite": "28-320.3.1.1",
+  "citation": "NYC Admin. Code § 28-320.3.1.1",
+  "file": "title-28/chapter-3/article-320/28-320.3.1.1.json",
+  "heading": "Greenhouse gas coefficient of energy consumption for calendar years 2024 through 2029.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Maintenance of Buildings"
+    },
+    {
+      "level": "article",
+      "designator": "320",
+      "heading": "Building Energy and Emissions Limits"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The annual building emissions of a covered building in accordance with this section, greenhouse gas emissions shall be calculated as follows for calendar years 2024 through 2029:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Utility electricity consumed on the premises of a covered building that is delivered to the building via the electric grid shall be calculated as generating 0.000288962 tCO 2 e per kilowatt hour or, at the owner's option, shall be calculated based on time of use in accordance with referenced emissions factors promulgated by rules of the department. The department, in consultation with the office of long-term planning and sustainability, shall promulgate rules governing the calculation of greenhouse gas emissions for campus-style electric systems that share on-site generation but make use of the utility distribution system and for buildings that are not connected to the utility distribution system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Natural gas combusted on the premises of a covered building shall be calculated as generating 0.00005311 tCO 2 e per kbtu."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3. #2 fuel oil combusted on the premises of a covered building shall be calculated as generating 0.00007421 tCO 2 e per kbtu."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "4. #4 fuel oil combusted on the premises of a covered building shall be calculated as generating 0.00007529 tCO 2 e per kbtu."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "District steam consumed on the premises of a covered building shall be calculated as generating 0.00004493 tCO 2 e per kbtu."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The amount of greenhouse gas emissions attributable to natural gas powered fuel cells shall be credited compared to the electricity grid marginal emissions factor that will be determined by the commissioner and promulgated into rules of the department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Natural gas powered fuel cells that commence operation prior to the later of January 1, 2023 or the promulgation of such rules, shall be credited compared to the electricity grid marginal emissions factor published in the most recent New York state energy research and development authority renewable energy standard program impact evaluation and clean energy standard triennial review, or a successor to such report issued by the New York state energy research and development authority."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "The amount of greenhouse gas emissions attributable to other energy sources, including but not limited to distributed energy resources, shall be determined by the commissioner and promulgated into rules of the department."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2019,
+      "number": 97,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 97,
+          "state": false
+        },
+        "date": "2019-05-19",
+        "effective": "2019-11-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 147,
+          "state": false
+        },
+        "date": "2019-07-27",
+        "effective": "2019-11-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2020,
+          "number": 95,
+          "state": false
+        },
+        "date": "2020-09-27",
+        "effective": "2020-09-27"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(L.L. 2019/097, 5/19/2019, eff. 11/15/2019; Am. L.L. 2019/147, 7/27/2019, eff. 11/15/2019; Am. L.L. 2020/095, 9/27/2020, eff. 9/27/2020; Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "source": {
+    "file": "0-0-0-231478.xml",
+    "record_id": "0-0-0-224091",
+    "sequence": 79949,
+    "version": "1829"
+  }
+}

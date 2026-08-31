@@ -1,0 +1,133 @@
+{
+  "id": "rules/24/175.62",
+  "code": "rules",
+  "cite": "175.62",
+  "citation": "24 RCNY § 175.62",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-b/part-175/subpart-ii/175.62.json",
+  "heading": "Therapeutic Radiation Machines – Quality Assurance Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "B",
+      "heading": "Control of Environment"
+    },
+    {
+      "level": "part",
+      "designator": "175",
+      "heading": "Radiation Control*"
+    },
+    {
+      "level": "subpart",
+      "designator": "II",
+      "heading": "Radiation Equipment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Each registrant or applicant subject to the requirements of 24 RCNY Health Code §§ 175.64, 175.65 or 175.69 must develop, implement and maintain a quality assurance program to provide assurance that radiation will be administered as directed by the authorized user."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The quality assurance program must include all of the policies and procedures listed in 24 RCNY Health Code § 175.108(c). In addition, the written directive described in 24 RCNY Health Code § 175.108(c)(2)(ii) must contain the patient or human research subject's name, the type and energy of the beam, the total dose, dose per fraction, treatment site and number of fractions. The registrant must retain a copy of the written directive for 3 years."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Each registrant must adopt and maintain a radiation treatment planning manual prepared by a QMP. The manual must include the calculation methods and formulas to be used at the facility. The treatment planning manual shall be part of the registrant's quality assurance program required by subdivision (a) of this section. The radiation treatment manual must be included in training given pursuant to 24 RCNY Health Code § 175.11(c) to facility staff who will participate in treatment planning. Each registrant must ensure that a QMP reviews and approves the treatment planning manual at least annually."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Accreditation in radiation oncology (except superficial therapeutic x-ray units)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Each registrant must have an active application with, or be accredited in radiation oncology by the American College of Radiology or the American College of Radiation Oncology or the American Society for Radiation Oncology or another accrediting organization that is equivalent as determined by the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The registrant must maintain a record of accreditation, including a copy of the application, all supplemental application information and all correspondence transmitted between the accrediting body and the registrant or licensee. Records must be maintained for at least 6 years."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "A certified registrant must make a record of, but not report, a therapeutic radiation dose when errors in computation, calibration, time of exposure, treatment geometry or equipment malfunction result in a calculated total treatment dose differing from the final prescribed total treatment dose ordered by more than 10 percent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "A certified registrant must report any event resulting from intervention of a patient or human research subject in which the administration of radiation results or will result in unintended permanent functional damage to an organ or a physiological system, as determined by a physician."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-05-24",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-04-24",
+        "effective": "2019-05-24"
+      }
+    ],
+    "note": "(Added City Record 4/24/2019, eff. 5/24/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "175.64"
+    },
+    {
+      "code": "rules",
+      "cite": "175.65"
+    },
+    {
+      "code": "rules",
+      "cite": "175.69"
+    },
+    {
+      "code": "rules",
+      "cite": "175.108"
+    },
+    {
+      "code": "rules",
+      "cite": "175.11"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-117857",
+    "sequence": 60020,
+    "version": "1949"
+  }
+}

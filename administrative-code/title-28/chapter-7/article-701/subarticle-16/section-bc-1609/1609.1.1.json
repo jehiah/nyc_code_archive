@@ -1,0 +1,95 @@
+{
+  "id": "administrative-code/1609.1.1",
+  "code": "administrative code",
+  "cite": "1609.1.1",
+  "citation": "NYC Admin. Code § 1609.1.1",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1609/1609.1.1.json",
+  "heading": "Determination of wind loads.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1609",
+      "heading": "Wind Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Wind loads on every building or structure shall be determined in accordance with Chapters 26 to 31 of ASCE 7. The type of opening protection required, the basic design wind speed, V, and the exposure category for a site is permitted to be determined in accordance with Section 1609. Wind shall be assumed to come from any horizontal direction and wind pressures shall be assumed to act normal to the surface considered."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Subject to the limitations of Section 1609.1.1.1, the provisions of ICC 600 shall be permitted for applicable Group R-2 and R-3 buildings."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Subject to the limitations of Section 1609.1.1.1, residential structures using the provisions of AWC WFCM."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Subject to the limitations of Section 1609.1.1.1, residential structures using the provisions of AISI S230."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Designs using NAAMM FP 1001."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Designs using TIA-222 for antenna-supporting structures and antennas."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Wind tunnel tests in accordance with ASCE 49 and Sections 31.4 and 31.5 of ASCE 7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The wind speeds in Section 1609.3 are basic design wind speeds, V, and shall be converted in accordance with Section 1609.3.1 to allowable stress design wind speeds, V asd , when the provisions of the standards referenced in Exceptions 4 and 5 are used."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177565",
+    "sequence": 99224,
+    "version": "1254"
+  }
+}

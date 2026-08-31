@@ -1,0 +1,82 @@
+{
+  "id": "rules/53/4-02",
+  "code": "rules",
+  "cite": "4-02",
+  "citation": "53 RCNY § 4-02",
+  "file": "title-53/chapter-4/4-02.json",
+  "heading": "Retention of Annual Disclosure Reports.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "53",
+      "heading": "Conflicts of Interest Board"
+    },
+    {
+      "level": "chapter",
+      "designator": "4",
+      "heading": "Annual Disclosure"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For the purposes of Administrative Code § 12-110(f), the Board will retain each annual disclosure report filed with the Board for six years after the close of the calendar year to which such report relates."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The Board will retain an annual disclosure report beyond the six-year retention period at the request of the Department of Investigation or any governmental unit, or component thereof, that performs as one of its principal functions any activity pertaining to law enforcement. Such request must be made in writing and received by the Board no later than 10 calendar days prior to the expiration of the six-year retention period. The Board will retain the report only for the additional time necessary or for the law enforcement matter identified in the request to be concluded."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-11-06",
+    "events": [
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-12-21",
+        "effective": "2019-01-20"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-10-07",
+        "effective": "2020-11-06"
+      }
+    ],
+    "note": "(Renumbered from former 53 RCNY § 1-10, City Record 12/21/2018, eff. 1/20/2019; amended City Record 10/7/2020, eff. 11/6/2020)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "12-110"
+    },
+    {
+      "code": "rules",
+      "cite": "1-10"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-113851.xml",
+    "record_id": "0-0-0-113878",
+    "sequence": 102967,
+    "version": "1901"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "administrative-code/607.2.1.2",
+  "code": "administrative code",
+  "cite": "607.2.1.2",
+  "citation": "NYC Admin. Code § 607.2.1.2",
+  "file": "title-28/chapter-6/article-601/subarticle-6/section-pc-607/607.2.1.2.json",
+  "heading": "Demand recirculation controls for distribution systems.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "6",
+      "heading": "Water Supply and Distribution"
+    },
+    {
+      "level": "section",
+      "designator": "PC 607",
+      "heading": "Hot Water Supply System"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A water distribution system having one or more recirculation pumps that pump water from a heated water supply pipe back to the heated water source through a cold water supply pipe shall be a demand recirculation water system. Pumps shall have controls that comply with both of the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The control shall start the pump upon receiving a signal from the action of a user of a fixture or appliance, sensing the presence of a user of a fixture, or sensing the flow of hot or tempered water to a fixture fitting or appliance."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The control shall limit the temperature of the water entering the cold water piping to 104°F (40°C)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-162212",
+    "sequence": 83664,
+    "version": "1254"
+  }
+}

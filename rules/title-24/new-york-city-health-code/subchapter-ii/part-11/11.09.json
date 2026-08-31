@@ -1,0 +1,111 @@
+{
+  "id": "rules/24/11.09",
+  "code": "rules",
+  "cite": "11.09",
+  "citation": "24 RCNY § 11.09",
+  "file": "title-24/new-york-city-health-code/subchapter-ii/part-11/11.09.json",
+  "heading": "Blood Lead Reporting and Children's Blood Lead Registry.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "II",
+      "heading": "Control of Disease"
+    },
+    {
+      "level": "part",
+      "designator": "11",
+      "heading": "Reportable Diseases and Conditions"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "In addition to the reports of blood lead levels made pursuant to 24 RCNY Health Code § 11.03, results of blood lead analyses that are less than three and a half micrograms per deciliter for any resident of the City of New York shall be reported as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Except as provided in Paragraph (2), clinical laboratories shall report blood lead test results that are less than three and a half micrograms per deciliter to the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A clinical laboratory that reports blood lead test results less than three and a half micrograms per deciliter electronically to the New York State Department of Health shall not be required to make any additional report to the Department of such test results."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A person or entity who orders or performs blood lead tests but does not submit the specimen to a clinical laboratory for analysis shall report results of less than three and a half micrograms per deciliter to the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Results required to be reported pursuant to this section shall be submitted to the Department in an electronic transmission format acceptable to the Department or in writing via facsimile or by mail, within five (5) business days after such results are known by such person or entity. Reports required pursuant to this section shall contain all the information required by the Department for the protection of public health, and shall be made on forms furnished by the Department or shall contain all the information required by such forms."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Children's blood lead registry. All records of blood lead tests created or received by the Department pursuant to 24 RCNY Health Code § 11.03 and this section for children shall be maintained in a registry in accordance with and subject to the limitations on disclosure of 24 RCNY Health Code § 11.11(d)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-12-04",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-06-19",
+        "effective": "2019-07-19"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-11-04",
+        "effective": "2022-12-04"
+      }
+    ],
+    "note": "(Amended City Record 6/19/2019, eff. 7/19/2019; amended City Record 11/4/2022, eff. 12/4/2022)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "11.03"
+    },
+    {
+      "code": "rules",
+      "cite": "11.11"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-44273",
+    "sequence": 53921,
+    "version": "3"
+  }
+}

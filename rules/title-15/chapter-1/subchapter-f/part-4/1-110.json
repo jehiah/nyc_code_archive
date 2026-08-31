@@ -1,0 +1,93 @@
+{
+  "id": "rules/15/1-110",
+  "code": "rules",
+  "cite": "1-110",
+  "citation": "15 RCNY § 1-110",
+  "file": "title-15/chapter-1/subchapter-f/part-4/1-110.json",
+  "heading": "Controlled Demolition with Asbestos in Place.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Asbestos Control Program"
+    },
+    {
+      "level": "subchapter",
+      "designator": "F",
+      "heading": "Asbestos Project Procedures"
+    },
+    {
+      "level": "part",
+      "designator": "4",
+      "heading": "Abatement Procedures"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A building or structure may be demolished with asbestos in place only if the building is in imminent danger of collapse as set forth in § 28-215.1 of Title 28 of the Administrative Code and/or 56 NYCRR 11.5(c)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A condemnation order or declaration issued by the Department of Buildings (DOB) or a signed and sealed condemnation letter from the Owner's registered design professional which has been acknowledged by the Department of Buildings (DOB) must be submitted to the DEP through the ARTS E-File system. A site-specific scope of work identifying the steps to control asbestos emissions during the controlled demolition must be submitted and approved by DEP prior to the commencement of work. The contractor must comply with all procedures set forth in the approved scope of work document. Any variation from the approved scope of work must be approved in advance by DEP."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The demolition shall be performed in accordance with § 28-215.1 of Title 28 of the Administrative Code and/or 56 NYCRR 11.5(c)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-02-14",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-04-28",
+        "effective": "2022-05-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-01-15",
+        "effective": "2025-02-14"
+      }
+    ],
+    "note": "(Amended City Record 4/28/2022, eff. 5/28/2022; amended City Record 1/15/2025, eff. 2/14/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-215.1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-23189.xml",
+    "record_id": "0-0-0-24042",
+    "sequence": 28224,
+    "version": "1313"
+  }
+}

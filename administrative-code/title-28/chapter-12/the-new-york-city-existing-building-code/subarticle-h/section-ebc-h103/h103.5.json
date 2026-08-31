@@ -1,0 +1,225 @@
+{
+  "id": "administrative-code/H103.5",
+  "code": "administrative code",
+  "cite": "H103.5",
+  "citation": "NYC Admin. Code § H103.5",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-h/section-ebc-h103/h103.5.json",
+  "heading": "Masonry.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "H",
+      "heading": "In-Place Material, Component Properties, and Archaic Structural Systems"
+    },
+    {
+      "level": "section",
+      "designator": "EBC H103",
+      "heading": "Historic Material Properties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For brick and block walls, the maximum allowable working stress in compression indicated below may be interpreted as 0.25 × f''m for use with the New York City Building Code and its reference standard TMS 402."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table H103.5 Maximum Allowable Working Stress on Undamaged Solid Brick Masonry Walls (Full Mortar Joints) (psi)"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Year",
+          "Conditions for use",
+          "Mortar",
+          "Compression",
+          "Flexural Tension perpendicular to bed joints (Note 3)"
+        ],
+        [
+          "Pre 1900",
+          "",
+          "Lime",
+          "100",
+          "0"
+        ],
+        [
+          "Pre 1900",
+          "Probed as per note 1",
+          "cement-lime",
+          "150",
+          "5"
+        ],
+        [
+          "Pre-1900",
+          "See note 2",
+          "Natural or Portland cement",
+          "200",
+          "5"
+        ],
+        [
+          "Post 1900",
+          "",
+          "Lime",
+          "110",
+          "5"
+        ],
+        [
+          "1900 -1938",
+          "",
+          "Cement-lime",
+          "160",
+          "15"
+        ],
+        [
+          "Post 1938",
+          "",
+          "Cement-lime",
+          "250",
+          "15"
+        ],
+        [
+          "1900 -1938",
+          "",
+          "Cement",
+          "250",
+          "25"
+        ],
+        [
+          "Post 1938",
+          "",
+          "Cement",
+          "325",
+          "25"
+        ],
+        [
+          ""
+        ],
+        [
+          "Maximum Allowable Working Stress on Undamaged Hollow Walls of Solid Brick Masonry Walls (full mortar joints) (psi)"
+        ],
+        [
+          "Post 1938",
+          "",
+          "Cement",
+          "150",
+          "25"
+        ],
+        [
+          "Cement-lime",
+          "125",
+          "15"
+        ],
+        [
+          "Lime",
+          "50",
+          "15"
+        ],
+        [
+          "Note 1",
+          "Cement particles visually observed in mortar by removing a brick (2 locations) and documented in condition survey."
+        ],
+        [
+          "Note 2",
+          "See Section H101.2 for testing requirements."
+        ],
+        [
+          "Note 3",
+          "Allowable shear shall be 1.4 times the given allowable tension."
+        ],
+        [
+          ""
+        ],
+        [
+          "Maximum Allowable Working Stress on Undamaged Concrete Block Walls (full mortar joints on bedding area with hollow or solid units) on net area unless otherwise noted (psi)"
+        ],
+        [
+          "Pre 1968",
+          "",
+          "58 (stress on gross area)",
+          "5"
+        ],
+        [
+          "1968-1991",
+          "140",
+          "5"
+        ],
+        [
+          "Post 1991",
+          "250",
+          "9"
+        ],
+        [
+          ""
+        ],
+        [
+          "Maximum Allowable Working Stress on Undamaged Rubble Masonry Walls (full mortar joints) (psi)"
+        ],
+        [
+          "Any",
+          "",
+          "Lime",
+          "75",
+          "0"
+        ],
+        [
+          "Any",
+          "Cement",
+          "110",
+          "0"
+        ],
+        [
+          ""
+        ],
+        [
+          "Maximum Allowable Working Stress on Undamaged Terra Cotta Masonry Walls (full mortar joints) (psi)"
+        ],
+        [
+          "Any",
+          "Cells oriented vertically.",
+          "Cement",
+          "70 on gross area",
+          "0"
+        ],
+        [
+          "Any",
+          "Cells oriented horizontally",
+          "Cement",
+          "70 on gross area",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-244969",
+    "sequence": 129456,
+    "version": "2439"
+  }
+}

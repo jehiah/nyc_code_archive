@@ -1,0 +1,120 @@
+{
+  "id": "administrative-code/722.2.2.1",
+  "code": "administrative code",
+  "cite": "722.2.2.1",
+  "citation": "NYC Admin. Code § 722.2.2.1",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.2.2.1.json",
+  "heading": "Reinforced and prestressed floors and roofs.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The minimum thicknesses of reinforced and prestressed concrete floor or roof slabs for fire-resistance ratings of 1 hour to 4 hours are shown in Table 722.2.2.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Minimum thickness shall not be required for floors and ramps within open and enclosed parking garages constructed in accordance with Section 406."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.2.2.1 Minimum Slab Thickness (inches)"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Concrete Type",
+          "Fire-Resistance Rating (hours)"
+        ],
+        [
+          "1",
+          "1 1/2",
+          "2",
+          "3",
+          "4"
+        ],
+        [
+          "Siliceous",
+          "3.5",
+          "4.3",
+          "5",
+          "6.2",
+          "7"
+        ],
+        [
+          "Carbonate",
+          "3.2",
+          "4",
+          "4.6",
+          "5.7",
+          "6.6"
+        ],
+        [
+          "Sand- Lightweight",
+          "2.7",
+          "3.3",
+          "3.8",
+          "4.6",
+          "5.4"
+        ],
+        [
+          "Lightweight",
+          "2.5",
+          "3.1",
+          "3.6",
+          "4.4",
+          "5.1"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170352",
+    "sequence": 91912,
+    "version": "1254"
+  }
+}

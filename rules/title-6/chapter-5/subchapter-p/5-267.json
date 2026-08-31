@@ -1,0 +1,78 @@
+{
+  "id": "rules/6/5-267",
+  "code": "rules",
+  "cite": "5-267",
+  "citation": "6 RCNY § 5-267",
+  "file": "title-6/chapter-5/subchapter-p/5-267.json",
+  "heading": "Exemption.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Unfair Trade Practices"
+    },
+    {
+      "level": "subchapter",
+      "designator": "P",
+      "heading": "Pregnancy Services Centers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A pregnancy services center shall not include a facility:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "that is licensed by the state of New York or the United States government to provide medical or pharmaceutical services; or"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "where a licensed medical provider is present to directly provide or directly supervise the provision of all services defined in 6 RCNY § 5-266 that are provided at the facility."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-05-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-03-28",
+        "effective": "2016-05-27"
+      }
+    ],
+    "note": "(Added City Record 3/28/2016, eff. 5/27/2016)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "5-266"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144623.xml",
+    "record_id": "0-0-0-19999",
+    "sequence": 22838,
+    "version": "2427"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "administrative-code/2107.2.1",
+  "code": "administrative code",
+  "cite": "2107.2.1",
+  "citation": "NYC Admin. Code § 2107.2.1",
+  "file": "title-28/chapter-7/article-701/subarticle-21/section-bc-2107/2107.2.1.json",
+  "heading": "Lap splices.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "21",
+      "heading": "Masonry"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2107",
+      "heading": "Allowable Stress Design"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The minimum length of lap splices for reinforcing bars in tension or compression, l d , shall be"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "l d = 0.002d b f s (Equation 21-1)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: l d = 0.29d b f s"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "but not less than 12 inches (305 mm). In no case shall the length of the lapped splice be less than 40 bar diameters."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d b = Diameter of reinforcement, inches (mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "f s = Computed stress in reinforcement due to design loads, psi (MPa)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "In regions of moment where the design tensile stresses in the reinforcement are greater than 80 percent of the allowable steel tension stress, F s , the lap length of splices shall be increased not less than 50 percent of the minimum required length, but need not be greater than 72d b . Other equivalent means of stress transfer to accomplish the same 50 percent increase shall be permitted. Where epoxy coated bars are used, lap length shall be increased by 50 percent."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-180910",
+    "sequence": 102641,
+    "version": "1254"
+  }
+}

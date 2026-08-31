@@ -1,0 +1,99 @@
+{
+  "id": "rules/35/66-13",
+  "code": "rules",
+  "cite": "66-13",
+  "citation": "35 RCNY § 66-13",
+  "file": "title-35/chapter-66/66-13.json",
+  "heading": "Business Requirements – Mailing and Email Address.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "66",
+      "heading": "Licensing and Rules for Technology System Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Each Technology System Provider must designate and provide to the Commission the street address of its primary Technology System Provider location as its Mailing Address."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A Technology System Provider must have and provide to the Commission a working Email Address and telephone number at all times."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A Technology System Provider must report any change of Mailing Address, Email Address and telephone number to the Commission in person or by mail within ten days."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-13(a)-(c)",
+          "Fine: $100",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Any communication from the Commission is sufficient if sent to the last Mailing Address provided by the Technology System Provider."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Any communication from the Commission, except notices and summonses for which the manner of service is specified in 35 RCNY § 68-05, is sufficient if sent by email to the last Email Address provided by the Technology System Provider."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-06-16",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      }
+    ],
+    "note": "(Added City Record 5/17/2018, eff. 6/16/2018)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "66-13"
+    },
+    {
+      "code": "rules",
+      "cite": "68-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-106509.xml",
+    "record_id": "0-0-0-106722",
+    "sequence": 85182,
+    "version": "848"
+  }
+}

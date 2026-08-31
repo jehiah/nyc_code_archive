@@ -1,0 +1,95 @@
+{
+  "id": "administrative-code/722.5.2.2",
+  "code": "administrative code",
+  "cite": "722.5.2.2",
+  "citation": "NYC Admin. Code § 722.5.2.2",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.5.2.2.json",
+  "heading": "Spray-applied fire-resistant materials.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The provisions in this section apply to structural steel beams and girders protected with spray-applied fire-resistant materials. Larger or smaller beam and girder shapes shall be permitted to be substituted for beams specified in approved unrestrained or restrained fire-resistant-rated assemblies, provided that the thickness of the fire-resistant material is adjusted in accordance with the following expression:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "h 2 = {[W 1 /D 1 ) + 0.60]/[(W 2 /D 2 ) + 0.60]} h 1 (Equation 7-17)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "h = Thickness of spray-applied fire-resistant material in inches."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "W = Weight of the structural steel beam or girder in pounds per linear foot."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D = Heated perimeter of the structural steel beam or girder in inches."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Subscript 1 refers to the beam and fire-resistant material thickness in the fire-resistance-rated assembly."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Subscript 2 refers to the substitute beam or girder and the required thickness of fire-resistant material."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: The fire-resistance of structural steel beams and girders protected with intumescent or mastic fire-resistant coatings shall be determined on the basis of fire-resistance tests in accordance with Section 703.2."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170754",
+    "sequence": 92316,
+    "version": "1254"
+  }
+}

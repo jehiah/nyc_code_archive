@@ -1,0 +1,151 @@
+{
+  "id": "rules/66/18-04",
+  "code": "rules",
+  "cite": "18-04",
+  "citation": "66 RCNY § 18-04",
+  "file": "title-66/chapter-18/18-04.json",
+  "heading": "Selection Criteria.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "66",
+      "heading": "Department of Small Business Services"
+    },
+    {
+      "level": "chapter",
+      "designator": "18",
+      "heading": "Business Prep Risk Assessment and Grant Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Eligibility will be determined based on an applicant's ability to satisfy the requirements set forth in subdivision a of 66 RCNY § 18-03 as demonstrated by the documentation specified in the table in subdivision b of this section. Applicants that do not meet such requirements will be eliminated from further consideration."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "DSBS may use any of the resources or document types set forth in the table below to determine whether an applicant meets the eligibility criteria in subdivision a of 66 RCNY § 18-03. DSBS may request, and an applicant must provide, any other documentation as necessary to determine an applicant's eligibility to receive a risk assessment and grant pursuant to this chapter."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "ELIGIBILITY REQUIREMENT",
+          "DOCUMENTATION TYPE"
+        ],
+        [
+          "Applicant is an owner or a tenant of a commercial property.",
+          "If the applicant is a tenant: Infogroup's RefGovUSA database (http://www.referenceusagov.com/), NYS Department of State records, or the most recent federal income tax return filed by the applicant (Form 1120 - Line 1(a) - Gross receipts or sales). If the applicant is an owner: Automated City Register Information System (ACRIS) database (acrisweb.csc.nycnet/cp), a copy of the deed or title to the commercial property, or the most recent federal income tax return filed by the applicant (Form 1120 - Line 1(a) - Gross receipts or sales)."
+        ],
+        [
+          "The commercial property is occupied by a small business that has been in operation for at least one (1) year.",
+          "If the applicant is a tenant, a copy of the lease for the commercial property. If the applicant is an owner, a signed certification letter."
+        ],
+        [
+          "The commercial property is located in a geographically vulnerable area.",
+          "NYC Flood Hazard Mapper and NYC Stormwater Resiliency Maps"
+        ],
+        [
+          "Applicant's annual revenue does not exceed $30 million dollars.",
+          "The most recent federal income tax return filed by the applicant (Form 1120 - Line 1(a) - Gross receipts or sales), or, in the case of an applicant who is a tenant, Infogroup's RefGovUSA database (http://www.referenceusagov.com/)"
+        ],
+        [
+          "Applicant is in substantial compliance with applicable federal, state, and local laws, rules and other legal requirements.",
+          "Signed certification letter"
+        ],
+        [
+          "Applicant is current or in repayment on all federal, state or city taxes, and is not delinquent in payments owed to resolve judgments or liens.",
+          "Signed certification letter"
+        ],
+        [
+          "Applicant did not previously receive any grant or other benefit, including an assessment relating to resiliency, from DSBS' BPREP Grant Program or the RISE: NYC program.",
+          "Signed certification letter"
+        ],
+        [
+          "All required licenses and permits relating to the commercial property or the small business occupying the commercial property are current.",
+          "Signed certification letter"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Awardee determination. Awardees will be determined in two rounds in accordance with this subdivision."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "If there is insufficient funding available for all applicants determined to be eligible pursuant to subdivision a of this section in a given round, awardees will be determined on a first-come, first-served basis, based on the order in which applicants have submitted a complete application. If available funding is exhausted prior to the completion of round one, round two may be canceled by DSBS."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Round one. In accordance with paragraph 1 of this subdivision, an applicant determined to be eligible pursuant to subdivision a of this section shall be determined to be a awardee provided: (i) the applicant submitted an application on or before the application deadline; and (ii) annual revenue of the applicant for the prior calendar year, or for the most recent calendar year for which the applicant submitted a federal income tax return, from the commercial property in the case of an applicant who is an owner, or from the small business in the case of an applicant who is a tenant, is no more than $17 million."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Round two. Following completion of all determinations of awardees in round one, any other applicant determined to be eligible pursuant to subdivision a of this section shall be determined to be an awardee in accordance with paragraph 1 of this subdivision, subject to available funding."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-04-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-03-02",
+        "effective": "2023-04-01"
+      }
+    ],
+    "note": "(Added City Record 3/2/2023, eff. 4/1/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "18-03"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "http://www.referenceusagov.com/"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "acrisweb.csc.nycnet/cp"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdcp.maps.arcgis.com%2Fapps%2Fwebappviewer%2Findex.html%3Fid%3D1c37d271fba14163bbb520517153d6d5&data=05%7C01%7CDSancu%40sbs.nyc.gov%7Cfcd6c4d0d5414cac4bdd08da2edf0d4c%7C32f56fc75f814e22a95b15da66513bef%7C0%7C0%7C637873833681413966%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=L4Q%2B8JMU2xhBO8mLYB8PtFeixj0%2FKyXTzrqu1Yxf6Io%3D&reserved=0"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fexperience.arcgis.com%2Fexperience%2F4b290961cac34643a49b9002f165fad8%2F&data=05%7C01%7CDSancu%40sbs.nyc.gov%7Cfcd6c4d0d5414cac4bdd08da2edf0d4c%7C32f56fc75f814e22a95b15da66513bef%7C0%7C0%7C637873833681413966%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=iMmrPQLh5W0D8tC2cKEIyJPg6fsqlbJolEGXIaSDMYA%3D&reserved=0"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-123715.xml",
+    "record_id": "0-0-0-136850",
+    "sequence": 112679,
+    "version": "2380"
+  }
+}

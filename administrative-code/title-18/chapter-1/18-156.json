@@ -1,0 +1,70 @@
+{
+  "id": "administrative-code/18-156",
+  "code": "administrative code",
+  "cite": "18-156",
+  "citation": "NYC Admin. Code § 18-156",
+  "file": "title-18/chapter-1/18-156.json",
+  "heading": "Soil lead testing.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "18",
+      "heading": "Parks"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Parks and Recreation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For the purposes of this section, the term \"covered capital project\" means a capital project, as defined in section 5-101, that is within the jurisdiction of the department and that upon completion of construction is expected to include an area containing publicly accessible exposed soil that is intended for active play or passive recreation, provided that the design phase of such capital project commences after the effective date of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Before construction work on a covered capital project commences, the department shall determine the lead level of soil within the area of such covered capital project. Where such lead level is at or above the level set forth in paragraph (c) of section 745.65 of title 40 of the code of federal regulations, the department shall, as part of such covered capital project, cover, replace, make inaccessible or otherwise remediate any soil within such area that is designated for active play or passive recreation."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2020,
+      "number": 27,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-06-10",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2020,
+          "number": 27,
+          "state": false
+        },
+        "date": "2020-02-11",
+        "effective": "2020-06-10"
+      }
+    ],
+    "note": "(L.L. 2020/027, 2/11/2020, eff. 6/10/2020)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "5-101"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-29901.xml",
+    "record_id": "0-0-0-114846",
+    "sequence": 37022,
+    "version": "277"
+  }
+}

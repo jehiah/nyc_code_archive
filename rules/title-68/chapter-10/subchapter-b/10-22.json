@@ -1,0 +1,103 @@
+{
+  "id": "rules/68/10-22",
+  "code": "rules",
+  "cite": "10-22",
+  "citation": "68 RCNY § 10-22",
+  "file": "title-68/chapter-10/subchapter-b/10-22.json",
+  "heading": "Household Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "City Fighting Homelessness and Eviction Prevention Supplement (CityFHEPS)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "CityFHEPS – Project-Based Rental Assistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The household must:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Provide accurate, complete and current information on income and household composition;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Provide supporting documentation as necessary to verify eligibility and the information needed to determine the CityFHEPS rental assistance payment amount, maximum monthly rent, and any required contributions by household members; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Agree to have its CityFHEPS rental assistance payments paid directly to the landlord."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The household must pay to the landlord each month the difference between the CityFHEPS rental assistance payment amount and the household's rent, minus any PA shelter allowance and any third party contributions paid to the landlord."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The household must promptly notify the landlord if its total monthly gross income decreases or its household size changes. If the household resides in an SRO and plans to add to the household a person under the age of 18, it must inform the landlord immediately so that the household can be given the opportunity to seek approval to move to an appropriate unit pursuant to 68 RCNY § 10-21."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "If any member of the household has been determined to be eligible for HRA shelter under Section 452.9 of Title 18 of the New York Codes, Rules and Regulations, the household must not include the perpetrator of the domestic violence that resulted in such determination."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The household must otherwise cooperate fully with the City in its administration of the CityFHEPS Program."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-11-28",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-28",
+        "effective": "2021-11-28"
+      }
+    ],
+    "note": "(Added City Record 10/28/2021, eff. 11/28/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-21"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-110020.xml",
+    "record_id": "0-0-0-130737",
+    "sequence": 114325,
+    "version": "2132"
+  }
+}

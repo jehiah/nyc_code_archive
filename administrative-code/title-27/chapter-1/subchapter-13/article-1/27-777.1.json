@@ -1,0 +1,91 @@
+{
+  "id": "administrative-code/27-777.1",
+  "code": "administrative code",
+  "cite": "27-777.1",
+  "citation": "NYC Admin. Code § 27-777.1",
+  "file": "title-27/chapter-1/subchapter-13/article-1/27-777.1.json",
+  "heading": "Smoke control requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "13",
+      "heading": "Mechanical Ventilation, Air Conditioning, and Refrigeration Systems"
+    },
+    {
+      "level": "article",
+      "designator": "1",
+      "heading": "General"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "In all buildings classified in occupancy group C, D, E, F, G, H, J-1 or J-2:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "Ventilation systems supplying different occupancy groups shall not be interconnected, provided however that a ventilation system may serve two occupancy groups located on the same floor when the accessory use occupies less than twenty per cent of the floor area occupied by the principal use."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Ventilation systems supplying corridors shall not be interconnected with systems serving other spaces, except that this requirement shall not apply to floors used exclusively as office space in buildings classified in occupancy group E which are fully sprinklered."
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "A ventilation system supplying any part of a means of egress shall not be interconnected with any other ventilation system."
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "A ventilation system supplying public areas and assembly spaces shall have smoke detecting devices that will shut down the system upon detecting smoke."
+    },
+    {
+      "level": "clause",
+      "designator": "5",
+      "text": "In buildings classified in occupancy group J-2, ventilation systems supplying individual apartments shall not be directly connected with any other ventilation system."
+    },
+    {
+      "level": "clause",
+      "designator": "6",
+      "text": "Except in buildings classified in occupancy group J-2, and as otherwise provided in section 27-343 of article five of subchapter five of this chapter, either a combined heat and smoke damper or independent heat and smoke dampers shall be installed at any penetration of construction required to have a fire-resistance rating."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "In all buildings classified in occupancy group C, D, E, F, G, H or J-1, there shall be provided a system of mechanical means of sufficient capacity to exhaust six air changes per hour or 1 cfm/sq. ft., whichever is greater, from the largest floor in the building, using either dedicated fan equipment or the building ventilation system arranged to shut down automatically with manual override capability to exhaust one floor at a time through a roof or an approved location on an exterior wall other than a lot line wall."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-343"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-52022",
+    "sequence": 66290,
+    "version": "3"
+  }
+}

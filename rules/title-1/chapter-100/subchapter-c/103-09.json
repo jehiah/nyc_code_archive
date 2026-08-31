@@ -1,0 +1,871 @@
+{
+  "id": "rules/1/103-09",
+  "code": "rules",
+  "cite": "103-09",
+  "citation": "1 RCNY § 103-09",
+  "file": "title-1/chapter-100/subchapter-c/103-09.json",
+  "heading": "Periodic Inspection of Retaining Walls.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "100",
+      "heading": "[Administration; Enforcement; Maintenance of Buildings; Licensing; Miscellaneous Provisions]"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Maintenance of Buildings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For the purposes of this section, the following terms have the following meanings."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Acceptable report. A report of critical examination filed by a qualified retaining wall inspector that meets the requirements of the Administrative Code and this section as determined by the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Amended report. A report of critical examination filed by a qualified retaining wall inspector who certifies that the unsafe conditions reported in the initial report have been repaired and that the retaining wall is no longer unsafe."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Appurtenance. A retaining wall element including, but not limited to, fences (including attachments and other hardware), lighting fixtures, railings, protective screening, signs, mesh wires for gabion walls, coping, and any non-structural components attached to or protruding from the retaining wall."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Close-up inspection. A physical examination performed on a retaining wall for the purpose of performing a critical examination."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Critical examination. An examination conducted to review a retaining wall and all parts of it, including any appurtenances of such wall, to determine whether the retaining wall and its parts are either safe, unsafe, safe with minor repairs, or safe with a repair and maintenance program and whether, in the judgment of a qualified retaining wall inspector, it requires remedial work."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Filed report. A report is deemed filed with the Department when it has been received by the Department. The filed report must be completed in accordance with the provisions of paragraph (3) of subdivision (c) of this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Filing window. The one-year period during which an acceptable report for a particular retaining wall may be filed with the Department without penalty."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Height (of retaining wall). The vertical distance, measured from the ground surface above the toe of the wall to the top of the wall, wall stem, or wall step for tiered walls, including any parapets or fencing intended for retaining material."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Maintenance. The cyclical or recurring upkeep of a retaining wall including, but not limited to, vegetation removal, weep holes, cleaning wall drains, removing debris from culverts, replacing dislodged chinking, painting soldier piles, cleaning and sealing concrete and wood facings."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Physical examination. Hands-on engineering inspection of retaining walls and appurtenance elements applying various methods of examination other than visual, including, but not limited to, sounding, probing, coring, testing, soil test pits and soil borings."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Public right-of-way. A public highway, railroad, street, avenue, alley, public driveway, sidewalk, roadway or any other public place or public way."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Qualified retaining wall inspector (\"QRWI\"). A qualified retaining wall inspector as defined in 1 RCNY § 101-07."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Repair. The non-routine fixing and restoring of wall elements to their intended function, including, but not limited to, resetting dislodged stonework, repointing stone masonry, re-grading or reseeding adjacent slopes, patching concrete spalls, mending damaged wire baskets, and repair or replacement of the drainage system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Report of critical examination (\"Report\"). A written report filed with the Department by a QRWI clearly documenting the conditions noted during the assessment; areas that need repair, maintenance, or engineering monitoring; a final wall rating; and any other requirements mandated by this rule."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Report filing cycle. The five-year time interval established by the Commissioner for the filing of each successive report for each successive critical examination of every retaining wall subject to the requirements of Article 305 of Title 28 of the Administrative Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Retaining wall. A wall that resists lateral or other forces caused by soil, rock, water, or other materials, thereby preventing lateral displacement and the movement of the mass by sliding to a lower elevation. Such term does not include basement walls and vault walls that are part of a building, and underground structures, including but not limited to utility vault structures, tunnels, transit stations and swimming pools."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Safe condition. A wall rating in which a retaining wall is determined to be fully functional with no action required at the time of assessment and that will not become unsafe during the next five years."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Safe with minor repairs (\"SMR\") condition. A wall rating in which a retaining wall is found at the time of assessment to be safe but requires minor repair or routine maintenance within the next five years to correct minor deficiencies in order to minimize or delay further wall deterioration and remain safe."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Safe with repairs and/or engineering monitoring (\"SREM\") condition. A wall rating in which a retaining wall is found at the time of assessment to be safe but requires repair within the next five years, but not less than one year, to correct deficiencies in order to prevent its deterioration into an unsafe condition during that five-year period. In addition to repair, the QRWI deems it necessary to regularly monitor and/or investigate further the retaining wall to determine the nature or cause of observed distress and what action may be required."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Staggered filing cycle. The separate time intervals for filing reports as determined by borough beginning January 1, 2024, and continuing thereafter for each subsequent report filing cycle."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Subsequent report. A technical examination report that is filed by a QRWI after an acceptable report in order to change the status of a retaining wall for that reporting cycle to reflect changed conditions or the recommended time frame for repairs of SREM or unsafe conditions, except where an amended report should be filed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unsafe condition. A condition of a retaining wall and any appurtenances found at the time of assessment that is a hazard to persons or property and requires repair within one (1) year of completion of critical examinations. In addition, any condition that was reported as SREM in a previous report and that is not corrected at the time of the current inspection must be reported as an unsafe condition."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Responsibilities of qualified retaining wall inspectors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A QRWI must conduct critical examinations and file reports in accordance with this section and § 28-305.4 of the Administrative Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A QRWI must maintain records of inspections and tests for at least six years and must make such records available to the Department upon request."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A QRWI must maintain insurance coverage as set forth in paragraph (7) of subdivision (b) of 1 RCNY § 101-07. Copies of such insurance policies must be made available to the Department upon request."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "A QRWI must be in good standing with the New York State Education Department and the New York City Department of Buildings."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Critical examinations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Periodic inspection requirements. In order to maintain a retaining wall and its appurtenances in a safe condition, and in accordance with Article 305 of Title 28 of the Administrative Code, a critical examination of any retaining wall: (i) with a height of ten feet or more at any point along the length of such wall; and (ii) which fronts on a public right-of-way must be conducted by a QRWI once every five (5) years. The results of the critical examination must be submitted to the Department in accordance with the requirements of paragraph (3) of this subdivision."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Inspection procedures."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Before performing a critical examination of a retaining wall, the QRWI retained by or on behalf of the owner must review the most recent report and any available previous reports, structural design or repair drawings, and violations. The Department will maintain a file of such reports submitted in conformance with Article 305 of Title 28 of the Administrative Code and provide copies upon payment of fees set forth in the rules of the Department."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Examination of retaining walls and appurtenances thereof pursuant to § 28-305.4 of the Administrative Code and this section must be performed by or under the direct supervision of a QRWI retained by the owner of such wall or a representative of the owner."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The QRWI must design and implement an assessment program that is specific to the retaining wall to be assessed, including, but not limited to, observations of the entire length of the wall from both sides of the retaining wall, data collection and method of evaluation. The assessment program and methods to be employed must be based on the consideration of the wall construction type, wall function, year built, location, age of materials, specific exposure to environmental conditions, and the presence of specific details and appurtenances. Consideration must be given to the retaining wall's history of maintenance and repairs as described in previous reports and submittals to the Department, if applicable. Professional Engineers, individuals with a bachelor's degree in engineering and three years of relevant experience, or individuals with five (5) years of relevant experience working under the QRWI's direct supervision may be delegated to perform selected inspection tasks other than the final inspection."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "The methods used to assess the retaining wall in question must permit a complete critical examination of the wall, including, but not limited to, retaining wall type, cross sections, architectural finishes, selective probes, cores, measurements of wall dimensions, including, but not limited to, thickness and soil investigation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "The QRWI must utilize a professional standard of care to assess the condition of the retaining wall and surrounding elements that impact the wall's stability. The known history of the retaining wall, the nature of the materials used, and the conditions observed will dictate the extent of the critical examination, provided, however, that the following elements must be assessed whenever they are present:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Primary wall elements, including, but not limited to, piles and shafts, lagging, anchor heads, wire or geo-synthetic facing elements, bins or cribs, concrete, shotcrete, mortar, manufactured block or brick, placed stone and wall foundation material."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Secondary wall elements and appurtenances, including, but not limited to, wall drains and water management systems, architectural facing, traffic barrier, fencing, roads, sidewalks, shoulders, upslope, downslope, lateral slope, vegetation, culverts, curbs, berms and ditches."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "The QRWI must amend the scope of the critical examination and add additional testing and investigation as required to characterize wall distresses, overall performance or if distresses warrant additional investigations."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "During the course of the critical examination, photographs must be taken and maps made to document the exact location of all distresses that require repair, maintenance, or monitoring, or that cause a retaining wall to have a final wall rating of unsafe, SREM, or SMR."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "Upon the discovery of an unsafe condition, the QRWI must immediately notify the Department and the owner of the property on which the retaining wall is located. The QRWI must identify the location of any unsafe condition, advise the owner on the appropriate protective measures to be taken, and include the recommended type and location of public protection in the notification to the Department."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ix",
+      "text": "A critical examination is complete when the QRWI has conducted a final physical inspection to determine that the retaining wall conditions described in the report are consistent with actual conditions. Such final inspection must, at a minimum, include an in-person visual examination of the entire length from both sides of the retaining wall. A drive-by inspection is not acceptable."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Report requirements."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The QRWI must file a written report of critical examination with the Department and submit a copy to the owner of the retaining wall. The report must clearly document all conditions noted during the assessment and state that the assessment was performed and completed in accordance with the Administrative Code and this section. A separate acceptable report must be prepared and filed for each property with a retaining wall that meets the conditions set forth in paragraph (1) of this subdivision."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Technical information in the report must adhere to and follow the sequence and the labeling of the report requirements listed in subparagraph (iii) of this paragraph, and must be provided on such forms and in such format as the Department requires. Additional information may be provided. If a requirement is not applicable, this must be indicated on the report under the relevant number."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The report must include an executive overview that consists of a summary of findings and recommendations, a concise statement of the scope of the assessment and findings, the conclusions and recommendations, and a final wall rating that categorizes the retaining wall as \"safe,\" \"SMR,\" \"SREM,\" or \"unsafe.\" The report must also include, but not be limited to:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The address, any a.k.a. addresses, the Block and Lot number, the Building Identification Number (\"BIN\"), when applicable, for the block and lot on which the retaining wall is located, and the location from the nearest cross street;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "The name, mailing address and telephone number of the owner of the retaining wall, or, if the owner is not an individual, the name, mailing address, telephone number, and position/title of a principal of the owner;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "A detailed description of the retaining wall, including the height, plan and section dimensions, construction type, all materials present, age, and type of veneer if applicable;"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "A detailed description of any maintenance, repairs, or the results of engineering monitoring performed to the retaining wall since the previous report, including but not limited to foundation settlement, bulging or cracking of the retaining wall, movement of any elements of the remaining wall or appurtenances, or other defects or changes;"
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "A detailed description of the scope and procedures used in making the critical examination;"
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "The following information:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The extent and location of all physical examinations and tests performed;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The names, addresses, telephone numbers, and license or registration numbers of contractors and consultants involved in the critical examination;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A location or plot plan of a discernible scale and with a north arrow that shows the entire earth-retaining length of the wall;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "All structures located on the lot or on the adjacent lots and within the zone of influence of the wall. The information provided shall include the number of stories and the type of occupancy of all structures, and all public rights-of-way;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The dates when the critical examination was started and completed and when tests were performed; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Dated photo documentation of the QRWI or, where applicable, persons supervised by the QRWI as permitted by this section, performing physical examinations;"
+    },
+    {
+      "level": "item",
+      "designator": "G",
+      "text": "At least one cross-section of the retaining wall with details adequate to indicate the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Retaining wall construction type;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Architectural finishes or surface treatment;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Maximum exposed wall height;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Height of earth on each side of the retaining wall;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Average vertical distance from the public right-of-way to cut wall toe or ground-line at the top of the fill wall;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Horizontal distance to wall face from the edge of the public right-of-way;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Wall face angle (batter) measured from the vertical;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Maximum earth retaining length of the wall;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "Surcharges applied to the wall; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "10",
+      "text": "Additional cross-sections when the wall geometry or plumbness changes;"
+    },
+    {
+      "level": "item",
+      "designator": "H",
+      "text": "A description, classification and the location of each significant condition observed, including deterioration and any movement detected. The description must also include a list of all appurtenances and their condition. Each condition must be classified as safe, unsafe, SMR, or SREM. If the retaining wall structure is classified as unsafe, SMR, or SREM, the compliance report must include the locations and descriptions of all unsafe, SREM, or SMR conditions. If unsafe conditions are noted, the report must recommend the type and location of public protection or clearly delineate the extent of areas that have been cordoned off and the methods used. Photographs must be labeled and the report must include key plans and locator drawings documenting these conditions. Guards and railings must be inspected to ensure that their components, including balusters, intermediate railings, and panel fillers, are positively secured against movement, such as by welds, bolts, or screws. If any guard or railing is found not to be positively secured, the condition must be classified as unsafe and made safe pursuant to the requirements of paragraph (5) of this subdivision;"
+    },
+    {
+      "level": "item",
+      "designator": "I",
+      "text": "An analysis of the causes of the conditions reported as unsafe or SREM;"
+    },
+    {
+      "level": "item",
+      "designator": "J",
+      "text": "A detailed status report of maintenance work performed up to the date of submission of the report and the maintenance plan implemented for the retaining wall;"
+    },
+    {
+      "level": "item",
+      "designator": "K",
+      "text": "Where a retaining wall is categorized with a final wall rating of SREM:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A plan detailing the proposed monitoring program;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The name of the engineer performing the monitoring;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A stability analysis of the retaining wall that reports a factor of safety which shows that the wall is stable under current and expected loading conditions; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "If only repairs are required, with no monitoring, a statement to that effect."
+    },
+    {
+      "level": "item",
+      "designator": "L",
+      "text": "A comparison of currently observed conditions with conditions observed during the previous examinations, including the status of the repairs or maintenance performed with respect to the prior conditions. The following must be included and discussed:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Work permit numbers relating to repairs performed;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Job numbers, status and sign-off dates for any retaining wall related jobs, where applicable; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Violation numbers of any open Environmental Control Board (\"ECB\") violations associated with the retaining wall and the status of the repairs of the conditions cited in the ECB violations."
+    },
+    {
+      "level": "item",
+      "designator": "M",
+      "text": "Recommendations for repairs or maintenance of conditions classified as unsafe, SMR or SREM, including:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "If a retaining wall is categorized as SREM:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A. The QRWI must provide the time frame for any required repairs or maintenance to be completed (MM/DD/YYYY) to prevent the conditions from becoming unsafe and not the date on which work is planned or scheduled; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "B. Time frames of less than one (1) year, \"ASAP,\" or \"immediately,\" will not be accepted."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If a retaining wall is categorized as unsafe:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A. The QRWI must provide the time frame for repairs to be completed to bring the retaining wall to SREM, SMR, or safe status and must indicate the date by which the work will be completed (MM/DD/YYYY); and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "B. Time frames of more than five (5) years will not be accepted."
+    },
+    {
+      "level": "item",
+      "designator": "N",
+      "text": "A list and description of the work permits required to accomplish the necessary work. If no work permits will be required, the reason must be indicated;"
+    },
+    {
+      "level": "item",
+      "designator": "O",
+      "text": "All photographs must be dated, printed in color, clearly legible, and high resolution. Digital photos must be a minimum of 800 x 600 pixels. Photographs must be arranged into PDF no larger than 11\" x 17\". The following photos must be submitted:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Elevation photos. Color photographs of at least one view of the entire public right-of-way facing elevation for all reports, regardless of the retaining wall's filing condition;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Representative photos. Color photographs showing the general conditions of the retaining wall must be included with the report. Additionally, photographs of the high side of the retaining wall, including ground conditions immediately behind and in the front of the retaining wall are also required."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Detailed condition photos. Color photographs of specific conditions must be clearly labeled and indicate the status designation. The locations of conditions required by item H of this subparagraph (iii) must be provided."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A. All SREM, SMR, and unsafe conditions must be cataloged."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "B. If retaining wall status is safe, submit a minimum of three typical conditions."
+    },
+    {
+      "level": "item",
+      "designator": "P",
+      "text": "The classification of the retaining wall for the current report filing cycle, as determined by the following guidelines:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "If there are no unsafe conditions, no conditions that are SREM or SMR, then the retaining wall is classified as safe."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If there is at least one unsafe condition, then the retaining wall must be classified as unsafe."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "If there is at least one condition that is SREM and there are no unsafe conditions, then the retaining wall must be classified as SREM."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "If there is at least one condition that is SMR and there are no unsafe or SREM conditions, then the retaining wall must be classified as SMR."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "A report may not be filed describing the same condition at the same location as SREM for two consecutive report filing cycles. The QRWI must certify that all of the conditions identified in the previous report as requiring repair have been corrected, or the retaining wall must be classified as unsafe;"
+    },
+    {
+      "level": "item",
+      "designator": "Q",
+      "text": "The seal and signature of the QRWI who performed the critical examination, or under whose direct supervision the critical examination was performed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Report filing requirements."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The requirements of this rule apply to owners of retaining walls with a height of ten feet or more and fronting a public right-of-way. The Commissioner will determine which additional retaining walls and/or parts thereof are required to file in accordance with this section."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Owners of retaining walls who are required to file a report must do so once during each five-year report filing cycle established by the Department, depending on the borough, as described in subparagraph (v) below."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "An acceptable report must be filed within the applicable one-year filing window to avoid a late filing penalty."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "The report must be submitted to the Department along with a filing fee as specified in the rules of the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "Staggered inspection cycle. Beginning January 1, 2024 an acceptable report is due in accordance with the following windows:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "For retaining walls located within the Borough of the Bronx, an acceptable report must be filed within the one-year window starting January 1, 2024 and ending December 31, 2024, and every fifth year thereafter."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "For retaining walls located within the Borough of Manhattan, an acceptable report must be filed within the one-year window starting January 1, 2025 and ending December 31, 2025, and every fifth year thereafter."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "For retaining walls located within the Borough of Staten Island, an acceptable report must be filed within the one-year window starting January 1, 2026 and ending December 31, 2026, and every fifth year thereafter."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "For retaining walls located within the Borough of Queens, an acceptable report must be filed within the one-year window starting January 1, 2027 and ending December 31, 2027, and every fifth year thereafter."
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "For retaining walls located within the Borough of Brooklyn, an acceptable report must be filed within the one-year window starting January 1, 2028 and ending December 31, 2028, and every fifth year thereafter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Beginning on January 1, 2029, owners whose retaining walls have their most recent status as \"No Report Filed\" may file a report prior to the start of their designated filing window provided that all applicable civil penalties set out in subdivision (d) of this section are paid at the time of filing. No additional filing is required in the designated filing window."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "Initial compliance reports for new retaining walls that are subject to this rule shall be filed as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The report must be filed five years from the date of first work permit issued for the construction of retaining wall, if that five-year date falls within the applicable filing window according to the location of the wall."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "If five years from the date of first work permit issued falls outside the applicable filing window according to the location of the wall, then the initial report must be filed within the applicable one-year filing window for the next five-year cycle."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "A report must be filed within sixty (60) days of the date on which the QRWI completed the critical examination, as defined in subparagraph (ix) of paragraph (2) of subdivision (c) of this section. If such report is not filed within such sixty (60) days, a new critical examination is required."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "A report may not be filed more than one (1) year after completion of the critical examination."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ix",
+      "text": "If the report is not acceptable and is rejected by the Department, a revised report must be filed within forty-five (45) days of the date of the Department's rejection, after which the original file date will no longer be valid. If the report is not acceptable after two (2) rejections, a new initial filing fee must be paid, as specified in the rules of the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "x",
+      "text": "Failure to submit a revised report addressing the Department's objections within one (1) year of the initial filing requires a new critical examination, including a new close-up inspection."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xi",
+      "text": "A subsequent report may be filed within a five-year report filing cycle to change a retaining wall's status or the completion date for repairs of SREM or unsafe conditions for that cycle."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Unsafe conditions."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Upon discovery of an unsafe condition, the owner of the retaining wall, his or her agent, or the person in charge of the retaining wall must immediately commence such repairs or reinforcements and any other appropriate measures, such as cordoning off areas that may be dangerous, and erecting fences, sidewalk sheds and safety netting as may be required to secure the safety of the public and to make the retaining wall's structure and appurtenances conform to the provisions of the Administrative Code."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "All unsafe conditions must be corrected within 90 days from the submission of the critical examination report."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "If, due to the scope of the repairs, the unsafe conditions cannot be corrected within the required 90 days, the QRWI must recommend a timeframe for repairs as noted in item (M) of subparagraph (iii) of paragraph (3) of subdivision (c). The owner of the retaining wall is responsible for ensuring that the conditions described in the compliance report as unsafe are corrected and all actions recommended by the QRWI are completed within this timeframe. The owner must notify the Department of any deviation from the timeframe to make corrections as specified in the QRWI's report. The subsequent report must include supporting documents from the QRWI justifying the request for a new time frame."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Within two weeks after repairs to correct the unsafe condition have been completed, the QRWI must inspect the premises. The QRWI must promptly file with the Department a detailed amended report stating the revised report status of the retaining wall, along with a filing fee as specified in the rules of the Department, and the owner must obtain permit sign-offs as appropriate."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "If the report is not acceptable and is rejected by the Department, a revised report must be filed within forty-five (45) days of the date of the Department's rejection."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "If the report is not acceptable after two (2) rejections, a new amended filing fee as specified in the rules of the Department is required."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "Protective measures must remain in place until an amended report is accepted; however, the QRWI may request permission for the removal of the protective measures upon submission of a signed and sealed statement certifying that an assessment was conducted, the conditions were corrected, and the protective measures are no longer required. Permission may be granted at the Commissioner's sole discretion."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "The Commissioner may grant an extension of up to ninety (90) days to complete the repairs required to correct an unsafe condition upon receipt and review of an extension application submitted by the QRWI on behalf of the owner, together with:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Notice that the premises have been secured for public safety by means of a fence or other appropriate measures as may be required;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "A copy of the contract indicating scope of work to correct unsafe conditions;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "The QRWI's estimate of length of time required for repairs;"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "A statement of all applicable permit requirements;"
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "A fee as specified in the rules of the Department;"
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "An unforeseen delay or circumstance (e.g., weather, labor strike, fire) affecting the substantially completed work; and"
+    },
+    {
+      "level": "item",
+      "designator": "G",
+      "text": "Progress photos showing current repairs."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Financial considerations will not be accepted as a reason for granting an extension."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Conditions classified as SREM."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The owner of the retaining wall is responsible for ensuring that the conditions described in the report of critical examination as safe with repair and/or engineering monitoring are corrected and all actions recommended by the QRWI are completed within the time frame recommended by the QRWI and are not left to deteriorate into unsafe conditions. It is the owner's responsibility to notify the Department of any deviation from the timeframe to make corrections as specified in the QRWI's report. The subsequent report must include supporting documents from the QRWI justifying the request for a new time frame."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "A report may not be filed describing the same condition and pertaining to the same location on the retaining wall as SREM for two consecutive report filing cycles."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The QRWI must certify the correction of each condition reported as requiring repair in the previous report filing cycle, report conditions that were reported as SREM in the previous report filing cycle as unsafe if not corrected at the time of the current critical examination, or report corrections that were made in the previous cycle as unsafe if they need further or repeated repair at the time of the current cycle."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Civil penalties."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Failure to file. An owner who fails to file the required acceptable initial compliance report will be liable for a civil penalty of five thousand dollars ($5,000) per year immediately after the end of the applicable filing window."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Late filing. In addition to the penalty for failure to file, an owner who submits a late filing will be liable for a civil penalty of one thousand dollars ($1,000) per month, commencing on the day following the filing deadline of the assigned filing window period and ending on the filing date of an acceptable initial report."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Failure to correct unsafe conditions. An owner who fails to correct an unsafe condition will be liable for a civil penalty of one thousand dollars ($1,000) per month, pro-rated daily, until the unsafe condition is corrected, unless the commissioner grants an extension of time to complete repairs pursuant to this section. This penalty will be imposed until the Department receives an acceptable amended report indicating the unsafe conditions were corrected or an extension of time is granted."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Failure to correct SREM conditions. An owner who fails to correct a SREM condition reported as requiring repair in the previous report filing cycle and subsequently files the condition as unsafe shall be liable for a one-time civil penalty of two thousand dollars ($2,000)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Challenge of civil penalty."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "An owner may challenge the imposition of any civil penalty authorized to be imposed pursuant to this subdivision by providing proof of compliance. Examples of such proof must include, but are not limited to, a copy of an acceptable initial report, a copy of the acceptable amended report, copies of approved extension of time requests while work was/is in progress, or written proof from a QRWI that the unsafe conditions observed at the retaining wall were corrected and the violation was dismissed."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Challenges must be made in writing within thirty (30) days from the date of service of the violation by the Department and must be sent to the office/unit of the Department that issued the violation. The decision to dismiss or uphold the penalty is at the sole discretion of the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Full or partial penalty waivers; eligibility and evidentiary requirements. Owners may request a waiver of penalties assessed for violation of Article 305 of Title 28 of the Administrative Code, or rules enforced by the Department. Requests must be made in writing and must meet eligibility and evidentiary requirements as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Owner status."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "A new owner requesting a waiver due to change in ownership who receives a notice of violation that was issued to the property after the transfer of ownership must submit proof of a recorded deed showing evidence of transfer of ownership to the current owner after penalties were incurred, as well as any other documentation requested by the Department. The waiver period shall be from the date of the deed to the date of the violation issuance."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "A new owner of a government-owned property requesting a waiver due to change in ownership must submit official documentation from the government entity affirming that the premises was entirely owned by the government entity during the period for which a waiver is requested."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "An owner may be granted a waiver of penalties upon submission of a copy of an order signed by a bankruptcy judge."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "An owner may be granted a waiver of penalties if a state of emergency is declared that prevents an owner from conducting an inspection, filing a report, or correcting unsafe conditions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Retaining wall status. An owner requesting a waiver because the wall was removed must submit city or Departmental records showing evidence of the removal of the retaining wall prior to the filing deadline."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-03-23",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-04-23",
+        "effective": "2021-05-23"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-02-21",
+        "effective": "2025-03-23"
+      }
+    ],
+    "note": "(Amended City Record 4/23/2021, eff. 5/23/2021; amended City Record 2/21/2025, eff. 3/23/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "101-07"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-305"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-305.4"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-2190.xml",
+    "record_id": "0-0-0-3189",
+    "sequence": 3005,
+    "version": "2858"
+  }
+}

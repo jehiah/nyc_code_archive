@@ -1,0 +1,56 @@
+{
+  "id": "rules/24/40-03",
+  "code": "rules",
+  "cite": "40-03",
+  "citation": "24 RCNY § 40-03",
+  "file": "title-24/chapter-40/40-03.json",
+  "heading": "Methods of indoor air testing.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "40",
+      "heading": "Certification of Radon and Other Vapors Levels in Certain Basement and Cellar Apartments"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All indoor air samples must be tested and reported by a laboratory certified by the New York State Environmental Laboratory Approval Program to analyze air samples for radon and volatile organic compounds using the appropriate sampling method:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Radon. Testing of indoor air for radon must be conducted by a qualified radon tester using a testing device approved by the National Radon Proficiency Program, the National Radon Safety Board, or an equivalent program that verifies device compliance with the latest publication of ANSI/AARST (Performance Specification for Instrumentation Systems Designed to Measure Radon Gas in Air)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Volatile Organic Compounds. Testing of indoor air for the volatile organic compounds listed in 24 RCNY § 40-06 must be conducted by a Certified Industrial Hygienist or Qualified Environmental Professional using the process described in United States Environmental Protection Agency, Method TO-15A: Determination of Volatile Organic Compounds (VOCs) in Air Collected in Specially Prepared Canisters and Analyzed by Gas Chromatography–Mass Spectrometry (GC-MS), Sept. 2019."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "40-06"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-153879.xml",
+    "record_id": "0-0-0-153874",
+    "sequence": 53486,
+    "version": "2965"
+  }
+}

@@ -1,0 +1,885 @@
+{
+  "id": "rules/appendix-23-a-food-service-establishment-non-retail-food-process",
+  "code": "rules",
+  "cite": "",
+  "citation": "",
+  "file": "title-24/chapter-23/appendix-23-a-food-service-establishment-non-retail-food-process.json",
+  "heading": "Appendix 23-A: Food Service Establishment & Non-Retail Food Processing Establishment Inspection Worksheet",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "23",
+      "heading": "Food Service Establishment Sanitary Inspection Procedures and Letter Grading"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Critical Violations",
+          "Conditions",
+          "Score"
+        ],
+        [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V"
+        ],
+        [
+          "Time and Temperature Control for Safety (TCS) Food Temperature",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2A* Food not cooked to required minimum internal temperature:",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "Food",
+          "Required Minimum Internal Temperature at or above",
+          "",
+          ""
+        ],
+        [
+          "Poultry, poultry parts, ground and comminuted poultry, all stuffing containing poultry, meats, fish or ratites",
+          "165°F for 15 seconds with no interruption of the cooking process"
+        ],
+        [
+          "Ground meat, and food containing ground and comminuted meat",
+          "158°F with no interruption of the cooking process, except per individual customer request"
+        ],
+        [
+          "Pork, any food containing pork",
+          "150°F for 15 seconds"
+        ],
+        [
+          "Mechanically tenderized or injected meats",
+          "155°F"
+        ],
+        [
+          "Whole meat roasts and beef steak",
+          "Required temperature and time listed in 24 RCNY Health Code § 81.09(c)(3), except per individual customer request"
+        ],
+        [
+          "Raw animal foods cooked in microwave",
+          "165°F, covered, rotated or stirred for 2 minutes"
+        ],
+        [
+          "Shell eggs",
+          "145°F for 15 seconds, except per individual customer request"
+        ],
+        [
+          "All other foods",
+          "140°F for 15 seconds"
+        ],
+        [
+          "2B* Hot TCS food item not held at or above 140°F.",
+          "7",
+          "8",
+          "9",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "2C Hot TCS food item that has been cooked and cooled is being held for service without first being reheated to 165°F or above for 15 seconds within 2 hours.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "–",
+          ""
+        ],
+        [
+          "2D Precooked TCS food in hermetically sealed and intact packages from commercial food processing and non-retail processing establishments not heated to 140º F within 2 hours.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "–",
+          ""
+        ],
+        [
+          "2E Whole frozen poultry or poultry breasts, other than a single portion, cooked frozen or partially thawed.",
+          "5",
+          "6",
+          "–",
+          "–",
+          "–",
+          ""
+        ],
+        [
+          "2F Meat, fish, poultry, eggs or molluscan shellfish served or offered raw or undercooked without written consumer advisory.",
+          "5",
+          "–",
+          "–",
+          "–",
+          "–",
+          ""
+        ],
+        [
+          "2G* Cold TCS food item held above 41ºF; smoked or processed fish held above 38°F; intact raw eggs held above 45°F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",
+          "7",
+          "8",
+          "9",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "2H* After cooking or removal from hot holding, TCS food not cooled by an approved method whereby the internal product temperature is reduced from 140ºF to 70ºF or less within 2 hours, and from 70ºF to 41ºF or less within 4 additional hours.",
+          "7",
+          "8",
+          "9",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "2I TCS food removed from cold holding or prepared from or combined with ingredients at room temperature not cooled by an approved method to 41ºF or below within 4 additional hours.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "–",
+          ""
+        ],
+        [
+          "2J* ROP TCS foods not cooled by an approved method as specified in approved HACCP plan.",
+          "7",
+          "8",
+          "9",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "Food Source",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3A* Food from unapproved or unknown source or home canned or home prepared. Live animal slaughtered in establishment. ROP fish not frozen before processing; or ROP foods prepared on premises sold or distributed to another business entity or offered packaged directly to consumers.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "3B* Shellfish not from approved source, not or improperly tagged/labeled; tags not retained for 90 days.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "3C* Unclean or cracked whole eggs or unpasteurized liquid, frozen or powdered eggs kept or used.",
+          "7",
+          "8",
+          "9",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "3D* Food packages, canned food, hermetically sealed containers swollen, leaking or rusted, or otherwise damaged, without \"Do Not Use\" label and not segregated from other consumable food items.",
+          "7",
+          "8",
+          "9",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "3E* No or inadequate potable water supply. Water or ice not potable or from unapproved source. Bottled water not NY State certified. Cross connection in potable water supply system.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "3F* Unpasteurized milk or milk product (except certain aged cheese) served.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "3G Raw fruit or vegetables not properly washed prior to cutting or serving.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "–",
+          ""
+        ],
+        [
+          "3I* Unpasteurized juice packaged and sealed on premises not labeled or label incomplete; no warning statement.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "Food Protection",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4A Food Protection Certificate (FPC) not held by manager or supervisor of food operations.",
+          "–",
+          "–",
+          "–",
+          "–",
+          "10",
+          ""
+        ],
+        [
+          "4B* Food worker spits; prepares food or touches utensil when ill with a disease transmissible by food or has exposed infected cut or burn on hand.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "4C* Food worker does not use utensil or other barrier to eliminate bare hand contact with food that will not receive adequate additional heat treatment.",
+          "7",
+          "8",
+          "9",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "4D* Food worker does not wash hands thoroughly after using the toilet, coughing, sneezing, smoking, eating, preparing raw foods or otherwise contaminating hands or does not change gloves when gloves are contaminated.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "4E* Toxic chemicals or pesticides improperly labeled, stored or used such that food contamination may occur.",
+          "7",
+          "8",
+          "9",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "4F* Food preparation area, food storage area, or other area used by employees or patrons, contaminated by sewage or liquid waste.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "4G* Unprotected TCS food re-served.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "4H* Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with HACCP plan.",
+          "7",
+          "8",
+          "9",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "4I Unprotected non-TCS food re-served.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "–",
+          ""
+        ],
+        [
+          "4J Properly calibrated thermometer or thermocouple not provided or not readily accessible in food preparation and hot/cold holding areas to measure temperatures of TCS foods during cooking, cooling, reheating, and holding.",
+          "5",
+          "–",
+          "–",
+          "–",
+          "–",
+          ""
+        ],
+        [
+          "4K Evidence of rats or live rats in establishment's food or non-food areas.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "28",
+          ""
+        ],
+        [
+          "4L Evidence of mice or live mice in establishment's food or non-food areas.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "28",
+          ""
+        ],
+        [
+          "4M Live roaches in establishment's food or non-food areas.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "28",
+          ""
+        ],
+        [
+          "4N Filth flies or food/refuse/sewage associated (FRSA) flies or other nuisance pests in establishment's food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "28",
+          ""
+        ],
+        [
+          "4O Live animals other than fish in tank or service animal in establishment's food or non-food areas.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "–",
+          ""
+        ],
+        [
+          "4P Food containing a prohibited substance held, kept, offered, prepared, processed, packaged, or served.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "Facility Design and Construction",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "5A* Sewage disposal system not provided, improper, inadequate or unapproved.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "5B* Harmful, noxious gas or vapor detected. Carbon monoxide (CO) level at or exceeding nine (9) ppm.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "5C+ Food contact surface, refillable, reusable containers, or equipment improperly constructed, placed or maintained. Unacceptable material used. Culinary sink or other acceptable method not provided for washing food.",
+          "7",
+          "8",
+          "9",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "5D+ No hand wash facility in or adjacent to toilet rooms or within 25 feet of food preparation or service or ware washing area; or hand wash facility not accessible, obstructed or used for non-hand washing purposes. No hot and cold running water or water at inadequate pressure. No soap or acceptable hand-drying device.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "5E+ Toilet facility not provided for employees or for patrons when required. Shared patron-employee toilet accessed through kitchen, food prep or storage area or utensil washing area.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "5F+ Inadequate or no refrigerated or hot holding equipment to maintain TCS foods at required temperatures. Outdoor refrigerator not locked, secured.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "5G+ Separate, enclosed, properly equipped and sized cleaning and service area not provided in mobile food commissary; street, sidewalk used for cleaning units.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "5H+ No facilities available to wash, rinse, and sanitize dishware, glassware, utensils, equipment or refillable returnable containers. No approved written standard operating procedure for avoiding contamination by refillable returnable containers.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "5I+ Refrigeration used to implement HACCP plan for ROP foods not equipped with an electronic system that continuously monitors time and temperature.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "Food Worker Hygiene and Other Food Protection",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "6A Personal cleanliness inadequate. Outer garment soiled with possible contaminant. Effective hair restraint not worn when required. Jewelry worn on hands or arms: fingernail polish worn; or fingernails not kept clean and trimmed.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "–",
+          ""
+        ],
+        [
+          "6B Tobacco or e-cigarette use, eating, or drinking from open container in food preparation or other area where food, equipment or utensils may be exposed to contamination.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "–",
+          ""
+        ],
+        [
+          "6C Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer's refillable, reusable container.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "–",
+          ""
+        ],
+        [
+          "6D Food contact surface not properly washed, rinsed and sanitized after any activity where contamination may have occurred.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "–",
+          ""
+        ],
+        [
+          "6E Sanitized equipment or utensil, including in-use food dispensing utensil, improperly used or stored.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "–",
+          ""
+        ],
+        [
+          "6F Wiping cloths soiled or not stored in sanitizing solution; inadequately sanitized.",
+          "5",
+          "6",
+          "7",
+          "–",
+          "–",
+          ""
+        ],
+        [
+          "6G* HACCP plan not approved or approved HACCP plan not maintained on premises.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "6H Records and logs not maintained to show that approved HACCP plan has been properly implemented.",
+          "–",
+          "–",
+          "–",
+          "–",
+          "28",
+          ""
+        ],
+        [
+          "6I ROP TCS food not labeled in accordance with approved HACCP plan.",
+          "–",
+          "–",
+          "–",
+          "10",
+          "28",
+          ""
+        ],
+        [
+          "6J Refillable, reusable beverage container filled with TCS foods.",
+          "5",
+          "6",
+          "7",
+          "8",
+          "–",
+          ""
+        ],
+        [
+          "Other Criticals",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "7A Duties of an officer of the Department interfered with or obstructed.",
+          "–",
+          "–",
+          "–",
+          "–",
+          "28",
+          ""
+        ],
+        [
+          "",
+          "Critical Violations Total:",
+          ""
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "General Violations",
+          "Conditions",
+          "Score"
+        ],
+        [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V"
+        ],
+        [
+          "Garbage, Waste Disposal and Pest Management",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "8A Harborage or conditions conducive to attracting pests to the premises and/or allowing pests to exist when pests or signs of pests are present.",
+          "–",
+          "–",
+          "4",
+          "5",
+          "–",
+          ""
+        ],
+        [
+          "8B Garbage receptacles not pest or water resistant, or covered with tight-fitting lids, except while in active use. Garbage receptacles and covers not cleaned after emptying and prior to reuse.",
+          "2",
+          "–",
+          "–",
+          "–",
+          "–",
+          ""
+        ],
+        [
+          "8C Pesticide use not in accordance with label or applicable laws. Pesticides, other toxic chemicals improperly used/stored. Unprotected, unlocked bait station used.",
+          "2",
+          "3",
+          "4",
+          "5",
+          "28",
+          ""
+        ],
+        [
+          "Food Protection",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "9A Cans of food with dented body damage not segregated from other cans for return to distributor.",
+          "2",
+          "3",
+          "4",
+          "5",
+          "–",
+          ""
+        ],
+        [
+          "9B Thawing procedures improper.",
+          "2",
+          "3",
+          "4",
+          "5",
+          "–",
+          ""
+        ],
+        [
+          "9C Food contact surface chipped, cracked, worn, or in a condition where it cannot be properly maintained or cleaned.",
+          "2",
+          "3",
+          "4",
+          "5",
+          "–",
+          ""
+        ],
+        [
+          "9D Food service operation occurring in room or area used as living or sleeping quarters.",
+          "2",
+          "3",
+          "4",
+          "5",
+          "–",
+          ""
+        ],
+        [
+          "9E \"Wash hands\" sign not posted at hand wash facility.",
+          "2",
+          "–",
+          "–",
+          "–",
+          "–",
+          ""
+        ],
+        [
+          "Facility Maintenance",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "10A Toilet facility not maintained or provided with toilet paper, waste receptacle or self-closing door.",
+          "2",
+          "3",
+          "4",
+          "5",
+          "–",
+          ""
+        ],
+        [
+          "10B Back-siphonage or back-flow prevention device not provided where required; equipment or floor not properly drained; sewage disposal system in disrepair or not functioning properly. Condensation or liquid waste improperly disposed of.",
+          "2",
+          "3",
+          "4",
+          "5",
+          "28",
+          ""
+        ],
+        [
+          "10C Lighting inadequate; permanent lighting not provided in food preparation areas, ware washing areas, and storage areas.",
+          "2",
+          "3",
+          "4",
+          "5",
+          "–",
+          ""
+        ],
+        [
+          "10D Mechanical or natural ventilation system not provided, improperly installed, in disrepair and/or fails to prevent excessive build-up of grease, heat, steam condensation vapors, odors, smoke, and fumes.",
+          "2",
+          "3",
+          "4",
+          "5",
+          "–",
+          ""
+        ],
+        [
+          "10E Accurate thermometer not provided or properly located in refrigerated or hot holding equipment.",
+          "2",
+          "3",
+          "4",
+          "5",
+          "–",
+          ""
+        ],
+        [
+          "10F Non-food contact surface or equipment improperly maintained or made of unacceptable material, or not kept clean, or not properly sealed, raised, spaced or movable to allow accessibility for cleaning on all sides, above and underneath equipment or other structures.",
+          "2",
+          "3",
+          "4",
+          "5",
+          "–",
+          ""
+        ],
+        [
+          "10G Proper sanitization not used or provided for ware washing operation. No test kit.",
+          "–",
+          "–",
+          "–",
+          "5",
+          "–",
+          ""
+        ],
+        [
+          "10H Single service item reused, not protected from contamination when transported, stored, or dispensed; not used when required.",
+          "2",
+          "3",
+          "4",
+          "5",
+          "–",
+          ""
+        ],
+        [
+          "",
+          "General Violations Total",
+          ""
+        ],
+        [
+          "Critical and General Combined Total",
+          ""
+        ],
+        [
+          "* Public Health Hazards (PHH) or Imminent Health Hazards must be corrected immediately."
+        ],
+        [
+          "+ Pre-permit Serious Violations that must be corrected before permit is issued."
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-11-15",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-09-02",
+        "effective": "2021-10-02"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-03",
+        "effective": "2023-03-05"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-10-16",
+        "effective": "2025-11-15"
+      }
+    ],
+    "note": "(Amended City Record 9/2/2021, eff. 10/2/2021; amended City Record 2/3/2023, eff. 3/5/2023; amended City Record 10/16/2025, eff. 11/15/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "81.09"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-43523.xml",
+    "record_id": "0-0-0-136908",
+    "sequence": 52924,
+    "version": "2390"
+  }
+}

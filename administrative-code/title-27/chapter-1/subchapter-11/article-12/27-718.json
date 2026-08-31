@@ -1,0 +1,70 @@
+{
+  "id": "administrative-code/27-718",
+  "code": "administrative code",
+  "cite": "27-718",
+  "citation": "NYC Admin. Code § 27-718",
+  "file": "title-27/chapter-1/subchapter-11/article-12/27-718.json",
+  "heading": "Factor of safety.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "11",
+      "heading": "Foundations"
+    },
+    {
+      "level": "article",
+      "designator": "12",
+      "heading": "Stability"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Overturning. The minimum factor of safety against overturning of the structure as a whole shall be one and one-half. Stability against overturning shall be provided by the dead load of the building, by the allowable uplift capacity of piling, by anchors, by the weight of soil directly overlying footings provided that such soil cannot be excavated without recourse to major modification of the building, or by any combination of these factors."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Sliding. The minimum factor of safety against sliding of the structure under lateral load shall be one and one-half. Resistance to lateral loads shall be provided by friction between the foundation and the underlying soil, by passive earth pressure, by batter piles, or by plumb piles, subject to the following:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "The resistance to lateral loads due to passive earth pressure shall be discounted where the abutting soil could be removed inadvertently, by excavation."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "In the case of pile supported structures, frictional resistance between the foundation and the underlying soil shall be discounted."
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "The available resistance to friction between the foundation and the underlying soil shall be predicated on an assumed friction factor of one-half for soils of classes 1-65 through 8-65. A greater value of coefficient of friction may be used subject to verification by analysis and test. For soils of poorer classes, the stability shall be analyzed by accepted procedures of soil mechanics."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-51728",
+    "sequence": 65996,
+    "version": "3"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "administrative-code/15-141",
+  "code": "administrative code",
+  "cite": "15-141",
+  "citation": "NYC Admin. Code § 15-141",
+  "file": "title-15/chapter-1/15-141.json",
+  "heading": "Fire safety violations.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Fire Prevention and Control"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Fire Department"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The department shall review and audit records of fire safety violations provided to it by the department of housing preservation and development pursuant to section 27-2046.5. The results of this audit shall be used to inform the department's building inspection program."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2022,
+      "number": 71,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-07-03",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2022,
+          "number": 71,
+          "state": false
+        },
+        "date": "2022-07-03",
+        "effective": "2022-07-03"
+      }
+    ],
+    "note": "(L.L. 2022/071, 7/3/2022, eff. 7/3/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2046.5"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-25608.xml",
+    "record_id": "0-0-0-113488",
+    "sequence": 30482,
+    "version": "1217"
+  }
+}

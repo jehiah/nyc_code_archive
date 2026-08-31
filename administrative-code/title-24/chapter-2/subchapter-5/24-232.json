@@ -1,0 +1,158 @@
+{
+  "id": "administrative-code/24-232",
+  "code": "administrative code",
+  "cite": "24-232",
+  "citation": "NYC Admin. Code § 24-232",
+  "file": "title-24/chapter-2/subchapter-5/24-232.json",
+  "heading": "Allowable decibel levels-octave band measurement.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Environmental Protection and Utilities"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Noise Control"
+    },
+    {
+      "level": "subchapter",
+      "designator": "5",
+      "heading": "Prohibited Noise Specific Noise Sources – Sound Level Standard"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "No person shall cause or permit a sound source operating in connection with any commercial or business enterprise to exceed the decibel levels in the designated octave bands shown below as measured within a receiving property as specified therein."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Octave Band",
+          "Maximum Sound Pressure Levels (dB) as measured within a receiving property as specified below"
+        ],
+        [
+          "Frequency (Hz)",
+          "Residential receiving property for mixed use buildings and residential buildings (as measured within any room of the residential portion of the building with windows open, if possible).",
+          "Commercial receiving property (as measured within any room containing offices within the building with windows open, if possible)."
+        ],
+        [
+          "31.5",
+          "70",
+          "74"
+        ],
+        [
+          "63",
+          "61",
+          "64"
+        ],
+        [
+          "125",
+          "53",
+          "56"
+        ],
+        [
+          "250",
+          "46",
+          "50"
+        ],
+        [
+          "500",
+          "40",
+          "45"
+        ],
+        [
+          "1,000",
+          "36",
+          "41"
+        ],
+        [
+          "2,000",
+          "34",
+          "39"
+        ],
+        [
+          "4,000",
+          "33",
+          "38"
+        ],
+        [
+          "8,000",
+          "32",
+          "37"
+        ]
+      ]
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "All sources that are within the A-scale limits prescribed by any other section of this code must also comply with the octave band decibel levels as specified herein. Compliance with this section does not constitute a defense to violation of decibel limits set by any other section of this code."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Measurements performed on residential property shall not be taken in non-living areas such as closets and crawlspaces."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "This section shall not apply to impulsive sound, music or construction devices or activities."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "This section shall not apply to any utility structure in existence prior to January 1, 2004. For the purposes of this subdivision the term \"utility structure\" means any electric substation owned or operated by an electric, gas, or steam utility subject to the jurisdiction of the New York state public service commission."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "f",
+      "text": "This section shall not apply to any refuse collection facility owned, operated or regulated by the department of sanitation."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "g",
+      "text": "There shall be no civil penalty imposed for a first violation of this section or any rules promulgated pursuant to this section if, within 30 days after the issuance of the notice of violation for such violation, or, if applicable, within any additional time granted by the commissioner pursuant to this subdivision, the respondent admits liability for the violation and files a certification with the department in a form and manner and containing such information and documentation as shall be prescribed in the department's rules showing that (i) permanent improvements or modifications have been made, including but not limited to the installation of appropriate sound insulation, isolators, suspension mounting and/or sound mitigation devices or materials, as applicable; and (ii) appropriate sound measurements taken in accordance with the department's rules substantiate that the applicable commercial or business enterprise is in full compliance with the sound levels set forth in this section, and the commissioner accepts such certification of compliance. Such violation may nevertheless serve as a predicate for purposes of imposing penalties for subsequent violations. If completion of such certification as prescribed in the rules of the department cannot be accomplished within 30 days, the respondent may apply to the commissioner for additional time to submit an appropriate certification of compliance, but not more than 30 days. The respondent shall submit such application for additional time to the commissioner within 30 days after the issuance of the violation along with an admission of liability and appropriate documents demonstrating that the remediation process has begun."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2005/113 and L.L. 2021/080."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2021,
+      "number": 80,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-11-15",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 80,
+          "state": false
+        },
+        "date": "2021-07-18",
+        "effective": "2021-11-15"
+      }
+    ],
+    "note": "(Am. L.L. 2021/080, 7/18/2021, eff. 11/15/2021)"
+  },
+  "source": {
+    "file": "0-0-0-44060.xml",
+    "record_id": "0-0-0-135567",
+    "sequence": 57042,
+    "version": "1035"
+  }
+}

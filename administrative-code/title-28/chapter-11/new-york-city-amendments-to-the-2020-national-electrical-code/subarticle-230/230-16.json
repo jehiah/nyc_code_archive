@@ -1,0 +1,119 @@
+{
+  "id": "administrative-code/230",
+  "code": "administrative code",
+  "cite": "230",
+  "citation": "NYC Admin. Code § 230",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-230/230-16.json",
+  "heading": "71",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "230",
+      "heading": "Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 230.71 – Revise Section 230.71 as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "230.71 Maximum Number of Disconnects. Each service shall have only 1 disconnecting means unless the requirements of 230.71(B) are met."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "General. For the purpose of this section, disconnecting means installed as part of listed equipment and used solely for the following shall not be considered a service disconnecting means:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "Power monitoring equipment"
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Surge-protective device(s)"
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "Control circuit of the ground-fault protection system"
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "Power-operable service disconnecting means"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Two to Six Service Disconnecting Means. Two to six service disconnects shall be permitted for each service permitted by 230.2 or for each set of service-entrance conductors permitted by 230.40, Exception No. 1, 3, 4, or 5."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Equipment Arrangement. For all new and existing one- and two-family dwellings and other than one-or two-family dwellings for which an application for construction document approval is filed after the effective date of the local law that enacted this code, the 2 to 6 service disconnecting means shall consist of a combination of any of the following:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "Separate enclosures with a main service disconnecting means in each enclosure"
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Panelboards with a main service disconnecting means in each panelboard enclosure"
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "Switchboard(s) where there is only 1 service disconnect in each separate vertical section where there are barriers separating each vertical section"
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "Service disconnects in switchgear or metering centers where each disconnect is located in a separate compartment"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Informational Note No. 1: Metering centers are addressed in UL 67, Standard for Panelboards."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Informational Note No. 2: Examples of separate enclosures with a main service disconnecting means in each enclosure include but are not limited to motor control centers, fused disconnects, circuit breaker enclosures, and transfer switches that are suitable for use as service equipment."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-232129",
+    "sequence": 124346,
+    "version": "2186"
+  }
+}

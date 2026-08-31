@@ -1,0 +1,187 @@
+{
+  "id": "administrative-code/603.4",
+  "code": "administrative code",
+  "cite": "603.4",
+  "citation": "NYC Admin. Code § 603.4",
+  "file": "title-28/chapter-8/article-801/subarticle-6/section-mc-603/603.4.json",
+  "heading": "Metallic ducts.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "6",
+      "heading": "Duct Systems"
+    },
+    {
+      "level": "section",
+      "designator": "MC 603",
+      "heading": "Duct Construction and Installation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Metallic ducts shall be constructed as specified in the SMACNA/ANSI HVAC Duct Construction Standards – Metal and Flexible."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Ducts installed within single dwelling units shall have a minimum thickness as specified in Table 603.4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 603.4 Duct Construction Minimum Sheet Metal Thickness for Single Dwelling Units a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Round Duct Diameter (inches)",
+          "Static Pressure"
+        ],
+        [
+          "1/2-inch water gage Thickness (inches)",
+          "1-inch water gage Thickness (inches)"
+        ],
+        [
+          "Galvanized",
+          "Aluminum",
+          "Galvanized",
+          "Aluminum"
+        ],
+        [
+          "< 12",
+          "0.013",
+          "0.018",
+          "0.013",
+          "0.018"
+        ],
+        [
+          "12 to14",
+          "0.013",
+          "0.018",
+          "0.016",
+          "0.023"
+        ],
+        [
+          "15 to 17",
+          "0.016",
+          "0.023",
+          "0.019",
+          "0.027"
+        ],
+        [
+          "18",
+          "0.016",
+          "0.023",
+          "0.024",
+          "0.034"
+        ],
+        [
+          "19 to 20",
+          "0.019",
+          "0.027",
+          "0.024",
+          "0.034"
+        ],
+        [
+          "Rectangular Duct Dimension (inches)",
+          "Static Pressure"
+        ],
+        [
+          "1/2-inch water gage Thickness (inches)",
+          "1-inch water gage Thickness (inches)"
+        ],
+        [
+          "Galvanized",
+          "Aluminum",
+          "Galvanized",
+          "Aluminum"
+        ],
+        [
+          "£ 8",
+          "0.013",
+          "0.018",
+          "0.013",
+          "0.018"
+        ],
+        [
+          "9 to10",
+          "0.013",
+          "0.018",
+          "0.016",
+          "0.023"
+        ],
+        [
+          "11 to 12",
+          "0.016",
+          "0.023",
+          "0.019",
+          "0.027"
+        ],
+        [
+          "13 to16",
+          "0.019",
+          "0.027",
+          "0.019",
+          "0.027"
+        ],
+        [
+          "17 to 18",
+          "0.019",
+          "0.027",
+          "0.024",
+          "0.034"
+        ],
+        [
+          "19 to 20",
+          "0.024",
+          "0.034",
+          "0.024",
+          "0.034"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1-inch water gage = 249 Pa."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Ductwork that exceeds 20 inches by dimension or exceeds a pressure of 1-inch water gage shall be constructed in accordance with SMACNA/ANSI HVAC Duct Construction Standards – Metal and Flexible."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-194293",
+    "sequence": 116475,
+    "version": "1254"
+  }
+}

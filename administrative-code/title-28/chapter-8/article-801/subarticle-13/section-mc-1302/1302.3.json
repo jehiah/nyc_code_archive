@@ -1,0 +1,100 @@
+{
+  "id": "administrative-code/1302.3",
+  "code": "administrative code",
+  "cite": "1302.3",
+  "citation": "NYC Admin. Code § 1302.3",
+  "file": "title-28/chapter-8/article-801/subarticle-13/section-mc-1302/1302.3.json",
+  "heading": "Pipe standards.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "13",
+      "heading": "Fuel-Oil Piping and Storage"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1302",
+      "heading": "Material"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Fuel-oil pipe shall comply with Sections 1302.3.1 and 1302.3.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1302.3 Fuel Oil Piping"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Material",
+          "Standard (see Chapter 15)"
+        ],
+        [
+          "Copper, brass, or copper-alloy pipe",
+          "ASTM B 42; ASTM B 43; ASTM B 302"
+        ],
+        [
+          "Copper or copper-alloy tubing (Type K, or L (PVC coated))",
+          "ASTM B 75; ASTM B 88;ASTM B 280"
+        ],
+        [
+          "Nonmetallic pipe",
+          "ASTM D 2996"
+        ],
+        [
+          "Flexible pipe systems",
+          "(See Section 1302.9)"
+        ],
+        [
+          "Steel pipe",
+          "ASTM A 53M; ASTM A 106"
+        ],
+        [
+          "Steel tubing a",
+          "ASTM A 254"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Steel tubing shall only be permitted when installed by the equipment manufacturer in accordance with UL 2200 and UL labeled."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-196290",
+    "sequence": 118515,
+    "version": "1254"
+  }
+}

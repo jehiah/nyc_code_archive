@@ -1,0 +1,91 @@
+{
+  "id": "administrative-code/3-192",
+  "code": "administrative code",
+  "cite": "3-192",
+  "citation": "NYC Admin. Code § 3-192",
+  "file": "title-3/chapter-1/subchapter-9/3-192.json",
+  "heading": "Outreach.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Elected officials"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Mayor"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Office of Community Mental Health"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "General requirements; accessibility. The office shall coordinate with relevant agencies and relevant organizations to support the city’s efforts to coordinate, facilitate, or conduct culturally appropriate outreach in the designated citywide languages regarding mental health resources, including access to the online database described in section 3-191."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Mental health resources for parents. The office, or another agency designated by the mayor, shall conduct outreach and education activities to raise awareness about city resources for addressing mental health challenges faced by parents. Such resources shall relate to topics including, but not limited to, perinatal mood and anxiety disorders. The materials for such outreach and education activities shall reflect the most current information regarding the availability of such resources. Such materials shall also include information regarding state and federal mental health resources for parents."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2023,
+      "number": 106,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2024,
+      "number": 102,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-04-24",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 106,
+          "state": false
+        },
+        "date": "2023-07-23",
+        "effective": "2024-01-19"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2024,
+          "number": 102,
+          "state": false
+        },
+        "date": "2024-10-26",
+        "effective": "2025-04-24"
+      }
+    ],
+    "note": "(L.L. 2023/106, 7/23/2023, eff. 1/19/2024; Am. L.L. 2024/102, 10/26/2024, eff. 4/24/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "3-191"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-108.xml",
+    "record_id": "0-0-0-225210",
+    "sequence": 1397,
+    "version": "1895"
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "id": "rules/6/7-805",
+  "code": "rules",
+  "cite": "7-805",
+  "citation": "6 RCNY § 7-805",
+  "file": "title-6/chapter-7/subchapter-h/7-805.json",
+  "heading": "Recordkeeping.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Office of Labor Policy and Standards"
+    },
+    {
+      "level": "subchapter",
+      "designator": "H",
+      "heading": "Contracted Delivery Workers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "(1) A request or subpoena for information or records from the Department must be served on a delivery service or merchant in writing in person, via mail, or via email. When the Department issues a written request or subpoena for data, information or documents under § 20-1506(a) or (c) of the Administrative Code, a delivery service or merchant must provide all responsive data, information, or documents to the Department within thirty (30) days of receiving such request or subpoena. The Department may issue such written request or subpoena for purposes of discharging any of its responsibilities under Chapter 15 of Title 20, including but not limited to §§ 20-1506, 20-1507 or 20-1522 of the Administrative Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A deadline of more than 30 days may be agreed to on consent by the Department and the delivery service or merchant."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A delivery service or merchant must provide data, information or documents to the Department in their original format or, if so requested, in the comma-delimited formats and layouts prescribed by the Department in such written request or subpoena."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The Department may issue a notice of violation to a delivery service or merchant who fails to provide true and accurate electronic records or information by the deadline provided in the written request or subpoena or the deadline agreed to by the parties, provided that any monetary penalties authorized by law for a violation of § 20-1506 of the Administrative Code shall not apply while such written request or subpoena is the subject of a timely-filed pre-compliance review proceeding."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A delivery service or merchant must create and maintain contemporaneous, true, and accurate records documenting compliance with the requirements of Chapter 15 of Title 20 of the Administrative Code and any rules promulgated thereunder for a period of three years. If, in the ordinary course of business, any record required to be maintained under this subdivision is created by a person other than such delivery service, it is the responsibility of such delivery service to obtain and maintain a copy of such record."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A delivery service must maintain the following data and records:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "With respect to all contracted delivery workers, first name, last name, phone number, email address, internal identifier, taxpayer identification number if required to maintain such number under federal or state law, preferred language, first date retained, and last date retained."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "With respect to the notice of rights, data sufficient to show each email and text message containing the notice of rights that was sent to a contracted delivery worker, the date and time such email or text message was sent, the first name, last name, and internal identifier of the recipient, and the phone number and email address of the recipient."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "With respect to the maximum distance, bridge, or tunnel parameters set or updated under § 20-1521(a) - (b) of the Administrative Code, the date, time, and content of every selection of or update to such parameters and the first name, last name, and internal identifier of the food delivery worker who selected or updated such parameters."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "With respect to each trip offered or assigned to a contracted delivery worker:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "A unique identifier for such trip;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "A unique identifier for each order to be delivered on the trip and, for each such order:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The name of the merchant(s) from which the goods must be picked-up;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "The address(es) at which the goods must be picked-up;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "The address(es) at which the goods must be dropped-off;"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "The tasks that the contracted delivery worker must perform;"
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "The amount of gratuity specified by the customer, and the date and time such amount was indicated or modified by the customer;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "If such trip was offered by a third-party food delivery service or third-party courier service, the direct distance between the first pick-up location of the trip and the final drop-off location of such trip;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "If such trip was offered by a third-party food delivery service or third-party courier service, whether the route generated pursuant to 6 RCNY § 7-806(a)(2) involved passage over or through any of the bridges or tunnels listed in 6 RCNY § 7-806(d) - (e) and if so, which such bridge or tunnel;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "If such trip was offered by a third-party food delivery service or third-party courier service, the bridge, tunnel, or maximum distance parameters that the contracted delivery worker had in effect at the time the trip was offered or assigned, and if any such bridge or tunnel parameters were in effect, the latitude and longitude of the contracted delivery worker at the time of the offer, precise to two decimal places;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "The amount of compensation excluding gratuity that was disclosed for the trip and any part thereof;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "The estimated time for the trip, and any part thereof, that was disclosed pursuant to 6 RCNY § 7-806(h)(1) or, if applicable, the expected or required time of completion disclosed pursuant 6 RCNY § 7-806(h)(2);"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "The routed distance for the trip from the first pick-up location of the trip to the final drop-off location of such trip that was disclosed pursuant to 6 RCNY § 7-806(g);"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ix",
+      "text": "If the trip was offered or assigned to a subset of contracted delivery workers retained by such delivery service, for each offer or assignment to each contracted delivery worker, a unique identifier for the offer or assignment to the contracted delivery worker, the date and time of the offer or assignment, the first name, last name, and internal identifier of the contracted delivery worker who received the offer or assignment, whether the offer or assignment was accepted, rejected, or expired, and the date and time of acceptance, rejection, or expiration;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "x",
+      "text": "If the trip was offered to all contracted delivery workers retained by such delivery service who were available to receive or accept trip offers or assignments with a pickup or drop-off location in New York City, the date and time such trip was offered, whether such trip was accepted by a contracted delivery worker, the date and time such trip was accepted, and the first name, last name, and internal identifier of the contracted delivery worker that accepted such trip;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xi",
+      "text": "The gratuity the delivery service paid to the contracted delivery worker for the trip, and any part thereof, and the date and time such gratuity was paid;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xii",
+      "text": "The compensation, excluding gratuity, paid to the contracted delivery worker for the trip, and any part thereof, and the date and time such compensation was paid. If a delivery service compensates a contracted delivery worker on an hourly basis, the amount of compensation for a trip is the trip time multiplied by the hourly payment rate for that trip; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xiii",
+      "text": "Whether the trip was completed or cancelled, and the date and time of completion or cancellation; and if cancelled, whether the cancellation was initiated by the contracted delivery worker, the customer, the merchant, or the delivery service."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "With respect to each pay period during which a contracted delivery worker engaged in any trip time or on-call time:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The first name, last name, and internal identifier of the contracted delivery worker;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The date, time, and amount of any payment made to the contracted delivery worker for the pay period, or any part thereof;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The start date and time and end date and time of the pay period;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "If the delivery service is a third-party food delivery service, third-party courier service, or third-party grocery delivery service, the minutes of trip time worked by the contracted delivery worker;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "If the delivery service is a third-party food delivery service, third-party courier service, or third-party grocery delivery service, the minutes of on-call time worked by the contracted delivery worker;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "The compensation, excluding gratuities, paid to the contracted delivery worker and the basis for such compensation, including rates of pay and units of pay. If the delivery service is a third-party food delivery service, third-party courier service, or third-party grocery delivery service, such records must distinguish compensation for trip time or on-call time from other compensation the delivery service may have paid to the contracted delivery worker;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "The gratuities paid to the contracted delivery worker for trips with a pickup or drop off location in New York City;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "All deductions from, additions to, or adjustments of compensation owed or paid to the contracted delivery worker, itemized by type."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ix",
+      "text": "If the delivery service is a third-party food delivery service, third-party courier service, or third-party grocery delivery service, the minimum pay method chosen for the pay period pursuant to 6 RCNY § 7-810."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "If the delivery service is a third-party food delivery service, third-party courier service, or third-party grocery delivery service, with respect to each pay period:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The start date and time and end date and time of the pay period;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The total minutes of trip time for all contracted delivery workers;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The total minutes of on-call time for all contracted delivery workers;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "The total compensation paid to all contracted delivery workers. Such records must distinguish compensation for trip time or on -call time from other compensation the delivery service may have paid to the contracted delivery worker;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "The minimum pay method chosen for the pay period pursuant to 6 RCNY § 7-810."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "With respect to each insulated food delivery bag provided to a contracted delivery worker:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The first name, last name, and internal identifier of the worker to whom the delivery bag was provided; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The date of provision."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "With respect to each deactivation of a contracted delivery worker:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The first name, last name, and internal identifier of the worker who was deactivated;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The date and time of deactivation;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The date and time of reactivation, if applicable;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "The reason(s) for the deactivation; and"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "Whether the deactivation was effected through an automatic or a manual process."
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "If the delivery service is a third-party food delivery service, third-party courier service, or third-party grocery delivery service, with respect to each instance in which a contracted delivery worker engages in trip time or on-call time:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The first name, last name, and internal identifier of the contracted delivery worker;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The start date and time and end date and time of each span of on-call time;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The start date and time and end date and time of each span of trip time; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "The manufacturer, name, and model number of the phone that the contracted delivery worker used to engage in trip time or on-call time."
+    },
+    {
+      "level": "paragraph",
+      "designator": "10",
+      "text": "If the delivery service is a third-party food delivery service, third-party courier service, or third-party grocery delivery service, documentation of the customer-facing ordering, tip solicitation, and checkout process sufficient to demonstrate compliance with § 20-1522(b)(3) - (5) of the Administrative Code, the version of the delivery service's applications reflected by such documentation, and the dates in which such version was in effect for customers placing orders for delivery to or from locations in New York City."
+    },
+    {
+      "level": "paragraph",
+      "designator": "11",
+      "text": "Each statement provided to a contracted delivery worker pursuant to § 20-1523(c) of the Administrative Code and the date and time such statement was provided and, if applicable, the date and time such statement was requested by a contracted delivery worker."
+    },
+    {
+      "level": "paragraph",
+      "designator": "12",
+      "text": "All application source code and version control logs that document the functioning of, and updates to, any software, service, or application the delivery service develops and uses to perform a function regulated under Chapter 15 of Title 20 of the Administrative Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "13",
+      "text": "If the delivery service is a third-party food delivery service or third-party courier service, documentation of the maximum distance, bridge, and tunnel parameter selection process sufficient to demonstrate compliance with § 20-1521(a) and (b) of the Administrative Code and subdivisions (b), (c), (d), and (e) of 6 RCNY § 7-806, the version of the delivery service's applications reflected by such documentation, and the dates in which such version was in effect for food delivery workers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "14",
+      "text": "Documentation sufficient to show how the delivery service's processes for offering or assigning trips with a pickup or drop-off in New York City satisfy the disclosure requirements of § 20-1521(d) of the Administrative Code and 6 RCNY § 7-806. Such documentation may be in the form of a recording, a series of images, or any other means to visually represent the features and interface viewable by a delivery worker."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "In accordance with applicable law and upon receipt of appropriate notice:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A third-party food delivery service or third-party courier service must produce reports to the Department concerning such third-party food delivery service or third-party courier service's operations in New York City for all periods on or after January 1, 2022; provided however, that for all periods between January 1, 2022 and the effective date of this subdivision, a third-party food delivery service or third-party courier service must produce reports only to the extent that such third-party food delivery service or third-party courier service maintained all or part of such records; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A delivery service that is not a third-party food delivery service or third-party courier service must produce reports to the Department concerning such delivery service's operations in New York City for all periods on or after January 1, 2024; provided however, that for all periods between January 1, 2024 and January 26, 2026, a delivery service must produce reports only to the extent that such delivery service maintained all or part of such records."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The reports required to be produced pursuant to this subdivision may be required by the Department no more frequently than monthly and must be produced in accordance with a format, layout, and procedure prescribed by the Department, provided that this subdivision shall not be construed as requiring a delivery service to submit reports on orders for which it had no responsibility for facilitating or arranging the delivery or pickup of goods by a contracted delivery worker. A delivery service must maintain the records used to produce such reports for a period of three years. Such reports may include the following information for each pay period aggregated citywide and by zip code of the pickup or drop-off location in New York City, contracted delivery worker mode of transportation, delivery service line of business, merchant line of business, and part of a trip:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The number of contracted delivery workers who engaged in any trip time;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The number of contracted delivery workers who engaged in any on-call time;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The number of trips with a pickup or drop-off location in New York City;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "The minutes of trip time;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "The minutes of on-call time;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "The total amount paid to contracted delivery workers, distinguishing pay for trip time or on-call time from other pay;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "The total gratuities paid to contracted delivery workers for trips with a pickup or drop-off location in New York City;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "The minimum pay method chosen for the pay period pursuant to 6 RCNY § 7-810;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ix",
+      "text": "The number of customers who received at least one delivery with a pickup or drop-off location in New York City;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "x",
+      "text": "The number of completed deliveries with a pickup or drop-off location in New York City;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xi",
+      "text": "The total amount charged to customers for the goods on deliveries with a pickup or drop-off location in New York City;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xii",
+      "text": "The fees charged to customers on orders for delivery with a pickup or drop-off location in New York City;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xiii",
+      "text": "The subscription and membership fees charged to customers in New York City;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xiv",
+      "text": "The number of merchants who prepared at least one order for delivery with a pickup or drop-off location in New York City;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xv",
+      "text": "The fees charged to merchants on orders for delivery with a pickup or drop-off location in New York City, itemized by type; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xvi",
+      "text": "Trip distances."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The Department may prescribe data specifications, including field definitions, record layouts, and uniform codes, for any record required to be maintained pursuant to subdivision (c) or (d) of this section. If prescribed by the Department, a delivery service must maintain the required records in accordance with such specifications."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-01-25",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-06-09",
+        "effective": "2022-07-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-06-12",
+        "effective": "2023-07-12"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-12-26",
+        "effective": "2026-01-25"
+      }
+    ],
+    "note": "(Added City Record 6/9/2022, eff. 7/9/2022; amended City Record 6/12/2023, eff. 7/12/2023; amended City Record 12/26/2025, eff. 1/25/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-1506"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-1507"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-1522"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-1521"
+    },
+    {
+      "code": "rules",
+      "cite": "7-806"
+    },
+    {
+      "code": "rules",
+      "cite": "7-810"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-1523"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98122.xml",
+    "record_id": "0-0-0-133607",
+    "sequence": 24338,
+    "version": "2520"
+  }
+}

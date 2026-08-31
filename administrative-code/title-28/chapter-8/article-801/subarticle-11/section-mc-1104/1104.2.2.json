@@ -1,0 +1,90 @@
+{
+  "id": "administrative-code/1104.2.2",
+  "code": "administrative code",
+  "cite": "1104.2.2",
+  "citation": "NYC Admin. Code § 1104.2.2",
+  "file": "title-28/chapter-8/article-801/subarticle-11/section-mc-1104/1104.2.2.json",
+  "heading": "Industrial occupancies and refrigerated rooms.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "11",
+      "heading": "Refrigeration"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1104",
+      "heading": "System Application Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "This section applies only to industrial occupancies and refrigerated rooms for manufacturing, food and beverage preparation, meat cutting, other processes and storage. Machinery rooms are not required where all of the following conditions are met:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The space containing the machinery is separated from other occupancies by tight construction with tight-fitting doors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Access is restricted to authorized personnel."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The floor area per occupant is not less than 100 square feet (9.3 m 2 ). Where provided with egress directly to the outdoors or into building exits meeting the requirements of the New York City Building Code, the minimum floor area shall not apply."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Refrigerant detectors are installed as required for machinery rooms in accordance with Section 1105.3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Surfaces having temperatures exceeding 800°F (426.7°C) and open flames are not present where any Group A2, B2, A3 or B3 refrigerant is used (see Section 1104.3.3). Nothing in this section shall be construed to allow the use of Group A3 and B3 refrigerants if otherwise prohibited."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "All electrical equipment and appliances conform to Class 1, Division 2, hazardous location classification requirements of the New York City Electrical Code where the quantity of any Group A2, B2, A3 or B3 refrigerant, other than ammonia, in a single independent circuit would exceed 25 percent of the lower flammability limit (LFL) upon release to the space based on the volume determined by Section 1104.4. Nothing in this section shall be construed to allow the use of Group A3 and B3 refrigerants if otherwise prohibited."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "All refrigerant-containing parts in systems exceeding 100 hp (74.6 kW) drive power, except evaporators used for refrigeration or dehumidification; condensers used for heating; control and pressure relief valves for either; and connecting piping, shall be located either outdoors or in a machinery room."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-195668",
+    "sequence": 117879,
+    "version": "1254"
+  }
+}

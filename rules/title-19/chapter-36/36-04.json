@@ -1,0 +1,92 @@
+{
+  "id": "rules/19/36-04",
+  "code": "rules",
+  "cite": "36-04",
+  "citation": "19 RCNY § 36-04",
+  "file": "title-19/chapter-36/36-04.json",
+  "heading": "First Building Permit.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "36",
+      "heading": "Rules Relating to the Industrial and Commercial Abatement Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "First building permit. For purposes of these rules, the first building permit is the permit that would allow the construction work that is the subject of the ICAP application to proceed, even though:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "such permit was granted before submission of completed plans and specifications for the entire building; or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "such permit shall have expired by limitation of time or otherwise become invalid; or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "another permit is issued for the same project on the basis of same or similar plans, subject to the provisions of 19 RCNY § 36-05(a)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A subsequent building permit will be deemed to be the first building permit for a building where the project for which a preliminary application is made is a new project pursuant to 19 RCNY § 36-05(a) or the previous project has been deemed abandoned pursuant to 19 RCNY § 36-05(b)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A demolition permit will not be considered to be a first building permit, except as set forth in 19 RCNY § 36-06(d)."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-03-12",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-02-10",
+        "effective": "2017-03-12"
+      }
+    ],
+    "note": "(Added City Record 2/10/2017, eff. 3/12/2017)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "36-05"
+    },
+    {
+      "code": "rules",
+      "cite": "36-06"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-96424.xml",
+    "record_id": "0-0-0-96885",
+    "sequence": 48118,
+    "version": "31"
+  }
+}

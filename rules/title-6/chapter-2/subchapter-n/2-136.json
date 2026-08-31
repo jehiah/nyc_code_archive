@@ -1,0 +1,87 @@
+{
+  "id": "rules/6/2-136",
+  "code": "rules",
+  "cite": "2-136",
+  "citation": "6 RCNY § 2-136",
+  "file": "title-6/chapter-2/subchapter-n/2-136.json",
+  "heading": "Prohibited Conduct.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Licenses"
+    },
+    {
+      "level": "subchapter",
+      "designator": "N",
+      "heading": "Industrial Laundry and Industrial Laundry Delivery"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "No licensee may transact for laundry service or laundry delivery service with an unlicensed industrial laundry or industrial laundry delivery."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "If an industrial laundry licensee does not disclose to the Department that it will be engaging in industrial laundry delivery when it applies for the industrial laundry license, such licensee may not engage in industrial laundry delivery until such licensee has complied with § 20-297.3(b)(11) of the Administrative Code and has an amended license from the Department authorizing licensee to engage in industrial laundry delivery."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-01-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-06-20",
+        "effective": "2018-07-20"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-12-20",
+        "effective": "2022-01-19"
+      }
+    ],
+    "note": "(Added City Record 6/20/2018, eff. 7/20/2018; amended City Record 12/20/2021, eff. 1/19/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-297.3"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-127530.xml",
+    "record_id": "0-0-0-107817",
+    "sequence": 19137,
+    "version": "920"
+  }
+}

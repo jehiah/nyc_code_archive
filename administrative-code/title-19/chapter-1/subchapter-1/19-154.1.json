@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/19-154.1",
+  "code": "administrative code",
+  "cite": "19-154.1",
+  "citation": "NYC Admin. Code § 19-154.1",
+  "file": "title-19/chapter-1/subchapter-1/19-154.1.json",
+  "heading": "Retaining wall inventory.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Transportation"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Streets and Sidewalks"
+    },
+    {
+      "level": "subchapter",
+      "designator": "1",
+      "heading": "Construction, Maintenance, Repair, Obstruction and Closure of Streets"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. As used in this section, the term “retaining wall” means a retaining wall as such term is defined in section 28-305.4.1 that is 10 feet high or greater, as measured from the ground immediately in front of the wall to the top of the wall stem, or wall step for stepped walls, including any parapets or fencing capable of retaining material."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "No later than October 1, 2026, the department shall make available on its website an inventory of all city-owned retaining walls under the department’s jurisdiction. Such inventory shall include, but need not be limited to, the location of each such retaining wall and the date when maintenance or inspection of each such retaining wall was last performed. The department shall update such inventory annually."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2026,
+      "number": 13,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-01-03",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 13,
+          "state": false
+        },
+        "date": "2026-01-03",
+        "effective": "2026-01-03"
+      }
+    ],
+    "note": "(L.L. 2026/013, 1/3/2026, eff. 1/3/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-305.4.1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-30397.xml",
+    "record_id": "0-0-0-30890",
+    "sequence": 37824,
+    "version": "2301"
+  }
+}

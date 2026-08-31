@@ -1,0 +1,79 @@
+{
+  "id": "administrative-code/20-870",
+  "code": "administrative code",
+  "cite": "20-870",
+  "citation": "NYC Admin. Code § 20-870",
+  "file": "title-20/chapter-5/subchapter-25/20-870.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "20",
+      "heading": "Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Unfair Trade Practices"
+    },
+    {
+      "level": "subchapter",
+      "designator": "25",
+      "heading": "Automated Employment Decision Tools"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For the purposes of this subchapter, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Automated employment decision tool. The term \"automated employment decision tool\" means any computational process, derived from machine learning, statistical modeling, data analytics, or artificial intelligence, that issues simplified output, including a score, classification, or recommendation, that is used to substantially assist or replace discretionary decision making for making employment decisions that impact natural persons. The term \"automated employment decision tool\" does not include a tool that does not automate, support, substantially assist or replace discretionary decision-making processes and that does not materially impact natural persons, including, but not limited to, a junk email filter, firewall, antivirus software, calculator, spreadsheet, database, data set, or other compilation of data."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Bias audit. The term \"bias audit\" means an impartial evaluation by an independent auditor. Such bias audit shall include but not be limited to the testing of an automated employment decision tool to assess the tool's disparate impact on persons of any component 1 category required to be reported by employers pursuant to subsection (c) of section 2000e-8 of title 42 of the United States code as specified in part 1602.7 of title 29 of the code of federal regulations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Employment decision. The term \"employment decision\" means to screen candidates for employment or employees for promotion within the city."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2021,
+      "number": 144,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-01-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 144,
+          "state": false
+        },
+        "date": "2021-12-11",
+        "effective": "2023-01-01"
+      }
+    ],
+    "note": "(L.L. 2021/144, 12/11/2021, eff. 1/1/2023)"
+  },
+  "source": {
+    "file": "0-0-0-234799.xml",
+    "record_id": "0-0-0-135839",
+    "sequence": 44927,
+    "version": "1068"
+  }
+}

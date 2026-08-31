@@ -1,0 +1,110 @@
+{
+  "id": "rules/35/64-26",
+  "code": "rules",
+  "cite": "64-26",
+  "citation": "35 RCNY § 64-26",
+  "file": "title-35/chapter-64/64-26.json",
+  "heading": "Technical Requirements – Other Repair Limitations.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "64",
+      "heading": "Licensing and Rules for Taximeter Businesses and Manufacturers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A Taximeter Business must not perform any work on a Taximeter, including inspection, testing, calibration, or repair if any of the following conditions exist:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "No valid Taxicab License or Street Hail Livery License is presented, unless the Taximeter is not for use in a taxicab licensed by the Commission."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The Taximeter serial number or software version number is deleted, defaced, or otherwise altered."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The Taximeter has not been approved for use by the Commission."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The Taximeter Business knows or should know that the Taximeter was reported lost or stolen to the Commission or any other law enforcement agency."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The Taximeter Business has not received written consent from the owner or driver of the vehicle or his agent to perform any work on the Taximeter."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 64-26(a)-(e)",
+          "Penalty: $500 - $1,500 fine and/or suspension up to 60 days or revocation",
+          "Appearance REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-04",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-02",
+        "effective": "2023-03-04"
+      }
+    ],
+    "note": "(Amended City Record 5/17/2018, eff. 6/16/2018; amended City Record 2/2/2023, eff. 3/4/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "64-26"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-125665.xml",
+    "record_id": "0-0-0-136756",
+    "sequence": 84730,
+    "version": "2376"
+  }
+}

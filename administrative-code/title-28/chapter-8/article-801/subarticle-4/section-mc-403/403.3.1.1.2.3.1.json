@@ -1,0 +1,83 @@
+{
+  "id": "administrative-code/403.3.1.1.2.3.1",
+  "code": "administrative code",
+  "cite": "403.3.1.1.2.3.1",
+  "citation": "NYC Admin. Code § 403.3.1.1.2.3.1",
+  "file": "title-28/chapter-8/article-801/subarticle-4/section-mc-403/403.3.1.1.2.3.1.json",
+  "heading": "Primary outdoor air fraction.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Ventilation"
+    },
+    {
+      "level": "section",
+      "designator": "MC 403",
+      "heading": "Mechanical Ventilation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The primary outdoor air fraction (Z p ) shall be determined for each zone in accordance with Equation 4-5."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Z p = V oz / V pz",
+          "(Equation 4-5)"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "V pz",
+          "=",
+          "Primary airflow: The airflow rate supplied to the zone from the air-handling unit at which the outdoor air intake is located. It includes outdoor intake air and recirculated air from that air-handling unit but does not include air transferred or air recirculated to the zone by other means. For design purposes, V pz shall be the zone design primary airflow rate, except for zones with variable air volume supply and V pz shall be the lowest expected primary air-flow rate to the zone when it is fully occupied."
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193296",
+    "sequence": 115474,
+    "version": "1254"
+  }
+}

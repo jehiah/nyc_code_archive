@@ -1,0 +1,114 @@
+{
+  "id": "rules/38/16-02",
+  "code": "rules",
+  "cite": "16-02",
+  "citation": "38 RCNY § 16-02",
+  "file": "title-38/chapter-16/16-02.json",
+  "heading": "Applicability.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "38",
+      "heading": "Police Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "16",
+      "heading": "Transport or Delivery of Weapons"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "This chapter shall apply to all persons who transport or deliver one or more weapons into or within any location in the City of New York, except that it shall not apply to:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "the transitory shipment of weapons through New York City to a final destination outside of New York City. However, if the operator of the vehicle containing a transitory shipment of weapons experiences an unanticipated delay as that term is defined in 38 RCNY § 16-01, such operator shall immediately report to the nearest Police Department facility the following information:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "her/his current location;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "the location of the transporting vehicle;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "the cause of the unanticipated delay;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "the expected duration of the shipment's presence in the City; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "how the shipment shall be secured during its stay in the City. In the case of such delay, the officer receiving such notice may direct the vehicle operator to take reasonably necessary measures to secure the weapons shipment, or the officer may seize and secure the weapons until such time that the shipper makes alternative arrangements which are acceptable to the officer."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "the shipment or delivery of five (5) or fewer weapons from one licensed weapons dealer located in New York City directly to another licensed weapons dealer located in New York City. However, the manner of storage of such weapons during their transportation shall be in compliance with 38 RCNY § 16-05."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "transport pursuant to 38 RCNY § 5-23(a)(3), (4), (5), or (6).*"
+    }
+  ],
+  "notes": [
+    "* Editor's note: See note to 38 RCNY § 5-23."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-07-21",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-06-21",
+        "effective": "2019-07-21"
+      }
+    ],
+    "note": "(Amended City Record 6/21/2019, eff. 7/21/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "16-01"
+    },
+    {
+      "code": "rules",
+      "cite": "16-05"
+    },
+    {
+      "code": "rules",
+      "cite": "5-23"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-78290.xml",
+    "record_id": "0-0-0-78299",
+    "sequence": 90245,
+    "version": "3"
+  }
+}

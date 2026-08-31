@@ -1,0 +1,213 @@
+{
+  "id": "rules/16/19-105",
+  "code": "rules",
+  "cite": "19-105",
+  "citation": "16 RCNY § 19-105",
+  "file": "title-16/chapter-19/19-105.json",
+  "heading": "Sanitation Medical Waste Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "16",
+      "heading": "Department of Sanitation"
+    },
+    {
+      "level": "chapter",
+      "designator": "19",
+      "heading": "Penalty Schedule"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Section of Law",
+          "Description",
+          "Offense",
+          "Penalty",
+          "Default Penalty"
+        ],
+        [
+          "16-120.1*****",
+          "Improper disposal of infectious/medical waste",
+          "1st",
+          "2,500",
+          "10,000"
+        ],
+        [
+          "",
+          "",
+          "2nd",
+          "5,000",
+          "10,000"
+        ],
+        [
+          "",
+          "",
+          "3rd",
+          "10,000",
+          "10,000"
+        ],
+        [
+          "16-120.1(d)",
+          "Improper disposal of regulated household waste",
+          "",
+          "100",
+          "250"
+        ],
+        [
+          "16-120.1(e)*****",
+          "Failure to file DEC medical waste plans",
+          "1st",
+          "2,500",
+          "10,000"
+        ],
+        [
+          "",
+          "",
+          "2nd",
+          "5,000",
+          "10,000"
+        ],
+        [
+          "",
+          "",
+          "3rd",
+          "10,000",
+          "10,000"
+        ],
+        [
+          "16-120.1(f)*****",
+          "Failure to file DEC medical waste plans/amended plans",
+          "1st",
+          "2,500",
+          "10,000"
+        ],
+        [
+          "",
+          "",
+          "2nd",
+          "5,000",
+          "10,000"
+        ],
+        [
+          "",
+          "",
+          "3rd",
+          "10,000",
+          "10,000"
+        ],
+        [
+          "16-120.1(e) or (f)",
+          "Late filing of medical waste plans or reports within 30 days as per 16-120.1(i)(6)",
+          "",
+          "100",
+          "250"
+        ],
+        [
+          "16 RCNY § 11-02(a) *****",
+          "Failure to file DEC Medical Waste Plans",
+          "1st",
+          "2,500",
+          "10,000"
+        ],
+        [
+          "",
+          "",
+          "2nd",
+          "5,000",
+          "10,000"
+        ],
+        [
+          "",
+          "",
+          "3rd",
+          "10,000",
+          "10,000"
+        ],
+        [
+          "16 RCNY § 11-02(b) *****",
+          "Failure to File Medical Waste Plans / Amended Plans",
+          "1st",
+          "2,500",
+          "10,000"
+        ],
+        [
+          "",
+          "",
+          "2nd",
+          "5,000",
+          "10,000"
+        ],
+        [
+          "",
+          "",
+          "3rd",
+          "10,000",
+          "10,000"
+        ],
+        [
+          "16 RCNY § 11-02(a), (b)",
+          "Late Filing of Medical Waste Plans or Reports Within 30 days as per 16 RCNY § 11-02(c)",
+          "",
+          "100",
+          "250"
+        ],
+        [
+          "16 RCNY § 1-04",
+          "Improper disposal of regulated household waste",
+          "",
+          "100",
+          "250"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-11-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-15",
+        "effective": "2021-11-14"
+      }
+    ],
+    "note": "(Added City Record 10/15/2021, eff. 11/14/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "16-120.1"
+    },
+    {
+      "code": "rules",
+      "cite": "11-02"
+    },
+    {
+      "code": "rules",
+      "cite": "1-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-99515.xml",
+    "record_id": "0-0-0-130037",
+    "sequence": 39253,
+    "version": "2117"
+  }
+}

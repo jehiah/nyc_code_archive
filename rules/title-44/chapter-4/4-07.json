@@ -1,0 +1,57 @@
+{
+  "id": "rules/44/4-07",
+  "code": "rules",
+  "cite": "4-07",
+  "citation": "44 RCNY § 4-07",
+  "file": "title-44/chapter-4/4-07.json",
+  "heading": "Recoupment of Overpayments.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "44",
+      "heading": "Comptroller"
+    },
+    {
+      "level": "chapter",
+      "designator": "4",
+      "heading": "Hospital Audits"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Upon determination that overpayments have been made, the BFA shall transmit a \"Withholding Request for Provider Recoupment Initiated by the Local District\" to NYSDSS. NYSDSS' fiscal agent shall recover overpayments by withholding against the hospital's current or future payments on claims submitted or a percentage of payments otherwise payable on such claims, at the option of NYSDSS. Such withholding may be made at any time after the issuance of a decision after hearing or, if a hearing has not been requested in accordance with this chapter, at any time after expiration of the time period allowed (30 days) for the making of such request."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "repealed": false,
+    "effective": "2018-07-29",
+    "events": [
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-06-29",
+        "effective": "2018-07-29"
+      }
+    ],
+    "note": "(Renumbered City Record 6/29/2018, eff. 7/29/2018)"
+  },
+  "source": {
+    "file": "0-0-0-82837.xml",
+    "record_id": "0-0-0-108042",
+    "sequence": 97643,
+    "version": "927"
+  }
+}

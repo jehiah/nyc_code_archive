@@ -1,0 +1,74 @@
+{
+  "id": "administrative-code/19-193",
+  "code": "administrative code",
+  "cite": "19-193",
+  "citation": "NYC Admin. Code § 19-193",
+  "file": "title-19/chapter-1/subchapter-3/19-193.json",
+  "heading": "Bike share usage data.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Transportation"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Streets and Sidewalks"
+    },
+    {
+      "level": "subchapter",
+      "designator": "3",
+      "heading": "Pedestrian Rights and Safety"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For the purposes of this section \"bike share\" means the provision of public bicycles for shared use within the city of New York under a contract with an operator that permits payment for the use of such bicycles."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall compile usage data on bike share trips, including the duration, the start date and time, the end date and time, the start station, the end station, the bike number, and the membership type, but shall not include personally-identifiable information."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Beginning on January 1, 2016, and quarterly thereafter, the department shall post the bike share usage data required by subdivision b of this section on its website in a commonly available non-proprietary format or spreadsheet format that is suitable for analysis. On each date such information is posted, the department shall also provide the council with a report on such bike share usage data disaggregated by month, quarter, and year as such data is available and disaggregated by council district and community district, as applicable."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2015,
+      "number": 99,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2015-11-04",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2015,
+          "number": 99,
+          "state": false
+        },
+        "date": "2015-11-04",
+        "effective": "2015-11-04"
+      }
+    ],
+    "note": "(L.L. 2015/099, 11/4/2015 , eff. 11/4/2015 )"
+  },
+  "source": {
+    "file": "0-0-0-30397.xml",
+    "record_id": "0-0-0-224855",
+    "sequence": 38685,
+    "version": "1870"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "administrative-code/706.4",
+  "code": "administrative code",
+  "cite": "706.4",
+  "citation": "NYC Admin. Code § 706.4",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-706/706.4.json",
+  "heading": "Fire-resistance rating.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 706",
+      "heading": "Fire Walls"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Fire walls shall have a fire-resistance rating of not less than that required by Table 706.4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 706.4 Fire Wall Fire-Resistance Ratings"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Group",
+          "Fire-Resistance Rating (hours)"
+        ],
+        [
+          "A, B, E, H-4, I, R-1, R-2, U",
+          "3 a"
+        ],
+        [
+          "F-1, H-3b, H-5, M, S-1",
+          "3"
+        ],
+        [
+          "H-1, H-2",
+          "4 b"
+        ],
+        [
+          "F-2, S-2, R-3",
+          "2"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Walls shall be not less than 2-hour fire-resistance rated where separating buildings of Type II or V construction."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For Group H-1, H-2 or H-3 buildings, also see Sections 415.7 and 415.8."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-169220",
+    "sequence": 90769,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/21-142.5",
+  "code": "administrative code",
+  "cite": "21-142.5",
+  "citation": "NYC Admin. Code § 21-142.5",
+  "file": "title-21/chapter-1/21-142.5.json",
+  "heading": "Job center and SNAP center appointments.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "21",
+      "heading": "Social Services"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Social Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For purposes of this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Job center. The term \"job center\" has the same meaning as set forth in section 21-142.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "SNAP center. The term \"SNAP center\" has the same meaning as set forth in section 21-142.1."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall maintain systems in which in-person appointments for services at job centers and SNAP centers can be rescheduled over the phone. The availability of such systems shall be communicated to clients in the written notice clients receive communicating the date, time and location of their appointments."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2019,
+      "number": 165,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-01-12",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 165,
+          "state": false
+        },
+        "date": "2019-09-14",
+        "effective": "2020-01-12"
+      }
+    ],
+    "note": "(L.L. 2019/165, 9/14/2019, eff. 1/12/2020)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "21-142.1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-36823.xml",
+    "record_id": "0-0-0-113338",
+    "sequence": 47272,
+    "version": "190"
+  }
+}

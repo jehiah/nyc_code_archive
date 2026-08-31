@@ -1,0 +1,132 @@
+{
+  "id": "administrative-code/3305.3.2.3",
+  "code": "administrative code",
+  "cite": "3305.3.2.3",
+  "citation": "NYC Admin. Code § 3305.3.2.3",
+  "file": "title-28/chapter-7/article-701/subarticle-33/section-bc-3305/3305.3.2.3.json",
+  "heading": "Lateral concrete pressure.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "33",
+      "heading": "Safeguards During Construction or Demolition"
+    },
+    {
+      "level": "section",
+      "designator": "BC 3305",
+      "heading": "Material Placement and Installation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Design of forms, ties and bracing shall satisfy the minimum lateral pressures of fresh concrete specified in Table 3305.3.2.3. Maximum rate of placement shall be shown on the design drawings."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 3305.3.2.3 Minimum Lateral Pressures to be Assumed for Fresh Concrete Weighing 150 Pounds Per Cubic Foot a, b, c"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Work",
+          "Minimum Lateral Pressure Assumed (psf)",
+          "Limitations"
+        ],
+        [
+          "Columns: Ordinary work with normal internal vibration",
+          "p = 150 + (9000R/T)",
+          "Maximum 3,000 psf or 150h, whichever is less"
+        ],
+        [
+          "Walls: Rate of placement at 7 feet per hour or less",
+          "p = 150 + (9000R/T)",
+          "Maximum 2,000 psf or 150h, whichever is less"
+        ],
+        [
+          "Walls: Rate of placement at greater than 7 feet per hour",
+          "p = 150 + (43400/T) + (2800R/T)",
+          "Maximum 2,000 psf or 150h, whichever is less"
+        ],
+        [
+          "Slabs",
+          "p = 150h",
+          "None"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot per second = 0.305 m/s, 1 pound per cubic foot = 16.02 kg/m 3 , 1 pound per square foot = 4.882 kg/m 2 , °C = (°F-32)/1.8."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = rate of placement, feet per hour."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "T = temperature of concrete in the forms, °F."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "h = height of fresh concrete above point considered, feet."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Allowances for change in lateral pressure shall be made for concrete weighing other than 150 pcf; for concrete containing pozzolanic additions or cements other than Type I, for concrete having slumps greater than 6 inches, or for concrete consolidated by revibration or external vibration of forms."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Where retarding admixtures are employed under hot weather conditions, an effective value of temperature less than that of the concrete in the forms shall be used in the above formula."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If retarding admixtures are used in cold weather, the lateral pressure may be assumed as that exerted by a fluid weighing 150 pcf."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-185652",
+    "sequence": 107501,
+    "version": "1254"
+  }
+}

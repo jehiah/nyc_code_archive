@@ -1,0 +1,873 @@
+{
+  "id": "rules/35/66-24",
+  "code": "rules",
+  "cite": "66-24",
+  "citation": "35 RCNY § 66-24",
+  "file": "title-35/chapter-66/66-24.json",
+  "heading": "Technical Requirements – Technology System.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "66",
+      "heading": "Licensing and Rules for Technology System Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "No Technology System will be approved by the Commission pursuant to this Chapter unless it complies with the all of the requirements set forth in this section, unless such requirements are waived or modified by the Commission pursuant to subdivision (f) of 35 RCNY § 66-05."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Driver, Vehicle, and Software Authentication."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Upon boot-up, the Technology System must automatically check for and install any software updates prior to allowing the Driver to engage the Technology System."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The Technology System must only allow the Driver to engage the Technology System and Taximeter upon log-in using either biometrics or username and PIN, validated against a system-initiated search of Valid TLC Licenses."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Valid TLC and any state Department of Motor Vehicle credentials. The Technology System must interact with the Taximeter only upon successful log-in, which requires system-initiated search of Valid Department of Motor Vehicle and TLC Licenses (including both a TLC Driver License number and the Medallion number)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The Technology System Provider is only responsible for the review and the screening of TLC and DMV data that has been provided by the TLC."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-24(a)(3)",
+          "Fine: $500",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "If the data recording element of the Technology System is not hard-mounted to the vehicle, the Technology System must allow the Driver to engage the Technology System and Taximeter only after capturing the Vehicle's license number and validating that the Vehicle's license is active."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The Technology System may not allow the Driver to enter the Vehicle's license number manually."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "If any required functionality or hardware is disconnected or inoperable, the Technology System must notify the Driver that the Technology System needs to be serviced and must not allow any Driver to engage the Taximeter until the Technology System is repaired to the extent practicable."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The Technology System must automatically log a Driver out of the Technology System after a 15 minute period of inactivity when the Vehicle's engine is off."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "The Technology System must automatically log a Driver out of the Technology System if another Driver logs into the Technology System."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "The Technology System must prevent a Driver from logging into more than one Technology System at the same time."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Driver Functionality and Interaction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The Technology System must enable the Driver to log off, log on, and log on but be marked unavailable for street-hail."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "While logged off or logged on but unavailable for street-hail, the Vehicle's roof-light must automatically turn off, and the Taximeter must be disengaged until the Driver logs in."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The Technology System must prevent Drivers from selecting Taximeter rates outside of the areas where they may legally be charged pursuant to the following specifications:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "JFK – Manhattan Rate – Taxicab Drivers must be allowed to select Rate 2 inside of Manhattan or JFK Airport but be prevented from selecting Rate 2 otherwise. Street Hail Livery Drivers must be prevented from selecting Rate 2."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Nassau and Westchester Counties - Drivers must not be allowed to select Rate 4 outside of Nassau and Westchester Counties."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The Technology System must allow the Driver to enter a toll in all of the following ways:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Either accept or decline a toll automatically triggered by the Technology System when within the five boroughs of New York City;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Select a toll from a predetermined list that includes all tolls within the five boroughs of New York City."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Enter a custom toll amount that is added to the total fare, to be accessible to the driver only, when outside the five boroughs of New York City."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "When adding tolls to the Taximeter, the Technology System must automatically add the correct toll amount to the fare based on the EZ-Pass rate for that toll and time of day."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "If a Passenger pays using a method other than cash, the Technology System must notify the Driver when payment for the total fare has been completed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "The Technology System must be capable of generating End-of-Shift Data for the Driver that can be printed from the Taximeter or accessed electronically, at the Driver's preference. End-of-Shift Data must contain the following information:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Medallion or SHL permit number;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Driver's License number;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "shift start date and time;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "shift end date and time;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "distance traveled over the duration of the shift;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "number of cash trips;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "total cash fares collected;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "total MTA tax collected;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ix",
+      "text": "total Taxicab Improvement Surcharge or Street Hail Livery Improvement Surcharge collected;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "x",
+      "text": "total credit/debit/prepaid fares collected; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xi",
+      "text": "total credit/debit/prepaid tips collected."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "The Technology System must be able to receive and allow Drivers to accept or reject E-Hails from any TLC-licensed E-Hail Application that opts to interface with the Technology System in accordance with the Public API provided pursuant to 35 RCNY § 66-24(e)(1)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "The Technology System must allow a Driver to interact with the Technology System ONLY when the Vehicle is standing or stopped, except that the Technology System may permit a Driver to accept or reject an E-Hail request, engage the Taximeter, or disengage the Taximeter with a single touch using pre-programmed buttons or using voice activation while the vehicle is in motion. All other use of the Technology System by the Driver must be velocity gated to prevent its use while the vehicle is in motion."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Passenger Functionality and Interaction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The Technology System must provide Passengers with the following payment and fare information:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "the Technology System must notify the Passenger that the mechanism for acceptance of credit/debit/prepaid cards is not operational, as applicable;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "the Technology System must instruct the Passenger how to engage accessibility features for individuals with vision disabilities without requiring the assistance of a Taxicab Driver;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "the Technology System must notify the Passenger of any changes to the Taximeter rate or any additions of tolls, surcharges, extras, or other charges, including the name and amount of the charge, in a reasonable manner and length of time for a Passenger to be alerted to the addition; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "all payment devices must turn on when the Taximeter disengages, to allow payment processing."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Any Passenger-facing screen displaying third-party content must be authorized by the TLC and adhere to the following specifications:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "a Passenger-facing screen must display a prologue provided by the TLC at the start of each trip"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "following the TLC-provided prologue, a Passenger-facing screen must clearly give passengers an opportunity to mute and/or turn off the screen prior to displaying any third-party content"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "the Passenger must be able to turn off any Passenger-facing screen (i.e. render the screen blank and muted) at any time except that all payment devices must turn back on when the Taximeter disengages, to allow payment processing"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "the volume of any Passenger-facing device must be mutable and must be controlled by the Passenger, and"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "any Passenger-facing device that displays third-party content must display content provided by the TLC, subject to the following limitations:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The content provided by the TLC will be in the same format as the third-party content displayed by the Passenger-facing device, and"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "No more than fifteen percent (15%) of the Passenger-facing device's content will be comprised of TLC-provided content."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Accessibility. Technology System Provider Licensees must provide the following accommodations for Passengers with vision disabilities:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The credit card reader must be installed in the Passenger compartment in each Taxicab,"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Speakers must be installed in the Passenger compartment in each Taxicab. The speakers must provide:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "audio fare updates on-demand and at the end of the trip to facilitate payment,"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "automatic audio notifications of all tolls and rates,"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "audio instructions enabling a Passenger to successfully complete fare payment, including discretionary tipping, E-Payment, and any other form of payment available in the Taxicab, without requiring the assistance of a Taxicab Driver,"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "the ability for a Passenger with a vision disability to engage accessibility features without requiring the assistance of a Taxicab Driver and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "a verbal and hardcopy receipt."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "After payment is processed, all Passenger-facing devices must clear all information about the trip and reset to the default screen. Passengers must not be able to access information about trips other than their own."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The Technology System must make available to the Passenger the rate code currently in effect, the current running total fare, and the itemization of the total fare at the Passenger's request and at the end of the trip."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The Technology System must allow the Passenger to pay fares with cash, credit, debit, and prepaid cards, and must allow for E-Hail Apps that provide for E-Payment, and Digital Wallet Application."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "The Technology System must make available all information reasonably required for the Passenger to understand and complete electronic payment of the total fare in English, Spanish, and any other language the Commission requires."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "For payments made inside the vehicle other than cash or E-Payment, the Technology System must allow, but not require, the Passenger to add a custom tip. If the Passenger elects not to add a tip, the Technology System must require active confirmation of the Passenger's intent before processing payment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "The Technology System must be able to generate an accurate receipt for payment of fare and such receipt must be able to be generated for each Passenger making a payment. Upon the Passenger's request, a receipt must be transmitted to the Passenger. The receipt must contain the following information:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Medallion or SHL Permit number;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Driver's License number;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "trip number;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "pick-up date and time;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "drop-off date and time;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "trip distance;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "toll (if applicable) amount(s);"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "surcharge(s), including the Taxicab Improvement Surcharge or Street Hail Livery Improvement Surcharge (if applicable) amount(s);"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ix",
+      "text": "extra charges (if applicable) amount(s), including the E-Hail Fee, if any;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "x",
+      "text": "taxes (if applicable) for the entire trip;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xi",
+      "text": "itemized listing of each rate code used, and the total amount of time-and-distance-calculated fare for each rate code;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xii",
+      "text": "total amount due;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xiii",
+      "text": "the amount that the Passenger paid, if split fare;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xiv",
+      "text": "the amount that the Passenger tipped, if paid by method other than cash;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xv",
+      "text": "last four digits of credit, debit or prepaid card account number used by the Passenger, if applicable. All receipts for transactions by credit, debit, or prepaid card, or by E-Hail App that provides for E-Payment or Digital Wallet Application, must mask account numbers except for the last four digits; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xvi",
+      "text": "the \"311\" Commission complaint telephone number."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Taximeter Interoperability."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The Technology System must be capable of remotely updating the Taximeter to include surcharges, and any other fees that do not impact the rate of fare, based on date, time, and/or location if such surcharges and fee are not already assessed by the Taximeter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The Technology System must be able to receive any Commission mandated change to the Taximeter via wireless communication initiated by the Technology System Provider."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Public API. All Technology System Providers must maintain an application programming interface (API) that is available to any licensed E-Hail Provider and the Accessible Taxi Dispatcher."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The API must include but is not limited to the following functionalities:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Allow the E-Hail Application Provider or Accessible Taxi Dispatcher to query and obtain a list of a specified number (at least 5) and type (e.g., WAV, SUV, etc.) of Vehicles that are available for hire and closest to a designated pickup location, and, for each Vehicle listed in the response to such query, access real-time meter status, GPS coordinates and direction for no less than 1 minute following such query. The Vehicle or list of Vehicles provided in response to any such query must include the medallion or SHL permit number, vehicle make and model, car type (e.g., SUV, minivan, etc.), wheelchair accessibility, and Driver name and TLC license number;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Allow the E-Hail Application Provider or Accessible Taxi Dispatcher to send an E-Hail or dispatch via the Technology System to the Driver of any or all of the Vehicles included in the list of Vehicles provided in response to a query, including the pickup time and location, and, if applicable, the pre-arranged fare and drop-off location;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Return the Driver's acceptance or rejection of the E-Hail or dispatch, or, if the driver takes no action within 30 seconds, return a timeout;"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Allow the E-Hail Application Provider Licensee or Accessible Taxi Dispatcher to cancel any E-Hail or dispatch regardless of whether a Driver has responded;"
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "For any Driver that has accepted an E-Hail or dispatch from an E-Hail Application Provider or the Accessible Taxi Dispatcher, for the duration of the trip from acceptance through meter off or cancellation, provide the E-Hail Application Provider or Accessible Taxi Dispatcher with a data feed of real-time GPS location and ride/meter events, and allow the E-Hail Application Provider or Accessible Taxi Dispatcher to communicate with such Driver via the Technology System, including:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "i. allowing the E-Hail Application Provider or the Accessible Taxi Dispatcher to provide the Driver with the passenger's name and phone number and drop-off location, as well as other relevant trip information (e.g., \"passenger waiting at south entrance\", etc.),"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ii. allowing the Driver to report trip events to the E-Hail Application Provider or the Accessible Taxi Dispatcher (e.g., \"passenger in vehicle,\" \"passenger no-show,\" etc.), and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "iii. providing onsite event when Driver reports being onsite, provide a no-show event if the Driver indicates a passenger no-show, and provide a cancel event if the Driver cancels or retracts his or her acceptance of an E-Hail or dispatch."
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "For licensed E-Hail Applications that provide E-Payment, the API must include the following payment functionality:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Provide access to itemized fare data including time-and-distance fare, tolls, surcharges, extras, and taxes from the Technology System and Taximeter, in real time, when the trip has been completed and the Driver has disengaged the Taximeter;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Receive from the E-Hail Application Provider or Accessible Taxi Dispatcher a confirmation that electronic credit card payment for the total fare amount has been successfully processed; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Receive relevant payment information from the E-Hail Application Provider or Accessible Taxi Dispatcher to the extent necessary to display the total charges, including E-Hail service fee and tip (if applicable) on the receipt and collect and transmit Trip Data."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Provide the name of the credit card merchant."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The Technology System Provider may charge the E-Hail Application Provider or Accessible Taxi Dispatcher a fee not to exceed one dollar ($1.00) per E-Hail request accepted by a Driver for use of the API. The Technology System Provider may not charge the E-Hail Application Provider or Accessible Taxi Dispatcher credit card processing fees greater than the wholesale fees collected by the credit card issuer and credit card network for that transaction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The Technology System Provider may require E-Hail Application Providers sending E-Hails to Drivers via the Technology System to charge a uniform Passenger cancellation and/or no-show fee."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Separate Violations. Each failure on the part of a Technology System Provider to cooperate with an E-Hail Application Provider or Accessible Dispatcher for the purpose of maintaining an API as provided in paragraph (1) of this subdivision will constitute a separate violation of this rule."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Trip Data Collection and Transmission. A Technology System must be capable of collecting and transmitting to the Commission Trip Data as described below. The Technology System must conform to the following specifications:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The Technology System must be capable of collecting and transmitting Trip Data for all fare trips for each Taxicab or Street Hail Livery in which the Technology System is installed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The Trip Data must not contain any Passenger Personal Information."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The Trip Data must include the information set forth below. For purposes of this subdivision, all times are required to be measured to the hour and minute in Eastern Standard Time:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "date, time, and location (latitude, longitude, and human-readable street address) of the pick-up and drop off, based on the reading from the Technology System;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "date, time, and mileage of the pick-up and drop off, based on the reading from the Taximeter"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "trip number from the Technology System;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "the number of Passengers splitting payment of the fare (if no split fare, default to one Passenger), based on the reading from the Technology System;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "itemized charges for the trip (itemized by time-and-distance fare, tolls, surcharges, extras, the Taxicab or Street Hail Livery Improvement Surcharge, and taxes) from the Taximeter, E-Hail App service fee (if the Passenger is charged such a service fee by the E-Hail App and the fare is also paid using that App's E-Payment feature), and tip amount if paid by credit/debit/prepaid card, E-Hail Apps that provides for E-Payment, or Digital Wallet Application;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "payment type (cash, credit/debit/prepaid card or E-Hail App that provides for E-Payment), pre-tip amount, and tip amount (if captured) for each Passenger, based on the reading from the Technology System;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "transaction status, card type, and time of transaction for transactions by credit/debit/prepaid card, E-Hail App that provides for E-Payment, or Digital Wallet Application, processed via the Technology System;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "viii",
+      "text": "Medallion or SHL permit number from the Technology System;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ix",
+      "text": "Driver's License number from the Technology System;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "x",
+      "text": "all changes to the Driver's logged on-off status and the date, time, location (latitude, longitude, and human-readable street address), and meter mileage when a change occurs;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xi",
+      "text": "the Driver's shift number from the Technology System;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xii",
+      "text": "the name of the credit card processor and the first two and last four digits of each credit, debit, or prepaid card used by each passenger for paying fares, either directly or through an E-Hail App that provides for E-Payment or Digital Wallet Application, based on the reading from the Technology System;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xiii",
+      "text": "All rate codes in effect during a trip from the Taximeter, and the rate of fare, the times and locations (latitude, longitude, and human-readable street address), and meter mileage when such rate of fare was in effect, including but not limited to the time and location when Rate Code 4 went into effect and the fare at the time Rate Code 4 was initiated from the Taximeter and/or Technology System; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "xiv",
+      "text": "Log On Location Positioning, based on the reading from the Technology System. Log On Location Positioning data must be made available in Trip Data to within fifteen (15) meters for Taxicabs and Street Hail Liveries while they are logged on or logged on but unavailable for street-hail."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Trip Data and its component elements must be stored, maintained and accessible to the Commission and any designee of the Commission through a web service specified by the Commission. Until such web service is specified the Technology System Provider must make the Trip Data accessible via:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "a near real time web-based portal with functionality and user interface defined by the Commission; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "downloading and transferring data to the Commission on a weekly basis using technical specifications defined by the Commission."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Advertisements and Other Passenger-facing Content. All Technology Systems must conform to the following specifications:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "All Passenger-facing content must comply with TV-Y through TV-G ratings in accordance with the standards established by the TV Parental Guidelines rating system from 8 a.m. – 8 p.m. daily or a similar rating in industries where such rating systems exist, e.g. the Entertainment Software Rating Board's rating system for video games."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "No Passenger-facing content may contain, imply, or declare endorsement by the City, the Commission, or any other agency of the City without the prior written consent of the Commission;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "No Passenger-facing content may contain any content that falls within the following categories:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Advertisements or any other material or information promoting unlawful or illegal goods, services, or activities;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Advertisements or any other images, material or information containing obscene images or material (see New York Penal Law 235.00, as such provision may be amended, modified, or supplemented from time to time);"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Advertisements or any other material, images, or description, which, if sold or loaned to a minor for monetary consideration with knowledge of its character or content, would give rise to a violation of New York Penal Law 235.21 (see also New York Penal Law 235.20) as such provisions may be amended, modified, or supplemented from time to time;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Advertisements or any other images, material or information that are libelous, defamatory, infringe intellectual property rights, including but not limited to trademark, copyright or patent rights, of a third party, or violate New York Civil Rights Law Section 50, as such provisions may be amended, modified, or supplemented from time to time;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "Advertisements or any other images, material or information that demean or disparage an individual or group of individuals. For purposes of determining whether any such advertisements or other images, material or information demean or disparage an individual or group of individuals, the Technology System Provider will determine whether a reasonably prudent person, knowledgeable of the Taxicab ridership and using prevailing community standards, would believe that such advertisements or other images, material or information ridicule or mock, are abusive or hostile to, or debase the dignity or stature of, an individual or group of individuals;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "Advertisements or any other material or information that propose a commercial transaction where the material or information contained in it is false, misleading, or deceptive; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vii",
+      "text": "Advertisements or any other material or information that propose a commercial transaction pertaining to or promote tobacco or tobacco-related products;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Additional Requirements for Technology Systems Installed in Street Hail Liveries."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The Technology System must prevent the Street Hail Livery Driver from engaging the Taximeter while in the Pre-Arranged Exclusionary Zone;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The Technology System must be capable of capturing and transmitting to the Commission a flag indicating whether each trip is a Hail Trip or was commenced by Dispatch; and,"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The Technology System must turn off the roof light while the Street Hail Livery vehicle is in the Hail Exclusionary Zone and the Taximeter is disabled."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Security. All features of the Technology System required by this section, including the collection, transmission and maintenance of data by the Technology System Provider, must conform to the most up-to-date versions of following security standards:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "PCI Standards for Merchant Level 1;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Level 1 and Level 2 EMV standards;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Department of Information Technology and Telecommunications Citywide Information Security Policy for Service Providers and Encryption Standards (\"DOITT Standards\") at http://www.nyc.gov/html/doitt/html/business/security.shtml; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The information security and use of personal information policy the Technology System Provider has on file with the TLC pursuant to subdivision (g) of 35 RCNY § 66-05."
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "Data Retention. All data required to be collected, transmitted and maintained pursuant to this section must be maintained for at least three (3) years."
+    },
+    {
+      "level": "subdivision",
+      "designator": "k",
+      "text": "Inspection by TLC. The Technology System Provider must enable the Commission to inspect all components and inner workings of the Technology System by providing Commission inspection personnel with access to the Technology System by magnetic swipe card and through the use of a self-diagnostic tool. The self-diagnostic tool must automatically check and display the status of:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "the connection and operability of all in-vehicle components of the Technology System;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "the Technology System's connection to the credit card processor;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "the Technology System's connection to the Accessible Dispatch vendor; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "the Technology System's connection to the Technology System Provider's Trip Data database."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-05-02",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-19",
+        "effective": "2019-09-18"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-12-09",
+        "effective": "2021-01-08"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-02",
+        "effective": "2023-03-04"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-04-02",
+        "effective": "2025-05-02"
+      }
+    ],
+    "note": "(Added City Record 5/17/2018, eff. 6/16/2018; amended City Record 8/19/2019, eff. 9/18/2019; amended City Record 12/9/2020, eff. 1/8/2021; amended City Record 2/2/2023, eff. 3/4/2023; amended City Record 4/2/2025, eff. 5/2/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "66-05"
+    },
+    {
+      "code": "rules",
+      "cite": "66-24"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "http://www.nyc.gov/html/doitt/html/business/security.shtml"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-106509.xml",
+    "record_id": "0-0-0-106897",
+    "sequence": 85356,
+    "version": "848"
+  }
+}

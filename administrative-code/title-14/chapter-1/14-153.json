@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/14-153",
+  "code": "administrative code",
+  "cite": "14-153",
+  "citation": "NYC Admin. Code § 14-153",
+  "file": "title-14/chapter-1/14-153.json",
+  "heading": "Traffic data.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "14",
+      "heading": "Police"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Police Department"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The department shall publish on its website the following traffic-related data: (1) the number of moving violation summonses issued, disaggregated by type of summons; (2) the number of traffic crashes, disaggregated by (i) the type of vehicle or vehicles involved and (ii) the number of motorists and/or injured passengers, bicyclists and pedestrians involved; and (3) the number of traffic-related fatalities and injuries disaggregated by (i) the number of motorists and/or injured passengers, bicyclists and pedestrians involved; and (ii) the apparent human contributing factor or factors involved in the crash, including, but not limited to alcohol, driver inattention/distraction, speeding, failure to yield and use of cell phones or other mobile devices."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The data required pursuant to subdivision a of this section shall be published on the department's website for the whole city and disaggregated by borough and police precinct, and shall be searchable by intersection, except for the data required under paragraph one of subdivision a, which shall be disaggregated by borough and police precinct only. Such data shall be updated at least once every month."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "For the quarter beginning July first, two thousand fifteen and quarterly thereafter, the department shall provide a report, in writing, to the speaker of the council regarding: (1) the number of traffic-related incidents during the prior quarter that involved at least one vehicle and resulted in critical injury and where the driver of a vehicle involved in such incident left the scene of such incident without reporting, in violation of section six hundred of the vehicle and traffic law; (2) the number of such incidents the department closed during the prior quarter resulting in an arrest being made for violation of such section of the vehicle and traffic law; (3) the number of such incidents the department closed during the prior quarter without an arrest being made for violation of such provision of the vehicle and traffic law; and (4) the number of notices of violation issued pursuant to section 19-191 as a result of such incidents. The data in such report shall be disaggregated by precinct and the cross streets of the incident and the department shall also publish such data on the department's website. Additionally, the department shall provide to the speaker of the council in writing a brief description of what steps were taken to investigate each such incident, noting the cross streets of the incident. For purposes of this subdivision, \"critical injury\" shall mean any injury determined to be critical by the emergency medical service personnel responding to any such incident."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "No later than July 1, 2016, and annually thereafter by May 1, the department shall provide to the speaker of the council and post on the department's website a report regarding: (1) the number of complaints recorded in connection with traffic-related incidents during the prior year that involved at least one vehicle and resulted in property damage, personal injury, or death and where the driver of a vehicle involved in such incident left the scene of such incident without reporting, in violation of section six hundred of the vehicle and traffic law; and (2) the number of such incidents resulting in personal injury or death that the department closed during the prior year resulting in an arrest being made for violation of such section of the vehicle and traffic law."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2016,
+      "number": 5,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-07-03",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2016,
+          "number": 5,
+          "state": false
+        },
+        "date": "2016-01-05",
+        "effective": "2016-07-03"
+      }
+    ],
+    "note": "(Am. L.L. 2016/005, 1/5/2016, eff. 7/3/2016)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "19-191"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-24870.xml",
+    "record_id": "0-0-0-129755",
+    "sequence": 29409,
+    "version": "579"
+  }
+}

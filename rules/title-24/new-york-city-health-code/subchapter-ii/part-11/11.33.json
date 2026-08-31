@@ -1,0 +1,81 @@
+{
+  "id": "rules/24/11.33",
+  "code": "rules",
+  "cite": "11.33",
+  "citation": "24 RCNY § 11.33",
+  "file": "title-24/new-york-city-health-code/subchapter-ii/part-11/11.33.json",
+  "heading": "Congenital Syphilis.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "II",
+      "heading": "Control of Disease"
+    },
+    {
+      "level": "part",
+      "designator": "11",
+      "heading": "Reportable Diseases and Conditions"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Every physician attending pregnant persons in the City of New York shall in the case of every person so attended take or cause to be taken a sample of blood of such person at 28 weeks of pregnancy, or as soon thereafter as reasonably possible, and in no event later than at 32 weeks of pregnancy, and submit such sample to a laboratory for standard serological testing for syphilis."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Every other person permitted by law to attend pregnant persons in the state, but not permitted by law to take blood tests, shall cause a sample of the blood of any pregnant person under his or her care to be taken by a duly licensed physician at 28 weeks of pregnancy, or as soon thereafter as reasonably possible, and in no event later than at 32 weeks of pregnancy. Such sample shall be submitted to a laboratory for standard serological testing for syphilis."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "All syphilis test results, and a treatment plan for persons testing positive, must be prominently recorded in each pregnant person's medical record within one week of receipt of the test results. All test results must be reported to the Department in accordance with the Health Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Nothing in this section shall be construed to supplant or otherwise interfere with applicable requirements to perform syphilis testing during pregnancy and at birth pursuant to the New York State Public Health Law and Title 10 of the New York Codes, Rules and Regulations (New York State Sanitary Code), or any successor laws, rules, or regulations."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-11-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-10-15",
+        "effective": "2019-11-14"
+      }
+    ],
+    "note": "(Added City Record 10/15/2019, eff. 11/14/2019)"
+  },
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-123992",
+    "sequence": 54123,
+    "version": "1605"
+  }
+}

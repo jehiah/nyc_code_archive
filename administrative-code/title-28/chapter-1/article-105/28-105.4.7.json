@@ -1,0 +1,108 @@
+{
+  "id": "administrative-code/28-105.4.7",
+  "code": "administrative code",
+  "cite": "28-105.4.7",
+  "citation": "NYC Admin. Code § 28-105.4.7",
+  "file": "title-28/chapter-1/article-105/28-105.4.7.json",
+  "heading": "Low voltage electrical work.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Administration"
+    },
+    {
+      "level": "article",
+      "designator": "105",
+      "heading": "Permits"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "An electrical permit shall not be required for the installation, alteration, maintenance, or repair of electrical wiring that is designed to operate at less than 50 volts for signaling, communication, alarm, and data transmission circuits, provided that such work is performed by a licensed master electrician, special electrician, or qualified person as defined in the New York city electrical code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The installation, alteration, maintenance, or repair, of any wiring that connects to, is part of, or is located within the following systems shall only be performed by a licensed master electrician or special electrician:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.1. Life safety systems as defined by rule of the commissioner, including but not limited to (i) those safety systems and features listed in section 28-109.3 and (ii) alarm and extinguishing systems subject to chapter 9 of the New York city building code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.2. Class I, II, or III circuits in hazardous locations as described in the New York city electrical code, including but not limited to certain areas within commercial garages as set forth therein, aircraft hangers, gasoline dispensing and service stations, bulk fuel storage plants, and facilities that may be utilized for spray applications or for a dipping and coating process."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.3. Intrinsically safe systems as described in the New York city electrical code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.4. A point of connection to or interfacing with a control circuit that activates light, heat, or power circuits."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Other systems as determined by the rules of the department."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2024/128."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2024,
+      "number": 128,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-12-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2024,
+          "number": 128,
+          "state": false
+        },
+        "date": "2024-12-21",
+        "effective": "2025-12-21"
+      }
+    ],
+    "note": "(L.L. 2024/128, 12/21/2024, eff. 12/21/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-109.3"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-237170.xml",
+    "record_id": "0-0-0-156361",
+    "sequence": 77191,
+    "version": "2281"
+  }
+}

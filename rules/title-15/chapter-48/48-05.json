@@ -1,0 +1,81 @@
+{
+  "id": "rules/15/48-05",
+  "code": "rules",
+  "cite": "48-05",
+  "citation": "15 RCNY § 48-05",
+  "file": "title-15/chapter-48/48-05.json",
+  "heading": "Project Feasibility Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "48",
+      "heading": "Green Infrastructure Grant Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The building for which the proposed Project will be implemented must be fully constructed and in a condition to accept the Retrofit at the time of application."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The proposed Project must manage stormwater runoff from the surrounding impervious tributary drainage area and be designed in accordance with the Program Guide."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Projects must be determined to be feasible by a structural analysis that has been performed by a professional structural engineer licensed by the State of New York and that concludes that the loading capacity of the roof is sufficient to support the proposed Project."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-01-08",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-05-11",
+        "effective": "2017-06-10"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-12-09",
+        "effective": "2020-01-08"
+      }
+    ],
+    "note": "(Added City Record 5/11/2017, eff. 6/10/2017; amended City Record 12/9/2019, eff. 1/8/2020)"
+  },
+  "source": {
+    "file": "0-0-0-130630.xml",
+    "record_id": "0-0-0-99747",
+    "sequence": 36348,
+    "version": "1635"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "rules/15/1-13",
+  "code": "rules",
+  "cite": "1-13",
+  "citation": "15 RCNY § 1-13",
+  "file": "title-15/chapter-1/subchapter-b/part-1/1-13.json",
+  "heading": "Restricted Asbestos Handler Certificate.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Asbestos Control Program"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Certification Provisions"
+    },
+    {
+      "level": "part",
+      "designator": "1",
+      "heading": "Certification Procedures"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "This section shall apply to individuals involved in the construction of the containment barriers of a work area (e.g., carpenters), or who otherwise enter the contained work area for a limited period of time to perform certain specialized tasks in preparation for, or ancillary to, the actual abatement (e.g., electricians); and for whom asbestos handler certification would otherwise be required. This section shall not apply to individuals performing abatement handling of ACM."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall issue a restricted asbestos handler certificate, in the form of a photo identification card or digital or electronic equivalent as approved by DEP which shall be valid for two years from the date of issuance to applicants who comply with the requirements of 15 RCNY § 1-11(b)(1) - (4), except that the fee shall be $50."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "An individual certified as a restricted asbestos handler by the department shall perform only those particular job functions specified by the department in the application for certification."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-02-14",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-01-15",
+        "effective": "2025-02-14"
+      }
+    ],
+    "note": "(Amended City Record 1/15/2025, eff. 2/14/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "1-11"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-23189.xml",
+    "record_id": "0-0-0-23351",
+    "sequence": 27444,
+    "version": "1308"
+  }
+}

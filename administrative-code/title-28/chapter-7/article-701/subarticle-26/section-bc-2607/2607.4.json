@@ -1,0 +1,166 @@
+{
+  "id": "administrative-code/2607.4",
+  "code": "administrative code",
+  "cite": "2607.4",
+  "citation": "NYC Admin. Code § 2607.4",
+  "file": "title-28/chapter-7/article-701/subarticle-26/section-bc-2607/2607.4.json",
+  "heading": "Area limitation and separation.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "26",
+      "heading": "Plastic"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2607",
+      "heading": "Light-Transmitting Plastic Wall Panels"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The maximum area of a single wall panel and minimum vertical and horizontal separation requirements for exterior light-transmitting plastic wall panels shall be as provided for in Table 2607.4. The maximum percentage of wall area of any story in light-transmitting plastic wall panels shall not exceed that indicated in Table 2607.4 or the percentage of unprotected openings permitted by Section 705.8, whichever is smaller."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "In structures provided with approved flame barriers extending 30 inches (760 mm) beyond the exterior wall in the plane of the floor, a vertical separation is not required at the floor except that provided by the vertical thickness of the flame barrier projection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Veneers of approved weather-resistant light-transmitting plastics used as exterior siding in buildings of Type V construction in compliance with Section 1406."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The area of light-transmitting plastic wall panels in exterior walls of greenhouses shall be exempt from the area limitations of Table 2607.4 but shall be limited as required for unprotected openings in accordance with Section 705.8."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2607.4 Area Limitation and Separation Requirements for Light-Transmitting Plastic Wall Panels a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Fire Separation Distance (feet)",
+          "Class of Plastic",
+          "Maximum Percentage Area of Exterior Wall in Plastic Wall Panels",
+          "Maximum Single Area of Plastic Wall Panels (square feet)",
+          "Minimum Separation of Plastic Wall Panels (feet)"
+        ],
+        [
+          "Vertical",
+          "Horizontal"
+        ],
+        [
+          "Less than 6",
+          "—",
+          "Not Permitted",
+          "Not Permitted",
+          "—",
+          "—"
+        ],
+        [
+          "6 or more but less than 11",
+          "CC1",
+          "10",
+          "50",
+          "8",
+          "4"
+        ],
+        [
+          "CC2",
+          "Not Permitted",
+          "Not Permitted",
+          "—",
+          "—"
+        ],
+        [
+          "11 or more but less than or equal to 30",
+          "CC1",
+          "25",
+          "90",
+          "6",
+          "4"
+        ],
+        [
+          "CC2",
+          "15",
+          "70",
+          "8",
+          "4"
+        ],
+        [
+          "Over 30",
+          "CC1",
+          "50",
+          "Not Limited",
+          "3 b",
+          "0"
+        ],
+        [
+          "CC2",
+          "50",
+          "100",
+          "6 b",
+          "3"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 square foot = 0.0929 m 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For combinations of plastic glazing and plastic wall panel areas permitted, see Section 2607.6."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For reductions in vertical separation allowed, see Section 2607.4."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-183345",
+    "sequence": 105127,
+    "version": "1254"
+  }
+}

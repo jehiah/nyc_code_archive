@@ -1,0 +1,148 @@
+{
+  "id": "administrative-code/27-872",
+  "code": "administrative code",
+  "cite": "27-872",
+  "citation": "NYC Admin. Code § 27-872",
+  "file": "title-27/chapter-1/subchapter-15/article-3/27-872.json",
+  "heading": "Chimney connector clearances.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "15",
+      "heading": "Chimneys and Gas Vents"
+    },
+    {
+      "level": "article",
+      "designator": "3",
+      "heading": "Chimney Connectors"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "From combustible construction. The minimum distance between the chimney connector and any combustible material or construction shall be:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "eighteen inches for chimney connectors from low temperature equipment."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "thirty-six inches for chimney connectors from medium temperature and high temperature equipment."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Reduced clearances. The above clearances may be reduced as outlined in table 15-8 in accordance with the type of protection applied to the combustible material or construction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "TABLE 15-8 Reduced Clearances for Chimney Connectors with Specified Form of Protection1,2,3,4"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Protection",
+          "Where the required clearance with no protection is:"
+        ],
+        [
+          "Applied to the combustible material and covering all surfaces within the distance specified as the required clearance with no protection.",
+          "36 in.",
+          "18 in.",
+          "9 in.",
+          "6 in."
+        ],
+        [
+          "Thicknesses are minimum.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "(a) 0.027 in. (23 gauge) sheet metal spaced out 1 in.",
+          "18 in.",
+          "9 in.",
+          "4 in.",
+          "2 in."
+        ],
+        [
+          "(b) 3 1/2 in. thick masonry wall spaced out 1 in. and adequately tied to the wall being protected.",
+          "18 in.",
+          "9 in.",
+          "4 in.",
+          "2 in."
+        ],
+        [
+          "(See Note 4.)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "(c) 0.027 in. (23 gauge) sheet metal on 1 in. mineral wool batts reinforced with wire or equivalent spaced out in 1 in.",
+          "12 in.",
+          "3 in.",
+          "2 in.",
+          "2 in."
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NOTES:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Spacers and ties shall be of noncombustible material."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "All methods of protection require adequate ventilation between protective material and adjacent combustible walls and ceilings."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Mineral wool batts (blanket or board) shall have a minimum density of 8 lb. per cu. ft. and a minimum melting point of 1,500°F."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "If a single wall connector passes through the masonry wall there shall be at least 1/2 in. open ventilated airspace between the connector and the masonry."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-52748",
+    "sequence": 67018,
+    "version": "3"
+  }
+}

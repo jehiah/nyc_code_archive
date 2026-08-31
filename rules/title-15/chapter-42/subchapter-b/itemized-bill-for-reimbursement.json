@@ -1,0 +1,157 @@
+{
+  "id": "rules/itemized-bill-for-reimbursement",
+  "code": "rules",
+  "cite": "",
+  "citation": "",
+  "file": "title-15/chapter-42/subchapter-b/itemized-bill-for-reimbursement.json",
+  "heading": "Itemized Bill for Reimbursement",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "42",
+      "heading": "City Environmental Quality Review (CEQR) (City Planning and Department of Environmental Protection)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Regulation No. 1 – Reimbursable Metering Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "DEPARTMENT OF ENVIRONMENTAL PROTECTION BUREAU OF CUSTOMER SERVICES"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Billed to: _______________________________________________"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Address: _______________________________________________"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Meter Location: __________________________________________"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Borough: ________________ Block: __________ Lot: __________"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Meter Set Date: _________________ Meter Serial No. __________"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Size: ______ Meter Type (circle): __ Displ. __ Turbine __ Single-Jet __ Electromagnetic"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Old Meter No. ____________________ Final Reading: __________"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(For replacements/repairs)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Reimbursable Material Used:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "List of Items Used",
+          "Quantity",
+          "Cost"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "TOTAL MATERIAL COST",
+          "$"
+        ],
+        [
+          "TOTAL LABOR COST",
+          "$"
+        ],
+        [
+          "TOTAL INSTALLED COST",
+          "$"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Plumber Information:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Name (Print): ______________________ Signature: ______________________"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "License No. _______________________ Permit No. ______________________"
+    }
+  ],
+  "notes": [
+    "NOTE: METER INSTALLATIONS ARE SALES TAX EXEMPT"
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-30245.xml",
+    "record_id": "0-0-0-151638",
+    "sequence": 35843,
+    "version": "2913"
+  }
+}

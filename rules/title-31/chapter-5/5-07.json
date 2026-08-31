@@ -1,0 +1,82 @@
+{
+  "id": "rules/31/5-07",
+  "code": "rules",
+  "cite": "5-07",
+  "citation": "31 RCNY § 5-07",
+  "file": "title-31/chapter-5/5-07.json",
+  "heading": "Withholding.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "31",
+      "heading": "Mayor's Office of Homelessness and Single Room Occupancy"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "The Special One Time Assistance (SOTA) Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A household may request that SOTA payments be withheld from the landlord based on problems with housing conditions. HRA in its discretion may grant any such request based on:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "submission by the household of documentation of a housing court or other court action against the landlord;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "if the unit is outside New York City, submission by the household of documentation from the appropriate local government authority confirming the housing condition about which the household is complaining; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "if the unit is in New York City, confirmation that a violation has been issued by the New York City Department of Buildings, the New York City Department of Housing, Preservation and Development, or other applicable agency."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "In exercising its discretion, HRA may consider, among other things, the severity of the condition or conditions, the extent to which the condition or conditions affect the habitability of the unit, and any efforts by the landlord to resolve the conditions."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If the request for withholding is granted, HRA will notify both the household and the landlord. The household or the landlord may request that SOTA payments be resumed and that SOTA payments previously withheld be released. If the landlord makes the request, the landlord must provide a court order or an inspection report indicating that the condition has been cleared and must do so within 60 days of the issue being resolved. If the program participant makes the request, they must provide a written attestation that the issues that led to the withholding have been resolved. Withheld payments will only be released if the issue was resolved while the program participant continued to reside in the unit and will only be released for periods of time when the program participant resided in the unit."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-09-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-08-06",
+        "effective": "2021-09-07"
+      }
+    ],
+    "note": "(Added City Record 8/6/2021, eff. 9/7/2021)"
+  },
+  "source": {
+    "file": "0-0-0-129371.xml",
+    "record_id": "0-0-0-129504",
+    "sequence": 71630,
+    "version": "2026"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "rules/28/12-10",
+  "code": "rules",
+  "cite": "12-10",
+  "citation": "28 RCNY § 12-10",
+  "file": "title-28/chapter-12/12-10.json",
+  "heading": "Form for Notices for CO Alarms.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "Smoke Detecting Devices, Carbon Monoxide Detecting Devices and Natural Gas Detecting Devices in Multiple Dwellings and Private Dwellings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A sample form for providing notice to occupants pursuant to 28 RCNY § 12-06 follows:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "NOTICE The law requires the owner of the premises to provide a carbon monoxide alarm in each apartment in this building. The carbon monoxide alarm must be placed within 15 feet of the primary entrance to each sleeping room, must be equipped with an end of life alarm, and must be periodically replaced by the owner as necessary when the suggested useful life of the alarm expires. Tenants are responsible for the maintenance and repair of the alarms installed in the apartment and for replacing any or all alarms that are stolen, removed, missing, or become inoperable during the occupancy of the apartment, unless an alarm becomes inoperable within one year of being installed due to a manufacturing defect. The occupant of each apartment in which a carbon monoxide alarm is provided and installed must pay the owner $25.00 per alarm, or a maximum of $50.00 per device where a combined smoke and carbon monoxide detecting device or a combined carbon monoxide and natural gas detecting device is installed or a maximum of $75.00 per device where a combined smoke, carbon monoxide and natural gas detecting device is installed. This fee covers the cost of the work for the initial installation and each periodic replacement. The occupant has one year from the date of installation to pay the owner."
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-02-01",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-09-18",
+        "effective": "2017-10-18"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-01-02",
+        "effective": "2026-02-01"
+      }
+    ],
+    "note": "(Amended City Record 9/18/2017, eff. 10/18/2017; amended City Record 1/2/2026, eff. 2/1/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "12-06"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-55981.xml",
+    "record_id": "0-0-0-155000",
+    "sequence": 64543,
+    "version": "3015"
+  }
+}

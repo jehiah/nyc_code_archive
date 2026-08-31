@@ -1,0 +1,107 @@
+{
+  "id": "rules/6/7-804",
+  "code": "rules",
+  "cite": "7-804",
+  "citation": "6 RCNY § 7-804",
+  "file": "title-6/chapter-7/subchapter-h/7-804.json",
+  "heading": "Notice of Rights.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Office of Labor Policy and Standards"
+    },
+    {
+      "level": "subchapter",
+      "designator": "H",
+      "heading": "Contracted Delivery Workers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A delivery service must provide the notice of rights required by § 20-1505 of the Administrative Code to a contracted delivery worker no later than January 26, 2026, or prior to the contracted delivery worker's first trip with a pickup or drop-off location in New York City, whichever is later."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The notice of rights required by § 20-1505 of the Administrative Code must be provided by email and as a link within a text message sent to the contracted delivery worker. In addition to provision by text and email, such notice must also be made continuously available to all active contracted delivery workers through any website, mobile application, or other internet service used by a contracted delivery worker to perform work for a delivery service."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "When a delivery service downloads or otherwise uses a notice of rights prepared by the commissioner and made available on the city's website, such delivery service must provide such notice in accordance with any accessibility requirements set forth by the commissioner on the city's website."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "If the commissioner updates the information in the notice of rights pursuant to § 20-1505(a) of the Administrative Code, no later than thirty (30) days following the effective date of such update, a delivery service must provide such updated notice to all contracted delivery workers in the manner provided in subdivisions (a) through (c) of this section."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-01-25",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-06-09",
+        "effective": "2022-07-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-06-12",
+        "effective": "2023-07-12"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-12-26",
+        "effective": "2026-01-25"
+      }
+    ],
+    "note": "(Added City Record 6/9/2022, eff. 7/9/2022; amended City Record 6/12/2023, eff. 7/12/2023; amended City Record 12/26/2025, eff. 1/25/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-1505"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98122.xml",
+    "record_id": "0-0-0-133606",
+    "sequence": 24332,
+    "version": "2241"
+  }
+}

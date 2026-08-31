@@ -1,0 +1,291 @@
+{
+  "id": "administrative-code/722.6.2",
+  "code": "administrative code",
+  "cite": "722.6.2",
+  "citation": "NYC Admin. Code § 722.6.2",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.6.2.json",
+  "heading": "Walls, floors and roofs.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "These procedures apply to both load-bearing and nonload-bearing assemblies."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.6.2(1) Time Assigned to Wallboard Membranes a, b, c, d"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Description of Finish",
+          "Time e (minutes)"
+        ],
+        [
+          "3/8-inch wood structural panel bonded with exterior glue",
+          "5"
+        ],
+        [
+          "15/32-inch wood structural panel bonded with exterior glue",
+          "10"
+        ],
+        [
+          "19/32-inch wood structural panel bonded with exterior glue",
+          "15"
+        ],
+        [
+          "3/8-inch gypsum wallboard",
+          "10"
+        ],
+        [
+          "1/2-inch gypsum wallboard",
+          "15"
+        ],
+        [
+          "5/8-inch gypsum wallboard",
+          "30"
+        ],
+        [
+          "1/2-inch Type X gypsum wallboard",
+          "25"
+        ],
+        [
+          "5/8-inch Type X gypsum wallboard",
+          "40"
+        ],
+        [
+          "Double 3/8-inch gypsum wallboard",
+          "25"
+        ],
+        [
+          "1/2- + 3/8-inch gypsum wallboard",
+          "35"
+        ],
+        [
+          "Double 1/2-inch gypsum wallboard",
+          "40"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "These values apply only where membranes are installed on framing members that are spaced 16 inches o.c or less."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Gypsum wallboard installed over framing or furring shall be installed so that all edges are supported, except 5/8-inch Type X gypsum wallboard shall be permitted to be installed horizontally with the horizontal joints staggered 24 inches each side and unsupported but finished."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "On wood frame floor/ceiling or roof/ceiling assemblies, gypsum board shall be installed with the long dimension perpendicular to framing members and shall have all joints finished."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The membrane on the unexposed side shall not be included in determining the fire resistance of the assembly. Where dissimilar membranes are used on a wall assembly, the calculation shall be made from the least fire-resistant (weaker) side."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The time assigned is not a finished rating."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.6.2(2) Time Assigned for Contribution of Wood Frame a, b, c"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Description",
+          "Time Assigned to Frame (minutes)"
+        ],
+        [
+          "Wood studs 16 inches o.c.",
+          "20"
+        ],
+        [
+          "Wood floor and roof joists 16 inches o.c",
+          "10"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "This table does not apply to studs or joists spaced more than 16 inches o.c."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "All studs shall be nominal 2 × 4 and all joists shall have a nominal thickness of not less than 2 inches."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Allowable spans for joists shall be determined in accordance with Sections 2308.4.2.1, 2308.7.1 and 2308.7.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.6.2(3) Membrane a on Exterior Face of Wood Stud Walls"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Sheathing",
+          "Paper",
+          "Exterior Finish"
+        ],
+        [
+          "5/8-inch T & G lumber 5/16-inch exterior glue plywood 1/2-inch gypsum wallboard 5/8-inch gypsum wallboard 1/2-inch fiberboard",
+          "Sheathing paper",
+          "Lumber siding Wood shingles and shakes 1/4-inch fiber-cement lap, panel or shingle siding 1/4-inch wood structural panels-exterior type 1/4-inch hardboard Metal siding Stucco on metal lath Masonry veneer Vinyl siding"
+        ],
+        [
+          "None",
+          "–",
+          "3/8-inch exterior-grade wood structural panels"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Any combination of sheathing, paper, and exterior finish is permitted."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.6.2(4) Flooring or Roofing over Wood Framing a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Assembly",
+          "Structural Members",
+          "Subfloor or Roof Deck",
+          "Finished Flooring or Roofing"
+        ],
+        [
+          "Floor",
+          "Wood",
+          "15/32-inch wood structural panels or 11/16 inch T & G softwood",
+          "Hardwood or softwood flooring on building paper resilient flooring, parquet floor felted-synthetic fiber floor coverings, carpeting, or ceramic tile on 1/4-inch-thick fiber-cement underlayment or 3/8-inch-thick panel-type underlay Ceramic tile on 1 1/4-inch mortar bed"
+        ],
+        [
+          "Roof",
+          "Wood",
+          "15/32-inch wood structural panels or 11/16 inch T & G softwood",
+          "Finished roofing material with or without insulation"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "This table applies only to wood joist construction. It is not applicable to wood truss construction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.6.2(5) Time Assigned for Additional Protection"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Description of Additional Protection",
+          "Fire Resistance (minutes)"
+        ],
+        [
+          "Add to the fire-resistance rating of wood stud walls if the spaces between the studs are completely filled with glass fiber mineral wool batts weighing not less than 2 pounds per cubic foot (0.6 pound per square foot of wall surface) or rockwool or slag material wool batts weighing not less than 3.3 pounds per cubic foot (1 pound per square foot of wall surface), or cellulose insulation having a nominal density not less than 2.6 pounds per cubic foot.",
+          "15"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 pound/cubic foot = 16.0185 kg/m 3 ."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170781",
+    "sequence": 92343,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "rules/15/41-15",
+  "code": "rules",
+  "cite": "41-15",
+  "citation": "15 RCNY § 41-15",
+  "file": "title-15/chapter-41/41-15.json",
+  "heading": "Penalties.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "41",
+      "heading": "Community Right-to-Know Regulations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Any person who knowingly or recklessly makes any false statement, representation, or certification on a facility inventory form, risk management plan or any other document filed with the Department pursuant to this Rule shall, upon conviction, be subject to a fine of not more than one thousand dollars, or imprisonment of up to one year, or both."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Any person who fails to file a facility inventory form or risk management plan or who fails to amend a risk management plan, which has been submitted to the Department within the time prescribed by the Commissioner, or who violated the requirements of § 24-711 of the New York City Administrative Code shall be liable for a civil penalty as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "for a first violation, in an amount of not less than two hundred fifty nor more than two thousand five hundred dollars"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "for a second violation, in an amount of not less than one thousand seven hundred fifty nor more than five thousand dollars"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "for each subsequent violation, in an amount of not less than three thousand seven hundred fifty nor more than ten thousand dollars."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "for the purposes of this section, the second and any subsequent violation shall only be issued after notice of the first violation has been properly served and an opportunity to cure, not to exceed thirty days, has been provided."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "repealed": false,
+    "effective": "2018-11-01",
+    "events": [
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-10-02",
+        "effective": "2018-11-01"
+      }
+    ],
+    "note": "(Renumbered City Record 10/2/2018, eff. 11/1/2018)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-711"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-29919.xml",
+    "record_id": "0-0-0-30231",
+    "sequence": 35130,
+    "version": "1205"
+  }
+}

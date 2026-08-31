@@ -1,0 +1,263 @@
+{
+  "id": "rules/40/3-16",
+  "code": "rules",
+  "cite": "3-16",
+  "citation": "40 RCNY § 3-16",
+  "file": "title-40/chapter-3/3-16.json",
+  "heading": "Injury Response.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "40",
+      "heading": "Board of Correction"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Health Care Minimum Standards"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Policy. The Department of Correction and the Health Authority (\"Agencies\") shall establish policies and procedures to address and prevent injuries to people in custody."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Investigations. Investigations of injuries of people in custody, including all supporting documentation such as Injury-to-Inmate forms, shall be completed in a prompt, accurate, and objective manner. For the purposes of this section, investigations shall mean investigations conducted in the manner required by the Department of Correction (\"Department\") including, but not limited to, investigations conducted by the facility or investigations contained in Injury-to-Inmate forms."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Coordination."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Quarterly Meetings. The Agencies shall engage in regular communication and quarterly meetings, to review data on injuries, identify trends, and perform quality assurance on injury report documentation. These communications and quarterly meetings shall include data-informed development of corrective action plans."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Injury Tracking System. Within one year of the effective date of this rule, the Agencies shall maintain a coordinated electronic injury tracking system for serious injuries, which for purposes of 40 RCNY § 3-16 are defined as injuries designated as serious by the Health Authority for the sole purpose of tracking injuries. Within two years of the effective date of this rule, the Agencies shall maintain a coordinated electronic injury tracking system for all injuries, both serious and non-serious."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Reporting and Review."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "By the fourth Friday of September 2019 and on the fourth Friday of every month thereafter, the Department shall provide the Board with all Injury-to-Inmate forms (or any other injury reporting mechanism that may replace the Injury-to-Inmate form) created in the previous month and any forms updated in the previous month."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The Agencies shall provide the Board with a joint, monthly, public report of data on injuries and serious injuries to people in custody (\"Joint Monthly Injury Report\"), as follows:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Phase 1. Starting on the fourth Friday of September 2019 and on the fourth Friday of every month thereafter, the Joint Monthly Injury Report shall include the following information in a machine-readable format using both numerical values and percentages, for the previous month and for the year-to-date:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The Health Authority's definition of serious injuries for that reporting period;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "A list of the Health Authority's injury reporting codes used during that reporting period;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Total number of injury reports made, overall and disaggregated by treating facility;"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Total number of injuries presented to and confirmed by health care personnel, overall and disaggregated by treating facility, and then further disaggregated by serious and non-serious injuries;"
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "Total number of injuries confirmed by heath personnel that required urgent care, overall and disaggregated by treating facility, and then further disaggregated by serious and non-serious injuries;"
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "Total number of injuries confirmed by heath personnel that required hospital emergency care, overall and disaggregated by treating facility, and then further disaggregated by serious and non-serious injuries;"
+    },
+    {
+      "level": "item",
+      "designator": "G",
+      "text": "Age of persons with injuries confirmed by health personnel, overall and disaggregated by treating facility, disaggregated by serious and non-serious injuries, and then re-aggregated by age group (i.e. adolescents ages 16 and 17, young adults ages 18 to 21, and adults ages 22 and over);"
+    },
+    {
+      "level": "item",
+      "designator": "H",
+      "text": "Whether persons with injuries presented to health personnel received or refused treatment, grouped and totaled by \"received treatment\" or \"refused treatment,\" and then further disaggregated by serious and non-serious injuries;"
+    },
+    {
+      "level": "item",
+      "designator": "I",
+      "text": "Mean, median, minimum, and maximum time between the time of Department Supervisor notification and the time of initial medical evaluation for serious injuries, overall and disaggregated by treating facility;"
+    },
+    {
+      "level": "item",
+      "designator": "J",
+      "text": "Types of serious injuries as defined by the Health Authority, grouped and totaled by serious injury type, overall and disaggregated by treating facility;"
+    },
+    {
+      "level": "item",
+      "designator": "K",
+      "text": "Types of non-serious injuries, including head injuries, lacerations, and other, grouped and totaled by injury type, overall and disaggregated by specific command;"
+    },
+    {
+      "level": "item",
+      "designator": "L",
+      "text": "Bodily location of injuries, grouped and totaled by bodily location, overall and disaggregated by specific command, and then further disaggregated by serious and non-serious injuries;"
+    },
+    {
+      "level": "item",
+      "designator": "M",
+      "text": "Cause of injuries as reported by the injured person to Health Authority, including self-injury, grouped and totaled by reported cause of injury, overall and disaggregated by treating facility, and then further disaggregated by serious and non-serious injuries;"
+    },
+    {
+      "level": "item",
+      "designator": "N",
+      "text": "Any other information deemed notable by the Agencies."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Phase 2. Starting one year after the effective date of this rule, and continuing on the fourth Friday of every month thereafter for a period of one year, the Joint Monthly Injury Report shall also include the following information in a machine-readable format using both numerical values and percentages, for the previous month and for the year-to-date:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Locations within the commands where the serious injuries occurred, grouped and totaled by location, overall and disaggregated by specific command (i.e. facility, transportation, court);"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "For serious injuries occurring in housing areas, the specific locations within the housing area where the injuries occurred, overall and disaggregated by specific command;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Total number of pending facility investigations for serious injuries reported in the previous month, overall and disaggregated by specific command;"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Total number of completed investigations for serious injuries reported in the previous month, overall and disaggregated by specific command;"
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "Cause of serious injuries, including self-injury, as recorded in the facility investigation, grouped and totaled by cause of injury, overall and disaggregated by specific command;"
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "Mean, median, minimum, and maximum time between time of Department Supervisor notification and completion of facility investigation for all serious injuries reported in the previous month, overall and disaggregated by specific command; and"
+    },
+    {
+      "level": "item",
+      "designator": "G",
+      "text": "Whether incidents resulting in serious injuries were witnessed by the staff persons who completed the Injury to Inmate reports, grouped and totaled by \"witnessed\" or \"not witnessed,\" overall and disaggregated by specific command."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Phase 3. Starting two years after the effective date of this rule, and continuing on the fourth Friday of every month thereafter, the Joint Monthly Injury Report shall also include all information required pursuant to 40 RCNY §§ 3-16(d)(2)(ii)(A) - (B), (D) - (G) for serious and non-serious injuries, in a machine-readable format using both numerical values and percentages, for the previous month and the year-to-date."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Starting on the fourth Friday of September 2019, the Agencies shall provide the Board with a monthly data file with injury-level information corresponding to the data enumerated in the Joint Monthly Injury Report. This file shall also include all relevant identifying injury-level information (e.g., injury report number, Central Operations Desk/Use of Force report number, injury date, date of injury report, specific unit and housing area, housing area type, date investigation was closed, incarcerated person-identifiers, and witnessing-staff identifiers) for each injury reported. Each file shall be shared in an electronic, machine-readable format and shall be updated cumulatively from each prior data reporting period. The file shall be maintained as confidential by the Board."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "On at least an annual basis, beginning on the first day of the sixth month after the effective date of this Rule, the Department shall review all Joint Monthly Injury Reports submitted in the previous year pursuant to subdivision 40 RCNY § 3-16(d)(2). Within 60 days of each such annual review, the Department shall provide the Board with a written public report detailing:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Steps taken in its review;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Findings, and any plans for corrective action; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Status of corrective actions described in prior reports submitted over the past five years."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Starting on the fourth Friday of September 2019 and on the fourth Friday of every month thereafter, the Health Authority shall provide the Board with a monthly public report on self-harm, including the following information in a machine-readable format using both numerical values and percentages, for the previous month and for the year-to-date:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Total number of injuries reflecting self-harm, as determined by health care personnel, overall and disaggregated by serious and non-serious injuries;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Injuries reflecting self-harm, disaggregated by age (adolescents ages 16 and 17, young adults ages 18 to 21, and adults ages 22 and older), and further disaggregated serious and non-serious injuries; and"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Injuries reflecting self-harm, disaggregated by housing type, and further disaggregated serious and non-serious injuries."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-08-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-07-22",
+        "effective": "2019-08-21"
+      }
+    ],
+    "note": "(Added City Record 7/22/2019, eff. 8/21/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "3-16"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-79692.xml",
+    "record_id": "0-0-0-80281",
+    "sequence": 92674,
+    "version": "1546"
+  }
+}

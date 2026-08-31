@@ -1,0 +1,88 @@
+{
+  "id": "rules/15/52-01",
+  "code": "rules",
+  "cite": "52-01",
+  "citation": "15 RCNY § 52-01",
+  "file": "title-15/chapter-52/52-01.json",
+  "heading": "After Hours Response Time at Construction Sites.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "52",
+      "heading": "After Hours Noise Complaints"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "(1) When a complaint is made to the Department of Environmental Protection (DEP) concerning after hours noise at a construction site, DEP staff will determine whether an after hours variance has been issued pursuant to § 24-223(a) of the New York City Noise Control Code by the Department of Buildings (DOB). If there is no variance, an inspection will be conducted the same day if the complaint is received during likely working hours. If the complaint is not received during likely working hours, the inspection will be conducted the following weekend or during the same after hours period, as applicable."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For locations with a DOB variance, an inspection will be conducted during the next time period during which the after hours variance is in effect."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For locations with a DOB variance, DEP will prioritize inspections based upon the number of complaints received per location on a given day."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "DEP staff should also monitor after hour complaints to identify situations where complaints have been received about three of more construction sites within a one mile radius of each other and were received within four hours of each other. Where feasible and when such complaints were received during likely working hours, the inspections will be conducted at such locations whether or not there is a variance."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "(1) If an after hours complaint is received regarding noise occurring on a weekday, DEP staff shall inspect the location the following weekday."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If an after hours complaint is received regarding noise occurring on a weekend, DEP staff shall inspect at least 95% of such complaints the following weekend, and the remaining percentage of such complaints, if any, shall be inspected the weekend thereafter."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-10-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-09-14",
+        "effective": "2018-10-14"
+      }
+    ],
+    "note": "(Added City Record 9/14/2018, eff. 10/14/2018)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-223"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-109903.xml",
+    "record_id": "0-0-0-109904",
+    "sequence": 36461,
+    "version": "1184"
+  }
+}

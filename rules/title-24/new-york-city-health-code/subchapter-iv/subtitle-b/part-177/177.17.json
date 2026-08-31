@@ -1,0 +1,101 @@
+{
+  "id": "rules/24/177.17",
+  "code": "rules",
+  "cite": "177.17",
+  "citation": "24 RCNY § 177.17",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-b/part-177/177.17.json",
+  "heading": "Record Keeping.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "B",
+      "heading": "Control of Environment"
+    },
+    {
+      "level": "part",
+      "designator": "177",
+      "heading": "Tanning Facilities"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Patron record. The facility must maintain a record of each patron's tanning visits, recording the date, duration of tanning exposure, and ultraviolet radiation device used and the name of person who assisted the patron in use of the ultraviolet radiation device. The facility must maintain each record on a form provided by the Department for a period of at least two (2) years after the date of the patron's last visit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The operator must keep and maintain a log of the equipment maintenance required by 24 RCNY Health Code § 177.15(c)(9). The operator must maintain the equipment log for a minimum of two (2) years and must produce such log upon Department inspection of the facility or upon Department request."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The operator must maintain records showing the results of annual timer tests as detailed in 24 RCNY Health Code § 177.11(c). The operator must maintain each record for a minimum of two (2) years, and such records must be kept on site and made available to the Department immediately upon request, subject to applicable law. If such records are maintained electronically, Department staff must be allowed to access such records while on-site, subject to applicable law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The operator must maintain all records and reports required by this Article on the premises of the facility, unless an alternative is provided for in this Article, and must make them available for review by the Department on request."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Records required by this section may be stored by the operator in electronic format, provided that such format can, upon inspection of the facility or request by the Department, print or produce a file in portable document format (PDF) containing the individual records required by this section."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-12-04",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-11-04",
+        "effective": "2022-12-04"
+      }
+    ],
+    "note": "(Amended City Record 11/4/2022, eff. 12/4/2022)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "177.15"
+    },
+    {
+      "code": "rules",
+      "cite": "177.11"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-135092",
+    "sequence": 60930,
+    "version": "2325"
+  }
+}

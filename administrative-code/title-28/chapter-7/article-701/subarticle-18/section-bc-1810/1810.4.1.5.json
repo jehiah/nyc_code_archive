@@ -1,0 +1,65 @@
+{
+  "id": "administrative-code/1810.4.1.5",
+  "code": "administrative code",
+  "cite": "1810.4.1.5",
+  "citation": "NYC Admin. Code § 1810.4.1.5",
+  "file": "title-28/chapter-7/article-701/subarticle-18/section-bc-1810/1810.4.1.5.json",
+  "heading": "Acceptance criteria.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "18",
+      "heading": "Soils and Foundations"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1810",
+      "heading": "Deep Foundations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The allowable load of a deep foundation shall be the lesser of the two values computed as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Fifty percent of the applied load causing a net settlement of the tested deep foundation of not more than 1/100 of 1 inch per ton (0.25 mm per 8.9 kN) of applied load. Net settlement in this paragraph is defined as gross settlement due to the total test load minus the rebound after removing 100 percent of the test load."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Fifty percent of the applied load causing a net settlement of the tested deep foundation of 3/4 inch (19.1 mm). Net settlement in this paragraph is defined as the gross settlement due to the total test load less the amount of elastic shortening in the deep foundation section due to total test load. The elastic shortening shall be calculated as if the deep foundation is designed for end-bearing or friction. Alternatively, the net settlement may be measured directly using a telltale or other suitable instrumentation."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-179304",
+    "sequence": 101006,
+    "version": "1254"
+  }
+}

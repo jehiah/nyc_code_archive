@@ -1,0 +1,524 @@
+{
+  "id": "rules/15/28-109",
+  "code": "rules",
+  "cite": "28-109",
+  "citation": "15 RCNY § 28-109",
+  "file": "title-15/chapter-28/section-28-109/28-109.json",
+  "heading": "Appendix – Federal Highway Administration Roadway Construction Noise Model User's Guide, Jan. 2006.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "28",
+      "heading": "Citywide Construction Noise Mitigation"
+    },
+    {
+      "level": "section",
+      "designator": "28-109",
+      "heading": "Definitions."
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "CA/T Equipment 50 ft Noise Emission Reference Levels and Usage Factors – All noise levels expressed in A-weighted decibels with RMS \"slow\" time constant"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Label ID",
+          "Equipment Description",
+          "Impact Device?",
+          "Usage Factor (%)",
+          "Spec 721.560 Lmax @ 50 ft (dBA, slow)",
+          "Actual Measured Lmax @ 50 ft (dBA, slow)"
+        ],
+        [
+          "A",
+          "All Other Equipment > 5 HP",
+          "No",
+          "50",
+          "85",
+          "n/a"
+        ],
+        [
+          "B",
+          "Auger Drill Rig",
+          "No",
+          "20",
+          "85",
+          "84"
+        ],
+        [
+          "C",
+          "Backhoe",
+          "No",
+          "40",
+          "80",
+          "78"
+        ],
+        [
+          "D",
+          "Bar Bender",
+          "No",
+          "20",
+          "80",
+          "80"
+        ],
+        [
+          "E",
+          "Blasting",
+          "Yes",
+          "N/A",
+          "94",
+          "n/a"
+        ],
+        [
+          "F",
+          "Boring Jack Power Unit",
+          "No",
+          "50",
+          "80",
+          "83"
+        ],
+        [
+          "G",
+          "Chain Saw",
+          "No",
+          "20",
+          "85",
+          "84"
+        ],
+        [
+          "H",
+          "Clam Shovel (dropping)",
+          "Yes",
+          "20",
+          "93",
+          "87"
+        ],
+        [
+          "I",
+          "Compactor (ground)",
+          "No",
+          "20",
+          "80",
+          "83"
+        ],
+        [
+          "J",
+          "Compressor (air)",
+          "No",
+          "40",
+          "80",
+          "78"
+        ],
+        [
+          "K",
+          "Concrete Batch Plant",
+          "No",
+          "15",
+          "83",
+          "83"
+        ],
+        [
+          "L",
+          "Concrete Mixer Truck",
+          "No",
+          "40",
+          "85",
+          "79"
+        ],
+        [
+          "M",
+          "Concrete Pump Truck",
+          "No",
+          "20",
+          "82",
+          "81"
+        ],
+        [
+          "N",
+          "Concrete Saw",
+          "No",
+          "20",
+          "90",
+          "90"
+        ],
+        [
+          "O",
+          "Crane",
+          "No",
+          "16",
+          "85",
+          "81"
+        ],
+        [
+          "P",
+          "Dozer",
+          "No",
+          "40",
+          "85",
+          "82"
+        ],
+        [
+          "Q",
+          "Drill Rig Truck",
+          "No",
+          "20",
+          "84",
+          "79"
+        ],
+        [
+          "R",
+          "Drum Mixer",
+          "No",
+          "50",
+          "80",
+          "80"
+        ],
+        [
+          "S",
+          "Dump Truck",
+          "No",
+          "40",
+          "84",
+          "76"
+        ],
+        [
+          "T",
+          "Excavator",
+          "No",
+          "40",
+          "85",
+          "81"
+        ],
+        [
+          "U",
+          "Flat Bed Truck",
+          "No",
+          "40",
+          "84",
+          "74"
+        ],
+        [
+          "V",
+          "Front End Loader",
+          "No",
+          "40",
+          "80",
+          "79"
+        ],
+        [
+          "W",
+          "Generator",
+          "No",
+          "50",
+          "82",
+          "81"
+        ],
+        [
+          "X",
+          "Generator (<25KVA, VMS signs)",
+          "No",
+          "50",
+          "70",
+          "73"
+        ],
+        [
+          "Y",
+          "Gradall",
+          "No",
+          "40",
+          "85",
+          "83"
+        ],
+        [
+          "Z",
+          "Grader",
+          "No",
+          "40",
+          "85",
+          "85"
+        ],
+        [
+          "AA",
+          "Grapple (on backhoe)",
+          "No",
+          "40",
+          "85",
+          "87"
+        ],
+        [
+          "AB",
+          "Horizontal Boring Hydr. Jack",
+          "No",
+          "25",
+          "80",
+          "82"
+        ],
+        [
+          "AC",
+          "Hydra Break Ram",
+          "Yes",
+          "10",
+          "90",
+          "90"
+        ],
+        [
+          "AD",
+          "Impact Pile Driver",
+          "Yes",
+          "20",
+          "95",
+          "101"
+        ],
+        [
+          "AE",
+          "Jackhammer",
+          "Yes",
+          "20",
+          "85",
+          "89"
+        ],
+        [
+          "AF",
+          "Man Lift",
+          "No",
+          "20",
+          "85",
+          "75"
+        ],
+        [
+          "AG",
+          "Mounted Impact Hammer (hoe ram)",
+          "Yes",
+          "20",
+          "90",
+          "90"
+        ],
+        [
+          "AH",
+          "Pavement Scarafier",
+          "No",
+          "20",
+          "85",
+          "90"
+        ],
+        [
+          "AI",
+          "Paver",
+          "No",
+          "50",
+          "85",
+          "77"
+        ],
+        [
+          "AJ",
+          "Pickup Truck",
+          "No",
+          "40",
+          "55",
+          "75"
+        ],
+        [
+          "AK",
+          "Pneumatic Tools",
+          "No",
+          "50",
+          "85",
+          "85"
+        ],
+        [
+          "AL",
+          "Pumps",
+          "No",
+          "50",
+          "77",
+          "81"
+        ],
+        [
+          "AM",
+          "Refrigerator Unit",
+          "No",
+          "100",
+          "82",
+          "73"
+        ],
+        [
+          "AN",
+          "Rivet Buster/chipping gun",
+          "Yes",
+          "20",
+          "85",
+          "79"
+        ],
+        [
+          "AO",
+          "Rock Drill",
+          "No",
+          "20",
+          "85",
+          "81"
+        ],
+        [
+          "AP",
+          "Roller",
+          "No",
+          "20",
+          "85",
+          "80"
+        ],
+        [
+          "AQ",
+          "Sand Blasting",
+          "No",
+          "20",
+          "85",
+          "96"
+        ],
+        [
+          "AR",
+          "Scraper",
+          "No",
+          "40",
+          "85",
+          "84"
+        ],
+        [
+          "AS",
+          "Shears (on backhoe)",
+          "No",
+          "40",
+          "85",
+          "96"
+        ],
+        [
+          "AT",
+          "Slurry Plant",
+          "No",
+          "100",
+          "78",
+          "78"
+        ],
+        [
+          "AU",
+          "Slurry Trenching Machine",
+          "No",
+          "50",
+          "82",
+          "80"
+        ],
+        [
+          "AV",
+          "Soil Mix Drill Rig",
+          "No",
+          "50",
+          "80",
+          "80"
+        ],
+        [
+          "AW",
+          "Tractor",
+          "No",
+          "40",
+          "84",
+          "84"
+        ],
+        [
+          "AX",
+          "Vacuum Excavator (Vac-truck)",
+          "No",
+          "40",
+          "85",
+          "85"
+        ],
+        [
+          "AY",
+          "Vacuum Street Sweeper",
+          "No",
+          "10",
+          "80",
+          "82"
+        ],
+        [
+          "AZ",
+          "Ventilation Fan",
+          "No",
+          "100",
+          "85",
+          "79"
+        ],
+        [
+          "BA",
+          "Vibrating Hopper",
+          "No",
+          "50",
+          "85",
+          "87"
+        ],
+        [
+          "BB",
+          "Vibratory Concrete Mixer",
+          "No",
+          "20",
+          "80",
+          "80"
+        ],
+        [
+          "BC",
+          "Vibratory Pile Driver",
+          "No",
+          "20",
+          "95",
+          "101"
+        ],
+        [
+          "BD",
+          "Warning Horn",
+          "No",
+          "5",
+          "85",
+          "83"
+        ],
+        [
+          "BE",
+          "Water Jet deleading",
+          "No",
+          "20",
+          "85",
+          "92"
+        ],
+        [
+          "BF",
+          "Welder/Torch",
+          "No",
+          "40",
+          "73",
+          "74"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-29013.xml",
+    "record_id": "0-0-0-29271",
+    "sequence": 33939,
+    "version": "1187"
+  }
+}

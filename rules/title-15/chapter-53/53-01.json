@@ -1,0 +1,99 @@
+{
+  "id": "rules/15/53-01",
+  "code": "rules",
+  "cite": "53-01",
+  "citation": "15 RCNY § 53-01",
+  "file": "title-15/chapter-53/53-01.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "53",
+      "heading": "Air Asbestos Penalty Schedule"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Whenever a respondent is found in violation of any of the following provisions of the New York City Administrative Code or the Rules of the City of New York or the New York Code of Rules and Regulations, any civil penalties recommended by a hearing officer, pursuant to 48 RCNY § 6-17(a) in accordance with Section 1049-a(d)(1)(d) of the Charter and/or any civil penalties imposed for admissions of violations, pursuant to 48 RCNY § 6-09(a) or late admissions, pursuant to 48 RCNY § 3-17 will be imposed, pursuant to the penalty schedule set forth below."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "If a stipulation is offered and accepted at or before a hearing, the stipulation penalty will be imposed."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Unless otherwise indicated, all citations are to 15 RCNY Chapter 1."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "A second offense is a violation by the same respondent within two years, for an infraction of the same section of the rules."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The default penalty for all charges in this Penalty Schedule shall be twice the penalty set forth in subsection (a) of 15 RCNY § 53-02."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-01-06",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-12-07",
+        "effective": "2019-01-06"
+      }
+    ],
+    "note": "(Added City Record 12/7/2018, eff. 1/6/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "6-17"
+    },
+    {
+      "code": "charter",
+      "cite": "1049-a"
+    },
+    {
+      "code": "rules",
+      "cite": "6-09"
+    },
+    {
+      "code": "rules",
+      "cite": "3-17"
+    },
+    {
+      "code": "rules",
+      "cite": "53-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-111642.xml",
+    "record_id": "0-0-0-111645",
+    "sequence": 36474,
+    "version": "1291"
+  }
+}

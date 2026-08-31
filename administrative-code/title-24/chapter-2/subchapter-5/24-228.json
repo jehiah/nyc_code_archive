@@ -1,0 +1,109 @@
+{
+  "id": "administrative-code/24-228",
+  "code": "administrative code",
+  "cite": "24-228",
+  "citation": "NYC Admin. Code § 24-228",
+  "file": "title-24/chapter-2/subchapter-5/24-228.json",
+  "heading": "Construction devices.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Environmental Protection and Utilities"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Noise Control"
+    },
+    {
+      "level": "subchapter",
+      "designator": "5",
+      "heading": "Prohibited Noise Specific Noise Sources – Sound Level Standard"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "No person shall operate or use or cause to be operated or used a construction device or combination of devices in such a way as to create an unreasonable noise. For the purposes of this section unreasonable noise shall include but shall not be limited to sound that exceeds the following prohibited noise levels:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "Sound, other than impulsive sound, attributable to the source or sources, that exceeds 85 dB(A) as measured 50 or more feet from the source or sources at a point outside the property line where the source or sources are located or as measured 50 or more feet from the source or sources on a public right-of-way."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Impulsive sound, attributable to the source, that is 15 dB(A) or more above the ambient sound level as measured at any point within a receiving property or as measured at a distance of 15 feet or more from the source on a public right-of-way. Impulsive sound levels shall be measured in the A-weighting network with the sound level meter set to fast response. The ambient sound level shall be taken in the A-weighting network with the sound level meter set to slow response."
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "Sound that exceeds the decibel levels set forth in subdivision (d) of section 24-223 during the time that an after hours authorization is required to be in effect."
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "Sound attributable to the source that is 10 dB(A) above the ambient sound level, on or after 7:00 a.m. and before 10:00 p.m., as measured in any residential receiving property dwelling unit with windows and doors that may affect the measurement closed."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Where a particular sound source or device is subject to decibel level limits and requirements specifically prescribed for such source or device elsewhere in this code, such specific decibel limits shall apply to such device or source. However, if aggregate sound levels from a construction site exceed the limits set forth in this section, compliance with such specific decibel limits shall not be a defense in any proceeding relating to a violation of this section."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2005/113 and L.L. 2018/053."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2024,
+      "number": 4,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-05-05",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 53,
+          "state": false
+        },
+        "date": "2018-01-17",
+        "effective": "2018-04-30"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2024,
+          "number": 4,
+          "state": false
+        },
+        "date": "2024-01-06",
+        "effective": "2024-05-05"
+      }
+    ],
+    "note": "(Am. L.L. 2018/053, 1/17/2018, eff. 4/30/2018; Am. L.L. 2024/004, 1/6/2024, eff. 5/5/2024)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-223"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-44060.xml",
+    "record_id": "0-0-0-203317",
+    "sequence": 57009,
+    "version": "1337"
+  }
+}

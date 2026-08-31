@@ -1,0 +1,87 @@
+{
+  "id": "rules/6/6-10",
+  "code": "rules",
+  "cite": "6-10",
+  "citation": "6 RCNY § 6-10",
+  "file": "title-6/chapter-6/subchapter-b/6-10.json",
+  "heading": "Compliance with New York City Charter.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Pursuant to Section 2203(h)(2) of the Charter, as used in this chapter, the term \"notice of violation\" means any notice commencing a proceeding, including a summons or any other form as prescribed by the Commissioner."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Pursuant to Section 2203(h)(1) of the Charter, except to the extent that dollar limits are otherwise specifically provided, civil penalties shall not exceed five hundred dollars for each violation of any law or rule the enforcement of which is within the jurisdiction of the Department pursuant to the New York City Charter, Administrative Code or any other general, special or local law. The remedies and penalties provided for in this subchapter shall be applied per violation and shall be in addition to any other remedies or penalties provided for the enforcement of such provisions under any other law including, but not limited to, civil or criminal actions or proceedings. Such remedies and the maximum penalties authorized by a law or rule shall apply to a respondent who fails to appear to answer a notice of violation."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-09-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-08-22",
+        "effective": "2016-08-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-08-22",
+        "effective": "2017-09-21"
+      }
+    ],
+    "note": "(Added City Record 8/22/2016, eff. 8/22/2016; amended City Record 8/22/2017, eff. 9/21/2017)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "2203"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-20089",
+    "sequence": 23098,
+    "version": "3"
+  }
+}

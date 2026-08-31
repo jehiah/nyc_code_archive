@@ -1,0 +1,94 @@
+{
+  "id": "administrative-code/27-594",
+  "code": "administrative code",
+  "cite": "27-594",
+  "citation": "NYC Admin. Code § 27-594",
+  "file": "title-27/chapter-1/subchapter-10/article-2/27-594.json",
+  "heading": "Combination of loads.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "10",
+      "heading": "Structural Work"
+    },
+    {
+      "level": "article",
+      "designator": "2",
+      "heading": "Structural Design – General Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Dead loads, live loads (including impact) and reduced live loads, where applicable, shall be considered as basic loads. Wind, earthquake, thermal forces, shrinkage, and unreduced live loads (where live load reduction is permitted by subchapter nine of this chapter) shall be considered as loads of infrequent occurrence. Members shall have adequate capacity to resist all applicable combinations of the loads listed in subchapter nine of this chapter, in accordance with the following:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Where design is based on allowable working stresses, the loads as described in subchapter nine of this chapter shall be multiplied by the following factors and the design shall be based on the resulting load values:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "For combinations of basic loads, only, the factor shall be 1.0, except that for the design of temporary structures (defined as a structure which will be in place six months or less) the factor shall be 0.75."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "For any combination of one or more basic loads with any one load of infrequent occurrence, the factor shall be 0.75, except that for the design of temporary structures the factor shall be 0.67."
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "For any combination of one or more basic loads with two or more loads of infrequent occurrence, the factor shall be 0.67. Exception. The provisions of reference standards RS 10-8 and RS 10-9 relating to increases of allowable unit stresses for short-time loading shall apply."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Where design is based on ultimate strength criteria (including plastic design of steel structures and proportioning of suspended structures), the loads, as described in subchapter nine of this chapter shall be multiplied by the factors indicated in subdivision (e) of section 27-639 of article eleven of this subchapter and in the applicable reference standards. The design shall be based on the resulting load values. Exceptions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Where combinations of load for which factors are given in the reference standard include the load of wind (or earthquake) the design additionally shall consider combinations of load wherein each other of the loads of frequent occurrence as listed in this paragraph are substituted for the load of wind."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The design also shall consider combinations of load wherein two most critical of the loads of infrequent occurrence are combined with the basic loads. For such combination, however, the factors indicated in the reference standards and in subdivision (e) of section 27-639 of article eleven of this subchapter for suspended structures, for the combination of basic loads plus one load of infrequent occurrence may be reduced fifteen per cent."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1995/017."
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-639"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-50827",
+    "sequence": 65092,
+    "version": "3"
+  }
+}

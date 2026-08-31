@@ -1,0 +1,55 @@
+{
+  "id": "administrative-code/27-633",
+  "code": "administrative code",
+  "cite": "27-633",
+  "citation": "NYC Admin. Code § 27-633",
+  "file": "title-27/chapter-1/subchapter-10/article-10/27-633.json",
+  "heading": "Analysis.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "10",
+      "heading": "Structural Work"
+    },
+    {
+      "level": "article",
+      "designator": "10",
+      "heading": "Thin Shell and Folded-Plate Construction"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "Unless otherwise permitted by the commissioner, stresses, displacements, and stability of thin shell and folded-plate structures shall be determined on the basis of the assumption of elastic behavior. The shell or plate may be assumed to be homogeneous and isotropic."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "The analysis for stability shall consider large deflections, creep effects and the deviation between the actual and theoretical shell surface."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-51100",
+    "sequence": 65366,
+    "version": "3"
+  }
+}

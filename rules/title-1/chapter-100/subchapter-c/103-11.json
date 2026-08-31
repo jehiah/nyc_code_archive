@@ -1,0 +1,142 @@
+{
+  "id": "rules/1/103-11",
+  "code": "rules",
+  "cite": "103-11",
+  "citation": "1 RCNY § 103-11",
+  "file": "title-1/chapter-100/subchapter-c/103-11.json",
+  "heading": "Sprinkler Reports.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "100",
+      "heading": "[Administration; Enforcement; Maintenance of Buildings; Licensing; Miscellaneous Provisions]"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Maintenance of Buildings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Sprinkler report required. Owners of buildings required to comply with the provisions of § 27-929.1 of the Administrative Code must file with the department a report prepared by an architect or an engineer, certifying the installation of the required sprinklers as required by subdivision (b) of section 27-228.5."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Civil Penalties."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Failure to file. An owner who fails to file an acceptable sprinkler report, indicating that sprinklers were installed as required by subdivision (b) of § 27-228.5 and § 27-929.1 of the Administrative Code, shall be liable for a civil penalty of five thousand dollars ($5,000) per year beginning January 1, 2022 and ending on the filing date of an acceptable report."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Late filing. In addition to the penalty for failure to file, an owner who submits a late filing shall be liable for a civil penalty of one thousand dollars ($1,000.00) per month, beginning February 1, 2022 and ending on the filing date of an acceptable report."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Challenge of civil penalty."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "An owner may challenge the imposition of any civil penalty authorized to be imposed pursuant to this subdivision by providing proof of compliance. Examples of such proof include, but are not limited to, a copy of an acceptable report, or a certificate of occupancy indicating the building does not need to comply with the requirement to install sprinklers in accordance with section 27-929.1."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Challenges must be submitted in writing to the office/unit of the Department that issued the violation within thirty (30) days from the date of service of the violation. The decision to dismiss or uphold the penalty shall be at the sole discretion of the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Full or partial penalty waivers; eligibility and evidentiary requirements. Owners may request a full or partial waiver of penalties assessed for violation of subdivision (b) of § 27-228.5 and § 27-929.1 of the Administrative Code. Requests must be made in writing and must meet eligibility and evidentiary requirements as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Owner status."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "A new owner requesting a waiver due to change in ownership must submit proof of a recorded deed evidencing transfer of ownership to the current owner after penalties were incurred, as well as any other documentation requested by the Department, and only in one of the following circumstances:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "A new owner of a property previously owned by a government entity requesting a waiver due to change in ownership must submit official documentation from the government entity affirming that the premises was entirely owned by the government entity during the period for which a waiver is requested."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "A new owner who receives a notice of violation for failure to comply with the requirements of subdivision (b) of § 27-228.5 and § 27-929.1 of the Administrative Code that was issued to the property after the transfer of ownership for a violation that occurred before the transfer must submit a recorded deed showing the date that the property was acquired or transferred. The waiver period shall extend from the date of the deed transfer to the date of the violation issuance."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "An owner may be granted a waiver of penalties upon submission of a copy of an order signed by a bankruptcy court judge."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "If a state of emergency is declared that prevents an owner from conducting an inspection, filing a report or correcting unsafe conditions, an owner may be granted a waiver of penalties."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Building status. An owner requesting a waiver because the building was demolished must submit city or departmental records evidencing the demolition of the building prior to the filing deadline."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-11-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-15",
+        "effective": "2021-11-14"
+      }
+    ],
+    "note": "(Added City Record 10/15/2021, eff. 11/14/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-929.1"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-228.5"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-2190.xml",
+    "record_id": "0-0-0-127766",
+    "sequence": 3235,
+    "version": "2104"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/14-160",
+  "code": "administrative code",
+  "cite": "14-160",
+  "citation": "NYC Admin. Code § 14-160",
+  "file": "title-14/chapter-1/14-160.json",
+  "heading": "Officer deployment.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "14",
+      "heading": "Police"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Police Department"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "No later than October 1, 2016, and every year thereafter no later than February 1 of each such year, the department shall post on its website a report that includes, for each precinct, housing police service area and transit district, the total number and percentage of active duty officers who:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "a. have had two or more cases substantiated by the civilian complaint review board in the last three calendar years;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b. were subject to an internal affairs investigation that resulted in the officer's suspension from employment within the last five calendar years;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "c. have been found by the department to have used excessive force, as such term is defined in subdivision a of section 14-158, in the last three calendar years, where such information is available pursuant to subdivision c of such section; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "d. have been arrested as a result of actions taken while on duty or related to an officer's job function, in the last ten calendar years, provided that nothing in this subdivision shall require the reporting of records that have been sealed."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2016,
+      "number": 88,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-08-03",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2016,
+          "number": 88,
+          "state": false
+        },
+        "date": "2016-08-03",
+        "effective": "2016-08-03"
+      }
+    ],
+    "note": "(L.L. 2016/088, 8/3/2016, eff. 8/3/2016)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "14-158"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-24870.xml",
+    "record_id": "0-0-0-129848",
+    "sequence": 29505,
+    "version": "586"
+  }
+}

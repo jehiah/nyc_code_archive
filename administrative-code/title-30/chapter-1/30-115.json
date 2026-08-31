@@ -1,0 +1,64 @@
+{
+  "id": "administrative-code/30-115",
+  "code": "administrative code",
+  "cite": "30-115",
+  "citation": "NYC Admin. Code § 30-115",
+  "file": "title-30/chapter-1/30-115.json",
+  "heading": "Emergency notifications.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "30",
+      "heading": "Emergency Management"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Office of Emergency Management"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Any emergency alert originated by a city office or city agency that is issued through a commercial mobile service alert system established pursuant to 47 U.S.C. § 1201 shall, to the extent practicable and to the extent permissible under regulations enacted pursuant to such section, be issued in no fewer than the two most commonly spoken languages within the area covered by the emergency alert as determined by the commissioner in consultation with the department of city planning, provided that this subdivision does not require the issuance of an emergency alert in a language if exigent circumstances prohibit the issuance of an alert in such language."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Any emergency notification system operated and controlled by the office of emergency management for the purposes of aggregating information obtained from other offices or agencies to inform the public about emergencies or disruptive events through e-mail, text, phone, social media platform, or internet-based feed shall offer each notification in no fewer than the seven most commonly spoken languages within the city as determined by the commissioner in consultation with the department of city planning, provided that this requirement shall not delay or prohibit the immediate issuance of notifications in any individual language. Notifications shall be separated into distinct messages in separate feeds for each language. A general version of each notification may be used when a real-time translation is unavailable, provided that priority shall be placed upon making notifications available with the greatest specificity possible. Any dissemination limitation applicable to an English language notification may be applied to its equivalent notification in another language. If no potential recipient is registered for a specific language, then a notification need not be disseminated in that language."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2017,
+      "number": 31,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-03-18",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2017,
+          "number": 31,
+          "state": false
+        },
+        "date": "2017-03-18",
+        "effective": "2019-03-18"
+      }
+    ],
+    "note": "(L.L. 2017/031, 3/18/2017, eff. 3/18/2019)"
+  },
+  "source": {
+    "file": "0-0-0-111265.xml",
+    "record_id": "0-0-0-130197",
+    "sequence": 144057,
+    "version": "624"
+  }
+}

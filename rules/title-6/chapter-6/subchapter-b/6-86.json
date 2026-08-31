@@ -1,0 +1,209 @@
+{
+  "id": "rules/6/6-86",
+  "code": "rules",
+  "cite": "6-86",
+  "citation": "6 RCNY § 6-86",
+  "file": "title-6/chapter-6/subchapter-b/6-86.json",
+  "heading": "Powered Mobility Devices Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All citations are to Title 20 of the Administrative Code of the City of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified, the penalties set forth for each section of law or rule shall also apply to all subdivisions, paragraphs, subparagraphs, clauses, items, or any other provision contained therein. Each subdivision, paragraph, subparagraph, clause, item, or other provision charged in the Notice of Violation shall constitute a separate violation of the law or rule."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified by law, a second or third or subsequent violation means a violation by the same respondent, whether by admitting to the violation, being found in violation in a decision, or entering into a settlement agreement for violating the same provision of law or rule, on a different day within two years of the prior violation(s)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Each failure to comply with respect to any one stock keeping unit gives rise to a separate violation of subdivision a, b, or c of § 20-610 of the Administrative Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Each day on which a violation of § 20-610.1 of the Administrative Code continues constitutes a separate violation."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Citation",
+          "Violation Description",
+          "First Violation",
+          "First Default",
+          "Second Violation",
+          "Second Default",
+          "Third Violation",
+          "Third Default",
+          "Fourth and Subsequent Violation",
+          "Fourth and Subsequent Default"
+        ],
+        [
+          "Admin. Code § 20-610(a)",
+          "Distributing, selling, leasing, renting, or offering for sale, lease, or rent a non-compliant powered bicycle",
+          "$0",
+          "$0",
+          "$1,500",
+          "$2,000",
+          "$1,800",
+          "$2,000",
+          "$2,000",
+          "$2,000"
+        ],
+        [
+          "Admin. Code § 20-610(b)",
+          "Distributing, selling, leasing, renting, or offering for sale, lease, or rent a non-compliant powered mobility device",
+          "$0",
+          "$0",
+          "$1,500",
+          "$2,000",
+          "$1,800",
+          "$2,000",
+          "$2,000",
+          "$2,000"
+        ],
+        [
+          "Admin. Code § 20-610(c)",
+          "Distributing, selling, leasing, renting, or offering for sale, lease, or rent a non-compliant storage battery",
+          "$0",
+          "$0",
+          "$1,500",
+          "$2,000",
+          "$1,800",
+          "$2,000",
+          "$2,000",
+          "$2,000"
+        ],
+        [
+          "Admin. Code § 20-610(e)",
+          "Failure to display logo, wordmark, or name of accredited testing laboratory on online product listing page",
+          "$0",
+          "$0",
+          "$375",
+          "$500",
+          "$450",
+          "$500",
+          "$500",
+          "$500"
+        ],
+        [
+          "Admin. Code § 20-610(h)",
+          "Failure to comply with recordkeeping requirements",
+          "$0",
+          "$0",
+          "$375",
+          "$500",
+          "$450",
+          "$500",
+          "$500",
+          "$500"
+        ],
+        [
+          "Admin. Code § 20-610.1(c)",
+          "Failure to conspicuously post informational materials near devices",
+          "$113 per day",
+          "$150 per day",
+          "$225 per day",
+          "$250 per day",
+          "$350 per day",
+          "$350 per day",
+          "$350 per day",
+          "$350 per day"
+        ],
+        [
+          "Admin. Code § 20-610.1(d)",
+          "Failure to conspicuously hyperlink informational materials on webpage",
+          "$150 per day",
+          "$150 per day",
+          "$250 per day",
+          "$250 per day",
+          "$350 per day",
+          "$350 per day",
+          "$350 per day",
+          "$350 per day"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-10-12",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-08-07",
+        "effective": "2023-09-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-09-12",
+        "effective": "2024-10-12"
+      }
+    ],
+    "note": "(Added City Record 8/7/2023, eff. 9/6/2023; amended City Record 9/12/2024, eff. 10/12/2024)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-610"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-610.1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-139763",
+    "sequence": 23607,
+    "version": "2555"
+  }
+}

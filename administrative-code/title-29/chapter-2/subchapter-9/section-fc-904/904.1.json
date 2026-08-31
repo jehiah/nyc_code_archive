@@ -1,0 +1,111 @@
+{
+  "id": "administrative-code/904.1",
+  "code": "administrative code",
+  "cite": "904.1",
+  "citation": "NYC Admin. Code § 904.1",
+  "file": "title-29/chapter-2/subchapter-9/section-fc-904/904.1.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    },
+    {
+      "level": "section",
+      "designator": "FC 904",
+      "heading": "Fire Extinguishing Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Fire extinguishing systems shall be designed, installed, operated and maintained in accordance with this section, FC 901, the terms and conditions of the listing, if applicable, the applicable referenced standards set forth in FC Table 904.1, and the manufacturer's instructions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Sprinkler systems, which are governed by FC 903."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 904.1 Fire Extinguishing System Referenced Standards"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Fire Extinguishing System",
+          "Referenced Standard"
+        ],
+        [
+          "Aerosol fire extinguishing systems",
+          "NFPA 2010"
+        ],
+        [
+          "Carbon dioxide fire extinguishing system",
+          "NFPA 12"
+        ],
+        [
+          "Clean agent fire extinguishing systems",
+          "NFPA 2001"
+        ],
+        [
+          "Dry chemical fire extinguishing systems",
+          "NFPA 17"
+        ],
+        [
+          "Expansion foam systems (low, medium and high)",
+          "NFPA 11"
+        ],
+        [
+          "Foam water sprinkler and spray systems",
+          "NFPA 16 and NFPA 25"
+        ],
+        [
+          "Halon 1301 fire extinguishing systems",
+          "NFPA 12A"
+        ],
+        [
+          "Water mist fire extinguishing systems",
+          "NFPA 750"
+        ],
+        [
+          "Water Spray Fixed Systems for Fire Protection",
+          "NFPA 15"
+        ],
+        [
+          "Wet chemical fire extinguishing systems",
+          "NFPA 17A"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-143996",
+    "sequence": 133605,
+    "version": "1184"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "rules/40/5-36",
+  "code": "rules",
+  "cite": "5-36",
+  "citation": "40 RCNY § 5-36",
+  "file": "title-40/chapter-5/subchapter-j/5-36.json",
+  "heading": "Medical and Mental Health Screenings; History of Sexual Abuse.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "40",
+      "heading": "Board of Correction"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Elimination of Sexual Abuse and Sexual Harassment in Correctional Facilities"
+    },
+    {
+      "level": "subchapter",
+      "designator": "J",
+      "heading": "Medical and Mental Care"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "If the screening pursuant to 40 RCNY § 5-17 indicates that an inmate has experienced prior sexual victimization, whether it occurred in an institutional setting or in the community, the Department shall ensure that the inmate is offered a follow-up meeting with a medical or mental health practitioner within 14 days of the intake screening."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Any information related to sexual victimization or abusiveness that occurred in an institutional setting shall be strictly limited to medical and mental health practitioners and other staff, as necessary, to inform treatment plans and security and management decisions, including housing, bed, work, education, and program assignments, or as otherwise required by Federal, State, or local law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Medical and mental health practitioners shall obtain informed consent from inmates before reporting information about prior sexual victimization that did not occur in an institutional setting, unless the inmate is under the age of 18."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-01-02",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-11-25",
+        "effective": "2017-01-02"
+      }
+    ],
+    "note": "(Added City Record 11/25/2016, eff. 1/2/2017)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "5-17"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-80305.xml",
+    "record_id": "0-0-0-80690",
+    "sequence": 93126,
+    "version": "3"
+  }
+}

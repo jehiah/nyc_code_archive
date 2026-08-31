@@ -1,0 +1,81 @@
+{
+  "id": "rules/68/12-02",
+  "code": "rules",
+  "cite": "12-02",
+  "citation": "68 RCNY § 12-02",
+  "file": "title-68/chapter-12/12-02.json",
+  "heading": "In General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "Fair Fares NYC Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "DSS/HRA will administer Fair Fares NYC and will make eligibility determinations in accordance with this chapter. Participants will be able to use the Fair Fares NYC discount to travel on all NYCT-operated subway and local bus lines, Access-A-Ride trips, and such other transit options that DSS/HRA may designate in consultation with NYCT, except that if a participant is already receiving a duplicative discount on one or more types of transportation, they shall only be able to use the discount on the type or types of transportation for which they are not receiving a duplicative discount."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Other than Access-A-Ride users, who will pay their fare in the manner prescribed by NYCT, participants will be able to use the discount to purchase, at half-price, pay per ride, 7-day or 30-day fares or such other fare types that DSS/HRA will designate as being available under the Program in the future."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The Program is subject to the availability of funding."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-10-30",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-12-27",
+        "effective": "2020-01-26"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-09-30",
+        "effective": "2020-10-30"
+      }
+    ],
+    "note": "(Added City Record 12/27/2019, eff. 1/26/2020; amended City Record 9/30/2020, eff. 10/30/2020)"
+  },
+  "source": {
+    "file": "0-0-0-125220.xml",
+    "record_id": "0-0-0-125278",
+    "sequence": 114493,
+    "version": "1647"
+  }
+}

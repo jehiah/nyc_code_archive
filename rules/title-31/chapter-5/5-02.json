@@ -1,0 +1,62 @@
+{
+  "id": "rules/31/5-02",
+  "code": "rules",
+  "cite": "5-02",
+  "citation": "31 RCNY § 5-02",
+  "file": "title-31/chapter-5/5-02.json",
+  "heading": "In General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "31",
+      "heading": "Mayor's Office of Homelessness and Single Room Occupancy"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "The Special One Time Assistance (SOTA) Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Special One Time Assistance (SOTA) program provides one year of monthly rent payments to enable eligible residents of New York City Department of Homeless Services (DHS) shelters to move to permanent residences within or outside of New York City. Available only to households with income, the program is designed to help put program participants in a position where they can be self-sufficient following the year covered by the SOTA grant. As such, it is a one-time grant."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "DHS shall administer the SOTA Program, except that the account from which SOTA payments will be made will be established by HRA."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-09-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-08-06",
+        "effective": "2021-09-07"
+      }
+    ],
+    "note": "(Added City Record 8/6/2021, eff. 9/7/2021)"
+  },
+  "source": {
+    "file": "0-0-0-129371.xml",
+    "record_id": "0-0-0-129509",
+    "sequence": 71566,
+    "version": "2026"
+  }
+}

@@ -1,0 +1,608 @@
+{
+  "id": "administrative-code/2308.7.3.1",
+  "code": "administrative code",
+  "cite": "2308.7.3.1",
+  "citation": "NYC Admin. Code § 2308.7.3.1",
+  "file": "title-28/chapter-7/article-701/subarticle-23/section-bc-2308/2308.7.3.1.json",
+  "heading": "Ceiling joist and rafter connections.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "23",
+      "heading": "Wood"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2308",
+      "heading": "Conventional Light-Frame Construction"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Ceiling joists and rafters shall be nailed to each other and the assembly shall be nailed to the top wall plate in accordance with Tables 2304.10.1 and 2308.7.5. Ceiling joists shall be continuous or securely joined where they meet over interior partitions and be fastened to adjacent rafters in accordance with Tables 2304.10.1 and 2308.7.3.1 to provide a continuous rafter tie across the building where such joists are parallel to the rafters. Ceiling joists shall have a bearing surface of not less than 1 1/2 inches (38 mm) on the top plate at each end."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Where ceiling joists are not parallel to rafters, an equivalent rafter tie shall be installed in a manner to provide a continuous tie across the building, at a spacing of not more than 4 feet (1219 mm) on center. The connections shall be in accordance with Tables 2304.10.1 and 2308.7.3.1, or connections of equivalent capacities shall be provided. Where ceiling joists or rafter ties are not provided at the top of the rafter support walls, the ridge formed by these rafters shall also be supported by a girder conforming to Section 2308.8. Rafter ties shall be spaced not more than 4 feet (1219 mm) on center."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Rafter tie connections shall be based on the equivalent rafter spacing in Table 2308.7.3.1. Rafter-to-ceiling joist connections and rafter tie connections shall be of sufficient size and number to prevent splitting from nailing."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Roof framing member connection to braced wall lines shall be in accordance with Section 2308.6.7.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2308.7.3.1 Rafter Tie Connections g"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Rafter Slope",
+          "Tie Spacing (inches)",
+          "No Snow Load",
+          "Ground Snow Load (pounds per square foot)"
+        ],
+        [
+          "30 pounds per square foot",
+          "50 pounds per square foot"
+        ],
+        [
+          "Roof span (feet)"
+        ],
+        [
+          "12",
+          "20",
+          "28",
+          "36",
+          "12",
+          "20",
+          "28",
+          "36",
+          "12",
+          "20",
+          "28",
+          "36"
+        ],
+        [
+          "Required number of 16d common (3 1/2\" × 0.162\") nails a, b per connection c, d, e, f"
+        ],
+        [
+          "3:12",
+          "12",
+          "4",
+          "6",
+          "8",
+          "10",
+          "4",
+          "6",
+          "8",
+          "11",
+          "5",
+          "8",
+          "12",
+          "15"
+        ],
+        [
+          "16",
+          "5",
+          "7",
+          "10",
+          "13",
+          "5",
+          "8",
+          "11",
+          "14",
+          "6",
+          "11",
+          "15",
+          "20"
+        ],
+        [
+          "24",
+          "7",
+          "11",
+          "15",
+          "19",
+          "7",
+          "11",
+          "16",
+          "21",
+          "9",
+          "16",
+          "23",
+          "30"
+        ],
+        [
+          "32",
+          "10",
+          "14",
+          "19",
+          "25",
+          "10",
+          "16",
+          "22",
+          "28",
+          "12",
+          "27",
+          "30",
+          "40"
+        ],
+        [
+          "48",
+          "14",
+          "21",
+          "29",
+          "37",
+          "14",
+          "32",
+          "36",
+          "42",
+          "18",
+          "32",
+          "46",
+          "60"
+        ],
+        [
+          "4:12",
+          "12",
+          "3",
+          "4",
+          "5",
+          "6",
+          "3",
+          "5",
+          "6",
+          "8",
+          "4",
+          "6",
+          "9",
+          "11"
+        ],
+        [
+          "16",
+          "3",
+          "5",
+          "7",
+          "8",
+          "4",
+          "6",
+          "8",
+          "11",
+          "5",
+          "8",
+          "12",
+          "15"
+        ],
+        [
+          "24",
+          "4",
+          "7",
+          "10",
+          "12",
+          "5",
+          "9",
+          "12",
+          "16",
+          "7",
+          "12",
+          "17",
+          "22"
+        ],
+        [
+          "32",
+          "6",
+          "9",
+          "13",
+          "16",
+          "8",
+          "12",
+          "16",
+          "22",
+          "10",
+          "16",
+          "24",
+          "30"
+        ],
+        [
+          "48",
+          "8",
+          "14",
+          "19",
+          "24",
+          "10",
+          "18",
+          "24",
+          "32",
+          "14",
+          "24",
+          "34",
+          "44"
+        ],
+        [
+          "5:12",
+          "12",
+          "3",
+          "3",
+          "4",
+          "5",
+          "3",
+          "4",
+          "5",
+          "7",
+          "3",
+          "5",
+          "7",
+          "9"
+        ],
+        [
+          "16",
+          "3",
+          "4",
+          "5",
+          "7",
+          "3",
+          "5",
+          "7",
+          "9",
+          "4",
+          "7",
+          "9",
+          "12"
+        ],
+        [
+          "24",
+          "4",
+          "6",
+          "8",
+          "10",
+          "4",
+          "7",
+          "10",
+          "13",
+          "6",
+          "10",
+          "14",
+          "18"
+        ],
+        [
+          "32",
+          "5",
+          "8",
+          "10",
+          "13",
+          "6",
+          "10",
+          "14",
+          "18",
+          "8",
+          "14",
+          "18",
+          "24"
+        ],
+        [
+          "48",
+          "7",
+          "11",
+          "15",
+          "20",
+          "8",
+          "14",
+          "20",
+          "26",
+          "12",
+          "20",
+          "28",
+          "36"
+        ],
+        [
+          "7:12",
+          "12",
+          "3",
+          "3",
+          "3",
+          "4",
+          "3",
+          "3",
+          "4",
+          "5",
+          "3",
+          "4",
+          "5",
+          "7"
+        ],
+        [
+          "16",
+          "3",
+          "3",
+          "4",
+          "5",
+          "3",
+          "4",
+          "5",
+          "6",
+          "3",
+          "5",
+          "7",
+          "9"
+        ],
+        [
+          "24",
+          "3",
+          "4",
+          "6",
+          "7",
+          "3",
+          "5",
+          "7",
+          "9",
+          "4",
+          "7",
+          "10",
+          "13"
+        ],
+        [
+          "32",
+          "4",
+          "6",
+          "8",
+          "10",
+          "4",
+          "8",
+          "10",
+          "12",
+          "6",
+          "10",
+          "14",
+          "18"
+        ],
+        [
+          "48",
+          "5",
+          "8",
+          "11",
+          "14",
+          "6",
+          "10",
+          "14",
+          "18",
+          "9",
+          "14",
+          "20",
+          "26"
+        ],
+        [
+          "9:12",
+          "12",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "4",
+          "3",
+          "3",
+          "4",
+          "5"
+        ],
+        [
+          "16",
+          "3",
+          "3",
+          "3",
+          "4",
+          "3",
+          "3",
+          "4",
+          "5",
+          "3",
+          "4",
+          "5",
+          "7"
+        ],
+        [
+          "24",
+          "3",
+          "3",
+          "5",
+          "6",
+          "3",
+          "4",
+          "6",
+          "7",
+          "3",
+          "6",
+          "8",
+          "10"
+        ],
+        [
+          "32",
+          "3",
+          "4",
+          "6",
+          "8",
+          "4",
+          "6",
+          "8",
+          "10",
+          "5",
+          "8",
+          "10",
+          "14"
+        ],
+        [
+          "48",
+          "4",
+          "6",
+          "9",
+          "11",
+          "5",
+          "8",
+          "12",
+          "14",
+          "7",
+          "12",
+          "16",
+          "20"
+        ],
+        [
+          "12:12",
+          "12",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "4"
+        ],
+        [
+          "16",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "4",
+          "3",
+          "3",
+          "4",
+          "5"
+        ],
+        [
+          "24",
+          "3",
+          "3",
+          "3",
+          "4",
+          "3",
+          "3",
+          "4",
+          "6",
+          "3",
+          "4",
+          "6",
+          "8"
+        ],
+        [
+          "32",
+          "3",
+          "3",
+          "4",
+          "5",
+          "3",
+          "5",
+          "6",
+          "8",
+          "4",
+          "6",
+          "8",
+          "10"
+        ],
+        [
+          "48",
+          "3",
+          "4",
+          "6",
+          "7",
+          "4",
+          "7",
+          "8",
+          "12",
+          "6",
+          "8",
+          "12",
+          "16"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm, 1 pound per square foot = 47.8 N/m2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "a. 40d box (5\" × 0.162\") or 16d sinker (3 1/4\" × 0.148\") nails are permitted to be substituted for 16d common (3 1/2\" × 0.16\") nails."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Nailing requirements are permitted to be reduced 25 percent if nails are clinched."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Rafter tie heel joint connections are not required where the ridge is supported by a load-bearing wall, header or ridge beam."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "When intermediate support of the rafter is provided by vertical struts or purlins to a load-bearing wall, the tabulated heel joint connection requirements are permitted to be reduced proportionally to the reduction in span."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Equivalent nailing patterns are required for ceiling joist to ceiling joist lap splices."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Connected members shall be of sufficient size to prevent splitting due to nailing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "For snow loads less than 30 pounds per square foot, the required number of nails is permitted to be reduced by multiplying by the ratio of actual snow load plus 10 divided by 40, but not less than the number required for no snow load."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-182514",
+    "sequence": 104270,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "rules/53/1-04",
+  "code": "rules",
+  "cite": "1-04",
+  "citation": "53 RCNY § 1-04",
+  "file": "title-53/chapter-1/1-04.json",
+  "heading": "Investments in Publicly Traded Securities.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "53",
+      "heading": "Conflicts of Interest Board"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Conflicts of Interest"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definition of a Firm Whose Shares are Publicly Traded. For purposes of Section 2604(a)(1)(b) of the Charter, \"a firm whose shares are publicly traded\" means a firm that offers or sells its shares to the public and is listed and registered with the Securities Exchange Commission for public trading on national securities exchanges or over-the-counter markets."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Investments Held in IRAs. For purposes of Charter Section 2601(16), an \"ownership interest\" includes investments in firms held in an individual retirement account (\"IRA\"), Roth IRA, Simplified Employee Pension IRA, or Keogh plan, provided that the investment is not otherwise excluded from the definition of \"ownership interest.\""
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Public Debt Obligations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Except as provided in paragraph (2) of this subdivision, for purposes of Charter Section 2604(a)(1) and Section 2601(11), a public servant is not prohibited from owning debt obligations issued by the City or \"other similar entities\" as defined in 53 RCNY § 1-08."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For purposes of Charter Section 2604(b)(2), Section 2604(b)(3), and Section 2604(b)(4), a public servant, prior to becoming personally and substantially involved in the issuance and/or management of City debt obligations, must divest their ownership in such debt obligations, and for the duration of such involvement may not buy or hold such City debt obligations on behalf of the public servant or an associated person or firm. For purposes of Charter Section 2604(b)(3), a public servant who is personally and substantially involved in the issuance and/or management of City debt obligations may not trade, or participate in trading, City debt obligations on behalf of, or for the account of, an associated person or firm."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-03-24",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-02-22",
+        "effective": "2021-03-24"
+      }
+    ],
+    "note": "(Amended City Record 2/22/2021, eff. 3/24/2021)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "2604"
+    },
+    {
+      "code": "charter",
+      "cite": "2601"
+    },
+    {
+      "code": "rules",
+      "cite": "1-08"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-86448.xml",
+    "record_id": "0-0-0-86494",
+    "sequence": 102598,
+    "version": "1963"
+  }
+}

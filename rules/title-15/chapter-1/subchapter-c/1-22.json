@@ -1,0 +1,107 @@
+{
+  "id": "rules/15/1-22",
+  "code": "rules",
+  "cite": "1-22",
+  "citation": "15 RCNY § 1-22",
+  "file": "title-15/chapter-1/subchapter-c/1-22.json",
+  "heading": "Projects Requiring Certification to the Department of Buildings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Asbestos Control Program"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Notifications, Permitting and Recordkeeping"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "This section shall apply to applications for the following projects requiring permits to be issued by the Department of Buildings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Full demolitions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Alterations, renovations, or modifications."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Plumbing work, except for the direct replacement of plumbing fixtures."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "In accordance with § 28-106.1 of the Administrative Code, the building owner or such owner's authorized agent must submit one of the following certifications to the Department of Buildings except as set forth below:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Asbestos Assessment Report. If the building (or portions thereof) affected by the work are free of asbestos-containing material, ACM will not be disturbed by the work, or the amount of ACM to be abated constitutes a minor project, an asbestos assessment report (Form ACP-5) completed, signed, and sealed by a DEP-certified asbestos investigator, along with a fee of $47.00 must be submitted to DEP prior to construction document approval and to any amendment of the construction document approval which increases the scope of the project to include any surveyed area not previously covered."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Asbestos Project Completion Form. If an asbestos project has been performed and satisfactorily completed in accordance with these rules, a copy of the asbestos project completion form (Form ACP21) issued to the building owner or its authorized representative by DEP must be submitted to DOB prior to the issuance of a DOB permit and to any amendment of the underlying construction document approval which increases the scope of the project to include any work area not previously covered."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Asbestos Project Conditional Completion Form. If an asbestos project has been performed but would be subject to the procedures of 15 RCNY § 1-26(c)(2)(ii), a copy of the asbestos project conditional completion form (Form ACP20) issued to the building owner or its authorized representative by DEP must be submitted to DOB prior to the issuance of a DOB permit and to any amendment of the underlying construction document approval which increases the scope of the project to include any work area not previously covered."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-01-06",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-12-07",
+        "effective": "2019-01-06"
+      }
+    ],
+    "note": "(Amended City Record 12/7/2018, eff. 1/6/2019)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-106.1"
+    },
+    {
+      "code": "rules",
+      "cite": "1-26"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-23189.xml",
+    "record_id": "0-0-0-23423",
+    "sequence": 27535,
+    "version": "3"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "administrative-code/703.5.1",
+  "code": "administrative code",
+  "cite": "703.5.1",
+  "citation": "NYC Admin. Code § 703.5.1",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-7/section-ebc-703/703.5.1.json",
+  "heading": "Stability index.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Structural"
+    },
+    {
+      "level": "section",
+      "designator": "EBC 703",
+      "heading": "General Design Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where a structural alteration reduces the lateral stiffness of a building by more than 10 percent, the building’s lateral system or the altered elements of its lateral system shall have a stability index less than 0.25. Where the stability index is between 0.1 and 0.25, structural analysis and design shall include second order effects."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The stability index shall be determined as follows:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Using factored loads or service loads Q =",
+          "a (S P) D"
+        ],
+        [
+          "Vh"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D = horizontal inter-story drift at a given story"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "S P = total vertical gravity loads at and above a given story"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "V = horizontal shear at a given story associated with D"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "h = story height"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "a where using factored loads and a = 1.5 where using service loads"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Where a structural alteration is performed on an unreinforced masonry building with wood-framed floors constructed prior to 1903, apply Section 703.5.3."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-241631",
+    "sequence": 126803,
+    "version": "2409"
+  }
+}

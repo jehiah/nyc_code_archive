@@ -1,0 +1,78 @@
+{
+  "id": "rules/53/4-03",
+  "code": "rules",
+  "cite": "4-03",
+  "citation": "53 RCNY § 4-03",
+  "file": "title-53/chapter-4/4-03.json",
+  "heading": "City Employees Holding Policymaking Positions for Purposes of the Annual Disclosure Law. [Repealed]",
+  "status": "repealed",
+  "path": [
+    {
+      "level": "title",
+      "designator": "53",
+      "heading": "Conflicts of Interest Board"
+    },
+    {
+      "level": "chapter",
+      "designator": "4",
+      "heading": "Annual Disclosure"
+    }
+  ],
+  "blocks": [],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": true,
+    "effective": "2024-06-30",
+    "events": [
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-12-21",
+        "effective": "2019-01-20"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-10-07",
+        "effective": "2020-11-06"
+      },
+      {
+        "action": "repealed",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-05-31",
+        "effective": "2024-06-30"
+      }
+    ],
+    "note": "(Renumbered from former 53 RCNY § 1-14, City Record 12/21/2018, eff. 1/20/2019; amended City Record 10/7/2020, eff. 11/6/2020; repealed City Record 5/31/2024, eff. 6/30/2024)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "1-14"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-113851.xml",
+    "record_id": "0-0-0-113894",
+    "sequence": 102971,
+    "version": "2728"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "rules/43/18-02",
+  "code": "rules",
+  "cite": "18-02",
+  "citation": "43 RCNY § 18-02",
+  "file": "title-43/chapter-18/18-02.json",
+  "heading": "Priority Community District Selection Criteria.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "43",
+      "heading": "Mayor"
+    },
+    {
+      "level": "chapter",
+      "designator": "18",
+      "heading": "Green Roof Tax Abatement"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The mayor's office of long term planning and sustainability (OLTPS) will apply the following criteria in selecting priority community districts with properties that are eligible to receive an enhanced green roof tax abatement."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Community districts will be evaluated based on the New York city department of health and mental hygiene's (DOHMH) Heat Vulnerability Index."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "OLTPS will also consider the percent of the land area of a community district that is within a Combined Sewer Overflow (CSO) Priority Area Designated by the New York city department of environmental protection (DEP)."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-03-18",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-02-16",
+        "effective": "2021-03-18"
+      }
+    ],
+    "note": "(Added City Record 2/16/2021, eff. 3/18/2021)"
+  },
+  "source": {
+    "file": "0-0-0-98285.xml",
+    "record_id": "0-0-0-127522",
+    "sequence": 96473,
+    "version": "1936"
+  }
+}

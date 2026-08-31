@@ -1,0 +1,65 @@
+{
+  "id": "administrative-code/321.2.1",
+  "code": "administrative code",
+  "cite": "321.2.1",
+  "citation": "NYC Admin. Code § 321.2.1",
+  "file": "title-29/chapter-2/subchapter-3/section-fc-321/321.2.1.json",
+  "heading": "Fire scenario design parameters.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "3",
+      "heading": "General Precautions Against Fire"
+    },
+    {
+      "level": "section",
+      "designator": "FC 321",
+      "heading": "Fixed Guideway Transit and Passenger Rail Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Approved fire scenarios used for designing fixed guideway transit and passenger rail systems shall be in accordance with Sections 4.4 and A 4.4.2 of NFPA 130, as modified by FC Appendix B, and the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The worst case scenario, as set forth in NFPA 130, as modified by FC Appendix B, shall be used for both the station and trainway designs."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Computational fluid dynamics analysis for the fire simulation shall be performed for an approved period of time, both with and without mitigating systems, including but not limited to ventilation and sprinkler protection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The tenable condition parameters reported in the computational fluid dynamics analysis, including but not limited to heat, visibility and carbon monoxide, shall be precisely reported in the analysis."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-141938",
+    "sequence": 131542,
+    "version": "1184"
+  }
+}

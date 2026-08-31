@@ -1,0 +1,105 @@
+{
+  "id": "administrative-code/27-563",
+  "code": "administrative code",
+  "cite": "27-563",
+  "citation": "NYC Admin. Code § 27-563",
+  "file": "title-27/chapter-1/subchapter-9/article-3/27-563.json",
+  "heading": "Partial loading conditions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Loads"
+    },
+    {
+      "level": "article",
+      "designator": "3",
+      "heading": "Live Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Uniformly distributed loads. In continuous framing and cantilever construction, the design shall consider live load on all spans and arrangements of partial live load that will produce maximum stresses in the supporting members. The simplifications given in paragraphs one through three of this subdivision are permissible."
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "FLOOR AND ROOF FRAMING."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For vertical live load applied to the level under consideration, the far ends of the columns above and below that level may be assured as fixed."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Combinations of live load may be limited to the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Live load placed on two adjacent spans."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Live load placed on alternate spans. The effects of live load on spans more than two spans away from the span under consideration may be neglected."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "ARCHES AND GABLED FRAMES."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Live load placed on 1/2 span adjacent to one support."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Live load placed on the center 1/4 span."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Live load placed on 3/8 the span adjacent to each support."
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "COLUMNS. Moments due to vertical loads may be calculated from the live load on the largest single adjacent span of the floor under consideration. This moment shall be assumed to act concurrently with live load on all other floors."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Moving concentrated loads. Structural members supporting moving concentrated loads shall be designed for only those loads that can physically occur simultaneously and are arranged to produce maximum stresses."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-50694",
+    "sequence": 64957,
+    "version": "3"
+  }
+}

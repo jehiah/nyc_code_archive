@@ -1,0 +1,70 @@
+{
+  "id": "administrative-code/1708.3.2",
+  "code": "administrative code",
+  "cite": "1708.3.2",
+  "citation": "NYC Admin. Code § 1708.3.2",
+  "file": "title-28/chapter-7/article-701/subarticle-17/section-bc-1708/1708.3.2.json",
+  "heading": "Load test procedure not specified.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "17",
+      "heading": "Special Inspections and Tests"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1708",
+      "heading": "In-Situ Load Tests"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "In the absence of applicable load test procedures contained within a standard referenced by this code or acceptance criteria for a specific material or method of construction, such existing structure shall be subjected to a test procedure developed by a registered design professional that simulates applicable loading and deformation conditions. For components that are not a part of the seismic-load-resisting system, the test load shall be equal to two times the unfactored design loads. The test load shall be left in place for a period of 24 hours. The structure shall be considered to have successfully met the test requirements where the following criteria are satisfied:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Under the design load, the deflection shall not exceed the limitations specified in Section 1604.3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Within 24 hours after removal of the test load, the structure shall have recovered not less than 75 percent of the maximum deflection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "During and immediately after the test, the structure shall not show evidence of failure."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-178780",
+    "sequence": 100478,
+    "version": "1254"
+  }
+}

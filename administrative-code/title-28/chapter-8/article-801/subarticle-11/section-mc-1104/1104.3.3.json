@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/1104.3.3",
+  "code": "administrative code",
+  "cite": "1104.3.3",
+  "citation": "NYC Admin. Code § 1104.3.3",
+  "file": "title-28/chapter-8/article-801/subarticle-11/section-mc-1104/1104.3.3.json",
+  "heading": "Protection from refrigerant decomposition.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "11",
+      "heading": "Refrigeration"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1104",
+      "heading": "System Application Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where any device having an open flame or surface temperature greater than 800°F (426.7°C) is used in a room containing more than 6.6 pounds (3 kg) of refrigerant in a single independent circuit, a hood and exhaust system shall be provided in accordance with Section 510. Such exhaust system shall exhaust combustion products to the outdoors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: A hood and exhaust system shall not be required where any of the following apply:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The refrigerant is R-717, R-718 or R-744."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The combustion air is ducted from the outdoors in a manner that prevents leaked refrigerant from being combusted."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A refrigerant detector is used to stop the combustion in the event of a refrigerant leak (see Sections 1105.3 and 1105.5)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-195690",
+    "sequence": 117903,
+    "version": "1254"
+  }
+}

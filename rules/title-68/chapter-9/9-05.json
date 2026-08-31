@@ -1,0 +1,92 @@
+{
+  "id": "rules/68/9-05",
+  "code": "rules",
+  "cite": "9-05",
+  "citation": "68 RCNY § 9-05",
+  "file": "title-68/chapter-9/9-05.json",
+  "heading": "Coupon.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "HRA HOME TBRA Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A household shall receive a coupon only after attending a briefing session provided by HRA. The head of household as designated on the application must sign the coupon. Failure to attend the briefing session and sign the coupon will result in denial of the household's application for HRA HOME TBRA."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The initial term of a coupon will be 120 calendar days."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "HRA may extend a household's initial coupon term for documented special circumstances, including if such extension is needed as a reasonable accommodation on the basis of disability."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "If a household submits a request for unit approval pursuant to subdivision (b) of 68 RCNY § 9-06, the coupon term will be stayed until HRA approves or denies the request."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "HRA HOME TBRA rental assistance payments shall only be available if a household receives a unit approval pursuant to subdivision (b) of 68 RCNY § 9-06 prior to the expiration of the coupon term. A household that does not obtain a unit approval prior to the expiration of the coupon term may submit a new application for participation in HRA HOME TBRA if HRA re-opens the application period pursuant to subdivision (a) of 68 RCNY § 9-04."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "HRA HOME TBRA rental assistance payments shall only be available if a household complies with program obligations as outlined in the coupon."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2015,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2015-12-30",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2015,
+          "state": false
+        },
+        "date": "2015-11-30",
+        "effective": "2015-12-30"
+      }
+    ],
+    "note": "(Added City Record 11/30/2015, eff. 12/30/2015)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "9-06"
+    },
+    {
+      "code": "rules",
+      "cite": "9-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-95262.xml",
+    "record_id": "0-0-0-95312",
+    "sequence": 113847,
+    "version": "3"
+  }
+}

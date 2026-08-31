@@ -1,0 +1,232 @@
+{
+  "id": "administrative-code/2308.6.1",
+  "code": "administrative code",
+  "cite": "2308.6.1",
+  "citation": "NYC Admin. Code § 2308.6.1",
+  "file": "title-28/chapter-7/article-701/subarticle-23/section-bc-2308/2308.6.1.json",
+  "heading": "Braced wall lines.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "23",
+      "heading": "Wood"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2308",
+      "heading": "Conventional Light-Frame Construction"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For the purpose of determining the amount and location of bracing required along each story level of a building, braced wall lines shall be designated as straight lines through the building plan in both the longitudinal and transverse direction and placed in accordance with Table 2308.6.1 and Figure 2308.6.1. Braced wall line spacing shall not exceed the distance specified in Table 2308.6.1. In structures assigned to Seismic Design Category D, braced wall lines shall intersect perpendicularly to each other."
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCFig2308-6-1",
+      "src": "BCFig2308-6-1"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Figure 2308.6.1 Basic Components of the Lateral Bracing System"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2308.6.1 a Wall Bracing Requirements"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Seismic Design Category",
+          "Story Condition (See Section 2308.2)",
+          "Maximum Spacing of Braced Wall Lines",
+          "Braced Panel Location, Spacing (o.c.) and Minimum Percentage (X)",
+          "Maximum Distance of Braced Wall Panels from Each End of Braced Wall Line"
+        ],
+        [
+          "Bracing method b"
+        ],
+        [
+          "LIB",
+          "DWB, WSP",
+          "SFB, PBS, PCP, HPS, GB c, d"
+        ],
+        [
+          "A and B",
+          "",
+          "35' - 0\"",
+          "Each end and £ 25' - 0\" o.c.",
+          "Each end and £ 25' - 0\" o.c.",
+          "Each end and £ 25' - 0\" o.c.",
+          "12' - 6\""
+        ],
+        [
+          "",
+          "35' - 0\"",
+          "Each end and £ 25' - 0\" o.c.",
+          "Each end and £ 25' - 0\" o.c.",
+          "Each end and £ 25' - 0\" o.c.",
+          "12' - 6\""
+        ],
+        [
+          "",
+          "35' - 0\"",
+          "NP",
+          "Each end and £ 25' - 0\" o.c.",
+          "Each end and £ 25' - 0\" o.c.",
+          "12' - 6\""
+        ],
+        [
+          "C",
+          "",
+          "35' - 0\"",
+          "NP",
+          "Each end and £ 25' - 0\" o.c.",
+          "Each end and £ 25' - 0\" o.c.",
+          "12' - 6\""
+        ],
+        [
+          "",
+          "35' - 0\"",
+          "NP",
+          "Each end and £ 25' - 0\" o.c. (minimum 25% of wall length) e",
+          "Each end and £ 25' - 0\" o.c. (minimum 25% of wall length) e",
+          "12' - 6\""
+        ],
+        [
+          "D",
+          "",
+          "25' - 0\"",
+          "NP",
+          "S DS < 0.50: Each end and £ 25' - 0\" o.c (minimum 21% of wall length) e",
+          "S DS < 0.50: Each end and £ 25' - 0\" o.c (minimum 43% of wall length) e",
+          "8' - 0\""
+        ],
+        [
+          "0.5 £ S DS < 0.75: Each end and £ 25' - 0\" o.c. (minimum 32% of wall length) e",
+          "0.5 £ S DS < 0.75: Each end and £ 25' - 0\" o.c. (minimum 59% of wall length) e"
+        ],
+        [
+          "0.75 £ S DS £ 1.00: Each end and £ 25' - 0\" o.c. (minimum 37% of wall length) e",
+          "0.75 £ S DS £ 1.00: Each end and £ 25' - 0\" o.c. (minimum 75% of wall length) e"
+        ],
+        [
+          "S DS > 1.00: Each end and £ 25' - 0\" o.c. (minimum 48% of wall length) e",
+          "S DS > 1.00: Each end and £ 25' - 0\" o.c. (minimum 100% of wall length) e"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCTable2308-6-1a",
+      "src": "BCTable2308-6-1a"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCTable2308-6-1b",
+      "src": "BCTable2308-6-1b"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCTable2308-6-1c",
+      "src": "BCTable2308-6-1c"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCTable2308-6-1d",
+      "src": "BCTable2308-6-1d"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCTable2308-6-1e",
+      "src": "BCTable2308-6-1e"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCTable2308-6-1f",
+      "src": "BCTable2308-6-1f"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NP = Not Permitted."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "This table specifies minimum requirements for braced wall panels along interior or exterior braced wall lines."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "See Section 2308.6.3 for full description of bracing methods."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "For Method GB, gypsum wallboard applied to framing supports that are spaced at 16 inches on center."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The required lengths shall be doubled for gypsum board applied to only one face of a braced wall panel."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Percentage shown represents the minimum amount of bracing required along the building length (or wall length if the structure has an irregular shape)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-182293",
+    "sequence": 104047,
+    "version": "1254"
+  }
+}

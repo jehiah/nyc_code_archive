@@ -1,0 +1,167 @@
+{
+  "id": "rules/15/2-13",
+  "code": "rules",
+  "cite": "2-13",
+  "citation": "15 RCNY § 2-13",
+  "file": "title-15/chapter-2/2-13.json",
+  "heading": "Determination of Acceptable Location of Chimney Outlet.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Engineering Criteria for Fossil Fuel Burning Boilers and Water Heaters"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Several factors affect the location of the chimney outlet including the need to avoid a potential or actual nuisance. The following applicable requirements must be met."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For all new installations (new building or new chimney):"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The chimney must extend above all construction such as roof ridge, parapet wall, penthouse, roof tank, elevator enclosure, etc., as follows:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Chimneys must extend at least 3 feet above said construction located within 10 feet of the chimney outlet."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The chimney outlet must not be located within the minimum radial distance specified in Table II."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For existing installations:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The chimney must extend at least as high as all construction such as roof ridge, parapet wall, penthouse, roof tank, elevator enclosure, etc., within 10 feet of the chimney outlet."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The chimney outlet must not be located within the minimum radial distance specified in Table II. Such requirement must apply to receptors which are at a height equal to or greater than the chimney outlet."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For receptors located below the chimney outlet, the chimney outlet must not be located within the minimum radial distance specified in Table II."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "In those instances where the above is applicable, the following statement must be provided as a plan note in place of the statement required in 15 RCNY § 2-04(c)(2)(iv) - (vi): \"The minimum radial distance from the centerline of the existing chimney to an acceptable receptor location (a) located at a height equal to or greater than the chimney outlet is ________ ft. and (b) located below the chimney outlet is ________ ft.,\" with the distance specified."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Whenever a building is erected, enlarged, or increased in height so that any receptor location in such building is within the minimum radial distance, as specified in Table II, of any previously constructed chimneys, the owner of such new or altered building must have the responsibility of altering such chimneys to make them conform with subdivision (a) of this section above. This must not apply to chimneys no longer connected to combustion equipment."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "1) The criteria employed in determining stack heights and chimney outlet to receptor distance in this section must only apply to off-site receptors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Receptors, sources and geometry with the following features will be considered on-site and not subject to 15 RCNY § 2-13."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "A single boiler stack servicing a single building structure."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Contiguous construction (i.e., attached \"row\" houses)."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Separate entrances with separate addresses all serviced by the same boiler room."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "This section will be applied to existing facilities to the maximum extent possible consistent with good engineering practices. Alternative and less costly options to altering the stack should be permitted if it can be shown that this will not cause degradation of boiler performance. Degradation of boiler performance would increase air pollutant emissions or inhibit compliance with boiler upgrading criteria."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "For new and existing chimneys, emission impacts upon sensitive receptors including, but not limited to, windows, doors that open, people, and building fresh air intakes must be minimized by employing good air pollution control engineering practices. Such practices include, without limitation:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Avoiding locations that may be subject to downwash of the exhaust; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Installing stacks of sufficient height in locations that will prevent and minimize flue gas impacts upon sensitive receptors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Since this chapter's tables were developed using assumed average meteorological conditions in New York City, situations being disputed may be resolved by the submission of individualized computations of pollutant concentration at the receptor using realistic and applicable factors in dispersion models recommended and approved by the New York State Department of Environmental Conservation and the federal Environmental Protection Agency. The modeling must show that National Ambient Air Quality Standards will not be exceeded at any sensitive receptors, including openable windows and fresh air intakes. The tests, modeling, analysis and costs for these study(s) must be the responsibility of the applicant."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-06-12",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-05-13",
+        "effective": "2016-06-12"
+      }
+    ],
+    "note": "(Amended City Record 5/13/2016, eff. 6/12/2016)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "2-04"
+    },
+    {
+      "code": "rules",
+      "cite": "2-13"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-24125.xml",
+    "record_id": "0-0-0-24417",
+    "sequence": 28609,
+    "version": "3"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "administrative-code/722.2.1.1",
+  "code": "administrative code",
+  "cite": "722.2.1.1",
+  "citation": "NYC Admin. Code § 722.2.1.1",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.2.1.1.json",
+  "heading": "Cast-in-place or precast walls.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The minimum equivalent thicknesses of cast-in-place or precast concrete walls for fire-resistance ratings of 1 hour to 4 hours are shown in Table 722.2.1.1. For solid walls with flat vertical surfaces, the equivalent thickness is the same as the actual thickness. The values in Table 722.2.1.1 apply to plain, reinforced or prestressed concrete walls."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.2.1.1 Minimum Equivalent Thickness of Cast-In-Place or Precast Concrete Walls, Load-Bearing or Nonload-Bearing"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Concrete Type",
+          "Minimum Slab Thickness (inches) for Fire-Resistance Rating of"
+        ],
+        [
+          "1 hour",
+          "1 1/2 hours",
+          "2 hours",
+          "3 hours",
+          "4 hours"
+        ],
+        [
+          "Siliceous",
+          "3.5",
+          "4.3",
+          "5.0",
+          "6.2",
+          "7.0"
+        ],
+        [
+          "Carbonate",
+          "3.2",
+          "4.0",
+          "4.6",
+          "5.7",
+          "6.6"
+        ],
+        [
+          "Sand- lightweight",
+          "2.7",
+          "3.3",
+          "3.8",
+          "4.6",
+          "5.4"
+        ],
+        [
+          "Lightweight",
+          "2.5",
+          "3.1",
+          "3.6",
+          "4.4",
+          "5.1"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170279",
+    "sequence": 91839,
+    "version": "1254"
+  }
+}

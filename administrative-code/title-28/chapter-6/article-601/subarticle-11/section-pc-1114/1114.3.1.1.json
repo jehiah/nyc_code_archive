@@ -1,0 +1,200 @@
+{
+  "id": "administrative-code/1114.3.1.1",
+  "code": "administrative code",
+  "cite": "1114.3.1.1",
+  "citation": "NYC Admin. Code § 1114.3.1.1",
+  "file": "title-28/chapter-6/article-601/subarticle-11/section-pc-1114/1114.3.1.1.json",
+  "heading": "Storage volume.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "11",
+      "heading": "Storm Drainage"
+    },
+    {
+      "level": "section",
+      "designator": "PC 1114",
+      "heading": "Private On-Site Stormwater Disposal Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The storage volume of an on-site stormwater disposal system shall be measured 3 feet (610 mm) above the level of the water table. The location of the water table shall be verified at the time of the field investigation conducted in accordance with Section 1114.2. Unless otherwise approved by the New York City Department of Environmental Protection, the storage volume of the on-site stormwater disposal system shall accommodate the total stormwater volume calculated in this section. The stormwater volume shall be calculated as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Compute the runoff rate using Equations 11-1 and 11-2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Calculate the outflow rate due to infiltration, in cubic feet per second, using Equation 11-3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Calculate the outflow rate, in cubic feet per second per acre, of imperviousness using Equation 11-4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Calculate the duration of the design storm in minutes using Equation 11-5."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Calculate the maximum required retention volume using Equation 11-6."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Q inf = ( FA min × i soil ) / 43,200 (Equation 11-3)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Q inf = outflow rate due to infiltration in cubic feet per second"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FA min = minimum footprint or surface area of the stormwater disposal system"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "i soil = soil infiltration rate in inches per hour"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Q o = C WT × i x A T (Equation 11-4)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Q o = the average outflow rate in cubic feet per second during the rainfall event"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C WT = the weighted runoff coefficient for the tributary area"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "i = the average rainfall intensity in inches per hour for the event"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A T = the area tributary to the detention facility in acres"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "t V = 0.27 × (C WT × A T /Q DRR ) 0.5 - 15 (Equation 11-5)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "t V = the duration of the storm in minutes, with a 10 year return frequency, requiring the maximum detention volume with a variable outflow"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C WT = the weighted runoff coefficient for the area tributary to the detention facility"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A T = the area tributary to the detention facility in square feet"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Q DRR = the detention facility maximum release rate in cubic feet per second"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "V V = (0.19 × C WT × A t / ( t V + 15) - 40 × Q DRR ) × t V (Equation 11-6)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "V V = the maximum required detention volume in cubic feet with a variable outflow"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C WT = the weighted runoff coefficient for the area tributary to the detention facility"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A t = the area tributary to the detention facility in square feet"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "t V = the duration of the storm in minutes, with a 10 year return frequency, requiring the maximum detention volume with a variable outflow"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Q DRR = the detention facility maximum release rate in cubic feet per second"
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-224192",
+    "sequence": 85043,
+    "version": "1838"
+  }
+}

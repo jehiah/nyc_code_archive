@@ -1,0 +1,237 @@
+{
+  "id": "administrative-code/H103.2",
+  "code": "administrative code",
+  "cite": "H103.2",
+  "citation": "NYC Admin. Code § H103.2",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-h/section-ebc-h103/h103.2.json",
+  "heading": "Structural steel.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "H",
+      "heading": "In-Place Material, Component Properties, and Archaic Structural Systems"
+    },
+    {
+      "level": "section",
+      "designator": "EBC H103",
+      "heading": "Historic Material Properties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The dates below indicate the year when codes, specifications, and standards were published. The possibility that back-stock materials were used at later dates shall be taken into account when determining historic material properties. Sampling and testing are recommended as appropriate, particularly for material manufactured before 1900."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table H103.2 Steel Stresses: Shapes, Plates, and Eyebars"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Years",
+          "Yield Stress (ksi)",
+          "Ultimate Tensile Stress (ksi)"
+        ],
+        [
+          "1880-1899",
+          "20",
+          "40"
+        ],
+        [
+          "1900-1931",
+          "27.5",
+          "55"
+        ],
+        [
+          "1932-1961",
+          "33",
+          "60"
+        ],
+        [
+          "After 1961",
+          "36",
+          "58"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table H103.2.1 Steel Stresses: Rivets"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Years",
+          "Allowable Stress (ksi)",
+          "Load Type"
+        ],
+        [
+          "1899-1923",
+          "5",
+          "Tension"
+        ],
+        [
+          "8",
+          "Shear"
+        ],
+        [
+          "1924-1936",
+          "7",
+          "Tension"
+        ],
+        [
+          "10",
+          "Shear"
+        ],
+        [
+          "1937-1946",
+          "15",
+          "Tension"
+        ],
+        [
+          "15",
+          "Shear"
+        ],
+        [
+          "1947-1961",
+          "20",
+          "Tension"
+        ],
+        [
+          "15",
+          "Shear"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Notes: ASTM A141 for rivets published in 1933."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table H103.2.2 Steel Stresses: Carbon Steel Bolts"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Years",
+          "Allowable Stress (ksi)",
+          "Load Type"
+        ],
+        [
+          "1899-1923",
+          "5",
+          "Tension"
+        ],
+        [
+          "7",
+          "Shear"
+        ],
+        [
+          "1924-1941",
+          "7",
+          "Tension"
+        ],
+        [
+          "10",
+          "Shear"
+        ],
+        [
+          "1942-1961",
+          "12",
+          "Tension"
+        ],
+        [
+          "10",
+          "Shear"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Notes:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "capacities are based on nominal diameter of fastener."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "threads need not be excluded from shear plane."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "ASTM A307 published in 1947."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table H103.2.3 Steel Strength: Weld Material"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Year",
+          "W eld electrode tensile strength (ksi)"
+        ],
+        [
+          "1934-1945",
+          "40"
+        ],
+        [
+          "1946-1961",
+          "60"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-243526",
+    "sequence": 129432,
+    "version": "2438"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/24-129",
+  "code": "administrative code",
+  "cite": "24-129",
+  "citation": "NYC Admin. Code § 24-129",
+  "file": "title-24/chapter-1/subchapter-4/24-129.json",
+  "heading": "Testing before granting or renewing of certificates of operation.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Environmental Protection and Utilities"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Air Pollution Control"
+    },
+    {
+      "level": "subchapter",
+      "designator": "4",
+      "heading": "Work Permits and Certificates of Operation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "A certificate of operation shall not be granted or renewed unless the equipment passes such tests as the commissioner may require by rule. The commissioner may require the applicant to conduct such tests. A failing test result shall result in disapproval."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "If in the opinion of the commissioner tests by the department are necessary, the facilities for such tests, exclusive of sampling and sensory devices, shall be furnished by and at the expense of the owner or lessee or his or her agent as provided by subdivision (d) of section 24-107 of this code."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2015,
+      "number": 38,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-05-06",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2015,
+          "number": 38,
+          "state": false
+        },
+        "date": "2015-05-06",
+        "effective": "2016-05-06"
+      }
+    ],
+    "note": "(Am. L.L. 2015/038, 5/6/2015, eff. 5/6/2016)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-107"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42985.xml",
+    "record_id": "0-0-0-43271",
+    "sequence": 55862,
+    "version": "3"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "administrative-code/1603.1.4",
+  "code": "administrative code",
+  "cite": "1603.1.4",
+  "citation": "NYC Admin. Code § 1603.1.4",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1603/1603.1.4.json",
+  "heading": "Roof snow load data.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1603",
+      "heading": "Construction Documents"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The ground snow load, P g , shall be indicated. The following additional information shall also be provided, regardless of whether snow loads govern the design of the roof:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Flat-roof snow load, P f ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Snow exposure factor, C e ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Snow load importance factor, I s ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Thermal factor, C t ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Slope factor(s), C s ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Drift surcharge load(s), P d , where the sum of P d and P f exceeds 20 psf (0.96 kN/m 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Width of snow drift(s), w."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177156",
+    "sequence": 98802,
+    "version": "1254"
+  }
+}

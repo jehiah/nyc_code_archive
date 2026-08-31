@@ -1,0 +1,178 @@
+{
+  "id": "rules/68/11-03",
+  "code": "rules",
+  "cite": "11-03",
+  "citation": "68 RCNY § 11-03",
+  "file": "title-68/chapter-11/11-03.json",
+  "heading": "Eligibility.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "Pathway Home"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "To be eligible for Pathway Home, a household must meet one of the following eligibility requirements:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The household resides in DHS shelter;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The household is street homeless;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The household includes an individual with a significant prior stay in DHS shelter who was discharged from the custody of the New York City Department of Correction, and the Commissioner has determined that Pathway Home is needed to avert the individual's re-entry to a DHS shelter; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The household includes a pregnant person who presents at DHS’ Prevention Assistance and Temporary Housing (PATH) intake center and is selected to participate in the CRIB Pilot. A random number generator will be used to assign pilot-eligible households to one of three groups: control, CityFHEPS or Pathway Home. A household that is eligible for NoVA services is not eligible for participation in the CRIB pilot program. For purposes of this section, the term “NoVA services” means the program that assists domestic violence survivors seeking emergency housing from the department of homeless services by providing assessment, crisis counseling, shelter referral and placement in shelters."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Households must meet all of the additional eligibility requirements set forth below:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The household must have total gross income that does not exceed 200 percent of the federal poverty level as established annually by the United States Department of Health and Human Services."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If the household is not currently in receipt of PA, the household must apply for any assistance available under Part 352 of Title 18 of the New York Codes, Rules and Regulations that HRA has determined the household may be eligible for."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "All members of the household who are eligible for PA must be in receipt of PA."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "If the household is currently in a DHS family shelter, the household must be eligible for shelter as determined by DHS pursuant to Parts 351 and 352 of Title 18 of the New York Codes, Rules and Regulations, except if the household is eligible pursuant to 68 RCNY § 11-03(a)(4)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "HRA must not have previously made Pathway Home payments on the household's behalf."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The household must have identified a host family, who live in the City of New York, that has agreed to permit the household to reside in its residence and to receive a monthly payment from HRA on the household's behalf that does not exceed the amounts set forth in the table in 68 RCNY § 11-04."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "The host family and the host family's residence must meet the requirements of 68 RCNY § 11-07(h)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Applications must be submitted on a form and in a format established by HRA."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "At the time of approval, HRA will calculate the household's Pathway Home payments pursuant to 68 RCNY § 11-04. Payments will be approved for one year and, except as provided in 68 RCNY § 11-05 and 68 RCNY § 11-07(g), the payments will not change during the household's participation in the program."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Eligible households may also have a CityFHEPS shopping letter pursuant to 68 RCNY § 10-04(c)."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-09-13",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-10-16",
+        "effective": "2018-11-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-28",
+        "effective": "2021-11-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-08-14",
+        "effective": "2025-09-13"
+      }
+    ],
+    "note": "(Added City Record 10/16/2018, eff. 11/15/2018; amended City Record 10/28/2021, eff. 11/28/2021; amended City Record 8/14/2025, eff. 9/13/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "11-03"
+    },
+    {
+      "code": "rules",
+      "cite": "11-04"
+    },
+    {
+      "code": "rules",
+      "cite": "11-07"
+    },
+    {
+      "code": "rules",
+      "cite": "11-05"
+    },
+    {
+      "code": "rules",
+      "cite": "10-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144707.xml",
+    "record_id": "0-0-0-110729",
+    "sequence": 114392,
+    "version": "1216"
+  }
+}

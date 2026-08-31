@@ -1,0 +1,93 @@
+{
+  "id": "rules/28/50-08",
+  "code": "rules",
+  "cite": "50-08",
+  "citation": "28 RCNY § 50-08",
+  "file": "title-28/chapter-50/50-08.json",
+  "heading": "Contractor Certified Payroll Report.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "50",
+      "heading": "Building Service Employees Prevailing Wage Requirements and Construction Workers Minimum Average Hourly Wage Requirements in Certain Buildings Receiving Benefits Pursuant to Real Property Tax Law §§ 421-a, 467-m and 485-x"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Contractors and subcontractors that are required to maintain a Contractor Certified Payroll Report pursuant to subparagraph (vi) of the Minimum Average Hourly Wage Act or to maintain payroll records in accordance with section 220 of the Labor Law pursuant to subparagraph (e) of paragraph (3) of section 485-x of the Real Property Tax Law shall use the form provided on the Comptroller's website at www.comptroller.nyc.gov/prevailingwage. These forms shall identify all Construction Workers employed by the contractor or subcontractor and set forth the dates for all hours worked, the hourly wage and benefit rates, and the weekly gross and net pay amounts for each such Construction Worker. The Contractor Certified Payroll Report pursuant to subparagraph (vi) of the Minimum Average Hourly Wage Act and the payroll records in accordance with section 220 of the Labor Law pursuant to subparagraph (e) of paragraph (3) of section 485-x of the Real Property Tax Law shall be accompanied by employee daily sign-in logs in the form provided on the Comptroller's website at www.comptroller.nyc.gov/prevailingwage, and shall identify all Construction Workers employed by the contractor or subcontractor, set forth the daily start and end times of work for each such Construction Worker, and include each such Construction Worker's original signature."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Within 30 days of the Comptroller establishing an online system for Contractor Certified Payroll Report and payroll record submission, the records set forth in subdivision (a) of this section shall be submitted electronically in accordance with the instructions made available on the Comptroller's website."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-04-02",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-09-26",
+        "effective": "2017-10-26"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-02-11",
+        "effective": "2019-03-13"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-03-03",
+        "effective": "2025-04-02"
+      }
+    ],
+    "note": "(Added City Record 9/26/2017, eff. 10/26/2017; amended City Record 2/11/2019, eff. 3/13/2019; amended City Record 3/3/2025, eff. 4/2/2025)"
+  },
+  "references": [
+    {
+      "code": "external",
+      "cite": "",
+      "url": "www.comptroller.nyc.gov/prevailingwage"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-59390.xml",
+    "record_id": "0-0-0-103601",
+    "sequence": 67886,
+    "version": "1389"
+  }
+}

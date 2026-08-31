@@ -1,0 +1,436 @@
+{
+  "id": "rules/24/175.47",
+  "code": "rules",
+  "cite": "175.47",
+  "citation": "24 RCNY § 175.47",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-b/part-175/subpart-ii/175.47.json",
+  "heading": "General Requirements for All Radiation Equipment.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "B",
+      "heading": "Control of Environment"
+    },
+    {
+      "level": "part",
+      "designator": "175",
+      "heading": "Radiation Control*"
+    },
+    {
+      "level": "subpart",
+      "designator": "II",
+      "heading": "Radiation Equipment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "All x-ray equipment must be installed and operated in accordance with the equipment manufacturer's specifications. If the registrant is required to have a QA program pursuant to 24 RCNY Health Code § 175.12(b)(1), and if the manufacturer's specifications are not available, the registrant's QMP or RSO must establish specifications for equipment use and document the specifications in the registrant's QA Manual. If the Department finds that the specifications present unacceptable tolerances, the Department shall require the registrant to utilize new specifications and shall notify the registrant of such in writing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "All functional x-ray units registered by the Department shall be subject to inspection by Department staff, or by individuals directed by the Department to inspect such units, such as CRESOs."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Radiation safety requirements. The registrant shall be responsible for directing the operation of the x-ray system under their administrative control and must assure that the requirements of this Article are met in the operation of the x-ray system."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "A current copy of 24 RCNY Health Code Article 175 must be maintained and readily accessible by the registrant either in hard copy or electronic format."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Registrants required to have a QA program pursuant to 24 RCNY Health Code § 175.12(b)(1) must have a written radiation safety program as part of their QA program. The radiation safety program must include, but not be limited to, the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "that the use of ionizing radiation within its purview is performed in accordance with existing laws and regulations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "that all persons are protected as required by this Article."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "that upon discovery of a medical event (as defined in this Article), the registrant must follow the applicable requirements of 24 RCNY Health Code § 175.25 concerning notification to the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "If an x-ray system does not meet the provisions of this Article, then the registrant must correct such non-compliance, or initiate necessary corrective action, within 30 days of such discovery."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Individuals operating the x-ray systems must meet all licensure, training and experience qualifications required by the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "A sufficient number of protective apparel (e.g., aprons, gloves, collars) and shields must be available to provide the necessary radiation protection for all patients and personnel who are involved with x-ray operations."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The registrant must use auxiliary equipment designed to minimize patient and personnel exposure commensurate with the needed diagnostic information."
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "Neither the x-ray tube housing nor the collimating device shall be held during an exposure. Exceptions may be allowed for Department-approved devices specifically designed to be hand-held in the area of patient dental exams. The Department shall maintain a list of hand- held dental units that are approved for clinical exams in New York City, or may accept the list of such hand-held dental units as approved by New York State Department of Health, at the Department's discretion."
+    },
+    {
+      "level": "subdivision",
+      "designator": "k",
+      "text": "The useful x-ray beam must be limited to the area of clinical interest. For x-ray units not utilizing PBL systems for clinical imaging and not using cones or diaphragms for beam restriction, the clinical x-ray field must be less than size of the image receptor on four of four sides of the image receptor. For all digital image receptors, the size of the clinical image must not be digitally manipulated as to render its original dimensions different from the clinical image size when the image is archived."
+    },
+    {
+      "level": "subdivision",
+      "designator": "l",
+      "text": "Consideration must be given to selecting the appropriate technique and employing available dose reduction methods and technologies across all patient sizes and clinical indications. For registrants utilizing manual selection of technique settings for clinical x-ray exams, this means a technique chart that employs technique settings for thin, average and heavy patient sizes. In the case where children less than 18 years of age are radiographed, the minimal technique setting should correspond to patients of 1-years old, 5-years old and 10-years old for exams most likely to be administered, e.g., AP chest and abdomen exams. In all such cases, the Entrance Skin Exposure (ESE) must be directly or indirectly determined for all clinical techniques set. At a minimum, these technique charts along with ESEs must include:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "patient's (adult and pediatric, if appropriate) body part and anatomical size;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "technique factors;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "type of image receptor used;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "source to image receptor distance used (except for dental intraoral radiography), and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "position of the grid for the x-ray exam, i.e., the grid is either removed from the x-ray beam or is in the x-ray beam."
+    },
+    {
+      "level": "subdivision",
+      "designator": "m",
+      "text": "A facility must have a documented procedure in place for verification of patient identity and exam to be performed, including identification of the appropriate body part."
+    },
+    {
+      "level": "subdivision",
+      "designator": "n",
+      "text": "The registrant must create and make available to x-ray operators written safety procedures, including instructions for patient holding and any restrictions of the operating technique required for the safe operation of the particular x-ray system. The operator must be able to demonstrate familiarity with these procedures. Patient holding must be restricted to radiographic examinations with the exception that holding of patients shall be prohibited for all fluoroscopic exams and patient CT exams with the exception of hospital emergency rooms and hospital trauma centers."
+    },
+    {
+      "level": "subdivision",
+      "designator": "o",
+      "text": "The registrant must restrict the presence of individuals in the x-ray room of the patient being examined to those required or in training for the medical procedure, or the parent or guardian of a patient while the x-ray tube is energized. Other than the patient being examined, the following applies to all individuals in the x-ray room:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "all persons must be positioned such that no part of the body will be struck by the useful beam unless protected by not less than 0.25 millimeter lead equivalent material;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If the procedure results in secondary or scatter radiation in excess of 0.02 mSv (2 mrem) in any one hour at the position of these persons, they must be protected from the direct scatter radiation by whole body protective barriers of not less than 0.25 millimeter lead equivalent material or must be positioned so that the 0.02 mSv (2 mrem) in any one hour limit is met."
+    },
+    {
+      "level": "subdivision",
+      "designator": "p",
+      "text": "Individuals must not be exposed to the useful beam except for healing arts purposes and unless such exposure has been authorized by a professional practitioner of the healing arts. This provision specifically prohibits deliberate exposure for the following purposes:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "exposure of an individual for training, demonstration, or other non-healing arts purposes; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "exposure of an individual for the purpose of healing arts screening except as authorized by the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "q",
+      "text": "X-ray patient logbook. Each facility must maintain a written or electronic record containing the patient's name, the type of examinations, and the dates the examinations were performed for all radiographic (except dental, podiatric and veterinary exams) and fluoroscopic patient exams. The administration of contrast agents as part of the patient exam must be noted in the patient logbook to state that IV contrast was administered. All adverse effects to injected contrast agents must be reported to the NY State Health Department, as required by law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "r",
+      "text": "Sealing x-ray equipment. Sealing of x-ray units must be done only by the Department for x-ray units, of any type, that poses a hazard to the patient or the operator. No x- ray units sealed by the Department shall be put in use for clinical exams without the approval of the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "s",
+      "text": "Leakage radiation from the diagnostic source assembly. The leakage radiation from the diagnostic source assembly measured at a distance of 1 meter in any direction from the source must not exceed 0.88 milligray (mGy) air kerma (vice 100 milliroentgen (mR) exposure) in 1 hour when the x-ray tube is operated at its leakage technique factors. If the maximum rated peak tube potential of the tube housing assembly is greater than the maximum rated peak tube potential for the diagnostic source assembly, positive means must be provided to limit the maximum x-ray tube potential to that of the diagnostic source assembly."
+    },
+    {
+      "level": "subdivision",
+      "designator": "t",
+      "text": "Technique indicators."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "For x-ray equipment capable of displaying technique factors, the technique factors to be used during an exposure must be indicated before the exposure begins. If automatic exposure controls are used, the technique factors which are set prior to the exposure must be indicated."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The requirement of paragraph (1) of this subdivision may be met by permanent markings on equipment having fixed technique factors. Indication of technique factors must be visible from the operator's position except in the case of spot films made by the fluoroscopist."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The accuracy of the technique factors for the x-ray unit (e.g., indicated kilovoltage peak (kVp), timer accuracy) must meet manufacturer specifications. In the absence of a manufacturer specification, the technique factor accuracy must be within ±10 percent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "u",
+      "text": "Beam quality."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The half value layer (HVL) of the useful beam for a given x-ray tube potential shall not be less than the values shown in Table 1 of this subdivision. If it is necessary to determine such half-value layer at an x-ray tube potential which is not listed in Table 1, linear interpolation or extrapolation may be made. Positive means must be provided to ensure that at least the minimum filtration needed to achieve beam quality requirements is in the useful beam during each exposure. In the case of a system which is to be operated with more than one thickness of filtration, this requirement can be met by a filter interlocked with the kilovoltage selector which will prevent x-ray emissions if the minimum required filtration is not in place. In no case shall an x-ray unit failing to meet the minimum filtration standards in Table 1 conduct clinical patient exams until the x-ray unit is in compliance with Table 1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "TABLE 1*"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "X-Ray Tube Voltage (kilovolt peak)"
+        ],
+        [
+          "Design Operating Range",
+          "Measured Operating Potential",
+          "Minimum HVL (mm in Aluminum)"
+        ],
+        [
+          "Specified Dental Systems 1",
+          "Other X-Ray Systems (older) 2",
+          "Other X-Ray Systems (newer) 3"
+        ],
+        [
+          "Below 51",
+          "30",
+          "1.5",
+          "0.3",
+          "0.3"
+        ],
+        [
+          "40",
+          "1.5",
+          "0.4",
+          "0.4"
+        ],
+        [
+          "50",
+          "1.5",
+          "0.5",
+          "0.5"
+        ],
+        [
+          "51 to 70",
+          "51",
+          "1.5",
+          "1.2",
+          "1.3"
+        ],
+        [
+          "60",
+          "1.5",
+          "1.3",
+          "1.5"
+        ],
+        [
+          "70",
+          "1.5",
+          "1.5",
+          "1.8"
+        ],
+        [
+          "Above 70",
+          "71",
+          "2.1",
+          "2.1",
+          "2.5"
+        ],
+        [
+          "80",
+          "2.3",
+          "2.3",
+          "2.9"
+        ],
+        [
+          "90",
+          "2.5",
+          "2.5",
+          "3.2"
+        ],
+        [
+          "100",
+          "2.7",
+          "2.7",
+          "3.6"
+        ],
+        [
+          "110",
+          "3.0",
+          "3.0",
+          "3.9"
+        ],
+        [
+          "120",
+          "3.2",
+          "3.2",
+          "4.3"
+        ],
+        [
+          "130",
+          "3.5",
+          "3.5",
+          "4.7"
+        ],
+        [
+          "140",
+          "3.8",
+          "3.8",
+          "5.0"
+        ],
+        [
+          "150",
+          "4.1",
+          "4.1",
+          "5.4"
+        ],
+        [
+          "1 Dental x-ray systems designed for use with intraoral image receptors and manufactured after December 1, 1980. 2 Dental x-ray systems designed for use with intraoral image receptors and manufactured before or on December 1,1980, and all other x-ray systems subject to this section and manufactured before June 10, 2006. 3 All x-ray systems, except dental x-ray systems designed for use with intraoral image receptors, subject to this section and manufactured on or after June 10, 2006. * Source: 21 C.F.R. § 1020.30(m)"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Measuring compliance. For capacitor energy storage equipment, compliance shall be determined with the maximum selectable quantity of charge per exposure."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "Battery charge indicator. On battery-powered generators, visual means must be provided on the control panel to indicate whether the battery is in a state of charge adequate for proper operation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "w",
+      "text": "Modification of certified diagnostic x-ray components and systems."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Diagnostic x-ray components and systems certified in accordance with 21 C.F.R. Part 1020 must not be modified except with certified components."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The owner who causes such modification must record the date and the details of the modification in the system records and maintain this information, and the modification of the x-ray system must not result in a failure to comply with this Article."
+    },
+    {
+      "level": "subdivision",
+      "designator": "x",
+      "text": "Multiple tubes. Where two or more radiographic tubes are controlled by one exposure switch, the tube which has been selected must be clearly indicated prior to initiation of the exposure. Only the selected tube can be energized. This indication must be both on the x-ray control panel and at or near the tube housing assembly which has been selected."
+    },
+    {
+      "level": "subdivision",
+      "designator": "y",
+      "text": "Mechanical support of tube head. The tube housing assembly supports must be adjusted such that the tube housing assembly will remain stable during an exposure unless tube housing movement is a designed function of the x-ray system."
+    },
+    {
+      "level": "subdivision",
+      "designator": "z",
+      "text": "Locks. All position locking, holding, and centering devices on x-ray system components and systems must function as intended."
+    },
+    {
+      "level": "subdivision",
+      "designator": "aa",
+      "text": "Maintaining compliance. Diagnostic x-ray systems and their associated components used on humans and certified pursuant to the Federal Performance Standard for Diagnostic X-Ray Systems (21 C.F.R. § 1020.30) must be maintained in compliance with applicable requirements of that standard."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-05-24",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-04-24",
+        "effective": "2019-05-24"
+      }
+    ],
+    "note": "(Added City Record 4/24/2019, eff. 5/24/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "175.12"
+    },
+    {
+      "code": "rules",
+      "cite": "175.00"
+    },
+    {
+      "code": "rules",
+      "cite": "175.25"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-117307",
+    "sequence": 59453,
+    "version": "1949"
+  }
+}

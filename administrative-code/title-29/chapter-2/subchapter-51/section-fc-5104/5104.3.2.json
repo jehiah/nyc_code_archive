@@ -1,0 +1,146 @@
+{
+  "id": "administrative-code/5104.3.2",
+  "code": "administrative code",
+  "cite": "5104.3.2",
+  "citation": "NYC Admin. Code § 5104.3.2",
+  "file": "title-29/chapter-2/subchapter-51/section-fc-5104/5104.3.2.json",
+  "heading": "Segregated storage.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "51",
+      "heading": "Aerosols"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5104",
+      "heading": "Indoor Storage of Aerosol Products"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Storage of Level 2 and 3 aerosol products segregated into areas utilized exclusively for the storage of aerosols shall be in accordance with FC Table 5104.3.2 and FC 5104.3.2.1 and 5104.3.2.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5104.3.2 Segregated Storage of Level 2 and 3 Aerosol Products in General Purpose Warehouses"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Storage Separation",
+          "Maximum Segregated Storage Area a",
+          "Sprinkler Requirements"
+        ],
+        [
+          "Percentage of building area (percent)",
+          "Area limitation (square feet)"
+        ],
+        [
+          "Separation area e, f",
+          "15",
+          "20,000",
+          "Notes b, c"
+        ],
+        [
+          "Chain-link fence enclosure d",
+          "20",
+          "20,000",
+          "Notes b, c"
+        ],
+        [
+          "1-hour fire-resistance-rated interior walls",
+          "20",
+          "30,000",
+          "Note b"
+        ],
+        [
+          "2-hour fire-resistance-rated interior walls",
+          "25",
+          "40,000",
+          "Note b"
+        ],
+        [
+          "3-hour fire-resistance-rated interior walls",
+          "30",
+          "50,000",
+          "Note b"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 square foot = 0.0929 m 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The maximum segregated storage area shall be limited to the smaller of the two areas resulting from the percentage of building area limitation and the area limitation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Sprinkler system protection in aerosol product storage areas shall comply with the requirements of NFPA 30B and be approved. Other building areas not containing aerosol product storage shall be protected throughout by a sprinkler system in accordance with the construction codes, including the Building Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Sprinkler system protection in aerosol product storage areas shall comply with the requirements of NFPA 30B and be approved. Sprinkler system protection shall extend a minimum 20 feet beyond the aerosol storage area."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Chain-link fence enclosures shall comply with the requirements of FC 5104.3.2.1."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "A separation area shall be defined as an area extending outward from the periphery of the segregated aerosol product storage area as follows."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The limits of the aerosol product storage shall be clearly marked on the floor."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The separation distance shall be a minimum of 25 feet and maintained clear of all materials with a commodity classification greater than Class Ill in accordance with NFPA 13, as modified by FC Appendix B."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Separation areas shall be allowed when approved."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-149425",
+    "sequence": 139036,
+    "version": "1184"
+  }
+}

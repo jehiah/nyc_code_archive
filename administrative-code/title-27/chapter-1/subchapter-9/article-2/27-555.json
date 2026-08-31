@@ -1,0 +1,60 @@
+{
+  "id": "administrative-code/27-555",
+  "code": "administrative code",
+  "cite": "27-555",
+  "citation": "NYC Admin. Code § 27-555",
+  "file": "title-27/chapter-1/subchapter-9/article-2/27-555.json",
+  "heading": "Partition loads.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Loads"
+    },
+    {
+      "level": "article",
+      "designator": "2",
+      "heading": "Dead Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Weights of all partitions shall be considered, using either actual weights at locations shown on the plans or the equivalent uniform load given in subdivision (b) of this section."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Actual loads. Where actual partition weights are used, the uniform design live load may be omitted from the strip of floor area under each partition."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Equivalent uniform load. The equivalent uniform partition loads in reference standard RS 9-1 may be used in lieu of actual partition weights except for bearing partitions or partitions in toilet room areas (other than in one- and two-family dwellings), at stairs and elevators, and similar areas where partitions are concentrated. In such cases, actual partition weights shall be used in design. Except as otherwise exempted, equivalent uniform loads shall be used in areas where partitions are not definitely located on the plans, or in areas where partitions are subject to rearrangement or location."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-50623",
+    "sequence": 64886,
+    "version": "3"
+  }
+}

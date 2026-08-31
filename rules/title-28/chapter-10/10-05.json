@@ -1,0 +1,78 @@
+{
+  "id": "rules/28/10-05",
+  "code": "rules",
+  "cite": "10-05",
+  "citation": "28 RCNY § 10-05",
+  "file": "title-28/chapter-10/10-05.json",
+  "heading": "Initial Determination.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "Administration of Applications for Certifications of No Harassment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Upon the completion of the investigation of an application for a certification, HPD shall either (i) reject such application as provided in 28 RCNY § 10-03, (ii) determine that there is not reasonable cause to believe that harassment occurred during the inquiry period at the property, (iii) determine that there is reasonable cause to believe that harassment occurred during the inquiry period at the property, or (iv) determine that DHCR or a court having jurisdiction has found that there has been harassment, unlawful eviction, or arson at the property during the inquiry period."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "If HPD rejects an application as provided in 28 RCNY § 10-03, HPD shall send written notice of such determination to the applicant."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If HPD determines that there is not reasonable cause to believe that harassment occurred during the inquiry period at the property, HPD shall (i) send written notice of such determination to the applicant, and (ii) grant the certification in accordance with the terms of 28 RCNY § 10-08."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "If HPD determines that there is reasonable cause to believe that harassment occurred during the inquiry period at the property, HPD shall send written notice of such determination to the applicant and shall comply with the procedures set forth in 28 RCNY §§ 10-06 and 10-07."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "If HPD determines that DHCR or a court having jurisdiction has found that there has been harassment, unlawful eviction, or arson at the property during the inquiry period, HPD may deny the certification without a hearing and issue a final determination in accordance with 28 RCNY § 10-07. In such event, HPD may combine the initial determination pursuant to this section and the final determination pursuant to 28 RCNY § 10-07 into a single document."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-03"
+    },
+    {
+      "code": "rules",
+      "cite": "10-08"
+    },
+    {
+      "code": "rules",
+      "cite": "10-06"
+    },
+    {
+      "code": "rules",
+      "cite": "10-07"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-55650.xml",
+    "record_id": "0-0-0-55702",
+    "sequence": 63988,
+    "version": "3"
+  }
+}

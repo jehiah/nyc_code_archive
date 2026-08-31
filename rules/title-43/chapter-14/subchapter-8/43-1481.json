@@ -1,0 +1,86 @@
+{
+  "id": "rules/43/43-1481",
+  "code": "rules",
+  "cite": "43-1481",
+  "citation": "43 RCNY § 43-1481",
+  "file": "title-43/chapter-14/subchapter-8/43-1481.json",
+  "heading": "Summons.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "43",
+      "heading": "Mayor"
+    },
+    {
+      "level": "chapter",
+      "designator": "14",
+      "heading": "Environmental Remediation"
+    },
+    {
+      "level": "subchapter",
+      "designator": "8",
+      "heading": "Enforcement"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Pursuant to § 24-907 of the Administrative Code, civil penalties may be recovered in an action in a court of competent jurisdiction or in a proceeding before an administrative tribunal within the jurisdiction of the Office of Administrative Trials and Hearings. Such proceedings will be commenced by the service of an administrative summons returnable before such tribunal."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A summons will be served by delivery to an owner or other person in control of the property or premises, upon a member of the partnership, limited liability company or other group, upon an officer, director or managing agent of a corporation, or upon any other person of suitable age and discretion owning or in control of such property. Service may be made to such person(s) at the address of the premises that is the subject of the summons or at such person's last known residence or business address by personal delivery in accordance with Article 3 of the New York Civil Practice Law and Rules or Article 3 of the Business Corporations Law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Unless the Office has accepted a certification of correction described in 43 RCNY § 43-1482, failure to appear at a hearing before the tribunal will result in a default penalty indicated on the penalty schedule contained in 43 RCNY § 43-1480."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-12-23",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-11-23",
+        "effective": "2022-12-23"
+      }
+    ],
+    "note": "(Added City Record 11/23/2022, eff. 12/23/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-907"
+    },
+    {
+      "code": "rules",
+      "cite": "43-1482"
+    },
+    {
+      "code": "rules",
+      "cite": "43-1480"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-81791.xml",
+    "record_id": "0-0-0-135131",
+    "sequence": 96164,
+    "version": "2328"
+  }
+}

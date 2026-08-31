@@ -1,0 +1,120 @@
+{
+  "id": "administrative-code/1617.8.3",
+  "code": "administrative code",
+  "cite": "1617.8.3",
+  "citation": "NYC Admin. Code § 1617.8.3",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1617/1617.8.3.json",
+  "heading": "Energy methods.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1617",
+      "heading": "Structural Integrity – Key Element Analysis"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Static inelastic analysis using energy equilibrium may also be used. The structure does not need to remain elastic; however, the response ratio and rotation limits obtained from Table 1617.8.3 shall not be exceeded."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1617.8.3 Response Ratio and Rotation Limits"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Element",
+          "Response Ratio",
+          "Rotation"
+        ],
+        [
+          "Concrete Slabs",
+          "m < 10",
+          "Ø < 4°"
+        ],
+        [
+          "Post-Tensioned Beams",
+          "m < 2",
+          "Ø < 1.5°"
+        ],
+        [
+          "Concrete Beams",
+          "m < 20",
+          "Ø < 6°"
+        ],
+        [
+          "Concrete Columns",
+          "m < 2",
+          "Ø < 6°"
+        ],
+        [
+          "Long Span Acoustical Deck",
+          "m < 2",
+          "Ø < 3°"
+        ],
+        [
+          "Open Web Steel Joists",
+          "m < 2",
+          "Ø < 6°"
+        ],
+        [
+          "Steel Beams",
+          "m < 20",
+          "Ø < 10°"
+        ],
+        [
+          "Steel Columns",
+          "m < 5",
+          "Ø < 6°"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 degree = 0.0 1745 rad."
+    }
+  ],
+  "notes": [
+    "Note: Table 1617.8.3 is intended for SDOF and simplified MDOF response calculations and a low level of protection. Table 1617.8.3 does not apply for explicit finite element methods that calculate the performance of the structural elements in response to the specified loading intensity. Steel joists: downward loading 6 degrees, upward loading ductility of 2."
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177995",
+    "sequence": 99654,
+    "version": "1254"
+  }
+}

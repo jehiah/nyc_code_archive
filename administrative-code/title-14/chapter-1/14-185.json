@@ -1,0 +1,91 @@
+{
+  "id": "administrative-code/14-185",
+  "code": "administrative code",
+  "cite": "14-185",
+  "citation": "NYC Admin. Code § 14-185",
+  "file": "title-14/chapter-1/14-185.json",
+  "heading": "Multi-agency response to community hotspots.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "14",
+      "heading": "Police"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Police Department"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Before an establishment becomes the subject of a multi-agency response to community hotspots operation, as defined in subdivision e of section 20-d of the charter, the department shall provide written notice to such an establishment at least 30 days prior to commencing such an operation, unless (i) providing such notice or complying with such waiting period would compromise an active criminal investigation or (ii) the department has specific reason to believe that providing such notice or complying with such waiting period would pose a serious risk to the health or safety of persons inside the establishment or in the vicinity thereof or to the health or safety of a particular person. Such notice shall contain information about the alleged conduct or complaint that could warrant making such an establishment the subject of such an operation and provide a means for the establishment owner, or an agent acting on behalf of such establishment, to provide information or materials to the department relevant to the resolution or attempted resolution of the conduct or complaint described in the notice. Such notice shall include contact information for the office of nightlife and a notice that such recipient may contact such office with any questions or concerns The department shall make such written notice available to any establishment, upon request, during or immediately subsequent to an operation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Nothing in this section shall be construed to create a private right of action on the part of any person or entity against the city of New York or any agency, official, or employee thereof, to enforce the provisions of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Nothing in this section shall be construed to prevent the city of New York or any agency, official, or employee thereof, from taking any action within its jurisdiction, including but not limited to enforcing any law, rule or regulation."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2019,
+      "number": 220,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2020,
+      "number": 69,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-07-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 220,
+          "state": false
+        },
+        "date": "2019-12-15",
+        "effective": "2020-04-13"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2020,
+          "number": 69,
+          "state": false
+        },
+        "date": "2020-07-15",
+        "effective": "2020-07-15"
+      }
+    ],
+    "note": "(L.L. 2019/220, 12/15/2019, eff. 4/13/2020; Am. L.L. 2020/069, 7/15/2020, eff. 7/15/2020)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "20-d"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-24870.xml",
+    "record_id": "0-0-0-127975",
+    "sequence": 29900,
+    "version": "468"
+  }
+}

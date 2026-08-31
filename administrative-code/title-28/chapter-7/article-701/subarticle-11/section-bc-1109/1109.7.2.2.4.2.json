@@ -1,0 +1,60 @@
+{
+  "id": "administrative-code/1109.7.2.2.4.2",
+  "code": "administrative code",
+  "cite": "1109.7.2.2.4.2",
+  "citation": "NYC Admin. Code § 1109.7.2.2.4.2",
+  "file": "title-28/chapter-7/article-701/subarticle-11/section-bc-1109/1109.7.2.2.4.2.json",
+  "heading": "Step scanner.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "11",
+      "heading": "Accessibility"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1109",
+      "heading": "Other Features and Facilities"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Step scanners shall consist of three horizontally arranged buttons. The center button shall serve as the \"select\" button and may also serve as the accessibility function button. The button to the right of the center button shall be the \"up\" button and the button to the left of the center button shall be the \"down\" button. When the \"up\" and \"down\" buttons are pressed and released, the scanner shall announce the next floor above and below, respectively. When the user releases the \"up\" or \"down\" button, the system shall pause to allow the user to press the \"select\" button. If the \"select\" button is not chosen, the system shall resume at the next floor in the sequence when the button is again depressed. In buildings with more than ten floor levels, when the \"up\" or \"down\" buttons are depressed and held for more than three seconds, the scanner shall present options for floor selection in groups of ten beginning with the next group of ten above or below the floor last announced. An interval of silence, one second minimum and two seconds maximum, shall be provided between such announcements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Step scanners may consist of one button, where the application for construction document approval is submitted within six months after the date of enactment of this section. The button shall serve as the \"select\" button and may also serve as the accessibility function button."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-175422",
+    "sequence": 97039,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "id": "rules/68/10-09",
+  "code": "rules",
+  "cite": "10-09",
+  "citation": "68 RCNY § 10-09",
+  "file": "title-68/chapter-10/subchapter-a/10-09.json",
+  "heading": "Adjustments to CityFHEPS Rental Assistance Payment Amount, Discontinuance of Rental Assistance Payments, or Program Termination Prior to Renewal.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "City Fighting Homelessness and Eviction Prevention Supplement (CityFHEPS)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "A",
+      "heading": "CityFHEPS – Tenant-Based Rental Assistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "At the household's request, when the household's income has changed in such a manner that would decrease the household's base client contribution, the Commissioner will recalculate the CityFHEPS rental assistance payment amount in accordance with 68 RCNY § 10-06 or 68 RCNY § 10-07, as applicable."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "In the event that the household's PA shelter allowance increases prior to renewal, such that the sum of the CityFHEPS rental assistance payment and the PA shelter allowance exceeds the household's actual or maximum rent, whichever is less, HRA shall reduce the CityFHEPS rental assistance amount so that it equals the difference between the household's PA shelter allowance and the lesser of the actual or maximum rent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The Commissioner may discontinue CityFHEPS rental assistance payments if:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "the household leaves the CityFHEPS unit;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "the landlord fails to comply with requirements set forth in 68 RCNY § 10-14, whereupon the household may be granted approval to move pursuant to 68 RCNY § 10-10; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "the household's participation in CityFHEPS is terminated, and payments are not continued pursuant to 68 RCNY § 10-13(e)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "A household's participation in the CityFHEPS Program may be terminated prior to renewal where the Commissioner determines that the household has failed or refused without good cause to comply with requirements set forth in 68 RCNY § 10-12."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-11-28",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-09-28",
+        "effective": "2018-10-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-04-29",
+        "effective": "2020-05-29"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-28",
+        "effective": "2021-11-28"
+      }
+    ],
+    "note": "(Added City Record 9/28/2018, eff. 10/28/2018; amended City Record 4/29/2020, eff. 5/29/2020; amended City Record 10/28/2021, eff. 11/28/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-06"
+    },
+    {
+      "code": "rules",
+      "cite": "10-07"
+    },
+    {
+      "code": "rules",
+      "cite": "10-14"
+    },
+    {
+      "code": "rules",
+      "cite": "10-10"
+    },
+    {
+      "code": "rules",
+      "cite": "10-13"
+    },
+    {
+      "code": "rules",
+      "cite": "10-12"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-110020.xml",
+    "record_id": "0-0-0-110035",
+    "sequence": 114191,
+    "version": "1190"
+  }
+}

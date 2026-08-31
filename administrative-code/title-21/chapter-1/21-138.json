@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/21-138",
+  "code": "administrative code",
+  "cite": "21-138",
+  "citation": "NYC Admin. Code § 21-138",
+  "file": "title-21/chapter-1/21-138.json",
+  "heading": "Information regarding unlawful evictions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "21",
+      "heading": "Social Services"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Social Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For the purposes of this section, the term \"rental subsidy\" means financial assistance provided by the department for the purpose of paying a recipient's rent on an ongoing basis. The term \"rental subsidy\" includes but is not limited to the public assistance shelter allowance provided by the department as established by section 131-a of the social services law and defined in paragraph (1) of subdivision (a) of section 352.3 of title 18 of the New York codes, rules and regulations, as well as subsidies provided through the living in communities rental assistance program, the city family eviction prevention supplement program and the city family exit plan supplement, the city special exit and prevention supplement, the home tenant-based rental assistance program, and any successor program to the foregoing programs."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall provide a written notice to each individual who applies for a rental subsidy for housing that is subject to section 26-521 of the code. The notice shall be provided upon the initial application or approval for such rental subsidy and at any time the department determines to be appropriate for such subsidy, except such notice may be provided in electronic form to any individual who registers electronic contact information with the department and elects to receive such notices in electronic form. Such notice shall inform individuals of the protections of section 26-521 of the code regarding eviction, and may include additional information as determined by the department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Receipt of such notice shall not be construed to confer the protections set forth in section 26-521 of the code."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2017,
+      "number": 12,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-05-16",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2017,
+          "number": 12,
+          "state": false
+        },
+        "date": "2017-02-15",
+        "effective": "2017-05-16"
+      }
+    ],
+    "note": "(L.L. 2017/012, 2/15/2017, eff. 5/16/2017)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "26-521"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-36823.xml",
+    "record_id": "0-0-0-37303",
+    "sequence": 47120,
+    "version": "3"
+  }
+}

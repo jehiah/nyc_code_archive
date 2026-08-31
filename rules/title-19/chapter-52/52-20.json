@@ -1,0 +1,68 @@
+{
+  "id": "rules/19/52-20",
+  "code": "rules",
+  "cite": "52-20",
+  "citation": "19 RCNY § 52-20",
+  "file": "title-19/chapter-52/52-20.json",
+  "heading": "Tenant's Ineligibility for SCRIE or DRIE Benefits.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "52",
+      "heading": "Rules Relating to Senior Citizen Rent Increase Exemption and Disability Rent Increase Exemption Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "If it is determined that a tax abatement credit has been issued to the building owner's property after the date the head of the household is no longer eligible for SCRIE or DRIE benefits, the Department will reinstate property tax charges against the building owner from the first day of the first month following such determination."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The Department must notify a tenant in writing if their SCRIE or DRIE benefits are terminated and provide the reason for such termination. Such tenant may appeal such termination in accordance with the procedures set forth in 19 RCNY § 52-19."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-06-13",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-05-14",
+        "effective": "2021-06-13"
+      }
+    ],
+    "note": "(Added City Record 5/14/2021, eff. 6/13/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "52-19"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-41507.xml",
+    "record_id": "0-0-0-127894",
+    "sequence": 49771,
+    "version": "1989"
+  }
+}

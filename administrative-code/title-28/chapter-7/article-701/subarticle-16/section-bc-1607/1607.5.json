@@ -1,0 +1,96 @@
+{
+  "id": "administrative-code/1607.5",
+  "code": "administrative code",
+  "cite": "1607.5",
+  "citation": "NYC Admin. Code § 1607.5",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1607/1607.5.json",
+  "heading": "Partition loads.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1607",
+      "heading": "Live Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "In office buildings and in other buildings where partition locations are subject to change, provisions for partition weight shall be made, whether or not partitions are shown on the construction documents, unless the specified live load is 80 psf (3.83 kN/m 2 ) or greater. Weights of all partitions shall be considered, using either actual weights at locations shown on the plans or the equivalent uniform load given in Section 1607.5.2. Partition loads shall be taken as superimposed dead loads."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1607.5 Equivalent Uniform Partition Loads"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Partition Weight (plf)",
+          "Equivalent Uniform Load (psf) (to be added to floor dead and live loads)"
+        ],
+        [
+          "50 or less",
+          "0"
+        ],
+        [
+          "51 to 100",
+          "6"
+        ],
+        [
+          "101 to 200",
+          "12"
+        ],
+        [
+          "201 to 350",
+          "20"
+        ],
+        [
+          "Greater than 350",
+          "20 plus a concentrated live load of the weight in excess of 350 pfl."
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 pound per linear foot = 0.01459 kN/m 2 , 1 pound per square foot = 0.0479 kN/m 2 ."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177367",
+    "sequence": 99021,
+    "version": "1254"
+  }
+}

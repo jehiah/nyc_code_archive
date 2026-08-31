@@ -1,0 +1,109 @@
+{
+  "id": "administrative-code/23-305",
+  "code": "administrative code",
+  "cite": "23-305",
+  "citation": "NYC Admin. Code § 23-305",
+  "file": "title-23/chapter-3/23-305.json",
+  "heading": "Service level agreements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "23",
+      "heading": "Communications"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Non-Emergency City Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Publication. The 311 customer service center shall:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Post on the single web portal described in section 23-502 of this code each agency's service level agreements;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Provide a link to such posting in a conspicuous location on the 311 customer service center's website; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Create and maintain on a separate page of the 311 customer service center's website information about service level agreements."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Notification to agencies. The 311 customer service center shall notify the applicable agency when a customer's request for service, or complaint, referred by the 311 customer service center to such agency has not been closed within the time specified by such agency's service level agreement."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Definition. For purposes of this section, the term \"service level agreement\" means the maximum number of hours or days within which an agency has committed to review, take action on and close a particular category of requests for service or complaints referred by the 311 customer service center to such agency."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2021/027."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2021,
+      "number": 20,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2021,
+      "number": 27,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-02-28",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 20,
+          "state": false
+        },
+        "date": "2021-02-28",
+        "effective": "2022-02-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 27,
+          "state": false
+        },
+        "date": "2021-03-14",
+        "effective": "2022-02-28"
+      }
+    ],
+    "note": "(L.L. 2021/020, 2/28/2021, eff. 2/28/2022; Am. L.L. 2021/027, 3/14/2021, eff. 2/28/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "23-502"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42650.xml",
+    "record_id": "0-0-0-114437",
+    "sequence": 54964,
+    "version": "785"
+  }
+}

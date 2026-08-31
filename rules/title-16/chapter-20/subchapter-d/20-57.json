@@ -1,0 +1,92 @@
+{
+  "id": "rules/16/20-57",
+  "code": "rules",
+  "cite": "20-57",
+  "citation": "16 RCNY § 20-57",
+  "file": "title-16/chapter-20/subchapter-d/20-57.json",
+  "heading": "Worker Safety Training Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "16",
+      "heading": "Department of Sanitation"
+    },
+    {
+      "level": "chapter",
+      "designator": "20",
+      "heading": "Commercial Waste Zones"
+    },
+    {
+      "level": "subchapter",
+      "designator": "D",
+      "heading": "Safety Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "All workers must receive safety training as outlined in § 16-1008 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Subsequent annual training, as required by § 16-1008(e)(1) of the Administrative Code, must consist of no less than 8 hours for vehicle operators, laborers and helpers who are directly assigned to the collection, removal, transport or disposal of trade waste, of which no fewer than 3 hours shall be dedicated to classroom instruction. For all other workers, such subsequent annual training must consist of no less than 2 hours."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "All classroom instruction required by this section and § 16-1008 of the Administrative Code must be conducted live and in-person with the opportunity for hands-on training."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-11-08",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-06-26",
+        "effective": "2024-07-26"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-10-09",
+        "effective": "2025-11-08"
+      }
+    ],
+    "note": "(Added City Record 6/26/2024, eff. 7/26/2024; amended City Record 10/9/2025, eff. 11/8/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "16-1008"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-130034.xml",
+    "record_id": "0-0-0-130165",
+    "sequence": 39774,
+    "version": "2741"
+  }
+}

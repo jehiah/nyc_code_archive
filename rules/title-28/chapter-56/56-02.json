@@ -1,0 +1,105 @@
+{
+  "id": "rules/28/56-02",
+  "code": "rules",
+  "cite": "56-02",
+  "citation": "28 RCNY § 56-02",
+  "file": "title-28/chapter-56/56-02.json",
+  "heading": "Criteria.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "56",
+      "heading": "Internet Capable Temperature Reporting Devices"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "No later than July 1, 2024, and every year thereafter, the department will select 50 class A multiple dwellings for installation by the owner of one Internet Capable Temperature Reporting Device in each dwelling unit in the selected multiple dwelling. The department will select such buildings using criteria, including, but not limited to the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "the multiple dwelling was issued violations of Administrative code § 27-2029(a) or 27-2028 for each of the past two Heat Seasons as set forth in these rules; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "the multiple dwelling has been the subject of a heat-related complaint from two or more distinct dwelling units in each of the last two heat seasons as set forth in these rules."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Notwithstanding the criteria set forth in subdivision a of this section, a multiple dwelling that is participating in the Alternative Enforcement Program pursuant to Administrative Code § 27-2153, or that has an Article 7A administrator appointed pursuant to real property actions and proceedings law article 7A, or that has been the subject of an in rem foreclosure judgment in favor of the city and was transferred by the city to a third party pursuant to Administrative Code § 11-421.1 within the prior five years, shall not be included among the multiple dwellings selected pursuant to subdivision a of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "For purposes of selecting 50 class A multiple dwellings for installation of Internet Capable Temperature Reporting Devices, such multiple dwellings having the greatest number of violations of §§ 27-2029(a) and 27-2028 of the Administrative Code, and at least four violations of such sections for the past two Heat Seasons shall be selected. Where more than one multiple dwelling has the same number of violations and would result in more than 50 multiple dwellings being selected, the multiple dwellings with the highest percentage of dwelling units with heat-related complaints in the last two Heat Seasons shall be selected first."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-06-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-08-26",
+        "effective": "2020-09-25"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-05-02",
+        "effective": "2024-06-01"
+      }
+    ],
+    "note": "(Added City Record 8/26/2020, eff. 9/25/2020; amended City Record 5/2/2024, eff. 6/1/2024)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2029"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2028"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2153"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98186.xml",
+    "record_id": "0-0-0-127069",
+    "sequence": 68324,
+    "version": "1757"
+  }
+}

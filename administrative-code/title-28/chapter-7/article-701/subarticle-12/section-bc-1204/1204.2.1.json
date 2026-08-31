@@ -1,0 +1,83 @@
+{
+  "id": "administrative-code/1204.2.1",
+  "code": "administrative code",
+  "cite": "1204.2.1",
+  "citation": "NYC Admin. Code § 1204.2.1",
+  "file": "title-28/chapter-7/article-701/subarticle-12/section-bc-1204/1204.2.1.json",
+  "heading": "Air Conditioning in Covered Rooms.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "12",
+      "heading": "Interior Environment"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1204",
+      "heading": "Temperature and Humidity Control"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A covered room, as defined in Section 27-2030 of the Administrative Code, shall be provided with active or passive systems that are capable of maintaining a maximum space temperature in accordance with the requirements of ASHRAE 55 and a maximum space relative humidity in accordance with the requirements of ASHRAE 62.1. Interior spaces without air conditioning that are not intended for human occupancy shall be provided with mechanical or natural ventilation in compliance with other subsections of this code."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2026/023."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2026,
+      "number": 23,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2030-06-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 23,
+          "state": false
+        },
+        "date": "2026-01-17",
+        "effective": "2030-06-01"
+      }
+    ],
+    "note": "(L.L. 2026/023, 1/17/2026, eff. 6/1/2030)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2030"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-236564",
+    "sequence": 97444,
+    "version": "2310"
+  }
+}

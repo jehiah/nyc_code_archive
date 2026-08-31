@@ -1,0 +1,72 @@
+{
+  "id": "rules/24/12-07",
+  "code": "rules",
+  "cite": "12-07",
+  "citation": "24 RCNY § 12-07",
+  "file": "title-24/chapter-12/12-07.json",
+  "heading": "Requirement to Install Window Guard.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "Window Falls Prevention"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "An owner must install window guards in each window in a dwelling unit for which the owner knows or reasonably should know that there is a child in residence or the occupant requested window guards, including balcony windows, except in the following circumstances:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Windows opening on fire escapes and secondary egress windows. Window guards must not be installed in (1) windows accessing fire escapes or (2) secondary egress windows. In a first floor dwelling unit in a multiple dwelling equipped with fire escapes, the owner may select the window that will serve as the secondary egress window."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Window openings at or below ground level. Where exterior window sills of windows in a dwelling unit are located at or below ground level with less than six inches of drop, window guards are not required."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Emergency escape and rescue openings. Windows defined as required emergency escape and rescue openings in the New York City Building Code and New York City Fire Code must be equipped with devices compliant with ASTM International, F2090-21, Standard specification for Window Fall Prevention Devices With Emergency Escape (Egress) Release Mechanisms, or successor published standard, instead of the window guards otherwise described in this chapter."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-01-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-07-23",
+        "effective": "2026-01-01"
+      }
+    ],
+    "note": "(Added City Record 7/23/2025, eff. 1/1/2026)"
+  },
+  "source": {
+    "file": "0-0-0-104061.xml",
+    "record_id": "0-0-0-154347",
+    "sequence": 52410,
+    "version": "2996"
+  }
+}

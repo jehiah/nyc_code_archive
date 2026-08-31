@@ -1,0 +1,53 @@
+{
+  "id": "rules/1/40-31",
+  "code": "rules",
+  "cite": "40-31",
+  "citation": "1 RCNY § 40-31",
+  "file": "title-1/chapter-40/subchapter-d/40-31.json",
+  "heading": "Required Approvals of Appliances. [Repealed]",
+  "status": "repealed",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "40",
+      "heading": "Installation and Maintenance of Gas-Fueled Water and Space Heaters in All Portions of Dwellings Used or Occupied for Living Purposes"
+    },
+    {
+      "level": "subchapter",
+      "designator": "D",
+      "heading": "Installation of Gas-Fueled Heaters"
+    }
+  ],
+  "blocks": [],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": true,
+    "effective": "2022-12-07",
+    "events": [
+      {
+        "action": "repealed",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-11-07",
+        "effective": "2022-12-07"
+      }
+    ],
+    "note": "(Repealed City Record 11/7/2022, eff. 12/7/2022)"
+  },
+  "source": {
+    "file": "0-0-0-98018.xml",
+    "record_id": "0-0-0-1806",
+    "sequence": 1178,
+    "version": "2326"
+  }
+}

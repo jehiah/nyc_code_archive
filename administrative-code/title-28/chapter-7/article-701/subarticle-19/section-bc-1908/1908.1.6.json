@@ -1,0 +1,155 @@
+{
+  "id": "administrative-code/1908.1.6",
+  "code": "administrative code",
+  "cite": "1908.1.6",
+  "citation": "NYC Admin. Code § 1908.1.6",
+  "file": "title-28/chapter-7/article-701/subarticle-19/section-bc-1908/1908.1.6.json",
+  "heading": "ACI 318, Section 17.2.3.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "19",
+      "heading": "Concrete"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1908",
+      "heading": "Modifications to ACI 318"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Modify ACI 318 Sections 17.2.3.4.2, 17.2.3.4.3(d) and 17.2.3.5.2 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "17.2.3.4.2 – Where the tensile component of the strength-level earthquake force applied to anchors exceeds 20 percent of the total factored anchor tensile force associated with the same load combination, anchors and their attachments shall be designed in accordance with 17.2.3.4.3. The anchor design tensile strength shall be determined in accordance with 17.2.3.4.4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Anchors designed to resist wall out-of-plane forces with design strengths equal to or greater than the force determined in accordance with ASCE 7 Equation 12.11-1 or 12.14-10 shall be deemed to satisfy Section 17.2.3.4.3(d)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "17.2.3.4.3(d) – The anchor or group of anchors shall be designed for the maximum tension obtained from design load combinations that include E, with E increased by W 0 . The anchor design tensile strength shall be calculated from 17.2.3.4.4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "17.2.3.5.2 – Where the shear component of the strength-level earthquake force applied to anchors exceeds 20 percent of the total factored anchor shear force associated with the same load combination, anchors and their attachments shall be designed in accordance with 17.2.3.5.3. The anchor design shear strength for resisting earthquake forces shall be determined in accordance with 17.5."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "For the calculation of the in-plane shear strength of anchor bolts attaching wood sill plates of bearing or nonbearing walls of light-frame wood structures to foundations or foundation stem walls, the in-plane shear strength in accordance with 17.5.2 and 17.5.3 need not be computed and 17.2.3.5.3 shall be deemed to be satisfied provided all of the following are met:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.1. The allowable in-plane shear strength of the anchor is determined in accordance with AWC NDS Table 12E for lateral design values parallel to grain."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.2. The maximum anchor nominal diameter is 5/8 inch (16 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.3. Anchor bolts are embedded into concrete a minimum of 7 inches (178 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.4. Anchor bolts are located a minimum of 1 3/4 inches (45 mm) from the edge of the concrete parallel to the length of the wood sill plate."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.5. Anchor bolts are located a minimum of 15 anchor diameters from the edge of the concrete perpendicular to the length of the wood sill plate."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.6. The sill plate is 2-inch (51 mm) or 3-inch (76 mm) nominal thickness."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For the calculation of the in-plane shear strength of anchor bolts attaching cold-formed steel track of bearing or nonbearing walls of light-frame construction to foundations or foundation stem walls, the in-plane shear strength in accordance with 17.5.2 and 17.5.3 need not be computed and 17.2.3.5.3 shall be deemed to be satisfied provided all of the following are met:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.1. The maximum anchor nominal diameter is 5/8 inch (16 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.2. Anchors are embedded into concrete a minimum of 7 inches (178 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.3. Anchors are located a minimum of 1 3/4 inches (45 mm) from the edge of the concrete parallel to the length of the track."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.4. Anchors are located a minimum of 15 anchor diameters from the edge of the concrete perpendicular to the length of the track."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.5. The track is 33 to 68 mil (0.84 mm to 1.73 mm) designation thickness."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Allowable in-plane shear strength of exempt anchors, parallel to the edge of concrete, shall be permitted to be determined in accordance with AISI S100, Section J3.3.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "In light-frame construction bearing or non-bearing walls, shear strength of concrete anchors less than or equal to 1 inch (25 mm) in diameter attaching sill plate or track to foundation or foundation stem wall need not satisfy 17.2.3.5.3(a) through (c) when the design strength of the anchors is determined in accordance with 17.5.2.1(c)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-180542",
+    "sequence": 102272,
+    "version": "1254"
+  }
+}

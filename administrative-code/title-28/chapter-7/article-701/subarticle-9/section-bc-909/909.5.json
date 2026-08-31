@@ -1,0 +1,122 @@
+{
+  "id": "administrative-code/909.5",
+  "code": "administrative code",
+  "cite": "909.5",
+  "citation": "NYC Admin. Code § 909.5",
+  "file": "title-28/chapter-7/article-701/subarticle-9/section-bc-909/909.5.json",
+  "heading": "Smoke barrier construction.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    },
+    {
+      "level": "section",
+      "designator": "BC 909",
+      "heading": "Smoke Control Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Smoke barriers required for passive smoke control and a smoke control system using the pressurization method shall comply with Section 709. Smoke barriers shall be constructed and sealed to limit leakage areas exclusive of protected openings. The maximum allowable leakage area shall be the aggregate area calculated using the following leakage area ratios:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Walls: A/A w = 0.00100"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Interior exit stairways and ramps and exit passageways: A/A w = 0.00035"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Enclosed exit access stairways and ramps and all other shafts: A/A w = 0.00150"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Floors and roofs: A/A F = 0.00050"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A = Total leakage area, square feet (m 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A F = Unit floor or roof area of barrier, square feet (m 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A w = Unit wall area of barrier, square feet (m 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The leakage area ratios shown do not include openings due to gaps around doors and operable windows. The total leakage area of the smoke barrier shall be determined in accordance with Section 909.5.1 and tested in accordance with Section 909.5.2."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-172214",
+    "sequence": 93788,
+    "version": "1254"
+  }
+}

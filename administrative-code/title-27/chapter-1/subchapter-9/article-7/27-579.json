@@ -1,0 +1,150 @@
+{
+  "id": "administrative-code/27-579",
+  "code": "administrative code",
+  "cite": "27-579",
+  "citation": "NYC Admin. Code § 27-579",
+  "file": "title-27/chapter-1/subchapter-9/article-7/27-579.json",
+  "heading": "Distribution of horizontal loads.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Loads"
+    },
+    {
+      "level": "article",
+      "designator": "7",
+      "heading": "Distribution of Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The following provisions shall apply to superstructure framing only, and shall not apply to structures wherein horizontal loads are transmitted to the foundation by stay-cables, arches, non-rectangular frames, or by frames, trusses, or shear walls not oriented in vertical planes."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Distribution of horizontal loads to vertical frames, trusses and shear walls. Horizontal loads on the superstructure shall be assumed to be distributed to vertical frames, trusses, and shear walls by floor and roof systems acting as horizontal diaphragms. The proportion of the total horizontal load to be resisted by any given vertical frame, truss, or shear wall shall be determined on the basis of relative rigidity, considering the eccentricity of the applied load with respect to the center of resistance of the frames, trusses, or shear walls. For vertical trusses, web deformations shall be considered in evaluating the rigidity."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Distribution of horizontal loads within rigid frames of tier buildings."
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "ASSUMPTIONS. The distribution of horizontal loads within rigid frames of tier buildings may be determined on the basis of a recognized method of elastic analysis or, subject to limitations in paragraph two of this subdivision, may be predicated on one or more of the following simplifying assumptions:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Points of inflection in beams or columns are at their midspan and midheight, respectively. The story shear is distributed to the columns in proportion to their stiffnesses."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The change in length of columns due to axial effects of the horizontal loads may be neglected."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Vertical column loads due to horizontal forces are taken by the exterior columns only, or are resisted by the columns in proportion to the column distances from the neutral axis of the bent."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "LIMITATIONS."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For buildings over three hundred feet in height, the change in length of the columns, due to the effects of the horizontal loads, shall be evaluated or the framing proportioned to produce regular movements of the successive joints at each floor so that warping of the floor system may be neglected."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Simplifying assumptions used in design shall be subject to approval by the commissioner for any of the following conditions or circumstances:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "For buildings over three hundred feet in height or for buildings with a height-width ratio greater than five."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "At two-story entrances or intermediate floors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Where offsets in the building occur."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Where transfer columns occur."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "In any similar circumstances of irregularities or discontinuities in the framing."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Distribution of load in self-relieving construction. The framing of self-relieving construction may be proportioned on the assumption that connections are fully rigid in resisting moments due to lateral load and that any larger moments due to the gravity loads or due to a combination of gravity and lateral loads will be relieved by deformation of the connection material, provided that:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "The fasteners shall be capable of developing the full moment capacity of the connection at the allowable unit stress established in subchapter ten of this chapter."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "The connection shall be capable of resisting the moment due to lateral load, and the shear due to lateral load plus vertical load, all at the allowable unit stresses established in subchapter ten of this chapter."
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "The framing and the building are within the limitations established in subparagraph b of paragraph two of subdivision (b) of this section."
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "The connections shall be detailed to permit the required deformations without fracture, and their capacity to so function shall be verified by test or other means."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "Structural walls and partitions. Walls and partitions, if specifically designed to resist the applied forces, may be considered as contributing to the resistance or rigidity of the structure with regard to horizontal loads."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-50757",
+    "sequence": 65021,
+    "version": "3"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "rules/15/54-01",
+  "code": "rules",
+  "cite": "54-01",
+  "citation": "15 RCNY § 54-01",
+  "file": "title-15/chapter-54/54-01.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "54",
+      "heading": "Community Right-To-Know Law Penalty Schedule"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For the purposes of this chapter, the term Extremely Hazardous Substance (EHS) has the same meaning as provided by § 24-702(h) of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Whenever a respondent is found in violation of any of the following provisions of the Administrative Code or the rules of the City of New York, any civil penalties recommended by a hearing officer, pursuant to 48 RCNY § 6-17(a) in accordance with Section 1049-a(d)(1)(d) of the Charter and/or any civil penalties imposed for admissions of violations pursuant to 48 RCNY § 6-09(a) or late admissions pursuant to 48 RCNY § 3-17 will be imposed pursuant to the penalty schedule set forth below."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A second or subsequent offense is a violation by the same respondent of the same section within five years of the prior violation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Mitigating and Aggravating Factors:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "All additions and subtractions are cumulative, except that factors J and K cannot be applied together, and factors A, B, and L may only be applied when at least one aggravating factor is also present (i.e., they cannot be used to reduce the penalty to less than the legal minimum)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Where the application of multiple aggravating factors would cause the legal maximum penalty to be exceeded, the legal maximum penalty (same as the default penalty) shall be imposed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A. Subtract $1,750 for compliance by first hearing date."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "B. Subtract $3,750 for compliance by first hearing date."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C. Add $250 if there are any EHS stored at the facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D. Add $1,750 if there are any EHS stored at the facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "E. Add $3,750 if there are any EHS stored at the facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "F. Add $100 for each unlabeled non-EHS hazardous substance more than one; add $2,000 for each unlabeled EHS."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "G. Add $1,000 if there are 25 or more hazardous substances stored at the facility; add $5,000 if there are more than 50 hazardous substances stored at the facility or if any EHS are stored at the facility. NOTE: This factor may only be applied until the legal maximum penalty has been reached."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "H. Add $5,000 for willful refusal to allow access to the facility, or physical interference with or obstruction of the inspection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "I. Add $1,000 if there was an emergency response to the facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "J. Add $2,500 if there was a release of a hazardous substance at the facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "K. Add $4,500 if release of a hazardous substance at the facility resulted in injury to any person, or injury to plant or animal life, or damage to property or business."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L. Subtract $250 where the existence of the violation was voluntarily disclosed to DEP by respondent."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "M. Mitigate to zero where correction certified within 30 days of summons issuance."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-04-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-03-06",
+        "effective": "2019-04-05"
+      }
+    ],
+    "note": "(Added City Record 3/6/2019, eff. 4/5/2019)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-702"
+    },
+    {
+      "code": "rules",
+      "cite": "6-17"
+    },
+    {
+      "code": "charter",
+      "cite": "1049-a"
+    },
+    {
+      "code": "rules",
+      "cite": "6-09"
+    },
+    {
+      "code": "rules",
+      "cite": "3-17"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-114264.xml",
+    "record_id": "0-0-0-114270",
+    "sequence": 36490,
+    "version": "1396"
+  }
+}

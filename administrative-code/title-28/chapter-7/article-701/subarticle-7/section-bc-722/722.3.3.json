@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/722.3.3",
+  "code": "administrative code",
+  "cite": "722.3.3",
+  "citation": "NYC Admin. Code § 722.3.3",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.3.3.json",
+  "heading": "Multi-wythe masonry walls.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The fire-resistance rating of wall assemblies constructed of multiple wythes of masonry materials shall be permitted to be based on the fire-resistance rating period of each wythe and the continuous airspace between each wythe in accordance with the following formula:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R A = (R 1 0.59 + R 2 0.59 + . . . + R n 0.59 + A 1 + A 2 + . . . A n ) 1.7 (Equation 7-7)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R A = Fire-resistance rating of the assembly (hours)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R 1 , R 2 , . . ., R n = Fire-resistance rating of wythes for 1, 2, n (hours), respectively."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A 1 , A 2 , . . ., A n = 0.30, factor for each continuous airspace for 1, 2, . . .n, respectively, having a depth of 1/2 inch (12.7 mm) or more between wythes."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170494",
+    "sequence": 92054,
+    "version": "1254"
+  }
+}

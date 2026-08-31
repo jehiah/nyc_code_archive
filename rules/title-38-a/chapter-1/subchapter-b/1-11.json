@@ -1,0 +1,83 @@
+{
+  "id": "rules/38-A/1-11",
+  "code": "rules",
+  "cite": "1-11",
+  "citation": "38-A RCNY § 1-11",
+  "file": "title-38-a/chapter-1/subchapter-b/1-11.json",
+  "heading": "Filing Complaints.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "38-A",
+      "heading": "Civilian Complaint Review Board"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Rules of the Civilian Complaint Review Board"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Initial Procedures"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "An Alleged Victim, a parent, legal guardian or legal representative if the Alleged Victim is a minor, or any individual having Personal Knowledge (as defined in 38-A RCNY § 1-01) of alleged misconduct by a member of the New York City Police Department, each have standing to file a complaint."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Complaints of alleged police misconduct filed by Reporting Non-Witnesses (as defined in 38-A RCNY § 1-01) may be investigated at the discretion of the Executive Director or Chair of the Board. Among the factors to be considered are: the nature and/or severity of the alleged misconduct, the availability of evidence and/or witnesses, the ability to identify officers and civilians involved, the practicability of conducting a full investigation within the time prescribed by the statute of limitations and the numbers of complaints received by the Board regarding the incident."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-03-26",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-01-02",
+        "effective": "2018-02-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-02-24",
+        "effective": "2021-03-26"
+      }
+    ],
+    "note": "(Amended City Record 1/2/2018, eff. 2/1/2018; amended City Record 2/24/2021, eff. 3/26/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "1-01"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-78597.xml",
+    "record_id": "0-0-0-78612",
+    "sequence": 90698,
+    "version": "3"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "administrative-code/14-199",
+  "code": "administrative code",
+  "cite": "14-199",
+  "citation": "NYC Admin. Code § 14-199",
+  "file": "title-14/chapter-1/14-199.json",
+  "heading": "Reports on criminal complaints and arrests.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "14",
+      "heading": "Police"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Police Department"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Data. The commissioner shall post on the department’s website, in machine-readable format, data on all criminal complaints and arrests. Such data shall include a listing of each criminal complaint received on or after January 1, 2007, and for each such complaint the following information:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A randomly generated unique identification number;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The precinct in which the incident occurred;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The date and time at which the incident occurred;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "A description of the incident and classification of any relevant offenses, including but not limited to: (i) a reference to all alleged violations of law that occurred; and (ii) whether the highest alleged offense was a felony, misdemeanor, or violation;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The date on which the incident was reported to police;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The suspect’s perceived race, gender, and age range;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "The victim’s perceived race, gender, and age range, where known;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "The location where the incident occurred, including latitude and longitude if available, but in all cases at least as specific as the nearest intersection;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "Whether the complaint resulted in an arrest, or otherwise has been resolved by the department;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "10",
+      "text": "The date on which any arrest or departmental resolution of a complaint occurred; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "11",
+      "text": "If an arrest occurs, the location of such arrest and the age range, race, and gender of each arrestee."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Any reporting of age ranges required by subdivision a of this section shall be in the following increments: under the age of 18, 18 - 25, 26 - 35, 36 - 40, 41 - 60, or over 60."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Website. The information required to be reported by subdivision a of this section must remain posted on the city’s website indefinitely, and shall be updated on a biannual basis."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2026,
+      "number": 32,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-04-17",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 32,
+          "state": false
+        },
+        "date": "2026-01-17",
+        "effective": "2026-04-17"
+      }
+    ],
+    "note": "(L.L. 2026/032, 1/17/2026, eff. 4/17/2026)"
+  },
+  "source": {
+    "file": "0-0-0-24870.xml",
+    "record_id": "0-0-0-231283",
+    "sequence": 30147,
+    "version": "2311"
+  }
+}

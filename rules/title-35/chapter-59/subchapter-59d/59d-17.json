@@ -1,0 +1,128 @@
+{
+  "id": "rules/35/59D-17",
+  "code": "rules",
+  "cite": "59D-17",
+  "citation": "35 RCNY § 59D-17",
+  "file": "title-35/chapter-59/subchapter-59d/59d-17.json",
+  "heading": "Operations – Rates and Tolls.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "59",
+      "heading": "For-Hire Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "59D",
+      "heading": "High-Volume For-Hire Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Rates Must Not Exceed Scheduled Rates. A High-Volume For-Hire Service must not quote or charge a fare that is more than the fare listed in the Rate Schedule filed with the Commission."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59D-17(a)",
+          "Fine: $200 for Passenger overcharge, whether from any quote or from schedule of fares required to be filed with the Commission.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Tips and Gratuities. A High-Volume For-Hire Service's Passenger-Facing Booking Tool must provide a means to allow passengers to tip Drivers. A High-Volume For-Hire Service must remit to the Driver the entirety of anything designated as a tip or gratuity collected by the High-Volume For-Hire Service from a customer on behalf of the Driver."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59D-17(b)",
+          "Fine: $500",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Tolls. A High-Volume For-Hire Service must remit to the Driver the entirety of any toll paid by the Driver during a dispatched trip."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59D-17(c)",
+          "Fine: $500 and restitution to the Driver for any tolls that were not properly reimbursed.",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-07-30",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-12-11",
+        "effective": "2019-01-10"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-06-30",
+        "effective": "2021-07-30"
+      }
+    ],
+    "note": "(Added City Record 12/11/2018, eff. 1/10/2019; amended City Record 6/30/2021, eff. 7/30/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "59D-17"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-68003.xml",
+    "record_id": "0-0-0-112341",
+    "sequence": 81951,
+    "version": "1329"
+  }
+}

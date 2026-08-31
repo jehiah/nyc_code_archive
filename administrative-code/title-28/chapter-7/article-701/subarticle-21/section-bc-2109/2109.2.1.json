@@ -1,0 +1,96 @@
+{
+  "id": "administrative-code/2109.2.1",
+  "code": "administrative code",
+  "cite": "2109.2.1",
+  "citation": "NYC Admin. Code § 2109.2.1",
+  "file": "title-28/chapter-7/article-701/subarticle-21/section-bc-2109/2109.2.1.json",
+  "heading": "Strength.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "21",
+      "heading": "Masonry"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2109",
+      "heading": "Empirical Design of Masonry"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Dry-stacked, surface-bonded concrete masonry walls shall be of adequate strength and proportions to support all superimposed loads without exceeding the allowable stresses listed in Table 2109.2.1. Allowable stresses not specified in Table 2109.2.1 shall comply with the requirements of TMS 402."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2109.2.1 Allowable Stress Gross Cross-Sectional Area for Dry-Stacked, Surface-Bonded Concrete Masonry Walls"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Description",
+          "Maximum Allowable Stress (psi)"
+        ],
+        [
+          "Compression standard block",
+          "45"
+        ],
+        [
+          "Flexural tension",
+          ""
+        ],
+        [
+          "Horizontal span",
+          "30"
+        ],
+        [
+          "Vertical span",
+          "18"
+        ],
+        [
+          "Shear",
+          "10"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 pound per square inch = 0.006895 Mpa."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-180945",
+    "sequence": 102676,
+    "version": "1254"
+  }
+}

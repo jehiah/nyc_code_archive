@@ -1,0 +1,84 @@
+{
+  "id": "administrative-code/703.4.1",
+  "code": "administrative code",
+  "cite": "703.4.1",
+  "citation": "NYC Admin. Code § 703.4.1",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-7/section-ebc-703/703.4.1.json",
+  "heading": "Effects on structural elements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Structural"
+    },
+    {
+      "level": "section",
+      "designator": "EBC 703",
+      "heading": "General Design Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Any existing structural element for which a structural alteration causes an increase in demand, or causes a decrease in capacity, including stability, shall be made to comply with the structural loading provisions of Section 705. The effect of the additional loads or decreasing capacity shall be considered through the load path until resolved in the subgrade."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "If the structural alteration does not increase the seismic mass of the building by more than 10 percent, nor decreases the lateral earthquake load resisting capacity of the building by more than 10 percent in either orthogonal direction, additional earthquake loads on the building’s lateral load resisting system due to the alteration need not be considered."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If the structural alteration does not increase the wind sail area of the building in each orthogonal direction by more than 10 percent, nor decrease the lateral wind load resisting capacity of the building by more than 10 percent in any direction, the additional wind loads need not be considered beyond the point that they have been delivered to the building structure’s main wind force resisting system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Where a change in occupancy of less than 10 percent of a building area, or less than 20,000 square feet (1858 m 2 ), requires a building to design for an increased snow, wind or seismic load due solely to being assigned a higher Risk Category, other than Risk Category IV, based on Table 1604.5 of the New York City Building Code, such change to the loads need not be considered."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Increased seismic loads due solely to an increase in Risk Category, where the change in Risk Category is to Risk Category II or III need not be considered. This exception shall not apply to buildings with an S DS greater than 0.33."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "An increase in demand on an element due to an increased dead load effect within the element due solely from the addition of a second layer of roof covering weighing 3 pounds per square foot (0.1437 kN/ m 2 ) or less over an existing single layer of roof covering need not be cause to alter the element."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-241616",
+    "sequence": 126783,
+    "version": "2409"
+  }
+}

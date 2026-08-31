@@ -1,0 +1,289 @@
+{
+  "id": "administrative-code/2308.7.12",
+  "code": "administrative code",
+  "cite": "2308.7.12",
+  "citation": "NYC Admin. Code § 2308.7.12",
+  "file": "title-28/chapter-7/article-701/subarticle-23/section-bc-2308/2308.7.12.json",
+  "heading": "Roof planking.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "23",
+      "heading": "Wood"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2308",
+      "heading": "Conventional Light-Frame Construction"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Planking shall be designed in accordance with the general provisions of this code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "In lieu of such design, 2-inch (51 mm) tongue-and-groove planking is permitted in accordance with Table 2308.7.12. Joints in such planking are permitted to be randomly spaced, provided the system is applied to not less than three continuous spans, planks are center matched and end matched or splined, each plank bears on at least one support, and joints are separated by not less than 24 inches (610 mm) in adjacent pieces."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2308.7.12 Allowable Spans for 2-Inch Tongue-and-Groove Decking"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Span a (feet)",
+          "Live Load (pounds per square foot)",
+          "Deflection Limit",
+          "Bending Stress ( f ) (pounds per square inch)",
+          "Modulus of Elasticity ( E ) (pounds per square inch)"
+        ],
+        [
+          "Roofs"
+        ],
+        [
+          "4",
+          "20",
+          "1/240 1/360",
+          "160",
+          "170,000 256,000"
+        ],
+        [
+          "30",
+          "1/240 1/360",
+          "210",
+          "256,000 384,000"
+        ],
+        [
+          "40",
+          "1/240 1/360",
+          "270",
+          "340,000 512,000"
+        ],
+        [
+          "4.5",
+          "20",
+          "1/240 1/360",
+          "200",
+          "242,000 305,000"
+        ],
+        [
+          "30",
+          "1/240 1/360",
+          "270",
+          "363,000 405,000"
+        ],
+        [
+          "40",
+          "1/240 1/360",
+          "350",
+          "484,000 725,000"
+        ],
+        [
+          "5.0",
+          "20",
+          "1/240 1/360",
+          "250",
+          "332,000 500,000"
+        ],
+        [
+          "30",
+          "1/240 1/360",
+          "330",
+          "495,000 742,000"
+        ],
+        [
+          "40",
+          "1/240 1/360",
+          "420",
+          "660,000 1,000,000"
+        ],
+        [
+          "5.5",
+          "20",
+          "1/240 1/360",
+          "300",
+          "442,000 660,000"
+        ],
+        [
+          "30",
+          "1/240 1/360",
+          "400",
+          "662,000 998,000"
+        ],
+        [
+          "40",
+          "1/240 1/360",
+          "500",
+          "884,000 1,330,000"
+        ],
+        [
+          "6.0",
+          "20",
+          "1/240 1/360",
+          "360",
+          "575,000 862,000"
+        ],
+        [
+          "30",
+          "1/240 1/360",
+          "480",
+          "862,000 1,295,000"
+        ],
+        [
+          "40",
+          "1/240 1/360",
+          "600",
+          "1,150,000 1,730,000"
+        ],
+        [
+          "6.5",
+          "20",
+          "1/240 1/360",
+          "420",
+          "595,000 892,000"
+        ],
+        [
+          "30",
+          "1/240 1/360",
+          "560",
+          "892,000 1,340,000"
+        ],
+        [
+          "40",
+          "1/240 1/360",
+          "700",
+          "1,190,000 1,730,000"
+        ],
+        [
+          "7.0",
+          "20",
+          "1/240 1/360",
+          "490",
+          "910,000 1,360,000"
+        ],
+        [
+          "30",
+          "1/240 1/360",
+          "650",
+          "1,370,000 2,000,000"
+        ],
+        [
+          "40",
+          "1/240 1/360",
+          "810",
+          "1,820,000 2,725,000"
+        ],
+        [
+          "7.5",
+          "20",
+          "1/240 1/360",
+          "560",
+          "1,125,000 1,685,000"
+        ],
+        [
+          "30",
+          "1/240 1/360",
+          "750",
+          "1,685,000 2,530,000"
+        ],
+        [
+          "40",
+          "1/240 1/360",
+          "930",
+          "2,250,000 3,380,000"
+        ],
+        [
+          "8.0",
+          "20",
+          "1/240 1/360",
+          "640",
+          "1,360,000 2,040,000"
+        ],
+        [
+          "30",
+          "1/240 1/360",
+          "850",
+          "2,040,000 3,060,000"
+        ],
+        [
+          "Floors"
+        ],
+        [
+          "4 4.5 5.0",
+          "40",
+          "1/360",
+          "840 950 1,060",
+          "1,000,000 1,300,000 1,600,000"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm, 1 pound per square foot = 0.0479 kN/m 2 , 1 pound per square inch = 0.00689 N/mm 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Spans are based on simple beam action with 10 pounds per square foot dead load and provisions for a 300-pound concentrated load on a 12-inch width of decking. Random layup is permitted in accordance with the provisions of Section 2308.7.12. Lumber thickness is 1 1/2 inches actual."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-224437",
+    "sequence": 104320,
+    "version": "1849"
+  }
+}

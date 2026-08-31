@@ -1,0 +1,266 @@
+{
+  "id": "administrative-code/705.8",
+  "code": "administrative code",
+  "cite": "705.8",
+  "citation": "NYC Admin. Code § 705.8",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-705/705.8.json",
+  "heading": "Openings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 705",
+      "heading": "Exterior Walls"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Openings in exterior walls shall comply with Sections 705.8.1 through 705.8.6."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 705.8 Maximum Area of Exterior Wall Openings Based on Fire Separation Distance and Degree of Opening Protection m"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Fire Separation Distance (feet)",
+          "Degree of Opening Protection",
+          "Allowable Area a"
+        ],
+        [
+          "0 to less than 3 b, c",
+          "Unprotected, Nonsprinklered (UP, NS)",
+          "Not Permitted"
+        ],
+        [
+          "Unprotected, Sprinklered (UP, S) i",
+          "Not Permitted"
+        ],
+        [
+          "Protected (P)",
+          "Not Permitted j, k"
+        ],
+        [
+          "3 to less than 5 d, e",
+          "Unprotected, Nonsprinklered (UP, NS)",
+          "Not Permitted"
+        ],
+        [
+          "Unprotected, Sprinklered (UP, S) i",
+          "15%"
+        ],
+        [
+          "Protected (P)",
+          "15% l"
+        ],
+        [
+          "5 to less than 10 e, f, n",
+          "Unprotected, Nonsprinklered (UP, NS)",
+          "10% h"
+        ],
+        [
+          "Unprotected, Sprinklered (UP, S) i",
+          "25%"
+        ],
+        [
+          "Protected (P)",
+          "25% l"
+        ],
+        [
+          "10 to less than 15 e, f, g, n",
+          "Unprotected, Nonsprinklered (UP, NS)",
+          "15% h"
+        ],
+        [
+          "Unprotected, Sprinklered (UP, S) i",
+          "45%"
+        ],
+        [
+          "Protected (P)",
+          "45% l"
+        ],
+        [
+          "15 to less than 20 f, g, n",
+          "Unprotected, Nonsprinklered (UP, NS)",
+          "25%"
+        ],
+        [
+          "Unprotected, Sprinklered (UP, S) i",
+          "75%"
+        ],
+        [
+          "Protected (P)",
+          "75% l"
+        ],
+        [
+          "20 to less than 25 f, g, n",
+          "Unprotected, Nonsprinklered (UP, NS)",
+          "45%"
+        ],
+        [
+          "Unprotected, Sprinklered (UP, S) i",
+          "No Limit"
+        ],
+        [
+          "Protected (P)",
+          "No Limit l"
+        ],
+        [
+          "25 to less than 30 f, g, n",
+          "Unprotected, Nonsprinklered (UP, NS)",
+          "70%"
+        ],
+        [
+          "Unprotected, Sprinklered (UP, S) i",
+          "No Limit"
+        ],
+        [
+          "Protected (P)",
+          "No Limit"
+        ],
+        [
+          "30 or greater",
+          "Unprotected, Nonsprinklered (UP, NS)",
+          "No Limit"
+        ],
+        [
+          "Unprotected, Sprinklered (UP, S) i",
+          "No Limit"
+        ],
+        [
+          "Protected (P)",
+          "No Limit"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "UP, NS = Unprotected openings in buildings not equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "UP, S = Unprotected openings in buildings equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "P = Openings protected with an opening protective assembly in accordance with Section 705.8.2."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Values indicated are the percentage of the area of the exterior wall, per story."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For the requirements for fire walls of buildings with differing heights, see Section 706.6."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "For openings in a fire wall for buildings on the same tax lot, see Section 706.8."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The maximum percentage of unprotected and protected openings shall be 25 percent for Group R-3 occupancies."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Unprotected openings shall not be permitted for openings with a fire separation distance of less than 15 feet for Group H-2 and H-3 occupancies."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "The area of unprotected and protected openings for Group R-3 occupancies shall have no limit, if provided with a fire separation distance of 5 feet or greater."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "The area of openings in an open parking structure with a fire separation distance of 10 feet or greater shall have no limit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Includes buildings accessory to Group R-3."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Not applicable to Group H-1, H-2 and H-3 occupancies."
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "Protected openings through a wall or walls between buildings shall comply with Section 705.8."
+    },
+    {
+      "level": "subdivision",
+      "designator": "k",
+      "text": "Protected openings within a fire separation distance of 3 feet or less are permitted for Occupancy Groups R-2 and R-3 provided such openings do not exceed 10 percent of the area of the facade of the story in which they are located. These openings shall not be credited towards meeting any mandatory natural light or ventilation requirements unless they also comply with applicable provisions of Chapter 12 and the zoning resolution."
+    },
+    {
+      "level": "subdivision",
+      "designator": "l",
+      "text": "In Group R-2 and R-3 occupancies with an exterior separation distance greater than 3 feet, openings shall be in accordance with percentages indicated as \"Protected Classification of Opening\" in Table 705.8. However, such openings shall not be required to be protected."
+    },
+    {
+      "level": "subdivision",
+      "designator": "m",
+      "text": "Upon special application, the commissioner may permit exterior wall openings to be constructed in excess of the permitted area established by Table 705.8 provided that such openings are protected and provided that at the time of their construction they are located at least 60 feet in a direct line, measured at any angle, including vertically and horizontally, from any neighboring building, unless otherwise permitted by Section 705.3 for buildings on the same tax lot. The construction type of the neighboring building shall not be factored into the measurement of the distance between the openings and adjoining building. If any neighboring building is later altered or constructed to come within the above distance limitation, the affected exterior openings shall immediately be closed with construction meeting the fire-resistance rating requirements for exterior wall construction of the building in which they are located. Such additional openings shall not be credited toward meeting any of the mandatory natural light or ventilation requirements unless they also comply with applicable provisions of the New York City Zoning Resolution and Chapter 12 of this code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "n",
+      "text": "The area of openings in a building containing only a Group U occupancy private garage or carport, with a fire separation distance of 5 feet (1524 mm) or greater, shall have no limit."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-169105",
+    "sequence": 90652,
+    "version": "1254"
+  }
+}

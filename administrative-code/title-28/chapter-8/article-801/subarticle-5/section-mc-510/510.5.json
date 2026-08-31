@@ -1,0 +1,110 @@
+{
+  "id": "administrative-code/510.5",
+  "code": "administrative code",
+  "cite": "510.5",
+  "citation": "NYC Admin. Code § 510.5",
+  "file": "title-28/chapter-8/article-801/subarticle-5/section-mc-510/510.5.json",
+  "heading": "Incompatible materials and common shafts.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Exhaust Systems"
+    },
+    {
+      "level": "section",
+      "designator": "MC 510",
+      "heading": "Hazardous Exhaust Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Incompatible materials, as defined in the New York City Fire Code, shall not be exhausted through the same hazardous exhaust system. Hazardous exhaust systems shall not share common shafts with other duct systems, except where such systems are hazardous exhaust systems originating in the same fire area."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: The provision of this section shall not apply to laboratory exhaust systems where all of the following conditions apply:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "All of the hazardous exhaust ductwork and other laboratory exhaust within both the occupied space and the shafts are under negative pressure while in operation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The hazardous exhaust ductwork manifolded together within the occupied space must originate within the same fire area."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Hazardous exhaust ductwork originating in different fire areas and manifolded together in a common shaft shall use steel sub-ducts in accordance with Chapter 6."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Each control branch has a flow regulating device."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Perchloric acid hoods and connected exhaust shall be prohibited from manifolding."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Radioisotope hoods are equipped with filtration, carbon beds, or both where required by the registered design professional."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Biological safety cabinets are filtered."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Each hazardous exhaust duct system shall be served by redundant exhaust fans that comply with either of the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "8.1. The fans shall operate simultaneously in parallel and each fan shall be individually capable of providing the required exhaust rate."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "8.2. Each of the redundant fans is controlled so as to operate when the other fan has failed or is shut down for servicing."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-194058",
+    "sequence": 116239,
+    "version": "1254"
+  }
+}

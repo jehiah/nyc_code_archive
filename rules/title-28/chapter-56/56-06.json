@@ -1,0 +1,89 @@
+{
+  "id": "rules/28/56-06",
+  "code": "rules",
+  "cite": "56-06",
+  "citation": "28 RCNY § 56-06",
+  "file": "title-28/chapter-56/56-06.json",
+  "heading": "Inspection.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "56",
+      "heading": "Internet Capable Temperature Reporting Devices"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Annually, for the duration of heat season, the department will conduct inspections of each class A multiple dwelling selected pursuant to 28 RCNY § 56-02 at least twice each month, without receipt of complaints, for compliance with the requirements of §§ 27-2033.1 and 27-2028 and subdivision a of § 27-2029 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "In the course of such inspections, the department will also inspect to ensure the device is installed in accordance with 28 RCNY § 56-04 and subparagraph (b) of paragraph 3 of subdivision b of § 27-2033.1 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department may discontinue such inspections in such class A multiple dwelling, provided that there are no open violations of paragraph 3 of subdivision b of § 27-2033.1 of the Administrative Code as of January 31 in such heat season and no violations of § 27-2028 or subdivision a of § 27-2029 of the Administrative Code were issued since October 1 of such heat season."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-06-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-05-02",
+        "effective": "2024-06-01"
+      }
+    ],
+    "note": "(Added City Record 5/2/2024, eff. 6/1/2024)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "56-02"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2033.1"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2028"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2029"
+    },
+    {
+      "code": "rules",
+      "cite": "56-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98186.xml",
+    "record_id": "0-0-0-127065",
+    "sequence": 68351,
+    "version": "2714"
+  }
+}

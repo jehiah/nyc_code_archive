@@ -1,0 +1,87 @@
+{
+  "id": "rules/17/1-03",
+  "code": "rules",
+  "cite": "1-03",
+  "citation": "17 RCNY § 1-03",
+  "file": "title-17/chapter-1/subchapter-a/1-03.json",
+  "heading": "Hearings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "17",
+      "heading": "Business Integrity Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Trade Waste"
+    },
+    {
+      "level": "subchapter",
+      "designator": "A",
+      "heading": "General Provisions"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A hearing conducted pursuant to this chapter may be conducted by the Commission or, in the discretion of the Commission, by an administrative law judge employed or designated by the Commission, by the Office of Administrative Trials and Hearings (OATH) or by other administrative tribunal of competent jurisdiction. All such hearings shall be conducted following the procedures set forth in the rules of OATH (such as 48 RCNY §§ 1-01 et seq. or §§ 6-01 et seq.). If a hearing is conducted by an administrative law judge employed or designated by the Commission, by OATH, or by other administrative tribunal, such administrative law judge shall make recommended findings of fact and a recommended decision to the Commission, which shall make the final determination."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Any person who appears for a licensee or registrant at a hearing pursuant to this chapter must present evidence that he or she is authorized to act as the representative of such licensee or registrant for all purposes related to the conduct of the hearing and the disposition of the matter adjudicated in the hearing."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-04-26",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-03-06",
+        "effective": "2018-04-05"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-03-27",
+        "effective": "2023-04-26"
+      }
+    ],
+    "note": "(Amended City Record 3/6/2018, eff. 4/5/2018; amended City Record 3/27/2023, eff. 4/26/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "1-01"
+    },
+    {
+      "code": "rules",
+      "cite": "6-01"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-32877.xml",
+    "record_id": "0-0-0-32909",
+    "sequence": 39947,
+    "version": "3"
+  }
+}

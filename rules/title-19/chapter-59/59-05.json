@@ -1,0 +1,97 @@
+{
+  "id": "rules/19/59-05",
+  "code": "rules",
+  "cite": "59-05",
+  "citation": "19 RCNY § 59-05",
+  "file": "title-19/chapter-59/59-05.json",
+  "heading": "Applicable Tax Year for Credit.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "59",
+      "heading": "[Child Care Services Business Tax Credit]"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Tax Year of Twelve Months. The following rules apply to a taxpayer with a 12-month tax year:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "For a taxpayer, other than a 52/53 week taxpayer, whose 12-month tax year ends on or after December 31 and on or before September 29, the credit will be applied to the tax year in which the service year ends."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For a taxpayer, other than a 52/53 week taxpayer, whose 12-month tax year ends on or after September 30 and on or before December 30, the credit will be applied to the tax year immediately following the tax year in which the service year ends."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "For a 52/53 week taxpayer whose tax year ends (i) on or after January 1 and on or before September 22 or (ii) within 7 days of December 31, the credit will be applied to the tax year in which the service year ends."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "For a 52/53 week taxpayer whose tax year ends (i) on or after September 23 and on or before December 24 or (ii) within 7 days of September 30, the credit will be applied to the tax year immediately following the tax year in which the service year ends."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Short Tax Year. The following rules apply to a taxpayer with a short tax year:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Except as provided in paragraphs (2) or (3) of this subdivision, for a taxpayer with a short tax year in which the service year concludes, the credit will be applied to such short tax year."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For a taxpayer with a short tax year in which the service year ends and such short tax year began before the calendar year in which the service year ends, the credit will be applied to the tax year immediately following such short tax year."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "For a taxpayer with a short tax year (i) in which the service year ends, (ii) that begins in the calendar year in which the service year ends, and (iii) ends on or after September 30 and on or before December 30 of such calendar year, the credit will be applied to the tax year immediately following such short tax year, provided that such immediately following tax year is longer than such short tax year."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-08-20",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-07-21",
+        "effective": "2023-08-20"
+      }
+    ],
+    "note": "(Added City Record 7/21/2023, eff. 8/20/2023)"
+  },
+  "source": {
+    "file": "0-0-0-136599.xml",
+    "record_id": "0-0-0-139068",
+    "sequence": 50169,
+    "version": "2527"
+  }
+}

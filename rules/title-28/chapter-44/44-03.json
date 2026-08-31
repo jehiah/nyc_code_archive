@@ -1,0 +1,183 @@
+{
+  "id": "rules/28/44-03",
+  "code": "rules",
+  "cite": "44-03",
+  "citation": "28 RCNY § 44-03",
+  "file": "title-28/chapter-44/44-03.json",
+  "heading": "Compliance and Documentation.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "44",
+      "heading": "Orders by the Department for Repair of Underlying Conditions"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "An owner must comply with an order issued by the Department within four months of the issuance of an order, or within an additional two months upon approval of such extension by the Department, and submit the documentation required by this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "To request an extension of two months to comply with an order, an owner must submit the following documentation to the Department within two months of issuance of such order:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "An affidavit from a New York State licensed professional engineer or registered architect in a form approved by the Department identifying the Underlying Condition that is the source of the mold or water leak; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "An affidavit from the owner of the building in a form approved by the Department stating that the Underlying Condition and related violations will be corrected, describing the work that will be performed to correct such Underlying Condition and violations, and stating that the work will be completed within the extended time period."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "To request a rescission of the order issued by the Department, an owner must submit the documentation required by paragraph 1 or paragraph 2 of this subdivision within four months of issuance of the order, or within six months of such issuance if an extension was granted by the Department. In addition, the Department will not grant a rescission unless it finds, after inspection, that at least 80% of the mold and water leak violations have been repaired."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "If there are no Underlying Conditions:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "An owner must submit an affidavit from a New York State licensed professional engineer or registered architect in a form approved by the Department stating that there are no Underlying Conditions that are causing the mold and water leak violations;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "An owner must submit a completed dismissal request form pursuant to 28 RCNY Chapter 9; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "An owner must submit evidence that the building is in compliance with Administrative Code § 27-2017.2(b) and 28 RCNY § 54-02. An owner may elect to use the Control of Pests and Other Asthma Allergen Triggers – Sample Investigation Form available at: indoor-allergen-hazards-sample-investigative-report.pdf (nyc.gov) to document the inspection and any remedial actions taken."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If Underlying Conditions and related violations have been repaired:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "An owner must submit an affidavit from a New York State licensed professional engineer or registered architect in a form approved by the Department identifying the Underlying Condition that was the source of the mold or water leak violations, stating that the Underlying Condition and related violations were properly repaired, and identifying who repaired the Underlying Condition and related violations, and stating that such work to correct mold violations was performed pursuant to the work practices provided in Administrative Code § 27-2017.9 and 28 RCNY § 54-04(b)."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "An owner must submit evidence that the building is in compliance with the owner’s responsibility to notify tenant occupants and to investigate complaints, pursuant to Administrative Code § 27-2017.2(b) and 28 RCNY § 54-02. An owner may elect to use the Control of Pests and Other Asthma Allergen Triggers – Sample Investigation Form available at: indoor-allergen-hazards-sample-investigative-report.pdf (nyc.gov) to document the inspection and any remedial actions taken."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "An owner must submit a completed dismissal request form pursuant to 28 RCNY Chapter 9."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The Department may also rescind an order for the following reasons:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "An administrator had been appointed for the building pursuant to Article 7A of the Real Property Actions and Proceedings Law and this fact became known to the Department after issuance of the Underlying Conditions order;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A preservation loan was closed by HPD or HDC during the four- or six-month period for compliance with the Underlying Conditions order;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "HPD completed the repair work required under the Underlying Conditions order;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "HPD selected a building for participation in the Alternative Enforcement Program pursuant to New York City Administrative Code § 27-2153 during the four- or six-month period for compliance with the Underlying Conditions order; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The order was issued to a building that is otherwise excluded from such issuance pursuant to 28 RCNY § 44-02(b)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-09-15",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-08-16",
+        "effective": "2023-09-15"
+      }
+    ],
+    "note": "(Amended City Record 8/16/2023, eff. 9/15/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2017.2"
+    },
+    {
+      "code": "rules",
+      "cite": "54-02"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "https://www.nyc.gov/assets/hpd/downloads/pdfs/services/indoor-allergen-hazards-sample-investigative-report.pdf"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "nyc.gov"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2017.9"
+    },
+    {
+      "code": "rules",
+      "cite": "54-04"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2153"
+    },
+    {
+      "code": "rules",
+      "cite": "44-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-59238.xml",
+    "record_id": "0-0-0-134098",
+    "sequence": 67686,
+    "version": "2258"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "rules/35/66-20",
+  "code": "rules",
+  "cite": "66-20",
+  "citation": "35 RCNY § 66-20",
+  "file": "title-35/chapter-66/66-20.json",
+  "heading": "Business Requirements – Record-Keeping and Reporting Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "66",
+      "heading": "Licensing and Rules for Technology System Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Trip Data and its component elements must be stored, maintained and accessible to the Commission and any designee."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Upon request by the Commission, Technology System Providers must create, modify, and maintain web services as prescribed by the Commission that facilitate the querying and downloading of Trip Data, as well as hardware model numbers and software version numbers of each System operating in a Taxicab or Street Hail Livery."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Trip Data must be available and accessible to the Commission at all times."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Except in accordance with law, no third party other than the Commission may access data for transactions in which such third party was not involved and for which it had no responsibility;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The Trip Data relating to a particular Taxicab must be accessible to the Medallion Owner or appointed licensed Agent servicing that Taxicab;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "In the event of a failure or interruption in transmission of Trip Data, the Technology System must be capable of saving and restoring transmission of the data without any degradation of data integrity or loss of data;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "All data required to be collected and transmitted pursuant to this section must be transmitted according to a schedule prescribed by the Commission."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Maintain Contracts with Medallion and Street-Hail Livery Owners. A Technology Service Provider Licensee must maintain copies of all active contracts for the use of the Technology System."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-20(a) - (h)",
+          "Penalty: $500 - $1,000 fine and/or suspension up to 60 days or revocation",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Record Retention Period. A Technology System Provider must maintain the records required by this section for three (3) years."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-20(i)",
+          "Penalty: $500 - $1,000 fine and/or suspension up to 60 days or revocation",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "Examination of Records. A Technology System Provider must allow any agent of the Commission or any law enforcement official to examine at any time all of the records the Technology System Provider is required to maintain under this Chapter."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-20(j)",
+          "Penalty: $500 fine and suspension until compliance",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "k",
+      "text": "Inspection of Premises. A Technology System Provider must allow any agent of the Commission or any law enforcement official to inspect any portion of its business premises at any time, as permitted by law."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-20(k)",
+          "Penalty: $500 - $1,000 fine and suspension",
+          "Appearance REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-01-08",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-12-09",
+        "effective": "2021-01-08"
+      }
+    ],
+    "note": "(Added City Record 5/17/2018, eff. 6/16/2018; amended City Record 12/9/2020, eff. 1/8/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "66-20"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-106509.xml",
+    "record_id": "0-0-0-106830",
+    "sequence": 85292,
+    "version": "848"
+  }
+}

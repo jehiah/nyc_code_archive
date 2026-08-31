@@ -1,0 +1,124 @@
+{
+  "id": "rules/31/2-01",
+  "code": "rules",
+  "cite": "2-01",
+  "citation": "31 RCNY § 2-01",
+  "file": "title-31/chapter-2/2-01.json",
+  "heading": "Single Adult Permanent Housing Referral Criteria.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "31",
+      "heading": "Mayor's Office of Homelessness and Single Room Occupancy"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Single Adult Homeless Shelter"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Homeless shelters for single adults may not refer clients to permanent housing in buildings that meet one or more of the following criteria:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Buildings that appear on the New York State Department of Health (DOH) Referral Suspension List or on the DOH Uncertified Facilities List, as posted on the DOH website, when a client's exit from shelter is being planned, or when the shelter otherwise considers referring a client to the address."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Buildings that have active vacate orders listed by the NYC Department of Buildings (DOB), Department of Housing Preservation and Development (HPD) and/or the Fire Department (FDNY) on their respective websites when a client's exit from shelter is being planned, or when the shelter otherwise considers referring a client to the address."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Buildings against which HPD has pending litigation, or with one or more Hazard Class \"I\" violations as reflected in the HPD \"Complaint, Violations and Registration Information\" database, when a client's exit from shelter is being planned, or when the shelter otherwise considers referring a client to the address, or buildings that at such time are identified on the HPD website as enrolled in the HPD Alternative Enforcement Program (AEP) established by the New York Administrative Code § 27-2153."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Buildings with one or more complaints posted on the DOB website (Buildings Information System or BIS) within the four years preceding the time when a client's exit from shelter is being planned, or when the shelter otherwise considers referring a client to the address, that meet both criteria (i) and (ii) below:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Coded as one or more of the following Complaint Categories:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Code",
+          "Complaint Category Description"
+        ],
+        [
+          "31",
+          "Certificate of occupancy (CO) – None / Illegal / Contrary to CO"
+        ],
+        [
+          "45",
+          "Illegal conversion"
+        ],
+        [
+          "71",
+          "Single Room Occupancy (SRO) – Illegal work / No permit / Change in occupancy – use"
+        ]
+      ]
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Complaint Disposition Codes that are blank in BIS or are A1 through A9 (violations or summons served) or are C1 through C4 (failure to gain access / access denied)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Referrals by shelters to housing that meets one or more of the criteria set forth in subdivision (a) of this section will be penalized through the Performance Incentive Program, as set forth in the provider's contract with DHS."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A shelter provider may not stop a client from choosing to exit shelter to housing that meets one or more of the criteria set forth in subdivision (a) of this section. Should a client make such a choice, the shelter staff must inform the client that the housing option he or she has chosen fails to meet the minimum standards outlined by DHS. Shelter staff must document this conversation in the client's case record."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Using the criteria set forth in subdivision (a) of this section, shelter providers must evaluate a housing option provided by a potential landlord or agent before that landlord or agent presents that housing option to clients within a homeless shelter for single adults. If a shelter provider discovers that a housing option is found to meet one or more of the criteria set forth in subdivision (a) of this section, the shelter provider must prohibit the landlord or agent from presenting this housing option to clients in the shelter."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Should a client view a housing option provided by a potential landlord or agent and believe that it meets one or more of the criteria set forth in subdivision (a) of this section, the shelter provider must offer to assist the client in making a complaint to the 311 citizen service center. The shelter provider must provide the client with access to a telephone if the client does not have one available. If the client refuses to accept the housing option based on his/her report of a condition that would make the housing option inappropriate under such criteria, the shelter provider must not make the referral. If an inspection conducted by the Department of Buildings and/or Department of Housing Preservation and Development subsequent to a 311 complaint determines that the housing option does not meet any of the criteria set forth in subdivision (a) of this section, the shelter provider may make the referral. In the event a client refuses the referred housing option, the reason(s) for the refusal must be documented in the client's case record."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Shelter providers must distribute to all clients in shelter a plain language document that describes the conditions that preclude a referral to a housing option meeting one or more of the criteria set forth in subdivision (a) of this section and contains information about how to contact the Department of Buildings and the 311 citizen service center."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2153"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-60970.xml",
+    "record_id": "0-0-0-60971",
+    "sequence": 71416,
+    "version": "3"
+  }
+}

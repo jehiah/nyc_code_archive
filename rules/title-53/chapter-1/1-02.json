@@ -1,0 +1,116 @@
+{
+  "id": "rules/53/1-02",
+  "code": "rules",
+  "cite": "1-02",
+  "citation": "53 RCNY § 1-02",
+  "file": "title-53/chapter-1/1-02.json",
+  "heading": "Public Servants Charged with Substantial Policy Discretion.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "53",
+      "heading": "Conflicts of Interest Board"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Conflicts of Interest"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definition. For purposes of Charter Sections 2604(b)(12) and 2604(b)(15), and Administrative Code §§ 3-1102(e)(6) and 12-110, a public servant charged with substantial policy discretion includes:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "public servants with major responsibilities and who exercise independent judgment in connection with determining important agency matters;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "agency heads, deputy agency heads, assistant agency heads, and public servants in charge of any major office, division, bureau, or unit of an agency;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "members of boards and commissions other than community boards."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Reporting. By February 7 and August 7 each year, agency heads must provide to the Board a list of the public servants at their agencies charged with substantial policy discretion. The list must include a current agency organizational chart and the name; office title; agency office, division, or unit; and email address of each public servant charged with substantial policy discretion."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "If the Board determines that a public servant should be added to or removed from this list, the Board shall notify the agency head of that determination. Within 30 days of receipt of the Board determination, an agency head may submit to the Board a written request for reconsideration of the Board’s determination."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Within 30 days of receipt of an agency’s list, the Board will post on its website the name; office title; agency; and office, division, or unit of those public servants charged with substantial policy discretion. If the Board determines that a public servant should be added to or removed from this list, the Board shall promptly post an updated list on the Board’s website."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Notification. Within 30 days of receipt of an agency’s list, the Board will notify in writing those public servants charged with substantial policy discretion that they are subject to the restrictions set forth in Charter Section 2604(b)(12) and Section 2604(b)(15). If the Board determines that a public servant should be added to or removed from this list, the Board will promptly notify such public servant."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-06-30",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-10-24",
+        "effective": "2019-11-23"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-05-31",
+        "effective": "2024-06-30"
+      }
+    ],
+    "note": "(Amended City Record 10/24/2019, eff. 11/23/2019; amended City Record 5/31/2024, eff. 6/30/2024)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "2604"
+    },
+    {
+      "code": "administrative code",
+      "cite": "3-1102"
+    },
+    {
+      "code": "administrative code",
+      "cite": "12-110"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-86448.xml",
+    "record_id": "0-0-0-126260",
+    "sequence": 102582,
+    "version": "1684"
+  }
+}

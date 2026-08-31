@@ -1,0 +1,194 @@
+{
+  "id": "administrative-code/414.5.1",
+  "code": "administrative code",
+  "cite": "414.5.1",
+  "citation": "NYC Admin. Code § 414.5.1",
+  "file": "title-28/chapter-7/article-701/subarticle-4/section-bc-414/414.5.1.json",
+  "heading": "Explosion control.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Special Detailed Requirements Based on Use and Occupancy"
+    },
+    {
+      "level": "section",
+      "designator": "BC 414",
+      "heading": "Hazardous Materials"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Explosion control shall be provided in accordance with the New York City Fire Code as required by Table 414.5.1 where quantities of hazardous materials specified in that table exceed the maximum allowable quantities in Table 307.1(1) or where a structure, room or space is occupied for purposes involving explosion hazards as required by the New York City Fire Code or Section 415 of this code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 414.5.1 Explosion Control Requirements a, h"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Material",
+          "Class",
+          "Explosion Control Methods"
+        ],
+        [
+          "Barricade construction",
+          "Explosion (deflagration) venting or explosion (deflagration) prevention systems b"
+        ],
+        [
+          "Hazard Category"
+        ],
+        [
+          "Combustible dusts c",
+          "–",
+          "Not Required",
+          "Required"
+        ],
+        [
+          "Cryogenic flammables",
+          "–",
+          "Not Required",
+          "Required"
+        ],
+        [
+          "Explosives",
+          "Division 1.1 Division 1.2 Division 1.3 Division 1.4 Division 1.5 Division 1.6",
+          "Required Required Not Required Not Required Required Required",
+          "Not Required Not Required Required Required Not Required Not Required"
+        ],
+        [
+          "Flammable gas",
+          "Gaseous Liquefied",
+          "Not Required Not Required",
+          "Required Required"
+        ],
+        [
+          "Flammable liquid",
+          "IA d IB e",
+          "Not Required Not Required",
+          "Required Required"
+        ],
+        [
+          "Organic peroxides g",
+          "U I",
+          "Required Required",
+          "Not Permitted Not Permitted"
+        ],
+        [
+          "Oxidizer liquids and solids",
+          "4",
+          "Required",
+          "Not Permitted"
+        ],
+        [
+          "Pyrophoric gas g",
+          "–",
+          "Not Required",
+          "Required"
+        ],
+        [
+          "Unstable (reactive) g",
+          "4 3 Detonable 3 Nondetonable",
+          "Required Required Not Required",
+          "Not Permitted Not Permitted Required"
+        ],
+        [
+          "Water-reactive liquids and solids",
+          "3 2 g",
+          "Not Required Not Required",
+          "Required Required"
+        ],
+        [
+          "Special Uses"
+        ],
+        [
+          "Grain processing",
+          "–",
+          "Not Required",
+          "Required"
+        ],
+        [
+          "Where explosion hazards exist f",
+          "Detonation Deflagration",
+          "Required Not Required",
+          "Not Permitted Required"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "See Section 414.1.3."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "See the New York City Fire Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "As generated during manufacturing or processing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Storage or use."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "In open use or dispensing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Rooms containing dispensing and use of hazardous materials when an explosive environment can occur because of the characteristics or nature of the hazardous materials or as a result of the dispensing or use process."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "A method of explosion control shall be provided when Class 2 water-reactive materials can form potentially explosive mixtures."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Explosion venting is not required for Group H-5 fabrication areas complying with the New York City Fire Code and Section 415.11.1 of this code."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-167706",
+    "sequence": 89232,
+    "version": "1254"
+  }
+}

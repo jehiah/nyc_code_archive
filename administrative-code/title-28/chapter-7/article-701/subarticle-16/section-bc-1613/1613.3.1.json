@@ -1,0 +1,62 @@
+{
+  "id": "administrative-code/1613.3.1",
+  "code": "administrative code",
+  "cite": "1613.3.1",
+  "citation": "NYC Admin. Code § 1613.3.1",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1613/1613.3.1.json",
+  "heading": "Mapped acceleration parameters.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1613",
+      "heading": "Earthquake Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The mapped maximum considered earthquake spectral response acceleration at short periods (S s ) shall be 0.296 g and at 1-s period (S 1 ) shall be 0.061 g. The mapped long-period transition period (T L ) shall be 6.0 seconds. Alternatively, electronic values of mapped acceleration parameters S s and S 1 and other seismic design parameters provided at the U.S. Geological Survey (USGS) website at https://doi.org/10.5066/F7NK3C76 may be used as per the guidelines of ASCE 7, Section 11.4."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "external",
+      "cite": "",
+      "url": "https://doi.org/10.5066/F7NK3C76"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177817",
+    "sequence": 99476,
+    "version": "1254"
+  }
+}

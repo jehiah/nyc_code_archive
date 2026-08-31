@@ -1,0 +1,176 @@
+{
+  "id": "rules/15/2-09",
+  "code": "rules",
+  "cite": "2-09",
+  "citation": "15 RCNY § 2-09",
+  "file": "title-15/chapter-2/2-09.json",
+  "heading": "Annual Tune-ups and Record Keeping Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Engineering Criteria for Fossil Fuel Burning Boilers and Water Heaters"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "An owner of equipment that is required to have a certificate of operation must perform annual tune-ups and combustion tests. Records of the dates and procedures of each tune-up and results of these tests must be kept by the owner for a minimum of five years and must be submitted within five business days if requested by the department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Annual equipment tune-ups and combustion efficiency test."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The owner of the equipment must commission a tune-up for the equipment and test the combustion efficiency. The tune-up and combustion efficiency test must occur at both high-fire and normal operating conditions."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "A qualified combustion tester must perform a combustion efficiency test for each piece of equipment and each oil fired boiler in accordance with 15 RCNY § 2-08(a)(1)."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The tune-up required to increase boiler efficiency must be conducted in accordance with Subpart JJJJJJ of Part 63 of Title 40 of the Code of Federal Regulations and the guidelines outlined by the department. The results of the tune-up must be recorded on a form provided by the department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Combustion Analyzer Requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The combustion efficiency test must be performed using a qualified combustion analyzer that has passed an annual calibration test. The results of the annual calibration test must be kept and be submitted within five business days if requested by the department. If the minimum combustion efficiencies are not achieved, it is the responsibility of the owner to ensure proper maintenance and repairs occur."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The equipment used must conform with the following requirements:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "",
+          "Accuracy",
+          "Resolution"
+        ],
+        [
+          "Oxygen (O 2 )",
+          "+ 0.2%",
+          "0.1%"
+        ],
+        [
+          "Pressure/Draft",
+          "+ 2%",
+          "0.04\" water column"
+        ],
+        [
+          "Temperature",
+          "+ 0.5%",
+          "0.1 °F"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "An optional test using the following standards may be applied as provided in the following chart:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "",
+          "Accuracy",
+          "Resolution"
+        ],
+        [
+          "Carbon Monoxide (CO)",
+          "+ 2 ppm at 0.0 to 39.9 ppm + 5% at 40.0 to 500 ppm",
+          "0.1 ppm"
+        ],
+        [
+          "Nitric Oxide (NO)",
+          "+ 5 ppm at 0 - 100 ppm + 5% 101 - 2,000 ppm",
+          "1 ppm"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The following procedure must be followed in the use of the combustion analyzer:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Set up the combustion analyzer per manufacturer's instructions. In uncontaminated air (outdoor) start the analyzer and allow unit to complete the zeroing process. Never allow the analyzer to zero in the breeching."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Verify that the combustion analyzer condensate/water trap plug/access is properly sealed, that there is no water in the water trap, and thermocouple tip is not touching the side of probe tube. The test and record measurement criteria must be provided on a form prescribed by the department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "This section applies to registrations that are subject to the requirements of 15 RCNY § 2-01."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-06-12",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-05-13",
+        "effective": "2016-06-12"
+      }
+    ],
+    "note": "(Amended City Record 5/13/2016, eff. 6/12/2016)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "2-08"
+    },
+    {
+      "code": "rules",
+      "cite": "2-01"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-24125.xml",
+    "record_id": "0-0-0-24339",
+    "sequence": 28530,
+    "version": "3"
+  }
+}

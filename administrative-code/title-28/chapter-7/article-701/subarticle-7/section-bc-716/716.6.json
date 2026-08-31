@@ -1,0 +1,136 @@
+{
+  "id": "administrative-code/716.6",
+  "code": "administrative code",
+  "cite": "716.6",
+  "citation": "NYC Admin. Code § 716.6",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-716/716.6.json",
+  "heading": "Fire-protection-rated glazing.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 716",
+      "heading": "Opening Protectives"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Glazing in fire window assemblies shall be fire protection rated in accordance with this section and Table 716.6. Glazing in fire door assemblies shall comply with Section 716.5.8. Fire-protection-rated glazing in fire window assemblies shall be tested in accordance with and shall meet the acceptance criteria of NFPA 257 or UL 9. Fire-protection-rated glazing shall comply with NFPA 80. Openings in nonfire-resistance-rated exterior wall assemblies that require protection in accordance with Section 705.3, 705.8, 705.8.5 or 705.8.6 shall have a fire-protection rating of not less than 3/4 hour."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 716.6 Fire Window Assembly Fire Protection Ratings"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Assembly",
+          "Required Wall Assembly Rating (hours)",
+          "Minimum Fire Window Assembly Rating (hours)",
+          "Fire-Rated Glazing Marking"
+        ],
+        [
+          "Interior walls:",
+          "",
+          "NP a",
+          ""
+        ],
+        [
+          "Fire walls",
+          "All",
+          "NP a",
+          "W-XXX b"
+        ],
+        [
+          "Fire barriers",
+          ">1 1",
+          "NP a",
+          "W-XXX b W-XXX b"
+        ],
+        [
+          "Incidental use areas (Section 707.3.7), Mixed occupancy separations (Section 707.3.9)",
+          "1",
+          "3/4",
+          "OH-45 or W-60"
+        ],
+        [
+          "Fire partitions",
+          "1",
+          "3/4",
+          "OH-45 or W-60"
+        ],
+        [
+          "Smoke barriers",
+          "1",
+          "3/4",
+          "OH-45 or W-60"
+        ],
+        [
+          "Exterior walls",
+          ">1 1",
+          "1 1/2 3/4",
+          "OH-90 or W-XXX b OH-45 or W-60"
+        ],
+        [
+          "Party wall",
+          "All",
+          "NP",
+          "Not Applicable"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NP = Not Permitted."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Not permitted except fire-resistance-rated glazing assemblies tested to ASTM E 119 or UL 263, as specified in Section 716.2."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "XXX = The fire rating duration period in minutes, which shall be equal to the fire-resistance rating required for the wall assembly."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-169848",
+    "sequence": 91402,
+    "version": "1254"
+  }
+}

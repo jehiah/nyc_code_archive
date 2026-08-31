@@ -1,0 +1,119 @@
+{
+  "id": "rules/6/6-55",
+  "code": "rules",
+  "cite": "6-55",
+  "citation": "6 RCNY § 6-55",
+  "file": "title-6/chapter-6/subchapter-b/6-55.json",
+  "heading": "Motorized Scooters Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All citations are to Title 20 of the Administrative Code of the City of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified, the penalties set forth for each section of law or rule shall also apply to all subdivisions, paragraphs, subparagraphs, clauses, items, or any other provision contained therein. Each subdivision, paragraph, subparagraph, clause, item, or other provision charged in the Notice of Violation shall constitute a separate violation of the law or rule."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified by law, a second or third or subsequent violation means a violation by the same respondent, whether by pleading guilty, being found guilty in a decision, or entering into a settlement agreement for violating the same provision of law or rule, within one year of the prior violation(s)."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Citation",
+          "Violation Description",
+          "First Violation",
+          "First Default",
+          "Second Violation",
+          "Second Default",
+          "Third and Subsequent Violation",
+          "Third and Subsequent Default"
+        ],
+        [
+          "Admin. Code § 20-762(b)",
+          "Failure to comply with motor scooter requirements",
+          "$1,000",
+          "$1,000",
+          "$2,000",
+          "$2,000",
+          "$2,000",
+          "$2,000"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-05-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-08-22",
+        "effective": "2016-08-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-04-21",
+        "effective": "2020-05-21"
+      }
+    ],
+    "note": "(Added City Record 8/22/2016, eff. 8/22/2016; amended City Record 4/21/2020, eff. 5/21/2020)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-762"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-98111",
+    "sequence": 23398,
+    "version": "149"
+  }
+}

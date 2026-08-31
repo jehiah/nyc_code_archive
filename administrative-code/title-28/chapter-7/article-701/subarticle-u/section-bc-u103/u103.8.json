@@ -1,0 +1,127 @@
+{
+  "id": "administrative-code/U103.8",
+  "code": "administrative code",
+  "cite": "U103.8",
+  "citation": "NYC Admin. Code § U103.8",
+  "file": "title-28/chapter-7/article-701/subarticle-u/section-bc-u103/u103.8.json",
+  "heading": "Fire department access.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "U",
+      "heading": "Ancillary Dwelling Units"
+    },
+    {
+      "level": "section",
+      "designator": "BC U103",
+      "heading": "General Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For the purpose of Section 501.3.1, an ADU shall be considered as an accessory building. Notwithstanding any inconsistent provisions of Section 501.3.2, where the main entrance to the ADU is set back no more than 100 feet from the curb line, a fire department access path shall be provided in accordance with Table U103.8. Protruding objects, projections, or overhangs shall not reduce such minimum clear width. Such access path shall open to the sky and be unobstructed between the street and such ADU."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table U103.8 Minimum Clear Width of Fire Department Access Path and Maximum Number of Stories of an ADU"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Width of fire department access path",
+          "ADU arrangement a",
+          "Sprinkler c",
+          "Fire district",
+          "Construction class",
+          "Maximum building height in stories",
+          "Fire separation distance"
+        ],
+        [
+          "5 ft",
+          "Attached b , detached, manufactured home",
+          "SP",
+          "Outside",
+          "All",
+          "2",
+          "As permitted by Table 602"
+        ],
+        [
+          "5 ft",
+          "Attached b , detached, manufactured home",
+          "SP",
+          "Inside",
+          "IA, IB, IIA, IIB, IIIA, IIIB, VA",
+          "2",
+          "As permitted by Table 602"
+        ],
+        [
+          "5 ft",
+          "Attached b , detached, manufactured home",
+          "SP",
+          "Inside",
+          "VB",
+          "1",
+          "As permitted by Table 602"
+        ],
+        [
+          "8 ft",
+          "Attached b , detached, manufactured home",
+          "SP",
+          "Inside",
+          "All",
+          "2",
+          "As permitted by Table 602"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "“Attached” shall refer to ADUs constructed in accordance with Section U203. “Detached” shall refer to ADUs constructed in accordance with Section U204. “Manufactured home” shall refer to ADUs constructed in accordance with Section U205."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The construction class of an attached ADU shall not be lower than the primary dwelling in accordance with U203.3.1."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "“SP” shall refer to ADUs sprinklered in accordance with this Appendix."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-230127",
+    "sequence": 114317,
+    "version": "2131"
+  }
+}

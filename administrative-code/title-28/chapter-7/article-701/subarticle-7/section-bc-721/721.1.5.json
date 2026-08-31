@@ -1,0 +1,70 @@
+{
+  "id": "administrative-code/721.1.5",
+  "code": "administrative code",
+  "cite": "721.1.5",
+  "citation": "NYC Admin. Code § 721.1.5",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-721/721.1.5.json",
+  "heading": "Bonded prestressed concrete tendons.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 721",
+      "heading": "Prescriptive Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For members having a single tendon or more than one tendon installed with equal concrete cover measured from the nearest surface, the cover shall be not less than that set forth in Table 721.1(1). For members having multiple tendons installed with variable concrete cover, the average tendon cover shall be not less than that set forth in Table 721.1(1), provided:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The clearance from each tendon to the nearest exposed surface is used to determine the average cover."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "In no case can the clear cover for individual tendons be less than one-half of that set forth in Table 721.1(1). A minimum cover of 3/4 inch (19.1 mm) for slabs and 1 inch (25.4 mm) for beams is required for any aggregate concrete."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "For the purpose of establishing a fire-resistance rating, tendons having a clear covering less than that set forth in Table 721.1(1) shall not contribute more than 50 percent of the required ultimate moment capacity for members less than 350 square inches (0.226 m 2 ) in cross-sectional area and 65 percent for larger members. For structural design purposes, however, tendons having a reduced cover are assumed to be fully effective."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170255",
+    "sequence": 91815,
+    "version": "1254"
+  }
+}

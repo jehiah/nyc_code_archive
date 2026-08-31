@@ -1,0 +1,100 @@
+{
+  "id": "rules/44/6-10",
+  "code": "rules",
+  "cite": "6-10",
+  "citation": "44 RCNY § 6-10",
+  "file": "title-44/chapter-6/6-10.json",
+  "heading": "Termination or Recapture of Tax Benefits.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "44",
+      "heading": "Comptroller"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Affordable Neighborhoods for New Yorkers Construction Wage Regulations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Comptroller may commence a proceeding to terminate prospective ANNY Program benefits and/or recapture ANNY Program benefits when an Applicant has committed three Violations of paragraphs (a), (b), or (c) of subdivision (3) of § 485-x of the RPTL within a five-year period and the Comptroller has found a failure to cure such Violations as set forth in 44 RCNY § 6-08, provided that the Comptroller has provided the notice required under 44 RCNY § 6-09."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "On or after the date of the third Violation, the Comptroller may seek to recapture all ANNY Program benefits received by an Applicant or Owner."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Amounts subject to recapture will be:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "for each year in which taxes on an Eligible Multiple Dwelling were exempt from taxation pursuant to subdivision (2) of § 485-x, the amount exempted from real property taxation on an Eligible Multiple Dwelling; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "interest on such amount as of the date the real property taxes on such Eligible Multiple Dwelling were due and payable, had such Eligible Multiple Dwelling not been exempt from real property taxes, until the date on which such taxes are paid."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "If the Comptroller determines to recapture ANNY Program benefits pursuant to this subdivision, the Comptroller will notify the Commissioner of Finance of the determination to recapture ANNY Program benefits, the date of such determination, and any other information needed by the Commissioner of Finance to transmit statements of account in accordance with § 11-129 of the Administrative Code, including the amount of real property taxes restored pursuant to this section and, if applicable, revised notices of value in accordance with Section 1511 of the Charter."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-07-30",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-06-30",
+        "effective": "2026-07-30"
+      }
+    ],
+    "note": "(Added City Record 6/30/2026, eff. 7/30/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "6-08"
+    },
+    {
+      "code": "rules",
+      "cite": "6-09"
+    },
+    {
+      "code": "administrative code",
+      "cite": "11-129"
+    },
+    {
+      "code": "charter",
+      "cite": "1511"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-155667.xml",
+    "record_id": "0-0-0-155813",
+    "sequence": 97828,
+    "version": "3066"
+  }
+}

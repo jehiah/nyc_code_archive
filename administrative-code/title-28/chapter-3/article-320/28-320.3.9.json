@@ -1,0 +1,127 @@
+{
+  "id": "administrative-code/28-320.3.9",
+  "code": "administrative code",
+  "cite": "28-320.3.9",
+  "citation": "NYC Admin. Code § 28-320.3.9",
+  "file": "title-28/chapter-3/article-320/28-320.3.9.json",
+  "heading": "Extension for certain income-restricted housing.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Maintenance of Buildings"
+    },
+    {
+      "level": "article",
+      "designator": "320",
+      "heading": "Building Energy and Emissions Limits"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "This section is applicable to covered buildings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "That are owned by a limited-profit housing company organized under article 2 of the New York state private housing finance law, and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "That contain one or more dwelling units for which occupancy or initial occupancy is restricted based upon the income of the occupant or prospective occupant thereof as a condition of a loan, grant, tax exemption, tax abatement, or conveyance of property from any state or local governmental agency or instrumentality pursuant to the private housing finance law, the general municipal law, or section 420-c of the New York state real property tax law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Such covered buildings are exempted from the annual building emissions limits set forth in section 28-320.3.1 and 28-320.3.2 of this code and from any applicable reporting requirements. Commencing January 1, 2035, such covered buildings shall be subject to the annual building emissions limits established pursuant to sections 28-320.3.4 and 28-320.3.5 of this code and any applicable reporting requirements."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2021/126."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2019,
+      "number": 97,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2021,
+      "number": 126,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-11-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 97,
+          "state": false
+        },
+        "date": "2019-05-19",
+        "effective": "2019-11-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 147,
+          "state": false
+        },
+        "date": "2019-07-27",
+        "effective": "2019-11-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 126,
+          "state": false
+        },
+        "date": "2021-11-07",
+        "effective": "2022-11-07"
+      }
+    ],
+    "note": "(L.L. 2019/097, 5/19/2019, eff. 11/15/2019; Am. L.L. 2019/147, 7/27/2019, eff. 11/15/2019; Am. L.L. 2021/126, 11/7/2021, eff. 11/7/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-320.3.1"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-320.3.2"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-320.3.4"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-320.3.5"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-231478.xml",
+    "record_id": "0-0-0-159019",
+    "sequence": 80021,
+    "version": "1254"
+  }
+}

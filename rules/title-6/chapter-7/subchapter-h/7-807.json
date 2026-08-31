@@ -1,0 +1,102 @@
+{
+  "id": "rules/6/7-807",
+  "code": "rules",
+  "cite": "7-807",
+  "citation": "6 RCNY § 7-807",
+  "file": "title-6/chapter-7/subchapter-h/7-807.json",
+  "heading": "Payments to Workers.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Office of Labor Policy and Standards"
+    },
+    {
+      "level": "subchapter",
+      "designator": "H",
+      "heading": "Contracted Delivery Workers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For purposes of § 20-1523(a) of the Administrative Code, a delivery service shall be considered to have charged or imposed a fee on a contracted delivery worker for the use of a form of payment selected by such service if (1) the service does not offer a form of payment to a contracted delivery worker free from any fees charged or imposed by a financial intermediary or other person or (2) a fee for payment is charged or imposed on a contracted delivery worker by any parent, affiliate, or subsidiary entity of the delivery service."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A delivery service must calculate compensation owed to a contracted delivery worker for each pay period. The pay period need not coincide with the calendar week but may begin on any day and at any hour of the day. A delivery service must establish a single pay period for all contracted delivery workers it engages. Once the beginning time of the pay period is established, it must remain fixed, and may be changed only if the change is intended to be permanent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The requirements of section § 20-1523 of the Administrative Code and this section apply to a contracted delivery worker for any pay period in which such contracted delivery worker engages in trip time."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-01-25",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-06-09",
+        "effective": "2022-07-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-06-12",
+        "effective": "2023-07-12"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-12-26",
+        "effective": "2026-01-25"
+      }
+    ],
+    "note": "(Added City Record 6/9/2022, eff. 7/9/2022; amended City Record 6/12/2023, eff. 7/12/2023; amended City Record 12/26/2025, eff. 1/25/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-1523"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98122.xml",
+    "record_id": "0-0-0-133609",
+    "sequence": 24476,
+    "version": "2241"
+  }
+}

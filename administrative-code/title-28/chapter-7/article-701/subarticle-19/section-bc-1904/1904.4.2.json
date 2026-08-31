@@ -1,0 +1,126 @@
+{
+  "id": "administrative-code/1904.4.2",
+  "code": "administrative code",
+  "cite": "1904.4.2",
+  "citation": "NYC Admin. Code § 1904.4.2",
+  "file": "title-28/chapter-7/article-701/subarticle-19/section-bc-1904/1904.4.2.json",
+  "heading": "Deicing chemicals.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "19",
+      "heading": "Concrete"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1904",
+      "heading": "Durability Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For concrete exposed to freezing and thawing in the presence of moisture and deicing chemicals, the maximum weight of fly ash, other pozzolans, silica fume or slag that is included in the concrete shall not exceed the percentages of the total weight of cementitious materials permitted by Table 1904.4.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1904.4.2 Requirements for Concrete Exposed to Deicing Chemicals"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Cementitious Materials",
+          "Maximum Percent of Total Cementitious Materials by Weight a, b"
+        ],
+        [
+          "Fly ash or other pozzolans conforming to ASTM C 618",
+          "25 d"
+        ],
+        [
+          "Slag conforming to ASTM C 989",
+          "50"
+        ],
+        [
+          "Silica fume conforming to ASTM C 1240",
+          "10"
+        ],
+        [
+          "Total of fly ash or other pozzolans, slag and silica fume",
+          "50 c"
+        ],
+        [
+          "Total of fly ash or other pozzolans and silica fume",
+          "35 c"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The total cementitious material also includes ASTM C 150, ASTM C 595, ASTM C845 and ASTM C 1157 cement."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The maximum percentages shall include:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Fly ash or other pozzolans present in Type IP or I(PM) blended cement, ASTM C 595, or ASTM C 1157."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Slag used in the manufacture of an IS or I (SM) blended cement, ASTM C 595, or ASTM C 1157."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Silica fume, ASTM C 1240, present in a blended cement."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Fly ash or other pozzolans and silica fume shall constitute no more than 25 and 10 percent, respectively, of the total weight of the cementitious materials. The amount of fly ash or other pozzolans conforming to ASTM C 618 shall be permitted to be increased in accordance with footnote d, provided the maximum percentage of supplemental cementitious materials does not exceed the maximum values stated in Table 1904.4.2 when combining multiple types of supplemental cementitious materials."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Amount of fly ash or other pozzolans conforming to ASTM C 618 in a given concrete mixture can be increased to 35% provided that the concrete is not placed during cold weather as defined by ACI 306 or that the concrete is membrane cured and protected from freezing until the concrete has attained 3,500 psi."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-180181",
+    "sequence": 101907,
+    "version": "1254"
+  }
+}

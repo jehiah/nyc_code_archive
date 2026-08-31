@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/2703.10.1.1",
+  "code": "administrative code",
+  "cite": "2703.10.1.1",
+  "citation": "NYC Admin. Code § 2703.10.1.1",
+  "file": "title-29/chapter-2/subchapter-27/section-fc-2703/2703.10.1.1.json",
+  "heading": "Combustible workstations.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "27",
+      "heading": "Semiconductor Fabrication Facilities"
+    },
+    {
+      "level": "section",
+      "designator": "FC 2703",
+      "heading": "General Safety Provisions"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A sprinkler head shall be installed within each branch exhaust connection or individual plenums of workstations of combustible construction. The sprinkler head in the exhaust connection or plenum shall be located not more than 2 feet (610 mm) from the point of the duct connection or the connection to the plenum. When necessary to prevent corrosion, the sprinkler head and connecting piping in the duct shall be coated with approved or listed corrosion-resistant materials. The sprinkler head shall be accessible for periodic inspection in accordance with FC Chapter 9."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Alternative fire extinguishing systems shall be allowed where approved. Activation of such systems shall deactivate the related processing equipment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Process equipment that operates at temperatures exceeding 932°F (500°C) and has automatic shutdown capabilities that will interrupt HPM flow for hazardous materials."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Exhaust ducts 10 inches (254 mm) or less in diameter from flammable gas storage cabinets that are part of a workstation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Ducts listed or approved for use without internal sprinkler protection."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-146616",
+    "sequence": 136227,
+    "version": "1184"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "administrative-code/3-119.5.1",
+  "code": "administrative code",
+  "cite": "3-119.5.1",
+  "citation": "NYC Admin. Code § 3-119.5.1",
+  "file": "title-3/chapter-1/subchapter-1/3-119.5.1.json",
+  "heading": "Citywide list of artificial intelligence systems assessed by office of algorithmic accountability.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Elected officials"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Mayor"
+    },
+    {
+      "level": "subchapter",
+      "designator": "1",
+      "heading": "[No Title]"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "No later than March 31, 2027, the office of algorithmic accountability shall make publicly available on the city’s website a list of all artificial intelligence systems for which it has conducted a pre-deployment assessment. The list shall include the following information:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The name of such system and a description of such system;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A list of each entity that developed such system or manages its use, including the name of any vendor or contractor to be engaged in connection with such system, and identification of the entity responsible for the development and ongoing use of such system;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A description of the purposes and uses for which such system would be deployed;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The date on which the pre-deployment assessment of such system was completed;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "A description of any risks identified by such pre-deployment assessment and any recommendations made by the office of algorithmic accountability in connection with such assessment as to how to minimize such risks;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "A description of the data to which such system would have access at the time of use; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Whether any person or company not employed by the city of New York would require or have access to such system or the data used by such system."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The list published pursuant to subdivision a of this section shall be updated annually, provided that no artificial intelligence system that has been assessed by the office of algorithmic accountability shall be removed from such list."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Inclusion of an artificial intelligence system on the list published pursuant to subdivision a of this section shall not be a prerequisite for use of such system by an agency."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2025,
+      "number": 195,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-06-23",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 195,
+          "state": false
+        },
+        "date": "2025-12-25",
+        "effective": "2026-06-23"
+      }
+    ],
+    "note": "(L.L. 2025/195, 12/25/2025, eff. 6/23/2026)"
+  },
+  "source": {
+    "file": "0-0-0-108.xml",
+    "record_id": "0-0-0-202094",
+    "sequence": 396,
+    "version": "2292"
+  }
+}

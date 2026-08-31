@@ -1,0 +1,132 @@
+{
+  "id": "administrative-code/908.1",
+  "code": "administrative code",
+  "cite": "908.1",
+  "citation": "NYC Admin. Code § 908.1",
+  "file": "title-29/chapter-2/subchapter-9/section-fc-908/908.1.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    },
+    {
+      "level": "section",
+      "designator": "FC 908",
+      "heading": "Emergency Alarm Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Emergency alarm systems required by the construction codes, this code or the rules for the detection and notification of a release of a hazardous material or other hazardous materials incident, or other physical or health hazard, including systems designed to detect flammable, toxic, asphyxiant and other gases, shall be designed, installed, operated and maintained in compliance with the construction codes, the Electrical Code, the code requirements referenced in FC Table 908.1, this section and the manufacturer's instructions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 908.1 Required Emergency Alarms"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Hazard",
+          "Occupancy / Use a",
+          "Section"
+        ],
+        [
+          "Carbon dioxide",
+          "Occupancies with a carbon dioxide beverage dispensing system",
+          "5307"
+        ],
+        [
+          "Carbon monoxide",
+          "Residential occupancies; other occupancies with carbon monoxide-producing equipment",
+          "Building Code BC 915"
+        ],
+        [
+          "Flammable alcohol vapors",
+          "Distilleries",
+          "4003"
+        ],
+        [
+          "Gaseous hydrogen",
+          "Hydrogen fuel gas rooms",
+          "5808"
+        ],
+        [
+          "Hazardous materials",
+          "High-hazard occupancies (Group H)",
+          "5004 and 5005"
+        ],
+        [
+          "Hazardous production materials",
+          "Semiconductor production facilities (Group H-5)",
+          "2703"
+        ],
+        [
+          "Lighter-than-air motor fuels",
+          "Motor fuel-dispensing facilities; repair garages for vehicles fueled by lighter-than-air motor fuels",
+          "2308, 2309 and 2311"
+        ],
+        [
+          "Medical gases",
+          "Hospitals, nursing homes and hyperbaric facilities with a medical gas system",
+          "5306"
+        ],
+        [
+          "Natural gas and other flammable gases (except lighter-than-air motor fuels)",
+          "Mechanical rooms, microturbine rooms and power plants with flammable gas distribution piping operating above 15 psig; residential occupancies",
+          "5810; Building Code BC 908"
+        ],
+        [
+          "Ozone gas",
+          "Ozone gas-generator rooms",
+          "6005"
+        ],
+        [
+          "Refrigerants",
+          "Mechanical rooms with a refrigerating system",
+          "606"
+        ],
+        [
+          "Toxic/highly toxic materials",
+          "Group H-3 occupancies",
+          "6004"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Typical occupancy/use. Other occupancies/uses as approved."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-144407",
+    "sequence": 134018,
+    "version": "1184"
+  }
+}

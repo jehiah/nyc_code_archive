@@ -1,0 +1,89 @@
+{
+  "id": "administrative-code/403.2.4",
+  "code": "administrative code",
+  "cite": "403.2.4",
+  "citation": "NYC Admin. Code § 403.2.4",
+  "file": "title-28/chapter-7/article-701/subarticle-4/section-bc-403/403.2.4.json",
+  "heading": "Sprayed fire-resistant materials (SFRM).",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Special Detailed Requirements Based on Use and Occupancy"
+    },
+    {
+      "level": "section",
+      "designator": "BC 403",
+      "heading": "High-Rise Buildings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The bond strength of the SFRM installed throughout the building shall be in accordance with Table 403.2.4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 403.2.4 Minimum Bond Strength"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Height of Building a",
+          "SFRM Minimum Bond Strength"
+        ],
+        [
+          "Up to 420 feet",
+          "430 psf"
+        ],
+        [
+          "Greater than 420 feet",
+          "1,000 psf"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 pound per square foot (psf) = 0.0479 kW/m 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Above the lowest level of fire department vehicle access."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-166685",
+    "sequence": 88187,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "rules/24/175.50",
+  "code": "rules",
+  "cite": "175.50",
+  "citation": "24 RCNY § 175.50",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-b/part-175/subpart-ii/175.50.json",
+  "heading": "Podiatric Radiography.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "B",
+      "heading": "Control of Environment"
+    },
+    {
+      "level": "part",
+      "designator": "175",
+      "heading": "Radiation Control*"
+    },
+    {
+      "level": "subpart",
+      "designator": "II",
+      "heading": "Radiation Equipment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Equipment. Collimating devices capable of restricting the useful beam to the area of clinical interest must be used. The x-ray films or image receptor used as the recording medium during the x-ray examination must show substantial evidence of cut-off (beam delineation). A device must be provided which terminates the exposure after a preset time interval or exposure. The exposure switch must be of the dead-man type and where protective barriers are required must be so arranged that it cannot be operated outside the shielded area."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Each installation must be arranged so that the operator can stand at least 2 meters (6.5 feet) from the patient, the x-ray tube and the useful beam during exposure. A protective barrier must be provided when the operator cannot stand at least 2 meters (6.5 feet) away from the patient, the x-ray tube and the useful beam during exposures."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "No person shall hold film during the exposure. Only persons required for the radiographic procedure must be in the radiographic room during exposure."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-05-24",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-04-24",
+        "effective": "2019-05-24"
+      }
+    ],
+    "note": "(Added City Record 4/24/2019, eff. 5/24/2019)"
+  },
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-118665",
+    "sequence": 59631,
+    "version": "1949"
+  }
+}

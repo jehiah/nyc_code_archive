@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/27-961",
+  "code": "administrative code",
+  "cite": "27-961",
+  "citation": "NYC Admin. Code § 27-961",
+  "file": "title-27/chapter-1/subchapter-17/article-4/27-961.json",
+  "heading": "Classification of water supplies.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "17",
+      "heading": "Fire Alarm, Detection and Extinguishing Equipment"
+    },
+    {
+      "level": "article",
+      "designator": "4",
+      "heading": "Automatic Sprinkler Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Automatic sources of water supply for sprinkler systems. Automatic sources of water supply for sprinkler systems shall include a gravity tank, pressure tank, automatic fire pump, or direct connection to the public water systems. Automatic fire pumps where used for sprinkler supply shall comply with the applicable provisions of sections 27-946 and 27-947 except that no enclosures shall be required, and provided that when an emergency power system is provided, the electric power to the motor shall be connected to the emergency power source."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Auxiliary sources of water supply for sprinkler systems. Auxiliary sources of water supply for sprinkler systems shall include a manually actuated fire pump or siamese connection."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Combination sprinkler and standpipe tank sources of water supply. Tanks used to provide the required primary water supply to a standpipe system may also be used as a supply for an automatic sprinkler system."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "Nonautomatic sources of water supply for sprinkler systems. Nonautomatic sources of supply for sprinkler systems shall include siamese connections."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-946"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-947"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-53338",
+    "sequence": 67624,
+    "version": "3"
+  }
+}

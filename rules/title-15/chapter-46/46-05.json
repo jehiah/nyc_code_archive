@@ -1,0 +1,67 @@
+{
+  "id": "rules/15/46-05",
+  "code": "rules",
+  "cite": "46-05",
+  "citation": "15 RCNY § 46-05",
+  "file": "title-15/chapter-46/46-05.json",
+  "heading": "Application for Required Permit from MOFTB.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "46",
+      "heading": "Filming and Photography Authorized by the Department"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A Required Permit must be applied for and issued in accordance with the provisions of 43 RCNY § 9-02 after the documentation required by 15 RCNY § 46-04 has been completed by the applicant and reviewed by DEP; production issues have been resolved with DEP; and DEP approval has been received."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-02-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-01-06",
+        "effective": "2017-02-05"
+      }
+    ],
+    "note": "(Added City Record 1/6/2017, eff. 2/5/2017)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "9-02"
+    },
+    {
+      "code": "rules",
+      "cite": "46-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-96423.xml",
+    "record_id": "0-0-0-96401",
+    "sequence": 36282,
+    "version": "13"
+  }
+}

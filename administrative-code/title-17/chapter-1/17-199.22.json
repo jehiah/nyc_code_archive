@@ -1,0 +1,104 @@
+{
+  "id": "administrative-code/17-199.22",
+  "code": "administrative code",
+  "cite": "17-199.22",
+  "citation": "NYC Admin. Code § 17-199.22",
+  "file": "title-17/chapter-1/17-199.22.json",
+  "heading": "Information regarding emergency rooms and pediatric trauma centers.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "17",
+      "heading": "Health"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Health and Mental Hygiene"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For purposes of this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Child care program. The term “child care program” means a child care program as defined in section 47.01 of the New York city health code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Student. The term “student” means any child who is enrolled in pre-kindergarten through grade 8 in a school of the city school district, any child who is enrolled in an early education center with which the department of education contracts to provide pre-kindergarten, and any child who is enrolled in a full-day early education program for 3-year-old children offered by the department of education."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall make available on its website and to the 311 customer service center a list of hospitals located in the city that have emergency departments and pediatric trauma centers as designated by the state department of health. Such list shall be organized by location, as reported by the state department of health, and shall include information about medical services offered at each such location. In addition, the department shall:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Provide such list to pediatricians practicing in the city with materials indicating the importance of educating parents and guardians regarding available options for pediatric emergency care;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Within 3 months after the receipt of the report of any birth, provide such list to the address designated for receipt of the child’s certificate of registration of birth pursuant to section 17-168;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Provide such list to the department of education and each child care program to be distributed at least once a year to the parents and guardians of every student and every child enrolled in a child care program; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Provide a link to such list on the Child Care Connect website maintained by the department."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2023,
+      "number": 90,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-10-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 90,
+          "state": false
+        },
+        "date": "2023-07-09",
+        "effective": "2023-10-07"
+      }
+    ],
+    "note": "(L.L. 2023/090, 7/9/2023, eff. 10/7/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "47.01"
+    },
+    {
+      "code": "administrative code",
+      "cite": "17-168"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-27388.xml",
+    "record_id": "0-0-0-225245",
+    "sequence": 34035,
+    "version": "1896"
+  }
+}

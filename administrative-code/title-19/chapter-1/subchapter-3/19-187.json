@@ -1,0 +1,88 @@
+{
+  "id": "administrative-code/19-187",
+  "code": "administrative code",
+  "cite": "19-187",
+  "citation": "NYC Admin. Code § 19-187",
+  "file": "title-19/chapter-1/subchapter-3/19-187.json",
+  "heading": "Information on bicycle and other micromobility device activity.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Transportation"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Streets and Sidewalks"
+    },
+    {
+      "level": "subchapter",
+      "designator": "3",
+      "heading": "Pedestrian Rights and Safety"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. As used in this section, the term “micromobility device” means a device intended for personal transportation within the city of New York that is not a motor vehicle, as such term is defined in section 125 of the vehicle and traffic law. The term “micromobility device” includes, but is not limited to, bicycles, electric bicycles, scooters, and electric scooters."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Webpage."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "No later than February 1, 2025, the department shall publish a page on its website providing information about current bicycle and other micromobility device ridership as well as historical trends relating to such ridership. The department shall include on such page data from automated counters as well as data from other relevant sources. The department shall update such page monthly if updated data is available, or within a reasonable amount of time after such data is available, and shall update such page no less frequently than annually."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The department shall include, or provide a link on such page to, a description of any projects of the department to enhance the safety and movement of bicycles and other micromobility devices on the streets and bridges under the jurisdiction of the department. The department shall study and consider bicycle crash data, bicycle use data, and any other data the department deems relevant and appropriate to determine the projects described on such page, and shall explain how such projects respond to the needs of users of bicycles and other micromobility devices. The department shall include such project descriptions as part of the update required to be submitted by paragraph 2 of subdivision d of § 19-199.1."
+    }
+  ],
+  "notes": [
+    "Editor's note: Former § 19-187, regarding community board hearings on the construction or removal of bicycle lanes, was repealed by L.L. 2024/003, 1/6/2024, eff. 1/6/2024."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2024,
+      "number": 86,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-10-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2024,
+          "number": 86,
+          "state": false
+        },
+        "date": "2024-09-14",
+        "effective": "2024-10-14"
+      }
+    ],
+    "note": "(L.L. 2024/086, 9/14/2024, eff. 10/14/2024)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "19-199.1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-30397.xml",
+    "record_id": "0-0-0-31269",
+    "sequence": 38625,
+    "version": "2088"
+  }
+}

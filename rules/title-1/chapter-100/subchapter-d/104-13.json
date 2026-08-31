@@ -1,0 +1,104 @@
+{
+  "id": "rules/1/104-13",
+  "code": "rules",
+  "cite": "104-13",
+  "citation": "1 RCNY § 104-13",
+  "file": "title-1/chapter-100/subchapter-d/104-13.json",
+  "heading": "Elevator Agency Directors, Elevator Agency Inspectors, Elevator Agency Technicians and Restricted Elevator Agency Technicians and Elevator Helpers.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "100",
+      "heading": "[Administration; Enforcement; Maintenance of Buildings; Licensing; Miscellaneous Provisions]"
+    },
+    {
+      "level": "subchapter",
+      "designator": "D",
+      "heading": "Licensing and Registration of Businesses, Trades and Occupations Engaged in Building Work"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "New York State elevator license required. In addition to the licenses issued pursuant to Articles 421, 422, 425 and 426 of Title 28 of the Administrative Code, the applicable license issued by the New York State Department of Labor pursuant to Article 33 of the state labor law is required in order to perform elevator work as defined in § 28-401.3 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Permit applications. No application for an elevator work permit shall be accepted by the Department unless the applicant possesses a valid New York state license, as described in subdivision (a)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Permit expiration. Elevator work permits expire upon the expiration or revocation of the required state license during the term of the permit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Inspection and test reports. No required elevator inspection or test reports shall be accepted by the Department unless the elevator agency inspector possesses a valid New York state license, as described in subdivision (a)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Qualifications. Elevator agency technicians, restricted elevator agency technicians and elevator helpers must meet all applicable qualifications and license requirements in Chapter 4 of Title 28 of the Administrative Code."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-04-03",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-03-04",
+        "effective": "2022-04-03"
+      }
+    ],
+    "note": "(Added City Record 3/4/2022, eff. 4/3/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-421"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-422"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-425"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-426"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-401.3"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-2190.xml",
+    "record_id": "0-0-0-132459",
+    "sequence": 4282,
+    "version": "2203"
+  }
+}

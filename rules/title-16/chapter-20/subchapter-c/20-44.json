@@ -1,0 +1,76 @@
+{
+  "id": "rules/16/20-44",
+  "code": "rules",
+  "cite": "20-44",
+  "citation": "16 RCNY § 20-44",
+  "file": "title-16/chapter-20/subchapter-c/20-44.json",
+  "heading": "Vehicle Maintenance and Condition.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "16",
+      "heading": "Department of Sanitation"
+    },
+    {
+      "level": "chapter",
+      "designator": "20",
+      "heading": "Commercial Waste Zones"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Operations; Delivery of Service"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The awardee and each designated carter must keep their commercial waste vehicles and equipment in good repair and condition so as to prevent leaks from oil and hydraulic systems, as well as to ensure waterproofing of all seals and enclosures. All commercial waste vehicles must be labeled with the name of the awardee or designated carter."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The awardee must ensure that the engine particulate filter and emissions control technology required pursuant to § 24-163.11 of the Administrative Code are working properly on each commercial waste vehicle."
+    }
+  ],
+  "notes": [
+    "* Editor's note: For specific effective date provisions, see the editor's note at 16 RCNY Ch. 20."
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-12-16",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-11-16",
+        "effective": "2021-12-16"
+      }
+    ],
+    "note": "(Added City Record 11/16/2021, eff. 12/16/2021*)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-163.11"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-130034.xml",
+    "record_id": "0-0-0-130582",
+    "sequence": 39696,
+    "version": "2126"
+  }
+}

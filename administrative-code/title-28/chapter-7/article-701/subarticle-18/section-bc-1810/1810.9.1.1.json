@@ -1,0 +1,65 @@
+{
+  "id": "administrative-code/1810.9.1.1",
+  "code": "administrative code",
+  "cite": "1810.9.1.1",
+  "citation": "NYC Admin. Code § 1810.9.1.1",
+  "file": "title-28/chapter-7/article-701/subarticle-18/section-bc-1810/1810.9.1.1.json",
+  "heading": "Connection to pile cap.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "18",
+      "heading": "Soils and Foundations"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1810",
+      "heading": "Deep Foundations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For structures assigned to Seismic Design Category C or D in accordance with Section 1613, deep foundation elements consisting of concrete shall be connected to the pile cap by embedding the element reinforcement or field-placed dowels anchored in the element into the pile cap for a distance equal to their development length in accordance with ACI 318. It shall be permitted to connect precast, prestressed deep foundations to the pile cap by developing the element prestressing strands into the pile cap, provided the connection is ductile. For deformed bars, the development length is the full development length for compression, or tension in the case of uplift, without reduction for excess reinforcement in accordance with Section 25.4.10 of ACI 318. Alternative measures for laterally confining concrete and maintaining toughness and ductile-like behavior at the top of the element shall be permitted, provided the design is such that any hinging occurs in the confined region. The minimum transverse steel ratio for confinement shall not be less than one-half of that required for columns."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For resistance to uplift forces, anchorage of steel pipes, tubes or H-piles to the pile cap shall be made by means other than concrete bond to the bare steel section. Concrete-filled steel pipes or tubes shall have reinforcement of not less than 0.01 times the cross sectional area of the concrete fill, developed into the cap and extending into the concrete fill a length equal to two times the required cap embedment, but not less than the development length in tension of the reinforcement."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Anchorage of concrete-filled steel pipe piles is permitted to be accomplished using deformed bars developed into the concrete portion of the deep foundation. Splices of deep foundation segments shall develop the full strength of the deep foundation, but the splice need not develop the nominal strength of the deep foundation in tension, shear and bending when the splice has been designed to resist axial and shear forces and moments from the load combinations of Section 12.4 of ASCE 7."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-179383",
+    "sequence": 101085,
+    "version": "1254"
+  }
+}

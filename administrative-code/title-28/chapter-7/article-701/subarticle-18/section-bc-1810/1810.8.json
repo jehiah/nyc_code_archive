@@ -1,0 +1,184 @@
+{
+  "id": "administrative-code/1810.8",
+  "code": "administrative code",
+  "cite": "1810.8",
+  "citation": "NYC Admin. Code § 1810.8",
+  "file": "title-28/chapter-7/article-701/subarticle-18/section-bc-1810/1810.8.json",
+  "heading": "Allowable stresses.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "18",
+      "heading": "Soils and Foundations"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1810",
+      "heading": "Deep Foundations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Allowable stresses for deep foundations shall be as listed in Table 1810.8."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Allowable stresses greater than those specified in Table 1810.8 in Sections 1811 and 1812 shall be permitted where supporting data justifying such higher stresses are filed and approved by the commissioner."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1810.8 Allowable Axial Stresses for Materials Used in Deep Foundation Elements a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Material Type and Condition",
+          "Maximum Allowable Stress b"
+        ],
+        [
+          "1. Concrete or grout in compression c",
+          ""
+        ],
+        [
+          "Cast-in-place with a permanent casing in accordance with Section 1812.5.2",
+          "0.4 f' c"
+        ],
+        [
+          "Cast-in-place in a pipe, tube, other permanent casing or rock",
+          "0.33 f' c"
+        ],
+        [
+          "Cast-in-place without a permanent casing",
+          "0.3 f' c"
+        ],
+        [
+          "Precast nonprestressed",
+          "0.33 f' c"
+        ],
+        [
+          "Precast prestressed",
+          "0.33 f' c - 0.27 f pc"
+        ],
+        [
+          "2. Nonprestressed reinforcement in compression",
+          "0.4 f y £ 30,000 psi"
+        ],
+        [
+          "3. Structural steel in compression",
+          ""
+        ],
+        [
+          "Cores within concrete-filled pipes or tubes",
+          "0.5 F y £ 32,000 psi"
+        ],
+        [
+          "Pipes, tubes or H-piles, where justified in accordance with Section 1810.4.1.5.1",
+          "0.5 F y £ 32,000 psi"
+        ],
+        [
+          "Pipes or tubes for micropiles or caissons less than 14 inches in diameter",
+          "0.4 F y £ 32,000 psi"
+        ],
+        [
+          "Other pipes, tubes or H-piles",
+          "0.35 F y £ 16,000 psi"
+        ],
+        [
+          "Helical piles",
+          "0.6F y £ 0.5F u"
+        ],
+        [
+          "4. Nonprestressed reinforcement in tension",
+          ""
+        ],
+        [
+          "Within micropiles or caissons less than 14 inches in diameter",
+          "0.6 f y"
+        ],
+        [
+          "Other conditions",
+          "0.5 f y £ 24,000 psi"
+        ],
+        [
+          "5. Steel in tension",
+          ""
+        ],
+        [
+          "Structural steel cores in caisson piles,",
+          "0.5 F y £ 32,000 psi"
+        ],
+        [
+          "Pipes, tubes or H-piles, where justified in accordance with Section 1810.4.1.5.1",
+          "0.5 F y £ 32,000 psi"
+        ],
+        [
+          "Other pipes, tubes or H-piles",
+          "0.35 F y £ 16,000 psi"
+        ],
+        [
+          "Helical piles",
+          "0.6 F y £ 0.5 F u"
+        ],
+        [
+          "6. Timber",
+          "See Section 1811.5.4"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 pound per square inch = 6.895 kPa."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For combined stresses, the structural capacity shall be computed in accordance with AISC 360 for steel piles and ACI 318 for concrete piles."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b. f' c is the specified compressive strength of the concrete or grout; f pc is the compressive stress on the gross concrete section due to effective prestress forces only; f y is the specified yield strength of reinforcement; F y is the specified minimum yield stress of steel; F u is the specified minimum tensile stress of steel."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The stresses specified apply to the gross cross-sectional area for precast concrete piles. The stresses specified shall apply to the concrete cross-sectional area for all other deep foundation elements. Where a temporary or permanent casing is used, the inside face of the casing shall be considered the concrete surface."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-179370",
+    "sequence": 101072,
+    "version": "1254"
+  }
+}

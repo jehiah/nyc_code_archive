@@ -1,0 +1,125 @@
+{
+  "id": "rules/35/53-08",
+  "code": "rules",
+  "cite": "53-08",
+  "citation": "35 RCNY § 53-08",
+  "file": "title-35/chapter-53/53-08.json",
+  "heading": "Acceptance of Dispatch.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "53",
+      "heading": "Accessible Taxicabs and Accessible Street Hail Vehicles"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Driver MUST Accept Dispatch."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "While operating an Accessible Vehicle, an Approved Driver must accept a dispatch from the Accessible Taxi Dispatcher."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "An Approved Driver who does not accept a dispatch has refused to provide service and will be subject to Mandatory Penalties for a refusal under 35 RCNY §§ 80-02(e) and 80-20(a)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "An Approved Driver must not operate an Accessible Vehicle unless the Dispatch Equipment is turned on."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 53-08(a)",
+          "Fine: $100 per day",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "No Prior Pick-Ups. An Approved Driver of an Accessible Vehicle who has accepted a dispatch from the Accessible Taxi Dispatcher must not accept any other Passenger before picking up the Passenger with a mobility impairment. Note: This includes acceptance of another trip using an approved e-hail application."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 53-08(b)",
+          "Fine: $100",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-01-14",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-09-22",
+        "effective": "2016-10-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-12-15",
+        "effective": "2017-01-14"
+      }
+    ],
+    "note": "(Amended City Record 9/22/2016, eff. 10/22/2016; amended City Record 12/15/2016, eff. 1/14/2017)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "80-02"
+    },
+    {
+      "code": "rules",
+      "cite": "80-20"
+    },
+    {
+      "code": "rules",
+      "cite": "53-08"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-65524.xml",
+    "record_id": "0-0-0-98362",
+    "sequence": 77262,
+    "version": "180"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "rules/68/9-12",
+  "code": "rules",
+  "cite": "9-12",
+  "citation": "68 RCNY § 9-12",
+  "file": "title-68/chapter-9/9-12.json",
+  "heading": "Right of Review.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "HRA HOME TBRA Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "An applicant or program participant may request an agency review conference and/or an HRA administrative hearing pursuant to 68 RCNY § 9-13 to seek review of the following determinations only, but in no event shall an agency review conference or HRA administrative hearing be available to review a determination based solely on a lack of available funding for HRA HOME TBRA:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A denial of a household's application for HRA HOME TBRA;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A determination of a household's ineligibility for HRA HOME TBRA at recertification;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A determination of a household member's ineligibility for HRA HOME TBRA on the grounds of immigration status;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "A household's removal from the waitlist;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "A household's termination from HRA HOME TBRA pursuant to paragraphs (1) - (6) of subdivision (d) of 68 RCNY § 9-07;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "The assignment of a household's unit size and the calculation of a household's HRA HOME TBRA rental assistance amount and monthly household contribution pursuant to 68 RCNY § 9-08, provided that determinations of or changes to the HRA HOME TBRA rent standard amount shall not be reviewable; and"
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "A denial of a household's request to move."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2015,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2015-12-30",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2015,
+          "state": false
+        },
+        "date": "2015-11-30",
+        "effective": "2015-12-30"
+      }
+    ],
+    "note": "(Added City Record 11/30/2015, eff. 12/30/2015)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "9-13"
+    },
+    {
+      "code": "rules",
+      "cite": "9-07"
+    },
+    {
+      "code": "rules",
+      "cite": "9-08"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-95262.xml",
+    "record_id": "0-0-0-95427",
+    "sequence": 113962,
+    "version": "3"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "administrative-code/110",
+  "code": "administrative code",
+  "cite": "110",
+  "citation": "NYC Admin. Code § 110",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-110/110-2.json",
+  "heading": "2",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "110",
+      "heading": "Requirements for Electrical Installations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 110.2 – Revise Section 110.2 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "110.2 Approval of Electrical Materials, Equipment and Installations."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Equipment. The conductors and equipment required or permitted by this Code shall be acceptable only if approved."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Special Installations. No electrical installations described in (1) through (5) below shall be constructed unless a submission for approval has been made to the commissioner and approval has been granted. For the purpose of this section, an electrical “installation” shall refer to the installation of service equipment, transformers, Uninterruptible Power Supply (UPS) systems, generators, generator paralleling equipment, or other sources, including, but not limited to, Energy Storage Systems, Fuel Cells, Photovoltaic Systems, DC or AC Micro Grids, Co-generation Plants, and Stationary Batteries."
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "A new installation of equipment totaling 1,000 kVA or larger."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Any change in an installation with a rating of 1,000 kVA or larger, up to and including 2nd level overcurrent protection unless it was fully described and approved as “future” on the original approved plan."
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "Any addition to an existing installation, which would bring the total to 1,000 kVA or larger."
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "The addition of any equipment in a room, which would affect clearances around the equipment of a 1,000 kVA installation or larger."
+    },
+    {
+      "level": "clause",
+      "designator": "5",
+      "text": "A new installation or revised installation above 1000V AC or 1500V DC nominal irrespective of kVA rating."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception No. 1: No submission is required solely for fire alarm service taps."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception No. 2: No submission is required for the addition of 1 2nd level overcurrent protection device 200 amperes or less."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Capacity."
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "The capacity of a utility service, in kVA, shall be determined by summing the maximum ampere ratings of each service disconnecting means and calculating total kVA at the operating voltage. Service disconnecting means supplying fire pumps shall be included at 125 percent of the fire pump full load amps. The calculation shall include all new and existing service disconnecting means supplied from the common service entrance."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "The capacity of a transformer, UPS system, generator, or other source shall be its maximum kVA output rating."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Informational Note: See 90.7, Examination of Equipment for Safety, and 110.3, Examination, Identification, Installation, and Use of Equipment. See definitions of Approved, Identified, Labeled, and Listed."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-231904",
+    "sequence": 124121,
+    "version": "2186"
+  }
+}

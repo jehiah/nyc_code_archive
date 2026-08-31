@@ -1,0 +1,117 @@
+{
+  "id": "rules/19/50-06",
+  "code": "rules",
+  "cite": "50-06",
+  "citation": "19 RCNY § 50-06",
+  "file": "title-19/chapter-50/50-06.json",
+  "heading": "Primary Residence.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "50",
+      "heading": "Rules Relating to the Partial Tax Abatement for Residential Real Property Held in the Cooperative or Condominium Form of Ownership"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Primary residence of owner. For purposes of determining eligibility for the primary residence abatement as described in subdivision (a) of 19 RCNY § 50-03, a dwelling unit must serve as the primary residence of one or more of the owners of the dwelling unit as of the taxable status date for the fiscal year to which the abatement applies, and the conveyance of a dwelling unit subsequent to such taxable status date will not affect eligibility of the dwelling unit for the abatement for the fiscal year to which the taxable status date applies."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Presumption of primary residence."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Except as provided in paragraph (2) of this subdivision, a dwelling unit will be presumed to serve as the primary residence of one or more of the owners of the dwelling unit for a particular fiscal year if such owner certifies primary residence status pursuant to subdivision (f) of 19 RCNY § 50-05 and either:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "the dwelling unit receives a real property tax exemption pursuant to § 425 of the Real Property Tax Law for such fiscal year or the owner of the dwelling unit receives a tax credit pursuant to subsection (eee) of § 606 of the Tax Law; or"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "an owner of the dwelling unit entered the address of the dwelling unit as such owner's permanent home address on a New York State Resident Income Tax Return filed during the calendar year immediately preceding the calendar year in which such fiscal year commences."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Notwithstanding the presumption provided in this subdivision, the Commissioner may determine based on additional facts that a dwelling unit is not the primary residence of one or more of the owners of the dwelling unit."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "If the Commissioner determines that a dwelling unit will not be presumed to serve as the primary residence of one or more of the owners of the dwelling unit because the dwelling unit does not meet the criteria contained in paragraph (1) of this subdivision, the owner may file a supplemental application as described in subdivision (c) of 19 RCNY § 50-05 to prove eligibility for the primary residence abatement."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Ownership of dwelling unit by entity other than an individual. Notwithstanding any other provision of these rules, for purposes of this chapter and § 467-a of the Real Property Tax Law, a dwelling unit can be the primary residence only of individuals, and cannot be the primary residence of a corporation, partnership or any other entity unless a waiver is granted pursuant to Subdivision (d) of 19 RCNY § 50-05."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Space used for parking or storage. A cooperative apartment corporation or condominium unit used solely for parking vehicles or for storage cannot be the primary residence of an owner."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-05-27",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-04-19",
+        "effective": "2019-05-19"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-04-27",
+        "effective": "2022-05-27"
+      }
+    ],
+    "note": "(Amended City Record 4/19/2019, eff. 5/19/2019; amended City Record 4/27/2022, eff. 5/27/2022)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "50-03"
+    },
+    {
+      "code": "rules",
+      "cite": "50-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-41374.xml",
+    "record_id": "0-0-0-133268",
+    "sequence": 49421,
+    "version": "2232"
+  }
+}

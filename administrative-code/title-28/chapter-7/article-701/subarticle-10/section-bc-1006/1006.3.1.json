@@ -1,0 +1,83 @@
+{
+  "id": "administrative-code/1006.3.1",
+  "code": "administrative code",
+  "cite": "1006.3.1",
+  "citation": "NYC Admin. Code § 1006.3.1",
+  "file": "title-28/chapter-7/article-701/subarticle-10/section-bc-1006/1006.3.1.json",
+  "heading": "Egress based on occupant load.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "10",
+      "heading": "Means of Egress"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1006",
+      "heading": "Number of Exits and Exit Access Doorways"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Each story or occupied roof designed for human occupancy or use shall have the minimum number of exits, or access to exits, as specified in Table 1006.3.1. A single exit or access to a single exit shall be permitted in accordance with Section 1006.3.2. The required number of exits, or exit access stairways or ramps providing access to exits, from any such story or occupied roof shall be maintained until arrival at the exit discharge or a public way."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1006.3.1 Minimum Number of Exits or Access to Exits per Story"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Occupant Load (persons per story)",
+          "Minimum Number of Exits (per story)"
+        ],
+        [
+          "1 - 500",
+          "2"
+        ],
+        [
+          "501 - 1,000",
+          "3"
+        ],
+        [
+          "More than 1,000",
+          "4"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-173083",
+    "sequence": 94670,
+    "version": "1254"
+  }
+}

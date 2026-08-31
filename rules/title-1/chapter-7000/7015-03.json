@@ -1,0 +1,78 @@
+{
+  "id": "rules/1/7015-03",
+  "code": "rules",
+  "cite": "7015-03",
+  "citation": "1 RCNY § 7015-03",
+  "file": "title-1/chapter-7000/7015-03.json",
+  "heading": "American Society of Heating, Refrigerating and Air-Conditioning Engineers (“ASHRAE”) 15.2 Amendment Relating to the Installation of Refrigerating Systems Utilizing Refrigerants Classified into Safety Group “A2L” in Residential Applications.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "7000",
+      "heading": "Mechanical Code"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Pursuant to Section 28-103.19 of the New York City Administrative Code, the Department of Buildings adopts the 2022 edition of the American Society of Heating, Refrigerating and Air-Conditioning Engineers (“ASHRAE”) 15.2 Standard and Addenda a, b, c, d, f, g and h of the 2022 edition of ASHRAE 15.2 Safety Standard for Refrigeration Systems in Residential Applications as it pertains to the installation of refrigerating systems utilizing refrigerants classified into safety group “A2L” in residential applications and amends it as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Revise Section 2.1 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.1 This standard applies to listed refrigeration systems in one- and two-family dwellings in group R3 buildings that are limited to serving only a single dwelling unit or sleeping unit. Where a residential refrigeration system utilizing A2L refrigerants exceeds the charge limits or other applicability criteria of ASHRAE 15.2, the system must comply with ASHRAE 15."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Delete paragraphs a, b, and c and replace with the following: DELETED."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-05-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-04-15",
+        "effective": "2026-05-15"
+      }
+    ],
+    "note": "(Added City Record 4/15/2026, eff. 5/15/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-103.19"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144669.xml",
+    "record_id": "0-0-0-155163",
+    "sequence": 8234,
+    "version": "3033"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "rules/appendix",
+  "code": "rules",
+  "cite": "",
+  "citation": "",
+  "file": "title-15/chapter-66/appendix.json",
+  "heading": "Appendix",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "66",
+      "heading": "Interim Flood Risk Area Map"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The Interim Flood Risk Area Map included in this Appendix is adopted as a reference standard, and is available at https://nyc.gov/dep/floodriskmap."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-09-23",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-09-23",
+        "effective": "2025-09-23"
+      }
+    ],
+    "note": "(Added City Record 9/23/2025, eff. 9/23/2025)"
+  },
+  "references": [
+    {
+      "code": "external",
+      "cite": "",
+      "url": "https://nyc.gov/dep/floodriskmap"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144445.xml",
+    "record_id": "0-0-0-153326",
+    "sequence": 36969,
+    "version": "2956"
+  }
+}

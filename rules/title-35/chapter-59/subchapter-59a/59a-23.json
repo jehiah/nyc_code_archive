@@ -1,0 +1,180 @@
+{
+  "id": "rules/35/59A-23",
+  "code": "rules",
+  "cite": "59A-23",
+  "citation": "35 RCNY § 59A-23",
+  "file": "title-35/chapter-59/subchapter-59a/59a-23.json",
+  "heading": "Operations – Rates and Tolls.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "59",
+      "heading": "For-Hire Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "59A",
+      "heading": "For-Hire Vehicle Owners"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Tolls – How Tolls are Paid."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "All For-Hire Vehicles must be equipped with a New York MTA Bridges & Tunnels EZ-Pass®."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "When a For-Hire Vehicle drives through a toll plaza with an EZ-Pass®, MTA Bridges & Tunnels will automatically deduct the cost of the toll from an account maintained by the EZ-Pass® tag holder."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Passengers must pay for the toll, but only must pay the actual amount (often a discounted toll) charged to the EZ-Pass®."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Drivers must collect the proper toll amount from the passenger and forward it to the holder of the EZ-Pass® tag."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Tolls – What Tolls are Paid by Passenger."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "On all trips within the City of New York, the passenger must pay:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "All tolls incurred during the trip except for trips as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A. From the Rockaway Peninsula over the Cross Bay Veterans Bridge to Queens."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "B. From the Rockaway Peninsula over the Marine Parkway – Gil Hodges Memorial Bridge to Brooklyn."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C. From Staten Island over the Verrazzano Narrows Bridge to Brooklyn."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Two times the amount of the toll if incurred during the trip:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A. From Queens over the Cross Bay Veterans Bridge to the Rockaway Peninsula."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "B. From Brooklyn over the Marine Parkway – Gil Hodges Memorial Bridge to the Rockaway Peninsula."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C. From Brooklyn over the Verrazzano Narrows Bridge to Staten Island."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "On trips beyond the City of New York, the passenger must pay all necessary tolls to and from the destination."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A Driver who charges a passenger more than the actual amount of the EZ-Pass® toll is guilty of an overcharge as prohibited by 35 RCNY § 80-17(a) and will be subject to the penalties provided in 35 RCNY § 80-02(e)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "A Driver who fails to reimburse an EZ-Pass® tag holder for all toll charges incurred, including toll charges for which there is no passenger reimbursement, will be subject to the penalties provided for violation of 35 RCNY § 80-15(d)(4)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "In addition to any other penalty permitted, the Commission can order restitution to a passenger or the EZ-Pass® tag holder."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-11-29",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-02",
+        "effective": "2023-03-04"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-10-30",
+        "effective": "2023-11-29"
+      }
+    ],
+    "note": "(Added City Record 2/2/2023, eff. 3/4/20232; amended City Record 10/30/2023, eff. 11/29/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "80-17"
+    },
+    {
+      "code": "rules",
+      "cite": "80-02"
+    },
+    {
+      "code": "rules",
+      "cite": "80-15"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-68003.xml",
+    "record_id": "0-0-0-68410",
+    "sequence": 80179,
+    "version": "2146"
+  }
+}

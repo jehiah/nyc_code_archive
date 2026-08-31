@@ -1,0 +1,98 @@
+{
+  "id": "administrative-code/403.3.1.1.1.1",
+  "code": "administrative code",
+  "cite": "403.3.1.1.1.1",
+  "citation": "NYC Admin. Code § 403.3.1.1.1.1",
+  "file": "title-28/chapter-8/article-801/subarticle-4/section-mc-403/403.3.1.1.1.1.json",
+  "heading": "Breathing zone outdoor airflow.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Ventilation"
+    },
+    {
+      "level": "section",
+      "designator": "MC 403",
+      "heading": "Mechanical Ventilation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The outdoor airflow rate required in the breathing zone V bz of the occupiable space or spaces in a zone shall be determined in accordance with Equation 4-1."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "V bz = R p P z + R a A z",
+          "(Equation 4-1)"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "A z",
+          "=",
+          "Zone floor area: the net occupiable floor area of the space or spaces in the zone."
+        ],
+        [
+          "P z",
+          "=",
+          "Zone population: the number of people in the space or spaces in the zone."
+        ],
+        [
+          "R p",
+          "=",
+          "People outdoor air rate: the outdoor airflow rate required per person from Table 403.3.1.1."
+        ],
+        [
+          "R a",
+          "=",
+          "Area outdoor air rate: the outdoor airflow rate required per unit area from Table 403.3.1.1."
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193267",
+    "sequence": 115445,
+    "version": "1254"
+  }
+}

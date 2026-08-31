@@ -1,0 +1,111 @@
+{
+  "id": "rules/52/15-06",
+  "code": "rules",
+  "cite": "15-06",
+  "citation": "52 RCNY § 15-06",
+  "file": "title-52/chapter-15/15-06.json",
+  "heading": "Independent Expenditure Disclosure.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "52",
+      "heading": "Campaign Finance Board*"
+    },
+    {
+      "level": "chapter",
+      "designator": "15",
+      "heading": "Special Elections"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Disclosure statements are due every Monday until and including the fourth Monday after the special election."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Reporting period."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Candidate elections. For candidates anticipated to be voted on in a special election, the reporting period for the first independent expenditure disclosure statement begins on the day the vacancy is proclaimed. The reporting period for each subsequent disclosure statement begins on the preceding Monday."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Ballot proposals. For ballot proposals anticipated to be voted on in a special election, the reporting period for the first independent expenditure disclosure statement begins on the date the first reportable expenditure is incurred. The reporting period for each subsequent disclosure statement begins on the preceding Monday."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Conclusion of reporting period. The reporting period for all disclosure statements concludes on and includes the day before the filing due date."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Daily disclosure. During the 14 days before the election, an independent spender must submit a disclosure statement to the Board within 24 hours of distributing any reportable communication, making any reportable expenditure, or receiving any reportable contribution."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "An independent spender that has not distributed any reportable communications, made any reportable expenditures, or received any reportable contributions within a reporting period is not required to file a disclosure statement for that period."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-02-22",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-16",
+        "effective": "2019-09-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-15",
+        "effective": "2023-03-17"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-01-23",
+        "effective": "2026-02-22"
+      }
+    ],
+    "note": "(Added City Record 8/16/2019, eff. 9/15/2019; amended City Record 2/15/2023, eff. 3/17/2023; amended City Record 1/23/2026, eff. 2/22/2026)"
+  },
+  "source": {
+    "file": "0-0-0-122849.xml",
+    "record_id": "0-0-0-122898",
+    "sequence": 102341,
+    "version": "1568"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "administrative-code/1004.3.1",
+  "code": "administrative code",
+  "cite": "1004.3.1",
+  "citation": "NYC Admin. Code § 1004.3.1",
+  "file": "title-28/chapter-8/article-801/subarticle-10/section-mc-1004/1004.3.1.json",
+  "heading": "Top clearance.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "10",
+      "heading": "Boilers, Water Heaters and Pressure Vessels"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1004",
+      "heading": "Boilers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Clearances from the tops of boilers to the ceiling or other overhead obstruction shall be in accordance with Table 1004.3.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1004.3.1 Boiler Top Clearances"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Boiler Type",
+          "Minimum Clearances from Top of Boiler to Ceiling or Other Overhead Obstruction (feet)"
+        ],
+        [
+          "All boilers with manholes on top of the boiler except where a greater clearance is required in this table.",
+          "3"
+        ],
+        [
+          "All boilers without manholes on top of the boiler except high-pressure steam boilers and where a greater clearance is required in this table.",
+          "2"
+        ],
+        [
+          "High-pressure steam boilers with steam generating capacity not exceeding 5,000 pounds per hour.",
+          "3"
+        ],
+        [
+          "High-pressure steam boilers with steam generating capacity exceeding 5,000 pounds per hour.",
+          "7"
+        ],
+        [
+          "High-pressure steam boilers having heating surface not exceeding 1,000 square feet.",
+          "3"
+        ],
+        [
+          "High-pressure steam boilers having heating surface in excess of 1,000 square feet.",
+          "7"
+        ],
+        [
+          "High-pressure steam boilers with input not exceeding 5,000,000 Btu/h.",
+          "3"
+        ],
+        [
+          "High-pressure steam boilers with input in excess of 5,000,000 Btu/h.",
+          "7"
+        ],
+        [
+          "Steam-heating boilers and hot water-heating boilers with input exceeding 5,000,000 Btu/h.",
+          "3"
+        ],
+        [
+          "Steam-heating boilers exceeding 5,000 pounds of steam per hour.",
+          "3"
+        ],
+        [
+          "Steam-heating boilers and hot water-heating boilers having heating surface exceeding 1,000 square feet.",
+          "3"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 square foot = 0.0929 m 2 , 1 pound per hour = 0.4536 kg/h, 1 Btu/hr = 0.293 W."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-195464",
+    "sequence": 117670,
+    "version": "1254"
+  }
+}

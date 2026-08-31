@@ -1,0 +1,69 @@
+{
+  "id": "administrative-code/645",
+  "code": "administrative code",
+  "cite": "645",
+  "citation": "NYC Admin. Code § 645",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-645/645-3.json",
+  "heading": "27",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "645",
+      "heading": "Information Technology Equipment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 645.27 – Revise Section 645.27 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "645.27 Coordination of Overcurrent Protective Devices. Critical operations data system(s) overcurrent protective devices shall be coordinated in accordance with either (A) or (B)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Selective coordination shall be selected by a licensed professional engineer or other qualified persons engaged primarily in the design, installation, or maintenance of electrical systems. The selection shall be documented and made available to those authorized to design, install, inspect, maintain, and operate the system."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "New Systems. Critical operations data system(s) overcurrent devices shall be selectively coordinated with all supply-side overcurrent protective devices."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Modifications to Previously Approved Systems. Critical operations data system(s) overcurrent devices shall have limited level coordination with all supply-side overcurrent protective devices."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-232576",
+    "sequence": 124784,
+    "version": "2186"
+  }
+}

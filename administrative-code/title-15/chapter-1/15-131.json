@@ -1,0 +1,90 @@
+{
+  "id": "administrative-code/15-131",
+  "code": "administrative code",
+  "cite": "15-131",
+  "citation": "NYC Admin. Code § 15-131",
+  "file": "title-15/chapter-1/15-131.json",
+  "heading": "Report on smoke detectors, smoke alarms and fire sprinklers.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Fire Prevention and Control"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Fire Department"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "No later than April 1 of each year, the department shall submit to the mayor and the council, and post on the department's website, a report indicating the following:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "Whether a smoke detector or alarm was found at the location of any fire in which there was a civilian fire fatality or life-threatening injury during the preceding calendar year. For each fire in which there was a civilian fire fatality or life-threatening injury where a smoke detector or alarm was found, such report shall indicate the technology used by such smoke detector or alarm and whether such smoke detector or alarm was operational, provided that such information can be ascertained. Such report may also include any other information relevant in determining the role of smoke detectors or alarms in any fire in which there was a civilian fire fatality or life-threatening injury."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Whether a fire sprinkler was found at the location of any fire greater than a first alarm fire during the preceding calendar year. For each fire greater than a first alarm fire in which a fire sprinkler was found, such report shall indicate whether such sprinkler was operational and activated during such incident, provided that it is possible for the department to obtain such information. For purposes of this subdivision, \"first alarm fire\" means a fire to which the fire department deploys three or fewer fire engines."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall ascertain from the office of the chief medical examiner the cause of death for any civilian fire fatality, as defined by such office. The report required by subdivision a of this section shall be disaggregated by each type of such cause."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2017,
+      "number": 20,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2019,
+      "number": 130,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-11-11",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2017,
+          "number": 20,
+          "state": false
+        },
+        "date": "2017-02-15",
+        "effective": "2017-02-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 130,
+          "state": false
+        },
+        "date": "2019-07-14",
+        "effective": "2019-11-11"
+      }
+    ],
+    "note": "(L.L. 2017/020, 2/15/2017, eff. 2/15/2017; Am. L.L. 2019/130, 7/14/2019, eff. 11/11/2019)"
+  },
+  "source": {
+    "file": "0-0-0-25608.xml",
+    "record_id": "0-0-0-130255",
+    "sequence": 30409,
+    "version": "641"
+  }
+}

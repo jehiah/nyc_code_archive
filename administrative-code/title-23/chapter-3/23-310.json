@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/23-310",
+  "code": "administrative code",
+  "cite": "23-310",
+  "citation": "NYC Admin. Code § 23-310",
+  "file": "title-23/chapter-3/23-310.json",
+  "heading": "Identification of spoken language.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "23",
+      "heading": "Communications"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Non-Emergency City Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The 311 customer service center shall implement a protocol for identifying the language spoken by a caller to the 311 customer service center, and shall consider including in such protocol the use of processes that do not require a caller to make a verbal request for interpretation services. The 311 customer service center shall post on its website a description of such protocol within seven days after it is implemented."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b. 1. If during a call to the 311 customer service center a caller makes a request for interpretation services and the wait time, as defined in subdivision a of section 23-308, experienced by such caller is 300 seconds or longer, the 311 customer service center shall review such call to determine whether the wait time was due to a failure of such protocol."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "No later than July 1, 2023, and every July 1 thereafter, the 311 customer service center shall update such protocol based on a review of all calls for which the 311 customer service center determined that there was such a failure of such protocol. The 311 customer service center shall update the description of such protocol on its website within seven days after any update to such protocol."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "By July 1, 2023, and every July 1 thereafter, the 311 customer service center shall submit to the mayor and speaker of the council a report on such protocol that includes a description of the implementation of such protocol; any updates or changes to such protocol since the previous report, if applicable; and any plans to update such protocol in the future."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2022,
+      "number": 98,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-02-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2022,
+          "number": 98,
+          "state": false
+        },
+        "date": "2022-10-30",
+        "effective": "2023-02-27"
+      }
+    ],
+    "note": "(L.L. 2022/098, 10/30/2022, eff. 2/27/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "23-308"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42650.xml",
+    "record_id": "0-0-0-155398",
+    "sequence": 55009,
+    "version": "1250"
+  }
+}

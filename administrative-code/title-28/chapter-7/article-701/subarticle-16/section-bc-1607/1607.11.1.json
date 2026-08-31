@@ -1,0 +1,134 @@
+{
+  "id": "administrative-code/1607.11.1",
+  "code": "administrative code",
+  "cite": "1607.11.1",
+  "citation": "NYC Admin. Code § 1607.11.1",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1607/1607.11.1.json",
+  "heading": "Basic uniform live load reduction.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1607",
+      "heading": "Live Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Subject to the limitations of Sections 1607.11.1.1 through 1607.11.1.4 and Table 1607.1, members for which a value of KLLAT is 400 square feet (37.16 m 2 ) or more are permitted to be designed for a reduced uniformly distributed live load, L, in accordance with the following equation:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(Equation 16-30)"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq16-30",
+      "src": "BCEq16-30"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq16-30_1",
+      "src": "BCEq16-30_1"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where: L = Reduced design live load per square foot (m2) of area supported by the member."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L o = Unreduced design live load per square foot (m2) of area supported by the member (see Table 1607.1)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "K LL = Live load element factor (see Table 1607.11.1)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A T = Tributary area, in square feet (m 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L shall not be less than 0.50L o for members supporting one floor and L shall not be less than 0.40L o for members supporting two or more floors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1607.11.1 Live Load Element Factor K LL"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Element",
+          "K LL"
+        ],
+        [
+          "Interior columns Exterior columns without cantilever slabs",
+          "4 4"
+        ],
+        [
+          "Edge columns with cantilever slabs",
+          "3"
+        ],
+        [
+          "Corner columns with cantilever slabs Edge beams without cantilever slabs Interior beams",
+          "2 2 2"
+        ],
+        [
+          "All other members not identified above including: Edge beams with cantilever slabs Cantilever beams One-way slabs Two-way slabs Members without provisions for continuous shear transfer normal to their span",
+          "1"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177435",
+    "sequence": 99091,
+    "version": "1254"
+  }
+}

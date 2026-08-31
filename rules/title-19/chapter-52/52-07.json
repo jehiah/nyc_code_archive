@@ -1,0 +1,111 @@
+{
+  "id": "rules/19/52-07",
+  "code": "rules",
+  "cite": "52-07",
+  "citation": "19 RCNY § 52-07",
+  "file": "title-19/chapter-52/52-07.json",
+  "heading": "Head of the Household Benefit Takeover Procedures.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "52",
+      "heading": "Rules Relating to Senior Citizen Rent Increase Exemption and Disability Rent Increase Exemption Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "If a head of the household has died or permanently vacated the household, a tenant remaining in the eligible apartment will be deemed eligible to become the head of the household if such tenant receives approval from the Department for a benefit takeover as defined in 19 RCNY § 52-14."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "If a head of the household is either married or a member of a registered domestic partnership at the time of their most recently approved initial or renewal application was filed, then such spouse or partner will be deemed to be the new head of the household, when the previous head of the household has either died or permanently vacated the household, if they: (i) met the eligibility requirements for SCRIE or DRIE benefits at the time such approved initial or renewal application was submitted to the Department; and (ii) was included in such application as a member of the household."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The head of the household's spouse or registered domestic partner does not need to be named on the lease or rent increase exemption order to be eligible to become the head of household."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Benefit Takeover Applications."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "If the current head of the household in the marriage or registered domestic partnership dies or otherwise permanently leaves the apartment then the other spouse or domestic partner residing in the apartment at the time such event occurs, will not be required to submit a benefit takeover application."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "If a head of the household's spouse or registered domestic partner does not meet the requirements set forth in subdivision (b) of this section at the time of the approval of the most recent SCRIE or DRIE application, but they meet the SCRIE or DRIE eligibility requirements at the time a head of the household either died or permanently vacated the household, they must submit a benefit takeover application as defined in 19 RCNY § 52-14."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If the surviving head of the household has incurred a permanent decrease in aggregate disposable income in an amount that exceeds 20 percent of aggregate household disposable income since the last approved application, it will be necessary for the surviving head of the household to submit a benefit takeover application to the Department for approval in order to request that the rent payable by the surviving head of the household be reduced as set forth in 19 RCNY § 52-15. For DRIE applicants residing in an apartment in a building which was subject to a mortgage insured, or initially insured by the federal government pursuant to section 213 of the national housing act, as amended, \"head of the household\" is limited to that person or his or her spouse who was entitled to possession and occupancy of such apartment at the time of termination of such mortgage. The DRIE benefit for this type of apartment cannot be transferred to any other person except such beneficiary's spouse."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-26",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-05-14",
+        "effective": "2021-06-13"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-24",
+        "effective": "2023-03-26"
+      }
+    ],
+    "note": "(Added City Record 5/14/2021, eff. 6/13/2021; amended City Record 2/24/2023, eff. 3/26/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "52-14"
+    },
+    {
+      "code": "rules",
+      "cite": "52-15"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-41507.xml",
+    "record_id": "0-0-0-127907",
+    "sequence": 49596,
+    "version": "1989"
+  }
+}

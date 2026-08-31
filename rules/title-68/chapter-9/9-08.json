@@ -1,0 +1,261 @@
+{
+  "id": "rules/68/9-08",
+  "code": "rules",
+  "cite": "9-08",
+  "citation": "68 RCNY § 9-08",
+  "file": "title-68/chapter-9/9-08.json",
+  "heading": "Calculating HRA HOME TBRA Rental Assistance Amount and Household Share of Rent.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "HRA HOME TBRA Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Unit Size."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A household will be assigned a standard unit size, corresponding to the number of bedrooms needed for the household size, as set forth in the table below. HRA shall assign such unit size at the time of coupon issuance and include it on the coupon issued to the household."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Household Size",
+          "Unit Size"
+        ],
+        [
+          "1",
+          "SRO/Studio"
+        ],
+        [
+          "2",
+          "1"
+        ],
+        [
+          "3 or 4",
+          "2"
+        ],
+        [
+          "5 or 6",
+          "3"
+        ],
+        [
+          "7 or 8",
+          "4"
+        ],
+        [
+          "9 or 10",
+          "5"
+        ],
+        [
+          "11 or 12",
+          "6"
+        ],
+        [
+          "13 or 14",
+          "7"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For purposes of determining unit size:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The household consists of all individuals who intend to reside in the assisted unit;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "In the case of documented pregnancy by a household member, the unborn child is counted as a household member;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Any live-in aide approved by HRA to reside in the assisted unit to care for a household member who is disabled or 62 years of age or over is counted as a household member;"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "A child who resides in the assisted unit with his or her parent for at least 183 days of the year pursuant to a joint custody agreement or order is counted as a household member, provided that such parent is a household member;"
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "A foster child who is placed and resides in the assisted unit for more than 183 days of the year is counted as a household member; and"
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "Except as otherwise provided in this paragraph, an individual who is absent from the assisted unit for more than 90 consecutive days will not be counted as a household member unless such individual is absent due to hospitalization, military deployment, or other good cause as determined by HRA on a case-by-case basis, and is reasonably expected to return within 180 days. A household member who is away at school but intends to live with the household in the assisted unit during school recesses is considered a household member."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "If a household includes a household member with a disability, HRA may assign the household a higher unit size as a reasonable accommodation for such member."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The household may lease an otherwise acceptable unit with fewer bedrooms than the assigned unit size provided the unit meets the applicable HQS space requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The household may lease an otherwise acceptable unit with more bedrooms than the assigned unit size."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Rent Standard Amount."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The HRA HOME TBRA rent standard amount shall be based on unit size. HRA shall set the HRA HOME TBRA rent standard amount for each unit size at an amount that is between 95 and 110 percent of the fair market rent applicable in New York City for the unit size as published annually by HUD pursuant to Part 888 of Title 24 of the Code of Federal Regulations. HRA shall publish current HRA HOME TBRA rent standard amounts on HRA's website."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A household's rent standard amount shall be the HRA HOME TBRA rent standard amount established pursuant to paragraph (1) of this subdivision for the household's assigned unit size."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "For the initial occupancy of an assisted unit, the household's gross rent, including heat and hot water, shall not exceed the household's rent standard amount. Following the household's first year in the unit, the household's rent may exceed the applicable rent standard amount so long as the rent is reasonable pursuant to standards set forth in Section 982.507 of Title 24 of the Code of Federal Regulations."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The HRA HOME TBRA rental assistance amount paid on behalf of a household shall equal the household's gross rent minus the total household contribution calculated pursuant to subdivision (d) of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Income Contribution and Household Share of Rent."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The household's total monthly household contribution to rent shall be the sum of the following:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The highest of the following amounts, rounded to the nearest dollar:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The household's adjusted income multiplied by 30 percent and divided by 12;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The household's annual income multiplied by 10 percent and divided by 12;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "The amount of the household's public assistance shelter allowance as calculated and received pursuant to Section 352.3 of Title 18 of the New York Codes, Rules and Regulations; or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Fifty dollars, which may be reduced based on financial hardship at HRA's discretion;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "The amount, if any, by which the rent exceeds the applicable rent standard amount established pursuant to subdivision (b) of 68 RCNY § 9-08, after the household's first year in the assisted unit; and"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "The amount, if any, by which the HRA HOME TBRA rental assistance amount has been reduced pursuant to subdivision (e) of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "If a household includes a member who is ineligible for HRA HOME TBRA on the basis of immigration status in accordance with Section 1436a of Title 42 of the United States Code, the household's HRA HOME TBRA rental assistance amount will be prorated by multiplying the HRA HOME TBRA rental assistance amount as calculated in subdivision (c) of this section by a fraction, the denominator of which is the total number of household members and the numerator of which is the total number of household members who are not ineligible for HRA HOME TBRA on the basis of immigration status."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Change in the HRA HOME TBRA Rent Standard Amount during the Coupon Term and Prior to Execution of the Rental Assistance Contract."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "If the HRA HOME TBRA rent standard amount for the household's assigned unit size is increased or decreased during the term of the coupon and prior to the execution of the Rental Assistance Contract, the new rent standard amount shall be used to calculate the HRA HOME TBRA rental assistance amount for the household."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Change in the HRA HOME TBRA Rent Standard Amount During the Rental Assistance Contract Term."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "If the HRA HOME TBRA rent standard amount for the household's assigned unit size is increased during the term of the Rental Assistance Contract, the increased rent standard amount shall be used to calculate the HRA HOME TBRA rental assistance amount for the household beginning on the effective date of the household's next annual recertification on or after the effective date of the increase in the rent standard amount."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A decrease in the HRA HOME TBRA rent standard will not be applied to a household during the Rental Assistance Contract term and the household's rent standard amount will remain the same for purposes of calculating the HRA HOME TBRA rental assistance amount at the household's next annual recertification."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2015,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2015-12-30",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2015,
+          "state": false
+        },
+        "date": "2015-11-30",
+        "effective": "2015-12-30"
+      }
+    ],
+    "note": "(Added City Record 11/30/2015, eff. 12/30/2015)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "9-08"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-95262.xml",
+    "record_id": "0-0-0-95366",
+    "sequence": 113901,
+    "version": "3"
+  }
+}

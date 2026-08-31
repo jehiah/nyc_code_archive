@@ -1,0 +1,92 @@
+{
+  "id": "administrative-code/3304.4.2",
+  "code": "administrative code",
+  "cite": "3304.4.2",
+  "citation": "NYC Admin. Code § 3304.4.2",
+  "file": "title-28/chapter-7/article-701/subarticle-33/section-bc-3304/3304.4.2.json",
+  "heading": "Limitation on sloping and benching.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "33",
+      "heading": "Safeguards During Construction or Demolition"
+    },
+    {
+      "level": "section",
+      "designator": "BC 3304",
+      "heading": "Soil and Foundation Work"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where sloping or benching is utilized to support an excavation, the slope or bench step shall be appropriate for conditions at the site, including but not limited to soil type, environmental conditions, and surcharge loads. In no case shall the maximum slope or bench step for an excavation that is 5 feet (1524 mm) or greater in depth exceed the values specified in Table 3304.4.2. For layered soil conditions, the most restrictive value among the soil types present at the excavation location shall be utilized unless otherwise specified by the registered design professional and indicated on the construction documents required by Section 3304.4.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: The limitations of Table 3304.4.2 shall not apply to excavations made in Class 1a, 1b, or 1c rock, as classified by Chapter 18, provided the geotechnical report required by Section 1803.6 substantiates the safety of the proposed slope, cut, or bench step, and further provided that the resulting slope, cut, or bench step, as well as any supplemental support of the rock face, is indicated on the construction documents required by Section 3304.4.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 3304.4.2 Maximum Allowable Slopes and Steps"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Soil Type",
+          "Maximum Allowable Slopes (Horizontal: Vertical)",
+          "Maximum Allowable Bench Step"
+        ],
+        [
+          "Type A soil",
+          "1:1 (45º)",
+          "5 feet (1524 mm)"
+        ],
+        [
+          "Type B soil",
+          "1:1 (45º)",
+          "4 feet (1219 mm)"
+        ],
+        [
+          "Type C soil",
+          "1 1/2:1 (34º)",
+          "Not allowed"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-185530",
+    "sequence": 107373,
+    "version": "1254"
+  }
+}

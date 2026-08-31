@@ -1,0 +1,55 @@
+{
+  "id": "administrative-code/909.17",
+  "code": "administrative code",
+  "cite": "909.17",
+  "citation": "NYC Admin. Code § 909.17",
+  "file": "title-28/chapter-7/article-701/subarticle-9/section-bc-909/909.17.json",
+  "heading": "System response time.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    },
+    {
+      "level": "section",
+      "designator": "BC 909",
+      "heading": "Smoke Control Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Smoke-control system activation shall be initiated immediately after receipt of an appropriate automatic or manual activation command. Smoke control systems shall activate individual components (such as dampers and fans) in the sequence necessary to prevent physical damage to the fans, dampers, ducts and other equipment. For purposes of smoke control, the firefighter's control panel response time shall be the same for automatic or manual smoke control action initiated from any other building control point. The total response time, including that necessary for detection, shutdown of operating equipment and smoke control system startup, shall allow for full operational mode to be achieved before the conditions in the space exceed the design smoke condition. The system response time for each component and their sequential relationships shall be detailed in the required rational analysis and verification of their installed condition reported in the required final report."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-172361",
+    "sequence": 93939,
+    "version": "1254"
+  }
+}

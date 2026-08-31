@@ -1,0 +1,102 @@
+{
+  "id": "rules/24/203.01",
+  "code": "rules",
+  "cite": "203.01",
+  "citation": "24 RCNY § 203.01",
+  "file": "title-24/new-york-city-health-code/subchapter-v/part-203/203.01.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "V",
+      "heading": "Vital Statistics"
+    },
+    {
+      "level": "part",
+      "designator": "203",
+      "heading": "Termination of Pregnancy"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "When used in this title:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "\"Termination of pregnancy\" means the expulsion or extraction of a conceptus, regardless of the duration of pregnancy, other than a live birth as defined in 24 RCNY Health Code § 201.01(a) and includes “pregnancy loss” as defined in New York State Public Health Law § 4160."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "\"Spontaneous termination of pregnancy\" means the unplanned termination of a pregnancy, including but not limited to an ectopic pregnancy, miscarriage, still birth, or such a termination associated with a cesarean section, or an operative procedure unrelated to pregnancy resulting in an inadvertent termination."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "\"Conceptus\" means the product of any termination of pregnancy, regardless of its duration, including a hydatidiform mole, fetal tissue or other evidence of pregnancy recovered by operative or other procedure, but not including a live birth as defined in 24 RCNY Health Code § 201.01(a)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "\"Licensed health care practitioner\" means a physician or other person licensed or authorized pursuant to the New York State Education Law, or other applicable law, to perform terminations of pregnancy."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-06-26",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-12-29",
+        "effective": "2024-01-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-05-27",
+        "effective": "2026-06-26"
+      }
+    ],
+    "note": "(Amended City Record 12/29/2023, eff. 1/28/2024; amended City Record 5/27/2026, eff. 6/26/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "201.01"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-52835",
+    "sequence": 61045,
+    "version": "3"
+  }
+}

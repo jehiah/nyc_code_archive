@@ -1,0 +1,118 @@
+{
+  "id": "administrative-code/403.3.1.1.2.3.3",
+  "code": "administrative code",
+  "cite": "403.3.1.1.2.3.3",
+  "citation": "NYC Admin. Code § 403.3.1.1.2.3.3",
+  "file": "title-28/chapter-8/article-801/subarticle-4/section-mc-403/403.3.1.1.2.3.3.json",
+  "heading": "Uncorrected outdoor air intake.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Ventilation"
+    },
+    {
+      "level": "section",
+      "designator": "MC 403",
+      "heading": "Mechanical Ventilation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The uncorrected outdoor air intake flow rate (Vou) shall be determined in accordance with Equation 4-6."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "V ou = D S all zones R p P z + S all zones R a A z",
+          "(Equation 4-6)"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "D",
+          "=",
+          "Occupant diversity: the ratio of the system population to the sum of the zone populations, determined in accordance with Equation 4-7."
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "D",
+          "=",
+          "P s",
+          "",
+          "(Equation 4-7)"
+        ],
+        [
+          "S all zones P z",
+          ""
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "P s",
+          "=",
+          "System population: The total number of occupants in the area served by the system. For design purposes, P s shall be the maximum number of occupants expected to be concurrently in all zones served by the system."
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193307",
+    "sequence": 115485,
+    "version": "1254"
+  }
+}

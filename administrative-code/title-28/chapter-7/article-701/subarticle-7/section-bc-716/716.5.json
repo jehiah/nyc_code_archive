@@ -1,0 +1,285 @@
+{
+  "id": "administrative-code/716.5",
+  "code": "administrative code",
+  "cite": "716.5",
+  "citation": "NYC Admin. Code § 716.5",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-716/716.5.json",
+  "heading": "Fire door and shutter assemblies.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 716",
+      "heading": "Opening Protectives"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Approved fire door and fire shutter assemblies shall be constructed of any material or assembly of component materials that conforms to the test requirements of Section 716.5.1, 716.5.2 or 716.5.3 and the fire protection rating indicated in Table 716.5. Fire door frames with transom lights, sidelights or both shall be permitted in accordance with Section 716.5.6. Fire door assemblies and shutters shall be installed in accordance with the provisions of this section and NFPA 80."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Labeled protective assemblies that conform to the requirements of this section or UL 10A, UL 14B and UL 14C for tin-clad fire door assemblies."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Floor fire door assemblies in accordance with Section 712.1.13.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 716.5 Opening Fire Protection Assemblies, Ratings and Markings"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Assembly",
+          "Required Wall Assembly Rating (Hours)",
+          "Minimum Fire Door and Fire Shutter Assembly Rating (Hours)",
+          "Door Vision Panel Size b",
+          "Fire-Rated Glazing Marking Door Vision Panel d",
+          "Minimum Sidelight / Transom Assembly Rating (Hours)",
+          "Fire-Rated Glazing Marking Sidelight / Transom Panel"
+        ],
+        [
+          "Fire protection",
+          "Fire resistance",
+          "Fire protection",
+          "Fire resistance"
+        ],
+        [
+          "Fire walls, public corridor walls and fire barriers having a required fire-resistance rating greater than 1 hour",
+          "4",
+          "3",
+          "See Note b",
+          "D-H-W-240",
+          "Not Permitted",
+          "4",
+          "Not Permitted",
+          "W-240"
+        ],
+        [
+          "3",
+          "3 a",
+          "See Note b",
+          "D-H-W-180",
+          "Not Permitted",
+          "3",
+          "Not Permitted",
+          "W-180"
+        ],
+        [
+          "2",
+          "1 1/2",
+          "100 sq. in.",
+          "£ 100 sq. in. = D-H-90 >100 sq. in. = D-H-W-90",
+          "Not Permitted",
+          "2",
+          "Not Permitted",
+          "W-120"
+        ],
+        [
+          "1 1/2",
+          "1 1/2",
+          "100 sq. in.",
+          "£ 100 sq. in. = D-H-90 >100 sq. in. = D-H-W-90",
+          "Not Permitted",
+          "1 1/2",
+          "Not Permitted",
+          "W-90"
+        ],
+        [
+          "Enclosures for shafts, interior exit stairways and interior exit ramps",
+          "2",
+          "1 1/2",
+          "100 sq. in.",
+          "£ 100 sq. in. = D-H-90 > 100 sq. in. = D-H-T-W-90",
+          "Not Permitted",
+          "2",
+          "Not Permitted",
+          "W-120"
+        ],
+        [
+          "Horizontal exits in fire walls e",
+          "4",
+          "3",
+          "100 sq. in.",
+          "£ 100 sq. in. = D-H-180 > 100 sq. in. = D-H-W-240",
+          "Not Permitted",
+          "4",
+          "Not Permitted",
+          "W-240"
+        ],
+        [
+          "3",
+          "3 a",
+          "100 sq. in.",
+          "£ 100 sq. in. = D-H-180 > 100 sq. in. = D-H-W-180",
+          "Not Permitted",
+          "3",
+          "Not Permitted",
+          "W-180"
+        ],
+        [
+          "Fire barriers having a required fire-resistance rating of 1 hour: Enclosures for shafts, exit access stairways, exit access ramps, interior exit stairways and interior exit ramps; and exit passageway walls",
+          "1",
+          "1",
+          "100 sq. in. c",
+          "£ 100 sq. in. = D-H-60 > 100 sq. in. = D-H-T-W-60",
+          "Not Permitted",
+          "1",
+          "Not Permitted",
+          "W-60"
+        ],
+        [
+          "Other fire barriers; and public corridor walls",
+          "1",
+          "3/4",
+          "Maximum size tested",
+          "D-H",
+          "Fire protection",
+          "D-H"
+        ],
+        [
+          "3/4"
+        ],
+        [
+          "Fire partitions: Interior corridor walls",
+          "1",
+          "3/4",
+          "Maximum size tested",
+          "D-20",
+          "3/4 b",
+          "D-H-OH-45"
+        ],
+        [
+          "Other fire partitions",
+          "1",
+          "3/4",
+          "Maximum size tested",
+          "D-H-45",
+          "3/4",
+          "D-H-45"
+        ],
+        [
+          "Exterior walls",
+          "3",
+          "1 1/2",
+          "100 sq. in. b",
+          "£ 100 sq. in. = D-H-90 > 100 sq. in = D-H-W-90",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "1 1/2",
+          "100 sq. in. b",
+          "£ 100 sq. in. = D-H-90 > 100 sq. in.= D-H-W-90",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "3/4",
+          "Maximum size tested",
+          "D-H-45",
+          "Fire protection",
+          "D-H-45"
+        ],
+        [
+          "3/4"
+        ],
+        [
+          "Smoke barriers",
+          "1",
+          "1/3",
+          "Maximum size tested",
+          "D-20",
+          "Fire protection",
+          "D-H-OH-45"
+        ],
+        [
+          "3/4"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 square inch = 645.2 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Two doors, each with a fire protection rating of 1 1/2 hours, installed on opposite sides of the same opening in a fire wall, shall be deemed equivalent in fire protection rating to one 3-hour fire door."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Fire-resistance-rated glazing tested to ASTM E 119 in accordance with Section 716.2 shall be permitted, in the maximum size tested."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Except where the building is equipped throughout with an automatic sprinkler and the fire-rated glazing meets the criteria established in Section 716.5.5."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Under the column heading \"Fire-rated glazing marking door vision panel\", W refers to the fire-resistance rating of the glazing, not the frame."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "See Section 716.5.8.1.2.1."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-169749",
+    "sequence": 91301,
+    "version": "1254"
+  }
+}

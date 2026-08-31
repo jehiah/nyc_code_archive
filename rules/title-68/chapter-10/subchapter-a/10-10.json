@@ -1,0 +1,92 @@
+{
+  "id": "rules/68/10-10",
+  "code": "rules",
+  "cite": "10-10",
+  "citation": "68 RCNY § 10-10",
+  "file": "title-68/chapter-10/subchapter-a/10-10.json",
+  "heading": "Moves.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "City Fighting Homelessness and Eviction Prevention Supplement (CityFHEPS)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "A",
+      "heading": "CityFHEPS – Tenant-Based Rental Assistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A household participating in the CityFHEPS Program under this subchapter may not move to a new residence and maintain eligibility for the CityFHEPS Program except with the approval of the Commissioner. The household must obtain such approval prior to moving to a new residence, provided that the Commissioner may consider a request for approval made after the move if a household is unable to obtain such approval prior to the move due to circumstances beyond the household's control."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The Commissioner shall grant approval for a move if the household is moving from a room to an apartment, unless the household is breaking a lease for the room, in which case the household must establish either good cause for the move or that the landlord is willing to release the program participant from the lease. In all other situations, the Commissioner shall grant approval for a move from one residence to another residence only upon a showing by the household that there is good cause for the move. If the requested move is to a residence with a higher rent than the rent for the current residence, approval will also be subject to the availability of funding."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If the Commissioner has approved a move to a new CityFHEPS unit, the Commissioner shall recalculate the monthly CityFHEPS rental assistance payment amount, and that amount shall not change for one year from the effective date of the rental agreement for the new CityFHEPS unit, except as provided in 68 RCNY § 10-09. If the effective date of the rental agreement for the new CityFHEPS unit is not more than ten months after the start of the household's current year of participation in the program, then the household's current year in the CityFHEPS Program shall begin anew on the effective date of such rental agreement. If the effective date of the rental agreement for the new residence is more than ten months after the start of the household's current year in the program and the household is eligible for renewal in the CityFHEPS Program, then the household's renewal period shall begin on the effective date of such rental agreement."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-11-28",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-09-28",
+        "effective": "2018-10-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-28",
+        "effective": "2021-11-28"
+      }
+    ],
+    "note": "(Added City Record 9/28/2018, eff. 10/28/2018; amended City Record 10/28/2021, eff. 11/28/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-09"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-110020.xml",
+    "record_id": "0-0-0-110033",
+    "sequence": 114200,
+    "version": "1190"
+  }
+}

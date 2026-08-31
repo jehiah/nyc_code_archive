@@ -1,0 +1,91 @@
+{
+  "id": "rules/52/7-05",
+  "code": "rules",
+  "cite": "7-05",
+  "citation": "52 RCNY § 7-05",
+  "file": "title-52/chapter-7/7-05.json",
+  "heading": "Small Primaries.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "52",
+      "heading": "Campaign Finance Board*"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Pre-Election Public Funds Payments"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A candidate on the ballot in one or more primary election(s) in which the number of persons eligible to vote for party nominees in each such election totals fewer than 1,000 shall not receive public funds in excess of $5,000 for qualified campaign expenditures in such election or elections; provided, however, that the foregoing limitation shall not apply to such candidate if the candidate is opposed in a primary election by (i) a participant who is not subject to such limitation or (ii) a non-participant who has spent or contracted or become obligated to spend in excess of $10,000 for such primary election. The Board shall determine whether a non-participant has exceeded such $10,000 level pursuant to § 3-705 (6) of the Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For the purposes of subdivision (a), the number of persons eligible to vote for party nominees in a primary election shall be as determined by the Board of Elections for the calendar year of the primary election pursuant to § 5-604 of the New York State Election Law. If such determination for any primary election is not available from the Board of Elections as of the day before the due date for filing a Certification pursuant to § 3-703(1)(c) of the Code, the most recent determination by the Board of Elections of the persons eligible to vote for party nominees for the office for which such primary election is held shall be relied upon."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Public funds exceeding $5,000. If a candidate in a small primary receives public funds payments aggregating in excess of $5,000 for the covered election, the candidate must return the excess funds to the Board; provided, however, that the candidate may use the excess funds for a different election (other than a special election to fill a vacancy) held later in the same calendar year in which the candidate seeks election for the same office, unless the candidate is seeking election exclusively as a write-in candidate in such later election. The amount of any excess funds used for a later election will be deducted from the total amount of public funds the candidate is eligible to receive for that election."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-06-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-16",
+        "effective": "2019-09-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-05-22",
+        "effective": "2020-06-21"
+      }
+    ],
+    "note": "(Added City Record 8/16/2019, eff. 9/15/2019; amended City Record 5/22/2020, eff. 6/21/2020)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "3-705"
+    },
+    {
+      "code": "administrative code",
+      "cite": "3-703"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-122245.xml",
+    "record_id": "0-0-0-122280",
+    "sequence": 101720,
+    "version": "1567"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "charter/1405",
+  "code": "charter",
+  "cite": "1405",
+  "citation": "New York City Charter § 1405",
+  "file": "chapter-57/1405.json",
+  "heading": "Borough commissioners.",
+  "path": [
+    {
+      "level": "title",
+      "heading": "NEW YORK CITY CHARTER"
+    },
+    {
+      "level": "chapter",
+      "designator": "57",
+      "heading": "Department of Environmental Protection"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For each borough, the commissioner of environmental protection shall assign a borough commissioner, who shall:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Inform the commissioner of environmental protection regarding programs, personnel, and facilities within the borough to which such borough commissioner is assigned; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Consult when appropriate with the relevant borough president, other borough commissioners of the department and community boards."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Nothing in this section shall prohibit the commissioner of environmental protection from assigning as borough commissioner under this section an employee who is also assigned to a position in the department pursuant to subdivision f of section 2704 or subdivision a of section 2706."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2022,
+      "number": 23,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-04-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2022,
+          "number": 23,
+          "state": false
+        },
+        "date": "2022-01-09",
+        "effective": "2022-04-09"
+      }
+    ],
+    "note": "(L.L. 2022/023, 1/9/2022, eff. 4/9/2022)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "2704"
+    },
+    {
+      "code": "charter",
+      "cite": "2706"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-7792.xml",
+    "record_id": "0-0-0-6545",
+    "sequence": 5578,
+    "version": "655"
+  }
+}

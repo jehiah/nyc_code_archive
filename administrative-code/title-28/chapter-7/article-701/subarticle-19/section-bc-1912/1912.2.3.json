@@ -1,0 +1,70 @@
+{
+  "id": "administrative-code/1912.2.3",
+  "code": "administrative code",
+  "cite": "1912.2.3",
+  "citation": "NYC Admin. Code § 1912.2.3",
+  "file": "title-28/chapter-7/article-701/subarticle-19/section-bc-1912/1912.2.3.json",
+  "heading": "Horizontal ties.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "19",
+      "heading": "Concrete"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1912",
+      "heading": "Structural Integrity Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "At each column, beam reinforcement or slab bottom reinforcement shall be provided at each level that can develop a tension force equal to the maximum of Item 1 or 2:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Three times the load entering the column at that level, using a load combination of 1.0 x DL (self weight of structure only)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "One and a half times the load entering the column at that level using the load combinations of (1.2 DL 1.6 LL) or 1.4 DL."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "For transfer elements only, in lieu of Item 1 or 2 the horizontal reinforcement shall be anchored at all supports."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-180669",
+    "sequence": 102399,
+    "version": "1254"
+  }
+}

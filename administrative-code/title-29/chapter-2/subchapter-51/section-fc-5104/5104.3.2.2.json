@@ -1,0 +1,92 @@
+{
+  "id": "administrative-code/5104.3.2.2",
+  "code": "administrative code",
+  "cite": "5104.3.2.2",
+  "citation": "NYC Admin. Code § 5104.3.2.2",
+  "file": "title-29/chapter-2/subchapter-51/section-fc-5104/5104.3.2.2.json",
+  "heading": "Aisles.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "51",
+      "heading": "Aerosols"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5104",
+      "heading": "Indoor Storage of Aerosol Products"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The minimum aisle requirements for segregated storage in general purpose warehouses shall be in accordance with FC Table 5104.3.2.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5104.3.2.2 Segregated Storage Aisle Widths and Distance to Aisles in General Purpose Warehouses"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Storage Condition",
+          "Minimum Aisle Width (feet)",
+          "Maximum Distance from Storage to Aisle (feet)"
+        ],
+        [
+          "Solid pile or palletized a",
+          "4 feet between piles",
+          "25"
+        ],
+        [
+          "Racks with ESFR sprinklers a",
+          "4 feet between racks and adjacent Level 2 and 3 aerosol product storage",
+          "25"
+        ],
+        [
+          "Racks without ESFR sprinklers a",
+          "8 feet between racks and adjacent Level 2 and 3 aerosol product storage",
+          "25"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Sprinklers shall comply with the requirements of NFPA 30B."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-149445",
+    "sequence": 139056,
+    "version": "1184"
+  }
+}

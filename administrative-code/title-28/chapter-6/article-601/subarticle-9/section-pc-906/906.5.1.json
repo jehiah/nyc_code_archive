@@ -1,0 +1,210 @@
+{
+  "id": "administrative-code/906.5.1",
+  "code": "administrative code",
+  "cite": "906.5.1",
+  "citation": "NYC Admin. Code § 906.5.1",
+  "file": "title-28/chapter-6/article-601/subarticle-9/section-pc-906/906.5.1.json",
+  "heading": "Sewage pumps and sewage ejectors other than pneumatic.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "9",
+      "heading": "Vents"
+    },
+    {
+      "level": "section",
+      "designator": "PC 906",
+      "heading": "Vent Pipe Sizing"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Drainage piping below sewer level shall be vented in the same manner as that of a gravity system. Building sump vent sizes for sumps with sewage pumps or sewage ejectors, other than pneumatic, shall be determined in accordance with Table 906.5.1 . Where a building sump vent connects to a sanitary vent system, the sanitary branch vent shall be at least 3 inches (76 mm) in diameter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 906.5.1 Size and Length of Sump Vents"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Discharge Capacity of Pump (gpm)",
+          "Maximum Developed Length of Vent (feet) a"
+        ],
+        [
+          "Diameter of vent (inches)"
+        ],
+        [
+          "1 1/4",
+          "1 1/2",
+          "2",
+          "2 1/2",
+          "3",
+          "4"
+        ],
+        [
+          "10",
+          "No limit b",
+          "No limit",
+          "No limit",
+          "No limit",
+          "No limit",
+          "No limit"
+        ],
+        [
+          "20",
+          "270",
+          "No limit",
+          "No limit",
+          "No limit",
+          "No limit",
+          "No limit"
+        ],
+        [
+          "40",
+          "72",
+          "160",
+          "No limit",
+          "No limit",
+          "No limit",
+          "No limit"
+        ],
+        [
+          "60",
+          "31",
+          "75",
+          "270",
+          "No limit",
+          "No limit",
+          "No limit"
+        ],
+        [
+          "80",
+          "16",
+          "41",
+          "150",
+          "380",
+          "No limit",
+          "No limit"
+        ],
+        [
+          "100",
+          "10 c",
+          "25",
+          "97",
+          "250",
+          "No limit",
+          "No limit"
+        ],
+        [
+          "150",
+          "Not permitted",
+          "10 c",
+          "44",
+          "110",
+          "370",
+          "No limit"
+        ],
+        [
+          "200",
+          "Not permitted",
+          "Not permitted",
+          "20",
+          "60",
+          "210",
+          "No limit"
+        ],
+        [
+          "250",
+          "Not permitted",
+          "Not permitted",
+          "10",
+          "36",
+          "132",
+          "No limit"
+        ],
+        [
+          "300",
+          "Not permitted",
+          "Not permitted",
+          "10 c",
+          "22",
+          "88",
+          "380"
+        ],
+        [
+          "400",
+          "Not permitted",
+          "Not permitted",
+          "Not permitted",
+          "10 c",
+          "44",
+          "210"
+        ],
+        [
+          "500",
+          "Not permitted",
+          "Not permitted",
+          "Not permitted",
+          "Not permitted",
+          "24",
+          "130"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm, 1 gallon per minute = 3.785 L/m."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Developed length plus an appropriate allowance for entrance losses and friction due to fittings, changes in direction and diameter. Suggested allowances shall be obtained from NBS Monograph 31 or other approved sources. An allowance of 50 percent of the developed length shall be assumed if a more precise value is not available."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Actual values greater than 500 feet."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Less than 10 feet."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-163084",
+    "sequence": 84551,
+    "version": "1254"
+  }
+}

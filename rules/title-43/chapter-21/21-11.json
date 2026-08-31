@@ -1,0 +1,73 @@
+{
+  "id": "rules/43/21-11",
+  "code": "rules",
+  "cite": "21-11",
+  "citation": "43 RCNY § 21-11",
+  "file": "title-43/chapter-21/21-11.json",
+  "heading": "Privacy and security of information.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "43",
+      "heading": "Mayor"
+    },
+    {
+      "level": "chapter",
+      "designator": "21",
+      "heading": "Required Registration of Short-Term Rentals"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Unless otherwise required by federal, state, or local law, information provided pursuant to this chapter will be kept confidential by the administering agency, and shall be used or disclosed by the administering agency and the personnel of agencies assigned to such administering agency solely for purposes related to the enforcement of laws relating to short-term rentals. Nothing in this section shall prohibit the administering agency from describing the information in aggregated or deanonymized form."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Identifying information, as defined in § 23-1201 of the Administrative Code, will be collected, retained, and disclosed by the administering agency in compliance with this chapter and with the requirements and approvals by Chapter 12 of Title 23 of the Administrative Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The administering agency will protect the privacy and security of identifying information by implementing appropriate physical, technical and administrative safeguards, in accordance with the city's information technology security standards and requirements relating to the use, transfer and storage of confidential data."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-03",
+        "effective": "2023-03-05"
+      }
+    ],
+    "note": "(Added City Record 2/3/2023, eff. 3/5/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "23-1201"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-136068.xml",
+    "record_id": "0-0-0-136414",
+    "sequence": 97030,
+    "version": "2357"
+  }
+}

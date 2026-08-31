@@ -1,0 +1,167 @@
+{
+  "id": "rules/35/66-22",
+  "code": "rules",
+  "cite": "66-22",
+  "citation": "35 RCNY § 66-22",
+  "file": "title-35/chapter-66/66-22.json",
+  "heading": "Business Requirements – Cooperation with the Commission.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "66",
+      "heading": "Licensing and Rules for Technology System Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Technology System Provider must make commercially reasonable efforts, as described in this section, to cooperate with the Commission, its designees and any contractor(s) of the Commission, including the Accessible Taxi Dispatcher as defined in section 35 RCNY § 51-03:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "in the development and support of any application(s) developed by the Commission or the Commission's designees, where such applications are developed specifically for the purpose of interoperating with the Technology System (including but not limited to smartphone applications); and"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-22(a)",
+          "Penalty: $5,000 and suspension until compliance",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The Technology System Provider must provide a data connection for TLC's Accessible Dispatch Program. The data connection will, at a minimum, provide the following functionality in the manner specified by the Accessible Taxi Dispatcher:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Automatically indicate the log on/off status of the Vehicle to the contractor's systems;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Automatically switch to the appropriate log on/off status in response to the Driver's use of the contractor's system;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Driver must be within 0.35 of a mile in order to indicate that the vehicle is at the pickup location;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Notify the Driver of a Dispatch using the Technology System's driver interface in a manner that identifies such dispatch as coming from the Accessible Taxi Dispatcher; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Transmit all Trip Data to the Accessible Taxi Dispatcher's system as it is collected."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-22(b)",
+          "Penalty: $5,000 and suspension until compliance",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The Technology System Provider may only charge the Accessible Taxi Dispatcher for the costs of labor, equipment, data, data connections, or any other expense resulting from the data connection to the Accessible Dispatch Program. All expenses charged to the Accessible Taxi Dispatcher must be clearly documented."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-22(c)",
+          "Penalty: Suspension until compliance",
+          "Appearance REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-04",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-19",
+        "effective": "2019-09-18"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-02",
+        "effective": "2023-03-04"
+      }
+    ],
+    "note": "(Added City Record 5/17/2018, eff. 6/16/2018; amended City Record 8/19/2019, eff. 9/18/2019; amended City Record 2/2/2023, eff. 3/4/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "51-03"
+    },
+    {
+      "code": "rules",
+      "cite": "66-22"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-106509.xml",
+    "record_id": "0-0-0-106853",
+    "sequence": 85313,
+    "version": "848"
+  }
+}

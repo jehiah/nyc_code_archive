@@ -1,0 +1,379 @@
+{
+  "id": "rules/1/4000-01",
+  "code": "rules",
+  "cite": "4000-01",
+  "citation": "1 RCNY § 4000-01",
+  "file": "title-1/chapter-4000/4000-01.json",
+  "heading": "Electrical Work Review.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "4000",
+      "heading": "Electrical Code"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Electrical work review. Electrical work review is required in the following circumstances:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Electrical installations. Electrical Plan review (EPR) is required in accordance with Section 110.2(B) of the New York city electrical code (“Electrical Code”)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "A new installation of equipment totaling 1000 KVA or higher;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Any change in an installation with a rating of 1000 KVA or higher, up to and including the second level overcurrent protection, unless it was fully described and approved as “future” on the original approved plan."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Any addition to an existing installation which would bring the total to 1000 KVA or higher."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "A new installation or revised installation above 600 volts, irrespective of KVA rating."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "The addition of any equipment in a room, which would affect clearances around the equipment of a 1000 KVA installation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Electrical equipment. Electrical equipment review is required for electrical equipment not specifically addressed in the Electrical Code Technical Standards and any other electrical equipment not bearing the label of approval of an electrical testing laboratory acceptable to the Commissioner."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Filing requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "EPR. Filings for installations referenced in paragraph (1) of subdivision (a) of this rule must comply with the following:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Submission of all required documents, including all drawings, must be made in a manner prescribed by the Department, including electronically, by a New York State Licensed and Registered Professional Engineer or a New York State Licensed and Registered Architect."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "A filing fee of $650.00 must be paid for each submission."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "All submissions must include a one-line diagram, a plan view, and, if required, an equipment room layout and be in accordance with the following requirements:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "- One line diagram"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "- Plan view / service equipment room layout"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "- Submissions must be in accordance with, and include, the following requirements:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "All drawings must be clear, legible, and use standard notations."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Installations that are not all new must clearly mark what is new and what is existing. In addition, all new work must be encircled by a ‘bubble' or ‘cloud' on the drawings."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "For residential installations, the calculations justifying a de-rating of the neutral must be submitted."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "The plan view must be drawn to scale, showing the point of service entrance into the building. If the building sets back from the property line, the underground service feeder must be shown, including wire and raceway sizes."
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "The arrangement of service equipment and its proximity to the point of service entrance must be shown, including the manner in which service will be extended to the service equipment. If the switchboard is free standing, the clearance around the switchboard must be shown."
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "The location of the main switchboard and/or distribution panels in relation to the service equipment must be shown."
+    },
+    {
+      "level": "item",
+      "designator": "G",
+      "text": "The location of the electric service room with respect to the surrounding areas must be shown."
+    },
+    {
+      "level": "item",
+      "designator": "H",
+      "text": "The means of egress from the switchboard room and where it leads to must be shown. The legal exit(s) to which egress door(s) lead must also be shown."
+    },
+    {
+      "level": "item",
+      "designator": "I",
+      "text": "When there is more than one service location within a building, drawings must contain a notation indicating that signs are posted at the entrance door of each switchboard room showing the location of all the other switchboard rooms. The location and wording of the signs must be specified."
+    },
+    {
+      "level": "item",
+      "designator": "J",
+      "text": "If the existing service equipment and/or point of service entrance is to be discontinued, the drawings must so state."
+    },
+    {
+      "level": "item",
+      "designator": "K",
+      "text": "If existing service equipment is to remain in conjunction with new service equipment and is to be supplied by the same service entrance, the drawing must indicate the make and size of the existing service equipment, and the type and size of the fuses and/or circuit breakers in the existing equipment."
+    },
+    {
+      "level": "item",
+      "designator": "L",
+      "text": "The drawing must show grouping of service equipment at the point of service entrance."
+    },
+    {
+      "level": "item",
+      "designator": "M",
+      "text": "The drawing must show a method of cooling, with or without fresh air circulation, to prevent temperature rise in the room, when the service equipment totals 2000 KVA or larger (this may be in the form of a note on the drawing)."
+    },
+    {
+      "level": "item",
+      "designator": "N",
+      "text": "The drawing must show the available short circuit current at the point of service entrance and at the point of change in the interrupting rating of the overcurrent protection. Where used, series ratings must be indicated."
+    },
+    {
+      "level": "item",
+      "designator": "O",
+      "text": "A statement confirming that all fuses and/or circuit breakers have been coordinated for selective short circuit overcurrent protection must be on the drawing."
+    },
+    {
+      "level": "item",
+      "designator": "P",
+      "text": "A one-line diagram must be submitted indicating the service equipment and the distribution equipment up to and including the second level overcurrent protection, showing all overcurrent devices and electrical equipment with their ampere rating, make and type, interrupting current ratings and wire sizes. Frame and trip sizes for circuit breakers must be indicated."
+    },
+    {
+      "level": "item",
+      "designator": "Q",
+      "text": "Drawings must indicate that transformers are properly grounded. Service and distribution equipment proposed for future installation must be marked on the drawings as \"future.\""
+    },
+    {
+      "level": "item",
+      "designator": "R",
+      "text": "All voltages must be clearly shown on the drawings, which must include voltages pertaining to all of the equipment overcurrent protection up to and including the second level protection."
+    },
+    {
+      "level": "item",
+      "designator": "S",
+      "text": "When a generator (or other non-utility source) is part of a 1,000 KVA or greater submission and the generator itself is rated below 1,000 KVA, a one line diagram must be submitted showing how the generator is connected to the normal service. The drawings must include the grounding of the generator frame and neutral bonding if needed (four pole transfer device). If the generator is rated 1,000 KVA or larger, a room layout must be submitted along with a one line diagram."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "A selective coordination report prepared by a professional engineer must be filed with the Department prior to electrical inspection. Such engineer may be different from the applicant. The report must show selective coordination was achieved, including but not limited to time-current curves (TCCs) and short circuit calculations. A summary of findings must also be included to ensure compliance with applicable codes and standards."
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "Where installation of equipment differs from the original approved drawings, amended drawings showing the as-built condition must be filed with the Department prior to electrical inspection."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "vi",
+      "text": "The submission of any other documentation requested by the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Special permission. Special permission may be granted in accordance with § 28-103.3 of the Administrative Code and § 90.4 of the Electrical Code. Request for special permission must be made electronically and comply with the following:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Demonstrate practical difficulty and provide supporting documentation."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Include proposed equally safe alternative methods."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Include the appropriate filing fee as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "For requests made under the 2011 Electrical code, a filing fee of $350.00 must be paid for each submission made where a violation was issued for failure to comply with the Electrical Code."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "For requests made under the 2025 Electrical Code, a filing fee must be paid as specified for a variation of the Construction Codes in 1 RCNY § 101-03."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Office of Technical Certification and Research (\"OTCR\") review. Filings for OTCR review of electrical equipment not otherwise approved for use by the Electrical Code must comply with the following:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "The submission, including a cover letter, notarized application and payment, must be filed with OTCR or electronically, as the Commissioner may require."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "A filing fee of $600.00 must be paid for each submission."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Payment must be made\" in a form and manner as provided by the Commissioner."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "The submission must contain the following:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "A cover letter indicating the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Type/model numbers of material/equipment being submitted for approval."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Items included in support of the submittal."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Explanatory information/comments, if applicable."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "A completed and notarized application for review."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Two (2) brochures, or catalog data sheets, and a set of unmounted photographs or photographs."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "A complete test report that includes a conclusion sheet from a laboratory acceptable to the Commissioner."
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "Equipment samples only when requested by OTCR."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Additionally, a field evaluation may be performed whenever the Electrical Code or the rules of the department require electrical equipment be listed or labeled and the electrical equipment is not so listed or labeled."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Compliance with the New York City Energy Conservation Code. All electrical submissions must comply with the requirements of the Energy Conservation Code where applicable."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Amendments. Any amendment made to plan reviews that were filed under the Electrical Advisory Board (EAB), including Post Approval Amendment (PAAs), must be refiled in accordance with the requirements of this rule."
+    }
+  ],
+  "notes": [
+    "* Editor's note: Formerly 1 RCNY § 34-05."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-12-21",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-06-11",
+        "effective": "2019-07-11"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-11-21",
+        "effective": "2025-12-21"
+      }
+    ],
+    "note": "(Amended and renumbered* City Record 6/11/2019, eff. 7/11/2019; amended City Record 11/21/2025, eff. 12/21/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-103.3"
+    },
+    {
+      "code": "rules",
+      "cite": "101-03"
+    },
+    {
+      "code": "rules",
+      "cite": "34-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-148902.xml",
+    "record_id": "0-0-0-119602",
+    "sequence": 7847,
+    "version": "1937"
+  }
+}

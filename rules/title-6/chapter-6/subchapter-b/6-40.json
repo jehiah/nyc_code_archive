@@ -1,0 +1,192 @@
+{
+  "id": "rules/6/6-40",
+  "code": "rules",
+  "cite": "6-40",
+  "citation": "6 RCNY § 6-40",
+  "file": "title-6/chapter-6/subchapter-b/6-40.json",
+  "heading": "Etching Acid Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All citations are to Title 20 of the Administrative Code of the City of New York or Title 6 of the Rules of the City of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified, the penalties set forth for each section of law or rule shall also apply to all subdivisions, paragraphs, subparagraphs, clauses, items, or any other provision contained therein. Each subdivision, paragraph, subparagraph, clause, item, or other provision charged in the Notice of Violation shall constitute a separate violation of the law or rule."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified by law, a second or third or subsequent violation means a violation by the same respondent, whether by pleading guilty, being found guilty in a decision, or entering into a settlement agreement for violating the same provision of law or rule, within one year of the prior violation(s)."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Citation",
+          "Violation Description",
+          "First Violation",
+          "First Default",
+          "Second Violation",
+          "Second Default",
+          "Third and Subsequent Violation",
+          "Third and Subsequent Default"
+        ],
+        [
+          "Admin. Code § 20-612",
+          "Failure to meet the requirement(s) for the sale of etching acid.",
+          "$185",
+          "$250",
+          "$225",
+          "$250",
+          "$250",
+          "$250"
+        ],
+        [
+          "Admin. Code § 20-613",
+          "Failure to meet the requirement(s) of posting notice.",
+          "$185",
+          "$250",
+          "$225",
+          "$250",
+          "$250",
+          "$250"
+        ],
+        [
+          "Admin. Code § 20-614",
+          "Failure to meet recordkeeping requirement(s)",
+          "$185",
+          "$250",
+          "$225",
+          "$250",
+          "$250",
+          "$250"
+        ],
+        [
+          ""
+        ],
+        [
+          "6 RCNY § 4-100",
+          "Failure to meet the requirement(s) of valid photo identification.",
+          "$185",
+          "$250",
+          "$225",
+          "$250",
+          "$250",
+          "$250"
+        ],
+        [
+          "6 RCNY § 4-101",
+          "Failure to meet the requirement(s) of maintaining purchasing records.",
+          "$185",
+          "$250",
+          "$225",
+          "$250",
+          "$250",
+          "$250"
+        ],
+        [
+          "6 RCNY § 4-102",
+          "Failure to meet the requirement(s) of posting notice.",
+          "$185",
+          "$250",
+          "$225",
+          "$250",
+          "$250",
+          "$250"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-05-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-08-22",
+        "effective": "2016-08-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-04-21",
+        "effective": "2020-05-21"
+      }
+    ],
+    "note": "(Added City Record 8/22/2016, eff. 8/22/2016; amended City Record 4/21/2020, eff. 5/21/2020)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-612"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-613"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-614"
+    },
+    {
+      "code": "rules",
+      "cite": "4-100"
+    },
+    {
+      "code": "rules",
+      "cite": "4-101"
+    },
+    {
+      "code": "rules",
+      "cite": "4-102"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-98096",
+    "sequence": 23308,
+    "version": "149"
+  }
+}

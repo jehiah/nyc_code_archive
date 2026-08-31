@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/1617.6",
+  "code": "administrative code",
+  "cite": "1617.6",
+  "citation": "NYC Admin. Code § 1617.6",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1617/1617.6.json",
+  "heading": "The specific local resistance method.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1617",
+      "heading": "Structural Integrity – Key Element Analysis"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where the specific local resistance method is used key elements shall be designed using specific local loads as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Each compression element shall be designed for a concentrated load equal to 2 percent of its axial load but not less than 15 kips, applied at midspan in any direction, perpendicular to its longitudinal axis. This load shall be applied in combination with the full dead load and 50 percent of the live load in the compression element."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Each bending element shall be designed for the combination of the principal acting moments plus an additional moment, equal to 10 percent of the principal acting moment applied in the perpendicular plane."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Connections of each tension element shall be designed to develop the smaller of the ultimate tension capacity of the member or three times the force in the member."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "All structural elements shall be designed for a reversal of load. The reversed load shall be equal to 10 percent of the design load used in sizing the member."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177981",
+    "sequence": 99640,
+    "version": "1254"
+  }
+}

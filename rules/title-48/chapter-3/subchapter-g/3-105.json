@@ -1,0 +1,100 @@
+{
+  "id": "rules/48/3-105",
+  "code": "rules",
+  "cite": "3-105",
+  "citation": "48 RCNY § 3-105",
+  "file": "title-48/chapter-3/subchapter-g/3-105.json",
+  "heading": "Environmental Conservation Law Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "48",
+      "heading": "Office of Administrative Trials and Hearings (OATH)"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Rules of Practice Applicable to Proceedings Brought Before the Environmental Control Board Pursuant to Section 1049-a of the New York City Charter and Provisions of the New York City Administrative Code or New York State Law"
+    },
+    {
+      "level": "subchapter",
+      "designator": "G",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Section/Rule",
+          "Description",
+          "Penalty",
+          "Default"
+        ],
+        [
+          "NYS Env. Cons. Law 27-1701(3)",
+          "Improper storage of lead acid battery",
+          "$50",
+          "$50"
+        ],
+        [
+          "NYS Env. Cons. Law 27-1701(4)",
+          "Failure to collect/accept returned lead acid battery",
+          "$250",
+          "$500"
+        ],
+        [
+          "NYS Env. Cons. Law 27-1701(5)",
+          "Failure to refund deposit for lead acid battery",
+          "$50",
+          "$50"
+        ],
+        [
+          "NYS Env. Cons. Law 27-1701(5)",
+          "Failure to inform consumer of refund policy",
+          "$50",
+          "$50"
+        ],
+        [
+          "NYS Env. Cons. Law 27-1701(6)",
+          "Failure to post sign regarding lead acid battery recycling",
+          "$50",
+          "$50"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-11-14",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-15",
+        "effective": "2021-11-14"
+      }
+    ],
+    "note": "(Amended City Record 10/15/2021, eff. 11/14/2021)"
+  },
+  "source": {
+    "file": "0-0-0-83579.xml",
+    "record_id": "0-0-0-83735",
+    "sequence": 99199,
+    "version": "1396"
+  }
+}

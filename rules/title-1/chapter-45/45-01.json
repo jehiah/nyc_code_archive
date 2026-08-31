@@ -1,0 +1,48 @@
+{
+  "id": "rules/1/45-01",
+  "code": "rules",
+  "cite": "45-01",
+  "citation": "1 RCNY § 45-01",
+  "file": "title-1/chapter-45/45-01.json",
+  "heading": "Microfilming of Application Folders and Associated Documentation for Temporary and Final Certificates of Occupancy and Letters of Completion. [Repealed]",
+  "status": "repealed",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "45",
+      "heading": "Building Permit Application Procedures"
+    }
+  ],
+  "blocks": [],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": true,
+    "effective": "2022-12-07",
+    "events": [
+      {
+        "action": "repealed",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-11-07",
+        "effective": "2022-12-07"
+      }
+    ],
+    "note": "(Repealed City Record 11/7/2022, eff. 12/7/2022)"
+  },
+  "source": {
+    "file": "0-0-0-1918.xml",
+    "record_id": "0-0-0-1919",
+    "sequence": 1269,
+    "version": "2326"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "administrative-code/1103.2",
+  "code": "administrative code",
+  "cite": "1103.2",
+  "citation": "NYC Admin. Code § 1103.2",
+  "file": "title-28/chapter-8/article-801/subarticle-11/section-mc-1103/1103.2.json",
+  "heading": "Occupancy classification.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "11",
+      "heading": "Refrigeration"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1103",
+      "heading": "Refrigeration System Classification"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Locations of refrigerating systems are described by occupancy classifications that consider the ability of people to respond to potential exposure to refrigerants. Where equipment or appliances, other than piping, are located outside a building and within 20 feet (6096 mm) of any building opening, such equipment or appliances shall be governed by the occupancy classification of the building. Occupancy classifications of buildings shall be in accordance with the building classifications in the New York City Building Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Institutional occupancy shall include Occupancy Groups I-1, I-2, I-3 and I-4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Public assembly occupancy shall include Occupancy Groups A-1, A-2, A-3, A-4, A-5 and E."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Residential occupancy shall include Occupancy Groups R-1, R-2 and R-3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Commercial occupancy shall include Occupancy Groups M and B, except Occupancy Group M with retail stores having an occupant load of more than 100 persons on any floor other than street level."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Large mercantile occupancy shall include Occupancy Group M with retail stores having an occupant load of more than 100 persons on any floor other than street level."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Industrial occupancy shall include Occupancy Groups F-1, F-2, H-1, H-2, H-3, H-4, H-5, S-1 and S-2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Mixed occupancy occurs where two or more occupancies are located within the same building. Where each occupancy is isolated from the rest of the building by tight walls, floors and ceilings and by self-closing doors, the requirements for each occupancy shall apply to its portion of the building. Where the various occupancies are not so isolated, the occupancy having the most stringent requirements shall be the governing occupancy."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-224668",
+    "sequence": 117853,
+    "version": "1857"
+  }
+}

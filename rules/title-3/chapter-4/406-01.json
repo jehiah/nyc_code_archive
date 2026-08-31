@@ -1,0 +1,113 @@
+{
+  "id": "rules/3/406-01",
+  "code": "rules",
+  "cite": "406-01",
+  "citation": "3 RCNY § 406-01",
+  "file": "title-3/chapter-4/406-01.json",
+  "heading": "Residential Buildings With Non-Sequential or Non-Standard Floor Numbering.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Fire Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "4",
+      "heading": "Emergency Planning and Preparedness"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Scope. This section sets forth standards, requirements and procedures for the identification and documentation of buildings classified in Occupancy Group R-2 that are 125 feet or more in height and have non-sequential or non-standard floor numbering."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "General Provisions. Owners of buildings or parts thereof classified in Occupancy Group R-2 that are 125 feet or more in height and have non-sequential or non-standard floor numbering shall prepare and electronically submit to the Department a building information card complying with the requirements of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Floor Numbering Building Information Card Requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Form and content. The building information card shall be 11\" x 17\" in size, and shall contain a color-coded plot plan and elevation of the building detailing bordering streets, entrances, floor numbers, stairs, elevators, shafts, standpipes, and mechanical equipment room locations, in substantially the form set forth in Appendix B-2 of 3 RCNY § 404-01. The elevation diagram depicting the building shall be clearly marked with the designated floor number or letter for each floor above and below grade level. The building information card shall include in the bottom right hand portion of the card a statement indicating the non-sequential or non-standard nature of the floor numbering."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Filing. The building information card shall be filed electronically with the Department in the following manner, or such other manner as may be prescribed by the Department:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The building information card shall be in JPEG or other approved format."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "The building information card shall be uploaded to the Department's website (www.nyc.gov/fdny) or other website designated by the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Time for submission."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The owner of a building for which a certificate of occupancy or temporary certificate of occupancy has been issued by the Department of Buildings prior to July 1, 2009, or which was otherwise occupied before such date, shall file a building information card with the Department by July 1, 2009."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "The owner of a building for which a certificate of occupancy or temporary certificate of occupancy has been issued by the Department of Buildings on or after July 1, 2009, or which is otherwise occupied after such date, shall file a building information card with the Department prior to occupancy of the building."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "repealed": false,
+    "effective": "2023-10-20",
+    "events": [
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-09-20",
+        "effective": "2023-10-20"
+      }
+    ],
+    "note": "(Renumbered and amended City Record 9/20/2023, eff. 10/20/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "404-01"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "www.nyc.gov/fdny"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-9800.xml",
+    "record_id": "0-0-0-140270",
+    "sequence": 13834,
+    "version": "2606"
+  }
+}

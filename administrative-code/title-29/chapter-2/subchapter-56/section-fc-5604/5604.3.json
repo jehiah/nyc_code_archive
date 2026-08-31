@@ -1,0 +1,216 @@
+{
+  "id": "administrative-code/5604.3",
+  "code": "administrative code",
+  "cite": "5604.3",
+  "citation": "NYC Admin. Code § 5604.3",
+  "file": "title-29/chapter-2/subchapter-56/section-fc-5604/5604.3.json",
+  "heading": "Magazines.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "56",
+      "heading": "Explosives, Fireworks and Special Effects"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5604",
+      "heading": "Explosives Storage and Handling"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The storage of explosives in magazines shall comply with the requirements of FC 5604.3.1 through 5604.3.4 and FC Table 5604.3. Explosives shall be stored in magazines constructed, installed, operated and maintained in accordance with the requirements of this section, NFPA 495, NFPA 1124 and, except for portable or mobile magazines not exceeding 120 square feet (11 m 2 ) in area, the construction codes including the Building Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5604.3 Storage Amounts and Magazine Requirements for Explosives Maximum Allowable Quantity per Control Area"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "New UN/DOTn Division",
+          "Old DOTn Class",
+          "ATF/OSHA Class",
+          "Indoor a (pounds)",
+          "Outdoors (pounds)",
+          "Magazine Type Allowed"
+        ],
+        [
+          "Unprotected",
+          "Cabinet",
+          "Sprinklers",
+          "Sprinklers & Cabinet",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        [
+          "1.1",
+          "A",
+          "High",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "X",
+          "X",
+          "X",
+          "—",
+          "—"
+        ],
+        [
+          "1.2",
+          "A",
+          "High",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0",
+          "X",
+          "X",
+          "X",
+          "—",
+          "—"
+        ],
+        [
+          "1.2",
+          "B",
+          "Low",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0",
+          "X",
+          "X",
+          "X",
+          "X",
+          "—"
+        ],
+        [
+          "1.3 b",
+          "B",
+          "Low",
+          "0",
+          "0",
+          "5",
+          "10",
+          "0",
+          "X",
+          "X",
+          "X",
+          "X",
+          "—"
+        ],
+        [
+          "1.4",
+          "B",
+          "Low",
+          "0",
+          "0",
+          "50",
+          "100",
+          "0",
+          "X",
+          "X",
+          "X",
+          "X",
+          "—"
+        ],
+        [
+          "1.5",
+          "C",
+          "Low",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0",
+          "X",
+          "X",
+          "X",
+          "X",
+          "—"
+        ],
+        [
+          "1.5",
+          "Blasing Agent",
+          "Blasing Agent",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0",
+          "X",
+          "X",
+          "X",
+          "X",
+          "X"
+        ],
+        [
+          "1.6",
+          "N/A",
+          "N/A",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0",
+          "X",
+          "X",
+          "X",
+          "X",
+          "X"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 pound = 0.454 kg, 1 pound per gallon = 0.12 kg per liter, 1 ounce = 28.35 g."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A factor of 10 pounds per gallon shall be used for converting pounds (solid) to gallons (liquid) in accordance with FC 5003.1.2."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Black powder shall be stored in a Type 1, 2, 3 or 4 magazine as provided for in FC 5604.3.1."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-150420",
+    "sequence": 140031,
+    "version": "1184"
+  }
+}

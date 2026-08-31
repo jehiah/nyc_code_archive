@@ -1,0 +1,199 @@
+{
+  "id": "administrative-code/2603.12.1",
+  "code": "administrative code",
+  "cite": "2603.12.1",
+  "citation": "NYC Admin. Code § 2603.12.1",
+  "file": "title-28/chapter-7/article-701/subarticle-26/section-bc-2603/2603.12.1.json",
+  "heading": "Direct attachment.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "26",
+      "heading": "Plastic"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2603",
+      "heading": "Foam Plastic Insulation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where cladding is installed directly over foam sheathing without the use of furring, cladding minimum fastening requirements to support the cladding weight shall be as specified in Table 2603.12.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2603.12.1 Cladding Minimum Fastening Requirements for Direct Attachment over Foam Plastic Sheathing to Support Cladding Weight a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Cladding Fastener Through Foam Sheathing Into:",
+          "Cladding Fastener Type and Minimum Size b",
+          "Cladding Fastener Vertical Spacing (inches)",
+          "Maximum Thickness of Foam Sheathing c (inches)"
+        ],
+        [
+          "16 2 o.c. fastener horizontal spacing",
+          "24 2 o.c. fastener horizontal spacing"
+        ],
+        [
+          "Cladding weight",
+          "Cladding weight"
+        ],
+        [
+          "3 psf",
+          "11 psf",
+          "25 psf",
+          "3 psf",
+          "11 psf",
+          "25 psf"
+        ],
+        [
+          "Steel framing (minimum penetration of steel thickness plus 3 threads)",
+          "#8 screw into 33 mil steel or thicker",
+          "6",
+          "3",
+          "3",
+          "1.5",
+          "3",
+          "2",
+          "DR"
+        ],
+        [
+          "8",
+          "3",
+          "2",
+          "0.5",
+          "3",
+          "1.5",
+          "DR"
+        ],
+        [
+          "12",
+          "3",
+          "1.5",
+          "DR",
+          "3",
+          "0.75",
+          "DR"
+        ],
+        [
+          "#10 screw into 33 mil steel",
+          "6",
+          "4",
+          "3",
+          "2",
+          "4",
+          "3",
+          "0.5"
+        ],
+        [
+          "8",
+          "4",
+          "3",
+          "1",
+          "4",
+          "2",
+          "DR"
+        ],
+        [
+          "12",
+          "4",
+          "2",
+          "DR",
+          "3",
+          "1",
+          "DR"
+        ],
+        [
+          "#10 screw into 43 mil steel or thicker",
+          "6",
+          "4",
+          "4",
+          "3",
+          "4",
+          "4",
+          "2"
+        ],
+        [
+          "8",
+          "4",
+          "4",
+          "2",
+          "4",
+          "3",
+          "1.5"
+        ],
+        [
+          "12",
+          "4",
+          "3",
+          "1.5",
+          "4",
+          "3",
+          "DR"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm; 1 pound per square foot (psf) = 0.0479 kPa, 1 pound per square inch = 0.00689 MPa."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "DR = design required; o.c. = on center."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Steel framing shall be minimum 33 ksi steel for 33 mil and 43 mil steel and 50 ksi steel for 54 mil steel or thicker."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Screws shall comply with the requirements of AISI S240."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Foam sheathing shall have a minimum compressive strength of 15 pounds per square inch in accordance with ASTM C 578 or ASTM C 1289."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-183245",
+    "sequence": 105027,
+    "version": "1254"
+  }
+}

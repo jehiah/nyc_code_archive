@@ -1,0 +1,69 @@
+{
+  "id": "administrative-code/700",
+  "code": "administrative code",
+  "cite": "700",
+  "citation": "NYC Admin. Code § 700",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-700/700-9.json",
+  "heading": "32",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "700",
+      "heading": "Emergency Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 700.32 – Revise the first 2 paragraphs in Section 700.32 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "700.32 Coordination of Overcurrent Protective Devices. Overcurrent protective devices shall be coordinated in accordance with (A) or (B). Selective coordination shall be selected by a licensed professional engineer or other qualified person engaged primarily in the design, installation, or maintenance of electrical systems. The selection shall be documented and made available to those authorized to design, install, inspect, maintain, and operate the system."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "New Emergency Systems. Emergency system(s) overcurrent devices shall be selectively coordinated with all supply-side overcurrent protective devices."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Modifications to Previously Approved Emergency Systems. Emergency system(s) overcurrent devices shall have limited level coordination with all supply-side overcurrent protective devices."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception to (A) and (B): Selective coordination shall not be required between 2 overcurrent devices located in series if no loads are connected in parallel with the downstream device."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-232740",
+    "sequence": 124948,
+    "version": "2186"
+  }
+}

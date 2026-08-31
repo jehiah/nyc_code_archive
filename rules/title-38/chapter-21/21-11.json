@@ -1,0 +1,87 @@
+{
+  "id": "rules/38/21-11",
+  "code": "rules",
+  "cite": "21-11",
+  "citation": "38 RCNY § 21-11",
+  "file": "title-38/chapter-21/21-11.json",
+  "heading": "Administrative Inspections.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "38",
+      "heading": "Police Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "21",
+      "heading": "Recordkeeping for Pawnbrokers and Second-Hand Dealers and Related Inspections"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Members of the Police Department must conduct administrative inspections of each pawnbroker and second-hand dealer to ensure compliance with the record-keeping and reporting requirements set forth in the New York City Administrative Code and New York State General Business Law. These inspections must occur regularly, and in no event less often than once per quarter during the calendar year. In conducting these inspections, a member of the Police Department must:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Request to see the last twenty articles purchased or received in pledge by the pawnbroker or second-hand dealer that are still in inventory, which articles must be produced by the pawnbroker or second-hand dealer;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Compare the articles to the description of such articles listed in the Second-Hand Articles Store Log or the electronic record maintained pursuant to 38 RCNY §§ 21-03 and 21-04; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Review the entry for each of these twenty items in the Second-Hand Articles Stores Log or electronic record for completeness, accuracy and legibility."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Pawnbrokers or second-hand dealers, including their employees, refusing to comply with an inspection conducted pursuant to this rule may be subject to civil as well as criminal penalties under the applicable provisions of local or state law."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-09-04",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-08-05",
+        "effective": "2016-09-04"
+      }
+    ],
+    "note": "(Added City Record 8/5/2016, eff. 9/4/2016)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "21-03"
+    },
+    {
+      "code": "rules",
+      "cite": "21-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-78474.xml",
+    "record_id": "0-0-0-98054",
+    "sequence": 90466,
+    "version": "146"
+  }
+}

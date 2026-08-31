@@ -1,0 +1,120 @@
+{
+  "id": "administrative-code/1403.1.1",
+  "code": "administrative code",
+  "cite": "1403.1.1",
+  "citation": "NYC Admin. Code § 1403.1.1",
+  "file": "title-28/chapter-6/article-601/subarticle-14/section-pc-1403/1403.1.1.json",
+  "heading": "Absorption area.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "14",
+      "heading": "Subsurface Landscape Irrigation Systems"
+    },
+    {
+      "level": "section",
+      "designator": "PC 1403",
+      "heading": "Installation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The total absorption area required shall be computed from the estimated daily gray water discharge and the design-loading rate based on the percolation rate for the site. The required absorption area equals the estimated gray water discharge divided by the design-loading rate from Table 1403.1.1 ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1403.1.1 Design Loading Rate"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Percolation Rate (minutes per inch)",
+          "Design Loading Factor (gallons per square foot per day)"
+        ],
+        [
+          "< 1",
+          "Not suitable"
+        ],
+        [
+          "1 - 5",
+          "1.20"
+        ],
+        [
+          "6 - 7",
+          "1.00"
+        ],
+        [
+          "8 - 10",
+          "0.90"
+        ],
+        [
+          "11 - 15",
+          "0.80"
+        ],
+        [
+          "16 - 20",
+          "0.70"
+        ],
+        [
+          "21 - 30",
+          "0.60"
+        ],
+        [
+          "31 - 45",
+          "0.50"
+        ],
+        [
+          "46 - 60",
+          "0.45"
+        ],
+        [
+          "61 - 120",
+          "0.20"
+        ],
+        [
+          "> 120",
+          "Not Suitable"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 minute per inch = min/25.4 mm, 1 gallon per square foot = 40.7 L/m 2 ."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-163985",
+    "sequence": 85464,
+    "version": "1254"
+  }
+}

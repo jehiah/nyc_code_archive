@@ -1,0 +1,53 @@
+{
+  "id": "rules/1/103-03",
+  "code": "rules",
+  "cite": "103-03",
+  "citation": "1 RCNY § 103-03",
+  "file": "title-1/chapter-100/subchapter-c/103-03.json",
+  "heading": "Existing Elevators and Escalators. [Repealed]",
+  "status": "repealed",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "100",
+      "heading": "[Administration; Enforcement; Maintenance of Buildings; Licensing; Miscellaneous Provisions]"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Maintenance of Buildings"
+    }
+  ],
+  "blocks": [],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": true,
+    "effective": "2026-06-11",
+    "events": [
+      {
+        "action": "repealed",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-05-12",
+        "effective": "2026-06-11"
+      }
+    ],
+    "note": "(Repealed City Record 5/12/2026, eff. 6/11/2026)"
+  },
+  "source": {
+    "file": "0-0-0-2190.xml",
+    "record_id": "0-0-0-131544",
+    "sequence": 2619,
+    "version": "3052"
+  }
+}

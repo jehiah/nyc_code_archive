@@ -1,0 +1,112 @@
+{
+  "id": "rules/24/8-07",
+  "code": "rules",
+  "cite": "8-07",
+  "citation": "24 RCNY § 8-07",
+  "file": "title-24/chapter-8/8-07.json",
+  "heading": "Administrative Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "Cooling Towers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Record retention and production. An owner must keep records of any maintenance, inspection, deficiency, corrective action, water treatment, test result, cleaning or disinfection performed on any cooling tower. Such records include but are not limited to maintenance program and plans, and all checklists, reports, notes, documentations, declarations, evaluations, measurements, test results and notices explicitly required by the provisions of this Chapter. Such records must be retained and produced as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Retention period. The owner must keep records for each cooling tower for at least 3 years."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Provision upon request."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The owner must provide all records required by this Chapter to the Department for inspection upon request."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Failure to provide required records to the Department upon request shall be considered prima facie evidence that such required records do not exist and that the corresponding requirements were not satisfied."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Electronic records. If records are kept electronically, any such record requested by the Department at the time of inspection must be displayed on a digital device (e.g., computer or tablet) provided by the owner. Copies of such electronic records must be available in a format that is used by the Department and is generally commercially available, such as PDF, and must be submitted to the Department in a manner specified by the Department upon request."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Certification. The owner of a cooling tower must file an annual certification each year as specified by the Department of Buildings, indicating that such tower was inspected, tested, cleaned and disinfected in accordance with the maintenance program and plan, as required by § 28-317.5 of the Administrative Code. The certification must document any deviations from compliance with the maintenance program and plan and the corrective actions taken to address any deficiencies."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Posting. The owner must post the Department of Buildings Cooling Tower Registration Number that has been assigned to that cooling tower on each cooling tower. The Registration Number must be posted on a sign or plate that is securely fastened to the cooling tower in a location that is conspicuously visible and must be constructed of a durable, weather resistant material."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-05-08",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-04-07",
+        "effective": "2016-05-07"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-04-08",
+        "effective": "2026-05-08"
+      }
+    ],
+    "note": "(Added City Record 4/7/2016, eff. 5/7/2016; amended City Record 4/8/2026, eff. 5/8/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-317.5"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42699.xml",
+    "record_id": "0-0-0-97835",
+    "sequence": 52082,
+    "version": "3039"
+  }
+}

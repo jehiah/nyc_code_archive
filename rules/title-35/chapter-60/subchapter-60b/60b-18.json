@@ -1,0 +1,147 @@
+{
+  "id": "rules/35/60B-18",
+  "code": "rules",
+  "cite": "60B-18",
+  "citation": "35 RCNY § 60B-18",
+  "file": "title-35/chapter-60/subchapter-60b/60b-18.json",
+  "heading": "Records – Trip Record Information (Electronic).",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "60",
+      "heading": "Paratransit Vehicles and Bases"
+    },
+    {
+      "level": "subchapter",
+      "designator": "60B",
+      "heading": "Paratransit Base Station Owners"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Required Information. Base Owners must not dispatch a Paratransit Vehicle unless it is equipped with an Electronic Trip Record System that electronically collects all of the following trip data:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The Paratransit Driver's license number."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The Paratransit Vehicle's state license plate number."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The date and time of pick-up of each passenger."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The date and time of drop-off of each passenger."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The locations of pick-ups and drop-offs."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Any other entries required by the Commission and local, state or federal law."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 60B-18(a)",
+          "Fine: $250 and suspension until compliance",
+          "Appearance NOT required"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Transmit Monthly. All data required under subdivision (a) above must be electronically transmitted to the Commission on a monthly basis."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 60B-18(b)",
+          "Fine: $500 if plead guilty before a hearing; $1,000 if found guilty following a hearing. Suspension until compliance.",
+          "Appearance NOT required"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Corrections. The Base Owner must make all necessary corrections and additions to the Electronic Trip Record System."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 60B-18(c)",
+          "Fine: $30",
+          "Appearance NOT required"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "No Deletions or Alterations. The Base Owner must not permit the electronic trip record data collected in the Paratransit Vehicle to be erased, deleted, altered, changed or obliterated."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 60B-18(d)",
+          "Fine: $30",
+          "Appearance NOT required"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "NOTE: When the Electronic Trip Record System is operable, the Driver will use the system to record entries for the locations, dates and time of pick-ups and drop-offs, at the times they occur; the Base Owner is permitted to make all other entries"
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "60B-18"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-149432.xml",
+    "record_id": "0-0-0-70265",
+    "sequence": 83022,
+    "version": "3"
+  }
+}

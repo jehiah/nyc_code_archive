@@ -1,0 +1,151 @@
+{
+  "id": "rules/31/5-03",
+  "code": "rules",
+  "cite": "5-03",
+  "citation": "31 RCNY § 5-03",
+  "file": "title-31/chapter-5/5-03.json",
+  "heading": "Eligibility and Payments.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "31",
+      "heading": "Mayor's Office of Homelessness and Single Room Occupancy"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "The Special One Time Assistance (SOTA) Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "To be eligible for SOTA, a household must meet the following requirements:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The shelter household must reside in DHS shelter and have a qualifying shelter stay, except as provided in subdivision (d) of this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If any member of the household has been determined to be eligible for HRA shelter under Section 452.9 of Title 18 of the New York Codes, Rules and Regulations, the household must not include the perpetrator of the domestic violence that resulted in such determination."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "If the shelter household is currently in a DHS family shelter, the household must be eligible for shelter as determined by DHS pursuant to Parts 351 and 352 of Title 18 of the New York Codes, Rules and Regulations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The household must have a lease or an agreement to rent for at least one year a residence they have selected that meets the requirements set forth in 31 RCNY § 5-04, including the requirement that the total rent for the unit or the household's proportionate share, as applicable, not exceed forty percent of the household's income."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The household must not have previously had SOTA payments paid on its behalf, except as provided in subdivision (d) of this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The household must:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "provide accurate, complete and current information on income and household composition;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "provide supporting documentation as necessary to verify eligibility;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "agree to have its SOTA grant paid directly to the landlord; and"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "agree to the household requirements set forth in section 5-05 of this chapter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "The household's income must not exceed eighty percent of the New York City area median income for the household's size as established by the United States Department of Housing and Urban Development."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Qualifying Shelter Stay and Limitations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Qualifying Shelter Stay. A shelter household in a DHS family shelter will have a qualifying shelter stay for purposes of 31 RCNY § 5-03(a)(1) of this chapter if the shelter household has resided in a DHS shelter for at least 90 days prior to approval, excluding gaps of up to ten calendar days. An individual in a DHS single adult shelter will have a qualifying shelter stay for purposes of 31 RCNY § 5-03(a)(1) if the individual has resided in a DHS shelter for at least 90 of the last 365 days. Once a household has a qualifying shelter stay, it will not lose its qualifying shelter stay by moving from one type of shelter to another."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Changes to Qualifying Shelter Stay. The Commissioner may change what constitutes a qualifying shelter stay for purposes of paragraph (1) of this subdivision, upon on an evaluation of: housing market conditions, shelter utilization rates, and the availability of funding."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Households must submit an application on a form and in a format established by DHS. Subject to the availability of funding, if the household meets the requirements of this section and the landlord and residence selected by the household satisfy the requirements of this chapter, DHS shall approve the household's application and refer the case to HRA to establish an account from which monthly payments will be made directly to the landlord for a period of one year, provided the household continues to reside in the SOTA unit and subject to the withholding procedures set forth in 31 RCNY § 5-07. If the total monthly rent for the SOTA unit does not exceed forty percent of the household's income, the monthly payments will be equal to the total monthly rent for the SOTA unit minus any contributions from third parties. If the requirements of 31 RCNY § 5-04(b) are satisfied and the total monthly rent for the SOTA unit exceeds forty percent of the household's income, the monthly payments will be equal to the household's proportionate share as described in that subdivision."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "In extraordinary circumstances, DHS may, in its discretion, approve a second SOTA grant on behalf of a household where, for reasons outside the household's control, the household has already returned to, or is at risk of returning to, DHS shelter within six months of payment of the first SOTA grant."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-09-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-08-06",
+        "effective": "2021-09-07"
+      }
+    ],
+    "note": "(Added City Record 8/6/2021, eff. 9/7/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "5-04"
+    },
+    {
+      "code": "rules",
+      "cite": "5-03"
+    },
+    {
+      "code": "rules",
+      "cite": "5-07"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-129371.xml",
+    "record_id": "0-0-0-129508",
+    "sequence": 71570,
+    "version": "2026"
+  }
+}

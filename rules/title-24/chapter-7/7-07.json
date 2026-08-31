@@ -1,0 +1,77 @@
+{
+  "id": "rules/24/7-07",
+  "code": "rules",
+  "cite": "7-07",
+  "citation": "24 RCNY § 7-07",
+  "file": "title-24/chapter-7/7-07.json",
+  "heading": "Fines for Other Repeat Violations.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Adjudicatory Hearings and Violation Fines and Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Summons issued to the owner or other person in control of premises. For summonses alleging that the owner or person in control of a premises or regulated business has committed a \"repeat violation\" other than one provided for in 24 RCNY § 7-05, the hearing officer must impose the fine listed in Appendix 7-A of this Chapter for a repeat violation if, within the previous 12 months, the respondent was found to have violated the same provision of law at the same premises."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Summons issued to certain contractors. For any summons alleging that a contractor committed a repeat violation of 24 RCNY Health Code § 173.14 by disturbing lead based paint or paint of unknown lead content while performing work in a premises, the hearing officer must impose the fine specified in Appendix 7-A of this Chapter for a repeat violation if the hearing officer determines that the contractor violated the same provision of law in any premises during the previous 12 months."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Unproved repeat violation to be considered an initial violation. If a hearing officer finds that a respondent committed the violation alleged in the summons, but that the violation is not a repeat violation because the same provision of law was not violated within the previous 12 months, the hearing officer must impose the fine listed in Appendix 7-A of this Chapter for an initial violation of that provision."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-12-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-11-09",
+        "effective": "2018-12-09"
+      }
+    ],
+    "note": "(Added City Record 11/9/2018, eff. 12/9/2018)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "7-05"
+    },
+    {
+      "code": "rules",
+      "cite": "173.14"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42685.xml",
+    "record_id": "0-0-0-111287",
+    "sequence": 51892,
+    "version": "1942"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "rules/6/5-116",
+  "code": "rules",
+  "cite": "5-116",
+  "citation": "6 RCNY § 5-116",
+  "file": "title-6/chapter-5/subchapter-b/5-116.json",
+  "heading": "Requirements for Price Scanners.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Unfair Trade Practices"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Truth-in-Pricing Law"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A retail store that seeks to rely on the exemption set forth in § 20-708.1(c)(15) of the Administrative Code from the item pricing requirement set forth in § 20-708.1(b) of the Administrative Code must provide price scanners for consumer use in accordance with this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A price scanner for consumer use must be located within 30 feet of any item sought to be exempted from item pricing in accordance with this section unless the requirements of subdivision c of this section are met."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If a price scanner for consumer use is located more than 30 feet from an item sought to be exempted from item pricing in accordance with this section, a prominent and conspicuous sign must be posted within view of such item stating: \"A Price Scanner for Customer Use to Check Prices is Located (location of price scanner).\""
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "To comply with the requirements of this section, a retail store must have, at minimum, the number of price scanners set forth below, based on the number of checkout stations in such store. In no event does a retail store need more than 5 price scanners."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Number of Checkout Stations",
+          "Number of Price Scanners"
+        ],
+        [
+          "1 - 3",
+          "1"
+        ],
+        [
+          "4 - 5",
+          "2"
+        ],
+        [
+          "6 - 7",
+          "3"
+        ],
+        [
+          "8 - 9",
+          "4"
+        ],
+        [
+          "10 or more",
+          "5"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-09-25",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-08-26",
+        "effective": "2022-09-25"
+      }
+    ],
+    "note": "(Added City Record 8/26/2022, eff. 9/25/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-708.1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144623.xml",
+    "record_id": "0-0-0-19661",
+    "sequence": 22545,
+    "version": "2278"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "charter/225-a",
+  "code": "charter",
+  "cite": "225-a",
+  "citation": "New York City Charter § 225-a",
+  "file": "chapter-10/225-a.json",
+  "heading": "Citywide participatory budgeting.",
+  "path": [
+    {
+      "level": "title",
+      "heading": "NEW YORK CITY CHARTER"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "Budget Process"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The mayor shall, consistent with this charter and other applicable law, establish a program to be implemented no later than the fiscal year beginning on July 1, 2020, to promote the participation of residents in identifying and expressing preferences among recommendations for local projects in their communities, and shall consider such projects for inclusion in the executive budget. The council, borough presidents, community boards, and city agencies shall, to the extent practicable, coordinate with the mayor and the civic engagement commission in implementing such program established pursuant to this section and section 3202."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2018,
+      "number": 211,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-04-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 211,
+          "state": false
+        },
+        "date": "2018-12-03",
+        "effective": "2019-04-01"
+      }
+    ],
+    "note": "(L.L. 2018/211, 12/3/2018, eff. 4/1/2019)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "3202"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-5715.xml",
+    "record_id": "0-0-0-5078",
+    "sequence": 2101,
+    "version": "230"
+  }
+}

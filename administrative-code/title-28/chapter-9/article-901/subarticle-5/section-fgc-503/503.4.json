@@ -1,0 +1,131 @@
+{
+  "id": "administrative-code/503.4",
+  "code": "administrative code",
+  "cite": "503.4",
+  "citation": "NYC Admin. Code § 503.4",
+  "file": "title-28/chapter-9/article-901/subarticle-5/section-fgc-503/503.4.json",
+  "heading": "Type of venting system to be used.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Chimneys and Vents"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 503",
+      "heading": "Venting of Appliances"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The type of venting system to be used shall be in accordance with Table 503.4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 503.4 Type of Venting System to be Used"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Gas Utilization Equipment",
+          "Type of Venting System"
+        ],
+        [
+          "Listed Category I equipment Listed equipment equipped with draft hood Equipment listed for use with Type B gas vent",
+          "Type B gas vent (Section 503.6) Chimney (Section 503.5) Single-wall metal pipe (Section 503.7) Listed chimney lining system for gas venting (Section 503.5.3)"
+        ],
+        [
+          "Listed vented wall furnaces",
+          "Type B-W gas vent (Sections 503.6, 608)"
+        ],
+        [
+          "Category II equipment",
+          "As specified or furnished by manufacturers of listed equipment (Sections 503.4.1, 503.4.2)"
+        ],
+        [
+          "Category III equipment",
+          "As specified or furnished by manufacturers of listed equipment (Sections 503.4.1, 503.4.2)"
+        ],
+        [
+          "Category IV equipment",
+          "As specified or furnished by manufacturers of listed equipment (Sections 503.4.1, 503.4.2)"
+        ],
+        [
+          "Incinerators",
+          "In accordance with NPFA 82"
+        ],
+        [
+          "Equipment which may be converted to use of solid fuel",
+          "Chimney (Section 503.5)"
+        ],
+        [
+          "Unlisted combination gas and oil-burning equipment",
+          "Chimney (Section 503.5)"
+        ],
+        [
+          "Listed combination gas- and oil-burning equipment",
+          "Type L vent (Section 503.6) or chimney (Section 503.5)"
+        ],
+        [
+          "Combination gas- and solid fuel-burning equipment",
+          "Chimney (Section 503.5)"
+        ],
+        [
+          "Equipment listed for use with chimneys only",
+          "Chimney (Section 503.5)"
+        ],
+        [
+          "Unlisted equipment",
+          "Chimney (Section 503.5)"
+        ],
+        [
+          "Decorative appliances in vented fireplaces",
+          "Chimney"
+        ],
+        [
+          "Direct vent equipment",
+          "See Section 503.2.3"
+        ],
+        [
+          "Appliances with integral vent",
+          "See Section 503.2.4"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-198557",
+    "sequence": 120818,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "rules/52/8-02",
+  "code": "rules",
+  "cite": "8-02",
+  "citation": "52 RCNY § 8-02",
+  "file": "title-52/chapter-8/8-02.json",
+  "heading": "Amount of Post-Election Payment.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "52",
+      "heading": "Campaign Finance Board*"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "Post-Election Public Funds Payments"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Reasons for post-election payment. A post-election payment shall only be made if, at the conclusion of the post-election audit, a candidate has demonstrated unpaid matching claims, a qualified expenditure surplus, and documented outstanding liabilities."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Unpaid matching claims. Candidates may be entitled to receive a post-election payment equal to the amount by which the candidate's total valid matchable claims multiplied by the applicable matching rate pursuant to § 3-705 (2)(a) of the Code exceed the total pre-election payments received by the candidate."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Qualified expenditure surplus. Candidates may be entitled to receive a post-election payment equal to the amount by which the candidate's total qualified expenditures exceed the total pre-election payments received by the candidate."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Documented outstanding liabilities. Candidates may be entitled to receive a post-election payment equal to the amount of the candidate's properly reported and documented liabilities that remain outstanding, less the amount remaining in the candidate's principal committee bank account."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Prior to issuing a post-election payment, the Board may require the candidate to submit any bank statements not previously provided."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "In order to be the basis for a post-election payment, an outstanding liability must be reported on or before the due date for the final disclosure statement required to be submitted for the covered election to which the liability relates."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "To document an outstanding liability for the purpose of receiving a post-election payment, the candidate must provide documentation demonstrating that the reported payee has made a commercially reasonable attempt to collect the debt."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Post-election payment is smallest amount. The amount of the post-election payment shall be the lowest of the three amounts detailed in paragraphs (i), (ii), and (iii) of this subdivision. If any of these amounts is zero, the candidate is not entitled to receive a post-election public funds payment."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Statutory maximum. Combined with the total pre-election payments received by the candidate, the post-election payment shall not exceed the maximum payment allowed for each election in which the candidate was a participant pursuant to § 3-705 (2)(b) of the Code."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-09-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-16",
+        "effective": "2019-09-15"
+      }
+    ],
+    "note": "(Added City Record 8/16/2019, eff. 9/15/2019)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "3-705"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-122367.xml",
+    "record_id": "0-0-0-122374",
+    "sequence": 101822,
+    "version": "1567"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "rules/28/36-06",
+  "code": "rules",
+  "cite": "36-06",
+  "citation": "28 RCNY § 36-06",
+  "file": "title-28/chapter-36/36-06.json",
+  "heading": "[Exclusions: \"Rehabilitation\"; Previous Participation].",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "36",
+      "heading": "Alternative Enforcement Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For the purpose of excluding a building from the Alternative Enforcement Program pursuant to Administrative Code § 27-2153(e)(2) on the basis that the building is the subject of a loan provided by or through the department or the New York City Housing Development Corporation for the purpose of rehabilitation, the term \"rehabilitation\" shall mean that the scope of work for the building under the loan includes a building-wide replacement of a major component of the building."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The Department may exclude from the Alternative Enforcement Program any building that previously participated in the program and was discharged within the prior three years as a result of work completed by the Department."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2015,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2015-10-04",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2015,
+          "state": false
+        },
+        "date": "2015-09-04",
+        "effective": "2015-10-04"
+      }
+    ],
+    "note": "(Added City Record 9/4/2015, eff. 10/4/2015)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2153"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-126211.xml",
+    "record_id": "0-0-0-58770",
+    "sequence": 67147,
+    "version": "2306"
+  }
+}

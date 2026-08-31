@@ -1,0 +1,115 @@
+{
+  "id": "rules/35/59D-21",
+  "code": "rules",
+  "cite": "59D-21",
+  "citation": "35 RCNY § 59D-21",
+  "file": "title-35/chapter-59/subchapter-59d/59d-21.json",
+  "heading": "Operations – Restrictions on Cruising Time in the Manhattan Core.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "59",
+      "heading": "For-Hire Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "59D",
+      "heading": "High-Volume For-Hire Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Cruising in the Congestion Zone. A High-Volume For-Hire Service must limit the total amount of time Available Vehicles spend Cruising while in the Congestion Zone in the following manner:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Beginning February 1, 2020, the percentage of time all Available Vehicles spend Cruising while in the Congestion Zone between the hours of six a.m. and eleven p.m. on Monday through Friday and between the hours of eight a.m. and eleven p.m. on Saturday and Sunday cannot exceed thirty-six percent (36%)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Beginning August 1, 2020, the percentage of time all Available Vehicles spend Cruising while in the Congestion Zone between the hours of six a.m. and eleven p.m. on Monday through Friday and between the hours of eight a.m. and eleven p.m. on Saturday and Sunday cannot exceed thirty-one percent (31%)."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59D-21(a)",
+          "Fine: $350 for each 100 hours by which the High-Volume For-Hire Service exceeds the limit on the percentage of time Available Vehicles can spend Cruising while in the Congestion Zone in the previous calendar month. Example: If Available Vehicles spent 2,500,000 hours in the Congestion Zone over the course of March 2020 but spent 925,000 of those hours Cruising, the High-Volume For-Hire Service will have exceeded the 36% limitation on Cruising by 25,000 hours and be subject to a $87,500 fine. If a High-Volume For-Hire Service exceeds the Cruising limits outlined above by over 10%, the Commission may seek suspension of up to 30 days or revocation.",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Calculating Cruising Time. Cruising time will be calculated as all the time a High-Volume For-Hire Service's Available Vehicles spend in the Congestion Zone without a passenger."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Concurrent Availability. When a Vehicle is available to accept dispatches from more than one High-Volume For-Hire Service, its Cruising time will be assigned proportionately based on the aggregate Congestion Zone trip volumes of each High-Volume For-Hire Service from which the Vehicle is available to accept dispatches. For example, if during a compliance period a Vehicle spends 10 hours Cruising in the Congestion Zone while available to accept dispatches from Company A and Company B, and during that compliance period Company A dispatches 800,000 trips in the Congestion Zone and Company B dispatches 200,000 trips in the Congestion Zone, 8 hours of the Vehicle's Cruising time will be assigned to Company A and 2 hours of the Vehicle's Cruising time will be assigned to Company B."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "En Route Time. For purposes of paragraph (1) above, the portion of a Vehicle's Cruising time spent driving to a Passenger's pick-up location after a Vehicle accepts a dispatch request will be exclusively assigned to the High-Volume For-Hire Service that dispatched the trip. For example, if a Vehicle spends 10 hours Cruising in the Congestion Zone while available to accept dispatches from Company A and Company B, and during those 10 hours, 2 hours were spent driving to pick-up locations for trips dispatched by Company A and 3 hours were spent driving to pick-up locations for trips dispatched by Company B, 2 hours of the Vehicle's Cruising time will be assigned to Company A, 3 hours of the Vehicle's Cruising time will be assigned to Company B, and the remaining 5 hours will be assigned proportionately between Company A and Company B pursuant to the method described in paragraph (1) above."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Wheelchair Accessible Vehicle Exemption. The Commission will not include a High-Volume For-Hire Service's Available Vehicles that are Wheelchair Accessible when calculating the High-Volume For-Hire Service's Cruising time."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Evaluation by the Commission. No less than annually, the Commission will review compliance levels, service levels outside the Congestion Zone, and any other information it deems relevant to determine if adjustments need to be made to the limits on Cruising set forth in subdivision (a) of this section."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-08-12",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-12",
+        "effective": "2019-08-12"
+      }
+    ],
+    "note": "(Added City Record 8/12/2019, eff. 8/12/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "59D-21"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-68003.xml",
+    "record_id": "0-0-0-69650",
+    "sequence": 81996,
+    "version": "1551"
+  }
+}

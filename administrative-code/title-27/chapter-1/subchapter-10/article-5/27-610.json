@@ -1,0 +1,170 @@
+{
+  "id": "administrative-code/27-610",
+  "code": "administrative code",
+  "cite": "27-610",
+  "citation": "NYC Admin. Code § 27-610",
+  "file": "title-27/chapter-1/subchapter-10/article-5/27-610.json",
+  "heading": "Short-span concrete floor and roof construction supported on steel beams.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "10",
+      "heading": "Structural Work"
+    },
+    {
+      "level": "article",
+      "designator": "5",
+      "heading": "Concrete"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "In lieu of analysis, the following empirical procedures may be used for the design of short-span concrete floor and roof slabs containing draped reinforcement and supported on steel beams. The empirical equations described in subdivisions (c) and (d) of this section shall apply only where the steel beams are placed, or are encased, in a manner that will provide section for the transfer of shear from slabs to beams equivalent to, or in excess of, the slab thickness required by said equations."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Concrete. The concrete shall have a minimum compressive strength at twenty-eight days of seven hundred psi."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Reinforcement. Reinforcement shall consist of steel fabric, rods, or other suitable shapes that shall be continuous or successively lapped to function as a continuous sheet. The main reinforcement shall be at least 0.15% of the gross cross section where continuous steel fabric is used and at least 0.25% of the gross cross section where other forms of steel reinforcement are used. All reinforcing shall be draped, with the center of the reinforcement at the center of the span one inch above the bottom of the slab and the center of reinforcement over the support one inch below the top of the slab."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Minimum slab thickness. The minimum total thickness of concrete floor and roof construction shall be determined by the following formula, but shall not be less than four inches:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "t = L + w-75 2 200"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "t = total thickness (in.)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L = clear span between steel flanges (ft.)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "w = gross uniform load (dead load plus reduced live load) (psf)."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "Allowable Load. The allowable load shall be determined by the following formula:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "w = 3CA s L2"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "w = gross uniform load (psf)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "As = cross-sectional area of main reinforcement (sq. in. per ft. of slab width)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L = clear span between steel flanges in feet. (L shall not exceed ten feet in any case, and when the gross floor load exceeds two hundred psi shall not exceed eight feet.)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C = the following coefficient for steel having an ultimate strength of at least fifty-five thousand psi;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "For lightweight aggregate concrete:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "a. twenty thousand when reinforcement is continuous."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b. fourteen thousand when reinforcement is hooked or attached to one or both supports."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For stone concrete:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "a. twenty-three thousand when reinforcement is continuous."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b. fifteen thousand when reinforcement is hooked or attached to one or both supports."
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "When the above formula is used the reinforcement shall be hooked or attached to one or both supports or be continuous."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "If steel of an ultimate strength in excess of fifty-five thousand psi is used, the above coefficient may be increased in the ratio of the ultimate strength to fifty-five thousand but at most by thirty percent."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "Openings in floors and roofs. Openings more than one foot six inches on a side shall be framed. All areas encompassing multiple openings aggregating more than one foot six inches in any ten foot width or span of floor or roof slab shall be framed."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-50923",
+    "sequence": 65189,
+    "version": "3"
+  }
+}

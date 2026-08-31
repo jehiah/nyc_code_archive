@@ -1,0 +1,116 @@
+{
+  "id": "administrative-code/28-318.3.5",
+  "code": "administrative code",
+  "cite": "28-318.3.5",
+  "citation": "NYC Admin. Code § 28-318.3.5",
+  "file": "title-28/chapter-3/article-318/28-318.3.5.json",
+  "heading": "Buildings without active gas service.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Maintenance of Buildings"
+    },
+    {
+      "level": "article",
+      "designator": "318",
+      "heading": "Periodic Inspection of Gas Piping Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A building otherwise required to undergo an inspection pursuant to section 28-318.1 that is not currently supplied with gas, and that has no appliance connected to any gas piping, shall not be required to undergo such inspection when the following is submitted to the department:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A signed statement from a person with authority to sign such statement on behalf of any utility company that would be responsible for the provision of gas service if such service were provided containing the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.1. A certification that the building no longer receives gas service, including the last date upon which gas was supplied to such building; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1.2. A certification that the building was fully deactivated from service being provided by the utility, including the date upon which gas service was no longer provided to the building."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A signed statement from the owner of such building containing the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.1. A certification that the building no longer receives gas service; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.2. A certification that the building no longer contains appliances connected to gas piping."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2021,
+      "number": 138,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 142,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-02-22",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 138,
+          "state": false
+        },
+        "date": "2021-11-21",
+        "effective": "2020-01-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 142,
+          "state": false
+        },
+        "date": "2025-10-25",
+        "effective": "2026-02-22"
+      }
+    ],
+    "note": "(L.L. 2021/138, 11/21/2021, retro eff. 1/1/2020; Am. L.L. 2025/142, 10/25/2025, eff. 2/22/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-318.1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-231478.xml",
+    "record_id": "0-0-0-158846",
+    "sequence": 79842,
+    "version": "1254"
+  }
+}

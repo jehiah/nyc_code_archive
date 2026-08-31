@@ -1,0 +1,100 @@
+{
+  "id": "charter/198",
+  "code": "charter",
+  "cite": "198",
+  "citation": "New York City Charter § 198",
+  "file": "chapter-8/198.json",
+  "heading": "City map and street addresses.",
+  "path": [
+    {
+      "level": "title",
+      "heading": "NEW YORK CITY CHARTER"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "City Planning"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The city map is hereby continued."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The director of city planning shall be the custodian of the city map, and it shall be his or her duty to complete and maintain the same and to register thereon all changes resulting from action authorized by law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "No later than January 1, 2028, such director shall consolidate each component of the city map maintained by the topographical bureau for each borough into a single city map, which shall be the official city map, provided that, where the city planning commission determines that such consolidation of each such component into a single city map by such date is not practicable, the director of city planning shall consolidate each such component into a single city map by such date as such commission determines is feasible."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "No later than January 1, 2029, such director shall create a digital city map and file an application for review of such digital city map pursuant to sections one hundred ninety-seven-c and one hundred ninety-seven-d, provided that, upon finding that the creation of a digital map is not practicable by such date, the director of city planning shall create such digital map by such date as such director determines is feasible. Upon approval of such digital map pursuant to section one hundred ninety-seven-d, such digital map shall become the city map."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The city map shall be on file in the office of the department of city planning, and certified copies thereof and of all changes thereto shall be filed in the offices of the corporation counsel, of the city clerk and of the borough president of the borough in which the land shown on the map is located and in the office in which conveyances of real estate are required to be recorded in the county in which the land shown on the map is located, provided that the upon adoption of the digital city map as the city map pursuant to paragraph two of subdivision b of this section, such map need not be on file."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Notwithstanding any inconsistent provision of this charter or the administrative code, the director of city planning shall assign street numbers of buildings. In all cases where a street shall have been numbered or renumbered, the director shall thereafter adjust and renumber such street as the same may be required from time to time. The director may enact rules relating to: (i) the display, size, form, visibility and location of street numbers; (ii) enforcement of the provisions of this section and any such rules; and (iii) civil penalties for violations of such provisions or rules.*"
+    }
+  ],
+  "notes": [
+    "* Editor's note: Pursuant to § 1152(p)(4), subsecton d of this section is effective January 1, 2027."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 177,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-12-02",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 177,
+          "state": false
+        },
+        "date": "2025-12-02",
+        "effective": "2025-12-02"
+      }
+    ],
+    "note": "(Am. L.L. 2025/177, 12/2/2025, eff. 12/2/2025 and eff. 1/1/2027)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "197-c"
+    },
+    {
+      "code": "charter",
+      "cite": "197-d"
+    },
+    {
+      "code": "charter",
+      "cite": "1152"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-795.xml",
+    "record_id": "0-0-0-7586",
+    "sequence": 1815,
+    "version": "988"
+  }
+}

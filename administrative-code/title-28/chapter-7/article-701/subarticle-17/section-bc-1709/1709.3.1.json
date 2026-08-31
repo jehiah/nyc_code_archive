@@ -1,0 +1,70 @@
+{
+  "id": "administrative-code/1709.3.1",
+  "code": "administrative code",
+  "cite": "1709.3.1",
+  "citation": "NYC Admin. Code § 1709.3.1",
+  "file": "title-28/chapter-7/article-701/subarticle-17/section-bc-1709/1709.3.1.json",
+  "heading": "Test procedure.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "17",
+      "heading": "Special Inspections and Tests"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1709",
+      "heading": "Preconstruction Load Tests"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The test assembly shall be subjected to an increasing superimposed load equal to not less than two times the superimposed design load. The test load shall be left in place for a period of 24 hours. The tested assembly shall be considered to have successfully met the test requirements if the assembly recovers not less than 75 percent of the maximum deflection within 24 hours after the removal of the test load. The test assembly shall then be reloaded and subjected to an increasing superimposed load until either structural failure occurs or the superimposed load is equal to two and one-half times the load at which the deflection limitations specified in Section 1709.3.2 were reached, or the load is equal to two and one-half times the superimposed design load. In the case of structural components and assemblies for which deflection limitations are not specified in Section 1709.3.2, the test specimen shall be subjected to an increasing superimposed load until structural failure occurs or the load is equal to two and one-half times the desired superimposed design load. The allowable superimposed design load shall be taken as the lesser of:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The load at the deflection limitation given in Section 1709.3.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The failure load divided by 2.5."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The maximum load applied divided by 2.5."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-178792",
+    "sequence": 100490,
+    "version": "1254"
+  }
+}

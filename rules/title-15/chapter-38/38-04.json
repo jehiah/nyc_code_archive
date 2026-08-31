@@ -1,0 +1,73 @@
+{
+  "id": "rules/15/38-04",
+  "code": "rules",
+  "cite": "38-04",
+  "citation": "15 RCNY § 38-04",
+  "file": "title-15/chapter-38/38-04.json",
+  "heading": "Emissions Control Device Certification.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "38",
+      "heading": "Emissions Reduction Technologies for New Cook Stoves"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The manufacturer of an emissions control device may seek department certification by submitting documentation that field testing has been conducted in accordance with the applicable procedures in 15 RCNY § 38-02(c)(1) and that such device meets the requirements of 15 RCNY § 38-02. Such documentation must be submitted in accordance with the requirements of 15 RCNY § 38-02(d)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Additionally, the manufacturer or owner of an emissions control device may seek department certification by submitting documentation from an independent testing laboratory that tests in accordance with an EPA accredited laboratory testing method that the emissions control device has been tested in accordance with the applicable procedures set forth in 15 RCNY § 38-02(c)(2) and that such device meets the requirements of 15 RCNY § 38-02. Such documentation must be submitted in accordance with the requirements of 15 RCNY § 38-02(d)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department will maintain a list of approved certified emissions control devices for use with particular models of cook stoves on the department's website and will update the list periodically as necessary."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-05-24",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-04-24",
+        "effective": "2017-05-24"
+      }
+    ],
+    "note": "(Added City Record 4/24/2017, eff. 5/24/2017)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "38-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98489.xml",
+    "record_id": "0-0-0-98500",
+    "sequence": 34726,
+    "version": "202"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "administrative-code/1003.3",
+  "code": "administrative code",
+  "cite": "1003.3",
+  "citation": "NYC Admin. Code § 1003.3",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-10/section-ebc-1003/1003.3.json",
+  "heading": "Exterior wall fire-resistance ratings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "10",
+      "heading": "Change of Occupancy"
+    },
+    {
+      "level": "section",
+      "designator": "EBC 1003",
+      "heading": "Building Elements and Materials"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Hazard categories with regard to fire-resistance ratings of exterior walls shall be in accordance with Table 1003.3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1003.3 Exposure of Exterior Walls Hazard Categories"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "RELATIVE HAZARD",
+          "OCCUPANCY CLASSIFICATION"
+        ],
+        [
+          "1 (Highest Hazard)",
+          "H"
+        ],
+        [
+          "2",
+          "F-1, M, S-1"
+        ],
+        [
+          "3",
+          "A, B, E, I, R"
+        ],
+        [
+          "4 (Lowest Hazard)",
+          "F-2, S-2, U"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-242358",
+    "sequence": 127812,
+    "version": "2420"
+  }
+}

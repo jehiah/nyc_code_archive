@@ -1,0 +1,78 @@
+{
+  "id": "rules/16/20-61",
+  "code": "rules",
+  "cite": "20-61",
+  "citation": "16 RCNY § 20-61",
+  "file": "title-16/chapter-20/subchapter-e/20-61.json",
+  "heading": "Maintenance and Delivery of Records.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "16",
+      "heading": "Department of Sanitation"
+    },
+    {
+      "level": "chapter",
+      "designator": "20",
+      "heading": "Commercial Waste Zones"
+    },
+    {
+      "level": "subchapter",
+      "designator": "E",
+      "heading": "Records and Reporting"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Digital format required. All records listed in 16 RCNY § 20-60 shall be properly maintained and delivered to the Department in digital format. Electronic copies must consist of computer readable data submitted in any standard interchange format which the Department may reasonably request. Nothing herein precludes the Department from requiring printed materials in lieu of or in addition to those provided in electronic or digital form."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Non-digital records. Any data or records which do not originate in digital or electronic form, such as paper records, must be scanned into a digital format by the awardee within six months of generation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Backup required. Data or records originating in digital or electronic form, as well as scans of data or records not originating in digital or electronic form, must be backed up at least every six months."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-07-26",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-06-26",
+        "effective": "2024-07-26"
+      }
+    ],
+    "note": "(Added City Record 6/26/2024, eff. 7/26/2024)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "20-60"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-130034.xml",
+    "record_id": "0-0-0-146895",
+    "sequence": 39816,
+    "version": "2741"
+  }
+}

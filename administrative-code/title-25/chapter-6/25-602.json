@@ -1,0 +1,101 @@
+{
+  "id": "administrative-code/25-602",
+  "code": "administrative code",
+  "cite": "25-602",
+  "citation": "NYC Admin. Code § 25-602",
+  "file": "title-25/chapter-6/25-602.json",
+  "heading": "Fulton Mall special assessment district.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "25",
+      "heading": "Land Use"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Authorization of Increased Expenditure in Special Assessment Districts"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The city council having determined, pursuant to subdivision b of section 25-410 of chapter four of this title, that it is in the public interest to authorize an increase in the amount to be expended annually in the Fulton Mall special assessment district beginning on July 1, 2026, and the council having determined further that the tax and debt limits prescribed in section 25-412 of chapter four of this title will not be exceeded by such increased expenditure, there is hereby authorized in such district an annual expenditure of four million dollars ($4,000,000)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The amount of such expenditure to be levied upon each property in the district shall be determined in accordance with the method of assessment set forth in the Fulton mall special assessment act, as amended."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The commissioner of finance shall prepare a roll setting forth separately the charges to be assessed against each separately assessed property in the district."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 185,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-07-01",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2016,
+          "number": 30,
+          "state": false
+        },
+        "date": "2016-03-14",
+        "effective": "2015-07-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 209,
+          "state": false
+        },
+        "date": "2019-11-30",
+        "effective": "2019-07-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 185,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-07-01"
+      }
+    ],
+    "note": "(Am. L.L. 2016/030, 3/14/2016, retro. eff. 7/1/2015; Am. L.L. 2019/209, 11/30/2019, retro. eff. 7/1/2019; Am. L.L. 2025/185, 12/12/2025, eff. 7/1/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "25-410"
+    },
+    {
+      "code": "administrative code",
+      "cite": "25-412"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-46781.xml",
+    "record_id": "0-0-0-154644",
+    "sequence": 60158,
+    "version": "1216"
+  }
+}

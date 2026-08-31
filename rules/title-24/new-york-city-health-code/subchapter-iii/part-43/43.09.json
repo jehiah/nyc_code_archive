@@ -1,0 +1,86 @@
+{
+  "id": "rules/24/43.09",
+  "code": "rules",
+  "cite": "43.09",
+  "citation": "24 RCNY § 43.09",
+  "file": "title-24/new-york-city-health-code/subchapter-iii/part-43/43.09.json",
+  "heading": "Staff Supervision.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "III",
+      "heading": "Maternal, Infant, Child and School Health Services"
+    },
+    {
+      "level": "part",
+      "designator": "43",
+      "heading": "School-based Programs For Children Ages Three Through Five"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Direct supervision. Line of sight supervision by adult teaching staff shall be maintained for all children, and no child or group of children shall be left unsupervised at any time."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Minimum staff to children ratios. The minimum ratios of staff to children shall be as follows:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Age of Children",
+          "Staff / Child Ratio"
+        ],
+        [
+          "3 years to under 5",
+          "1:20 for classroom academic activities"
+        ],
+        [
+          "3 years to under 4",
+          "1:10 for all other activities"
+        ],
+        [
+          "4 years to under 5",
+          "1:12 for all other activities"
+        ],
+        [
+          "5 years to under 6",
+          "1:25 for all activities"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Staff. Parents, aides, other adult staff and volunteers may be counted as staff with respect to the above ratios."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-124804",
+    "sequence": 54307,
+    "version": "1946"
+  }
+}

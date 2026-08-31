@@ -1,0 +1,149 @@
+{
+  "id": "administrative-code/1609.1.2",
+  "code": "administrative code",
+  "cite": "1609.1.2",
+  "citation": "NYC Admin. Code § 1609.1.2",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1609/1609.1.2.json",
+  "heading": "Protection of openings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1609",
+      "heading": "Wind Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "In wind-borne debris regions, glazing in buildings shall be impact resistant or protected with an impact-resistant covering meeting the requirements of an approved impact-resistant standard or ASTM E 1996 and ASTM E 1886 referenced herein as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Glazed openings located within 30 feet (9144 mm) of grade shall meet the requirements of the large missile test of ASTM E 1996."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Glazed openings located more than 30 feet (9144 mm) above grade shall meet the provisions of the small missile test of ASTM E 1996."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Wood structural panels with a minimum thickness of 7/16 inch (11.1 mm) and maximum panel span of 8 feet (2438.4 mm) shall be permitted for opening protection in buildings with a mean roof height of 33 feet (10 058 mm) or less that are classified as a Group R-3 or R-4 occupancy. Panels shall be precut so that they shall be attached to the framing surrounding the opening containing the product with the glazed opening. Panels shall be predrilled as required for the anchorage method and shall be secured with the attachment hardware provided. Attachments shall be designed to resist the components and cladding loads determined in accordance with the provisions of ASCE 7, with corrosion-resistant attachment hardware provided and anchors permanently installed on the building. Attachment in accordance with Table 1609.1.2 of this code with corrosion-resistant attachment hardware provided and anchors permanently installed on the building is permitted for buildings with a mean roof height of 45 feet (13 716 mm) or less where V asd determined in accordance with Section 1609.3.1 of this code does not exceed 140 mph (63 m/s)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Glazing in Risk Category I or II buildings, including greenhouses that are occupied for growing plants on a production or research basis, without public access shall be permitted to be unprotected."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Glazing in Risk Category III or IV buildings located over 60 feet (18 288 mm) above the ground."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1609.1.2 Wind-Borne Debris Protection Fastening Schedule for Wood Structural Panels a, b, c, d"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Fastener Type",
+          "Fastener Spacing (inches)"
+        ],
+        [
+          "Panel Span £ 4 feet",
+          "4 feet < Panel Span £ 6 feet",
+          "6 feet < Panel Span £ 8 feet"
+        ],
+        [
+          "No. 8 wood-screw-based anchor with 2-inch embedment length",
+          "16",
+          "10",
+          "8"
+        ],
+        [
+          "No. 10 wood-screw-based anchor with 2-inch embedment length",
+          "16",
+          "12",
+          "9"
+        ],
+        [
+          "1/4-inch diameter lag-screw-based anchor with 2-inch embedment length",
+          "16",
+          "16",
+          "16"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm, 1 pound = 4.448 N, 1 mile per hour = 0.447 m/s."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "This table is based on 140 mph wind speeds and a 45-foot mean roof height."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Fasteners shall be installed at opposing ends of the wood structural panel. Fasteners shall be located a minimum of 1 inch from the edge of the panel."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Anchors shall penetrate through the exterior wall covering with an embedment length of 2 inches minimum into the building frame. Fasteners shall be located a minimum of 2 1/2 inches from the edge of concrete block or concrete."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Where panels are attached to masonry or masonry/stucco, they shall be attached using vibration-resistant anchors having a minimum ultimate withdrawal capacity of 1,500 pounds."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177580",
+    "sequence": 99239,
+    "version": "1254"
+  }
+}

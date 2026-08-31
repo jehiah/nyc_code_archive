@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/14-183.1",
+  "code": "administrative code",
+  "cite": "14-183.1",
+  "citation": "NYC Admin. Code § 14-183.1",
+  "file": "title-14/chapter-1/14-183.1.json",
+  "heading": "Electronic tracking system for city-issued parking permits.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "14",
+      "heading": "Police"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Police Department"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For the purposes of this section, the term \"city-issued parking permit\" means a permit issued by a city agency that indicates permission to park in certain areas during certain times has been granted."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall create a centralized electronic system to track all city-issued parking permits and to record all summonses issued by the department in connection with the improper use of city-issued parking permits. Such system shall allow the department to verify in real time the validity of city-issued parking permits."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department of transportation and the department of education, if authority to issue city-issued parking permits is delegated pursuant to section 19-162.3, shall provide the department with information about city-issued parking permits to be included in the electronic system, including but not limited to the vehicle or vehicles and the permissible and non-permissible locations and uses associated with such permit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The department shall report each month on summonses issued for misuse of a city-issued parking permit to the city agency whose employee was issued the permit for which the summons was issued. Such city agencies shall also have the ability to access such information on an as-needed basis."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2020,
+      "number": 3,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-12-31",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2020,
+          "number": 3,
+          "state": false
+        },
+        "date": "2019-12-27",
+        "effective": "2021-12-31"
+      }
+    ],
+    "note": "(L.L. 2020/003, 12/27/2019, eff. 12/31/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "19-162.3"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-24870.xml",
+    "record_id": "0-0-0-127962",
+    "sequence": 29890,
+    "version": "468"
+  }
+}

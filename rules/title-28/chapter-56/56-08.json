@@ -1,0 +1,107 @@
+{
+  "id": "rules/28/56-08",
+  "code": "rules",
+  "cite": "56-08",
+  "citation": "28 RCNY § 56-08",
+  "file": "title-28/chapter-56/56-08.json",
+  "heading": "Discharge.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "56",
+      "heading": "Internet Capable Temperature Reporting Devices"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "An owner may apply to the department to have a multiple dwelling discharged from the requirement to install and maintain Internet Capable Temperature Reporting Devices in less than four years as follows:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A class A multiple dwelling will be discharged from the requirements of this chapter and Administrative Code § 27-2033.1 at the end of the heat season, provided that the owner of such multiple dwelling (i) has complied with the requirements of this chapter and of Administrative Code § 27-2033.1 to install and, as appropriate, replace, an Internet Capable Temperature Reporting Device in each dwelling unit, (ii) has not been issued a notice of violation of Administrative Code § 27-2028 or subdivision a of Administrative Code § 27-2029 during such heat season, (iii) has supplied all requested records required to be maintained pursuant to 28 RCNY § 56-05, and (iv) is currently registered with the department in accordance with Administrative Code § 27-2097; or"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "An owner of a multiple dwelling selected pursuant to 28 RCNY § 56-02 who has not complied with the requirements of paragraph 3 of subdivision b of Administrative Code § 27-2033.1 but is otherwise eligible for discharge pursuant to subparagraph (a) of paragraph 8 of subdivision b of Administrative Code § 27-2033.1 and subdivision a of this section may be discharged from the requirements of this chapter and of Administrative Code § 27-2033.1 upon payment of a penalty of $500 for each violation of this chapter or Administrative Code § 27-2033.1 issued by the department."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-06-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-08-26",
+        "effective": "2020-09-25"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-05-02",
+        "effective": "2024-06-01"
+      }
+    ],
+    "note": "(Added City Record 8/26/2020, eff. 9/25/2020; amended City Record 5/2/2024, eff. 6/1/2024)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2033.1"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2028"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2029"
+    },
+    {
+      "code": "rules",
+      "cite": "56-05"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-2097"
+    },
+    {
+      "code": "rules",
+      "cite": "56-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98186.xml",
+    "record_id": "0-0-0-146516",
+    "sequence": 68359,
+    "version": "2714"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "rules/52/3-04",
+  "code": "rules",
+  "cite": "3-04",
+  "citation": "52 RCNY § 3-04",
+  "file": "title-52/chapter-3/3-04.json",
+  "heading": "Termination of Candidacies.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "52",
+      "heading": "Campaign Finance Board*"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Eligibility to Receive Public Funds"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Board may send a notice to a candidate that such candidate's candidacy has been deemed terminated if such candidate is not on the ballot for that election."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "If the terminated candidate is seeking nomination or election as a write-in candidate, or, in the case of a participant, intends to submit a petition for public funds pursuant to 52 RCNY § 7-01(e)(ii), the candidate must notify the Board within five business days after receiving the notice of termination, in which case the Board may reverse the termination."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A candidate may also request that the Board deem such candidate's candidacy terminated because such candidate has ceased campaigning and has verified that fact in a written request for termination submitted in the form and manner required by the Board."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Terminated candidates are required to abide by Program obligations, such as maintaining requisite records, submitting documentation or information in response to requests by the Board, and paying penalties for violations of the Act and these rules. Terminated candidates must continue to file all required disclosure statements."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-02-18",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-16",
+        "effective": "2019-09-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-01-19",
+        "effective": "2021-02-18"
+      }
+    ],
+    "note": "(Added City Record 8/16/2019, eff. 9/15/2019; amended City Record 1/19/2021, eff. 2/18/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "7-01"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-121628.xml",
+    "record_id": "0-0-0-121667",
+    "sequence": 101094,
+    "version": "1567"
+  }
+}

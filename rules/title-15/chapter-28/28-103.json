@@ -1,0 +1,55 @@
+{
+  "id": "rules/15/28-103",
+  "code": "rules",
+  "cite": "28-103",
+  "citation": "15 RCNY § 28-103",
+  "file": "title-15/chapter-28/28-103.json",
+  "heading": "Authorized Work Hours.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "28",
+      "heading": "Citywide Construction Noise Mitigation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Equipment shall be used only during the hours of 7:00 a.m. and 6:00 p.m. on weekdays, unless the responsible party obtains an after hours work authorization, in which case the equipment shall be used in accordance with the hours specified in the permit and in the after hours work authorization, as set forth in § 24-223 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "When work occurs after hours in accordance with § 24-223 of the Administrative Code, or falls within one of the exceptions to limits on after hours and weekend construction work set forth in § 24-222 of such Code, additional noise mitigation measures and/or techniques shall be implemented when required by DEP."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-223"
+    },
+    {
+      "code": "administrative code",
+      "cite": "24-222"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-29013.xml",
+    "record_id": "0-0-0-29206",
+    "sequence": 33870,
+    "version": "1186"
+  }
+}

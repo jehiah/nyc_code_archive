@@ -1,0 +1,63 @@
+{
+  "id": "rules/24/35-01",
+  "code": "rules",
+  "cite": "35-01",
+  "citation": "24 RCNY § 35-01",
+  "file": "title-24/chapter-35/35-01.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "35",
+      "heading": "Designating Rat Mitigation Zones"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "“Rat Mitigation Zone” means one or more community districts, in whole or in part, that the Department has designated as meeting the criteria described in 24 RCNY § 35-03."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-07-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-06-07",
+        "effective": "2023-07-07"
+      }
+    ],
+    "note": "(Added City Record 6/7/2023, eff. 7/7/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "35-03"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-136531.xml",
+    "record_id": "0-0-0-138848",
+    "sequence": 53361,
+    "version": "2515"
+  }
+}

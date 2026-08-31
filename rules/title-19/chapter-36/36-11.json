@@ -1,0 +1,126 @@
+{
+  "id": "rules/19/36-11",
+  "code": "rules",
+  "cite": "36-11",
+  "citation": "19 RCNY § 36-11",
+  "file": "title-19/chapter-36/36-11.json",
+  "heading": "Additional Industrial Abatement.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "36",
+      "heading": "Rules Relating to the Industrial and Commercial Abatement Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Eligibility. An applicant is eligible for an additional industrial abatement in addition to the abatement for industrial construction work set forth in 19 RCNY § 36-02(b) and (c), if the applicant meets the eligibility requirements for the abatement of industrial construction work in this chapter and makes the minimum required expenditure of 40 percent of the property's taxable assessed value in the tax year with the taxable status date immediately preceding the issuance of the first building permit, or if no permit was required, the commencement of construction. Expenditures for residential construction work or construction work on portions of property to be used for restricted activities will not be included in the minimum required expenditure for the purposes of eligibility under this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Benefits granted. The additional industrial abatement benefits will only be granted for industrial construction work and only those portions of a building or structure used or held for use for industrial purposes will be eligible for such benefits."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The first year of additional industrial abatement benefits will be the tax year with a taxable status date following the earlier of (i) completion of construction, or (ii) four years from the date the first building permit was issued or, if no permit was required, from the start of construction."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Projects that do not meet the minimum required expenditure of 40 percent or do not perform eligible industrial construction work will not be eligible for additional industrial abatements."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The amount of the additional industrial abatement is set forth below:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Years 1 to 4",
+          "50% of the initial tax liability"
+        ],
+        [
+          "Year 5",
+          "40% of the initial tax liability"
+        ],
+        [
+          "Year 6",
+          "40% of the initial tax liability"
+        ],
+        [
+          "Year 7",
+          "30% of the initial tax liability"
+        ],
+        [
+          "Year 8",
+          "30% of the initial tax liability"
+        ],
+        [
+          "Year 9",
+          "20% of the initial tax liability"
+        ],
+        [
+          "Year 10",
+          "20% of the initial tax liability"
+        ],
+        [
+          "Year 11",
+          "10% of the initial tax liability"
+        ],
+        [
+          "Year 12",
+          "10% of the initial tax liability"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-03-12",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-02-10",
+        "effective": "2017-03-12"
+      }
+    ],
+    "note": "(Added City Record 2/10/2017, eff. 3/12/2017)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "36-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-96424.xml",
+    "record_id": "0-0-0-96878",
+    "sequence": 48274,
+    "version": "31"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "rules/6/6-54",
+  "code": "rules",
+  "cite": "6-54",
+  "citation": "6 RCNY § 6-54",
+  "file": "title-6/chapter-6/subchapter-b/6-54.json",
+  "heading": "Posting of Prices in Retail Service Establishments Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All citations are to Title 20 of the Administrative Code of the City of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified, the penalties set forth for each section of law or rule shall also apply to all subdivisions, paragraphs, subparagraphs, clauses, items, or any other provision contained therein. Each subdivision, paragraph, subparagraph, clause, item, or other provision charged in the Notice of Violation shall constitute a separate violation of the law or rule."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For the fine amounts marked by a single asterisk, if the respondent timely submits the appropriate proof of having cured a first-time violation, the respondent will not be subject to a civil penalty pursuant to Local Law 153 of 2013."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified by law, a second or third or subsequent violation means a violation by the same respondent, whether by pleading guilty, being found guilty in a decision, or entering into a settlement agreement for violating the same provision of law or rule, within two years of the prior violation(s)."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Citation",
+          "Violation Description",
+          "First Violation",
+          "First Default",
+          "Second Violation",
+          "Second Default",
+          "Third and Subsequent Violation",
+          "Third and Subsequent Default"
+        ],
+        [
+          "Admin. Code § 20-750(a)",
+          "Improper display of service prices",
+          "$50",
+          "$50",
+          "$100",
+          "$100",
+          "$250",
+          "$250"
+        ],
+        [
+          "Admin. Code § 20-750(b)",
+          "Improper regular price list display",
+          "$50",
+          "$50",
+          "$100",
+          "$100",
+          "$250",
+          "$250"
+        ],
+        [
+          "Admin. Code § 20-750(c)",
+          "Disclosure of differing prices based on gender",
+          "$50",
+          "$50",
+          "$100",
+          "$100",
+          "$250",
+          "$250"
+        ],
+        [
+          "Admin. Code § 20-751",
+          "Failure to comply with base fee disclosure requirements",
+          "$50",
+          "$50",
+          "$100",
+          "$100",
+          "$250",
+          "$250"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-12-26",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-08-22",
+        "effective": "2016-08-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-11-26",
+        "effective": "2021-12-26"
+      }
+    ],
+    "note": "(Added City Record 8/22/2016, eff. 8/22/2016; amended City Record 11/26/2021, eff. 12/26/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-750"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-751"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-98110",
+    "sequence": 23391,
+    "version": "755"
+  }
+}

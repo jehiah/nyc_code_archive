@@ -1,0 +1,80 @@
+{
+  "id": "rules/3/901-02",
+  "code": "rules",
+  "cite": "901-02",
+  "citation": "3 RCNY § 901-02",
+  "file": "title-3/chapter-9/901-02.json",
+  "heading": "Maintenance of Sprinkler System Pressure Tanks.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Fire Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Scope. This section sets forth requirements for the periodic maintenance of pressure tanks that supply water to sprinkler systems."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "General Provisions. Water tanks that supply water to sprinkler systems shall be maintained in compliance with the requirements of FC 901.6, NFPA 25, and this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Periodic Maintenance Requirements. Sprinkler system pressure tanks shall be inspected and tested at least monthly by a certificate of fitness holder and if necessary, corrective action taken, in accordance with the following procedure:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Close both the top and bottom valves on the sight glass level gauge."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Open the petcock at the bottom of the gauge glass and drain the water out of the glass by cracking the top valve to clear the glass. Close the petcock. Open the top valve and allow air to enter the glass."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Open the bottom valve to allow water to enter the gauge glass. Open the top valve."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "When the air and water levels stabilize, the level should be at the 2/3 level or the level required for the design of the system. Immediate corrective action shall be taken in the event the water level is below the design level."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "If the water level is too high, drain water using the emergency valve on the tank. After draining to the design level, introduce compressed air into the tank until the design air pressure is obtained."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Notification of Central Station. If the sprinkler system pressure tank is monitored by a central station, the central station company shall be notified before any testing is conducted."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-12213.xml",
+    "record_id": "0-0-0-144115",
+    "sequence": 14506,
+    "version": "2612"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "rules/3/904-01",
+  "code": "rules",
+  "cite": "904-01",
+  "citation": "3 RCNY § 904-01",
+  "file": "title-3/chapter-9/904-01.json",
+  "heading": "Clean Agent Fire Extinguishing Systems Acceptance Testing.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Fire Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Scope. This section sets forth standards, requirements and procedures for acceptance testing of clean agent fire extinguishing systems."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "General Provisions. Pursuant to FC 901.5 and 904, clean agent fire extinguishing systems shall be inspected and tested before a representative of the Department prior to placing the system in operation, to ensure that such system is in good working order and operates as designed."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Installation Acceptance Testing. Inspection and acceptance testing of clean agent fire extinguishing systems shall be conducted to determine whether the system functions in compliance with the requirements of FC 904.10, NFPA 2001, and the following standards and requirements:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "All detection, discharge, alarms and other system components are in good working order."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "All piping is clear and unobstructed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Except as otherwise provided in Section 4-7.2.2.12 of NFPA 2001 (where the total piping contains no more than one change in direction fitting between the storage container and the discharge nozzle, and where all piping is physically checked for tightness), the piping shall be tested to confirm that it is capable to maintain the following pressures:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "the maximum anticipated pressure at discharge for a period of ten (10) minutes with a pressure loss not exceeding 15 percent of the test pressure; or"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "the maximum anticipated pressure at discharge for a period of two (2) minutes with a pressure loss not exceeding three (3) percent of the test pressure; or"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "40 psig for a period of ten (10) minutes with a pressure loss not exceeding eight (8) PSI, after which the system shall be subjected to a discharge test."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The enclosure protected by the clean agent fire extinguishing system shall be capable of maintaining the design clean agent concentration level for the required holding period. An integrity test in accordance with Appendix B of NFPA 2001 or a discharge test shall be conducted of such enclosure."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-12213.xml",
+    "record_id": "0-0-0-144117",
+    "sequence": 14607,
+    "version": "2613"
+  }
+}

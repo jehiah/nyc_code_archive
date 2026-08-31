@@ -1,0 +1,91 @@
+{
+  "id": "rules/15/19-13",
+  "code": "rules",
+  "cite": "19-13",
+  "citation": "15 RCNY § 19-13",
+  "file": "title-15/chapter-19/19-13.json",
+  "heading": "Appeal of Commissioner's Orders.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "19",
+      "heading": "Use of the Public Sewers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Within the time specified for compliance in a Commissioner's Order issued, pursuant to Subdivision (a) of § 24-524 or § 24-581 of Administrative Code, and/or as otherwise specified in the Order, the party named in the Order may submit a written statement appealing the Commissioner's Order in the manner directed on the Order. In the event that the Department determines that non-compliance with the Order poses a significant risk of imminent harm to public health or safety or to the environment, the party shall be so notified and shall comply with the order forthwith, or otherwise within the time specified by the Department, notwithstanding that an appeal is taken."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Appeals shall be reviewed by the Department and a final determination regarding the appeal shall be made within a reasonable period of time."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If an appeal is sustained in whole or in part, then the stated terms of the final determination on appeal shall replace the original requirements of such Order. If an appeal is denied, the final determination shall specify a reasonable period of time for compliance based on the circumstances, except in the case of an Order where compliance is required at an earlier time as described in Subdivision (a) of this section."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-03-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-02-28",
+        "effective": "2018-03-30"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-02-18",
+        "effective": "2020-03-19"
+      }
+    ],
+    "note": "(Added City Record 2/28/2018, eff. 3/30/2018; amended City Record 2/18/2020, eff. 3/19/2020)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-524"
+    },
+    {
+      "code": "administrative code",
+      "cite": "24-581"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-26911.xml",
+    "record_id": "0-0-0-125725",
+    "sequence": 31711,
+    "version": "2497"
+  }
+}

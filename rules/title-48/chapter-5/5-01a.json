@@ -1,0 +1,73 @@
+{
+  "id": "rules/48/5-01a",
+  "code": "rules",
+  "cite": "5-01a",
+  "citation": "48 RCNY § 5-01a",
+  "file": "title-48/chapter-5/5-01a.json",
+  "heading": "Appearances",
+  "path": [
+    {
+      "level": "title",
+      "designator": "48",
+      "heading": "Office of Administrative Trials and Hearings (OATH)"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Rules Applicable to Violations of Laws or Regulations Enforced by the Taxi and Limousine Commission"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Appearances by Respondent. A Respondent's appearance at a hearing is timely if the Respondent appears and is ready to proceed no more than ninety (90) minutes after the scheduled hearing time."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Appearances by Petitioner. If the Petitioner fails to appear within thirty (30) minutes of the timely appearance of the Respondent and does not make a timely request to reschedule the hearing pursuant to 48 RCNY § 6-05, the Tribunal will dismiss the summons."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If the hearing does not begin within three (3) hours of the timely appearance of both the Respondent and the Petitioner, the Tribunal will dismiss the summons without prejudice."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-07-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-06-19",
+        "effective": "2019-07-19"
+      }
+    ],
+    "note": "(Added City Record 6/19/2019, eff. 7/19/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "6-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-83846.xml",
+    "record_id": "0-0-0-98010",
+    "sequence": 99265,
+    "version": "1537"
+  }
+}

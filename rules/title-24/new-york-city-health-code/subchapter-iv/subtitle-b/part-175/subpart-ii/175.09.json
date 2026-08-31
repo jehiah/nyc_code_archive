@@ -1,0 +1,153 @@
+{
+  "id": "rules/24/175.09",
+  "code": "rules",
+  "cite": "175.09",
+  "citation": "24 RCNY § 175.09",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-b/part-175/subpart-ii/175.09.json",
+  "heading": "Radiation Protection Programs.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "B",
+      "heading": "Control of Environment"
+    },
+    {
+      "level": "part",
+      "designator": "175",
+      "heading": "Radiation Control*"
+    },
+    {
+      "level": "subpart",
+      "designator": "II",
+      "heading": "Radiation Equipment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Each registrant must at a minimum:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "develop, document and implement a radiation protection program commensurate with the scope and extent of their operations and sufficient to ensure compliance with the provisions of this Article. The radiation safety program must include, but not be limited to, the following policies, procedures and activities:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "that the use of ionizing radiation within its purview is performed in accordance with existing laws and regulations; this requirement shall be deemed to be met by the registrant possessing a Quality Assurance Manual in accordance with 24 RCNY Health Code § 175.12 for the facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "that all persons are protected from radiation as required by this Article. A current and readily-accessible copy of 24 RCNY Health Code Article 175 must be maintained by the registrant at the facility either in hard copy or electronic format."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "that upon discovery of a medical event, the registrant must follow the applicable requirements of 24 RCNY Health Code §§ 175.25 and 175.26 concerning required notifications and reports."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "use, to the extent practical, procedures and engineering controls based upon 'best practice' radiation protection principles to achieve occupational doses and doses to members of the public that are as low as reasonably achievable (ALARA) below the limits specified in this Article."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "provide a radiation safety officer pursuant to 24 RCNY Health Code § 175.10 who shall be delegated authority to ensure the implementation of this radiation protection program."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "provide a quality assurance program pursuant to 24 RCNY Health Code § 175.12 for diagnostic and therapeutic uses of radiation-producing equipment operated under applicable provisions of this Article."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "for medical centers, hospitals and institutions of higher education, provide for a radiation safety committee to administer the radiation protection program. The radiation safety committee must include the facility operator or a person with the authority to act on behalf of the facility operator, and representation from departments within the facility where radiation sources are used. The committee shall oversee all uses of radiation-producing equipment and radioactive materials within the facility, shall review the activities of the radiation safety officer and shall review the radiation safety program at least annually. The committee, or a subcommittee, shall oversee the administration of the required quality assurance program."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "ensure that radiation equipment is used only for those procedures for which it is designed by individuals duly-licensed and fully-qualified to operate such equipment."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "ensure that acceptance testing, by a QMP, is performed on all medical and chiropractic diagnostic equipment and radiation therapy treatment and planning equipment before the first use of such equipment on humans; and"
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "at least every 12 months, review the radiation protection program content and its implementation."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-05-24",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-04-24",
+        "effective": "2019-05-24"
+      }
+    ],
+    "note": "(Added City Record 4/24/2019, eff. 5/24/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "175.12"
+    },
+    {
+      "code": "rules",
+      "cite": "175.00"
+    },
+    {
+      "code": "rules",
+      "cite": "175.25"
+    },
+    {
+      "code": "rules",
+      "cite": "175.26"
+    },
+    {
+      "code": "rules",
+      "cite": "175.10"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-116869",
+    "sequence": 59008,
+    "version": "1949"
+  }
+}

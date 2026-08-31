@@ -1,0 +1,97 @@
+{
+  "id": "rules/43/22-03",
+  "code": "rules",
+  "cite": "22-03",
+  "citation": "43 RCNY § 22-03",
+  "file": "title-43/chapter-22/22-03.json",
+  "heading": "Reporting requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "43",
+      "heading": "Mayor"
+    },
+    {
+      "level": "chapter",
+      "designator": "22",
+      "heading": "Booking Service Requirements for Short-Term Rentals"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A booking service shall submit to the administering agency a monthly report of each short-term rental transaction processed by the booking service. Such report shall be electronically submitted on a monthly basis by a booking service through a secure portal accessible from the administering agency's website. The report shall be in the format published on the administering agency's website. The report shall include the following information:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The booking service's public uniform resource locator for the listing or other listing identifier; and"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The unique confirmation number obtained from the electronic verification system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A booking service may provide the required data once per transaction or may provide the data and indicate the number of transactions processed relying on the unique confirmation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Submission of such report shall constitute a statement by the booking service that for each transaction enumerated in the report, the verification required by this chapter occurred."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Each report shall cover transactions occurring during a period that begins with the first day of a reporting period and ends with the last day of that reporting period."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "A transaction related to a short-term rental that begins in one reporting period but ends in a subsequent reporting period shall be included in the report covering the reporting period in which such rental concludes."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Except for the initial reporting period, the reporting periods shall begin on the first day of a month and end on the last day of that month. The initial reporting period shall begin May 9, 2023, and end on May 31, 2023."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The initial report shall be submitted not more than 30 calendar days after the conclusion of the initial reporting period. Following the initial report, a booking service must submit the report to the administering agency not more than 15 calendar days after the conclusion of the reporting period."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-03",
+        "effective": "2023-03-05"
+      }
+    ],
+    "note": "(Added City Record 2/3/2023, eff. 3/5/2023)"
+  },
+  "source": {
+    "file": "0-0-0-136410.xml",
+    "record_id": "0-0-0-136408",
+    "sequence": 97095,
+    "version": "2357"
+  }
+}

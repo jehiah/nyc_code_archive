@@ -1,0 +1,86 @@
+{
+  "id": "rules/68/12-06",
+  "code": "rules",
+  "cite": "12-06",
+  "citation": "68 RCNY § 12-06",
+  "file": "title-68/chapter-12/12-06.json",
+  "heading": "Administrative Review Process.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "Fair Fares NYC Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "In the event an individual is found ineligible for a Fair Fares discount under 68 RCNY § 12-03 or 12-04, or is determined to have misused or abused the discount or committed fraud on the Program, they may request administrative review of the decision by submitting a review request, in a form and manner established by the Program, within 14 days of the date of the decision."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The Program will review any documentation and/or information that the applicant or participant submits and issue written notice of the final determination within 30 days of the Program's receipt of such documentation or information."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-10-30",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-12-27",
+        "effective": "2020-01-26"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-09-30",
+        "effective": "2020-10-30"
+      }
+    ],
+    "note": "(Added City Record 12/27/2019, eff. 1/26/2020; amended City Record 9/30/2020, eff. 10/30/2020)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "12-03"
+    },
+    {
+      "code": "rules",
+      "cite": "12-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-125220.xml",
+    "record_id": "0-0-0-125274",
+    "sequence": 114523,
+    "version": "1647"
+  }
+}

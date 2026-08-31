@@ -1,0 +1,129 @@
+{
+  "id": "administrative-code/24-368",
+  "code": "administrative code",
+  "cite": "24-368",
+  "citation": "NYC Admin. Code § 24-368",
+  "file": "title-24/chapter-3/subchapter-4/24-368.json",
+  "heading": "Database of water accounts.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Environmental Protection and Utilities"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Water Supply"
+    },
+    {
+      "level": "subchapter",
+      "designator": "4",
+      "heading": "Water Supply; Miscellaneous"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Notwithstanding any contrary provision of chapter 5 of title 23, the commissioner of environmental protection shall create and maintain a searchable online database through which members of the public who register and pay a periodic subscription fee, as established by the department, may access information about a water account in any commercial, residential and industrial property, however such database shall be subject to the exceptions provided in subdivision b. Such database shall be available on or through the city's website, in a non-proprietary format that permits automated processing, have the ability to produce reports by query, be accessible through an application programming interface and include all non-confidential information maintained in connection with such water account, including, but not necessarily limited to, the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Water meter number, as designated by the 8-digit serial number on such meter;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Date and copy of the bill of every bill issued for such water account, including metered billing and flat rate accounts and accounts billed attributed consumption charges, to the extent such bill is available to the customer for such water account on the portal provided to such customer;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Reading of such water meter, as recorded by the department, to the extent such reading is available to the department;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Total amount of water used pursuant to the reading described in paragraph 3 of this subdivision;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Current account balance for such water account, including open late payment charges;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Payment history dating back at least 5 years;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Date such water meter was installed and date such water meter was sealed, to the extent such dates are available;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Size of such water meter, in cubic feet;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "Cumulative denial-of-access fees; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "10",
+      "text": "Cumulative theft-of-service fees."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Such database shall not provide access to properties in tax class one with three or fewer dwelling units, to any person other than the owner of such property, a party or entity authorized by the property owner, a party appearing on the deed of such property, or any lender with an unpaid mortgage encumbering the property, provided that such property owners shall not be required to pay to register to access information in such database concerning said properties."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The database shall maintain the information required by subdivision a for any water meter that has been replaced."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The database shall include the information required by subdivision a starting from January 1, 1996 or the date the water meter was installed, whichever is later."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2021,
+      "number": 145,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-04-10",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 145,
+          "state": false
+        },
+        "date": "2021-12-11",
+        "effective": "2022-04-10"
+      }
+    ],
+    "note": "(L.L. 2021/145, 12/11/2021, eff. 4/10/2022)"
+  },
+  "source": {
+    "file": "0-0-0-129769.xml",
+    "record_id": "0-0-0-44823",
+    "sequence": 57592,
+    "version": "1069"
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "administrative-code/415.11.1.1.1",
+  "code": "administrative code",
+  "cite": "415.11.1.1.1",
+  "citation": "NYC Admin. Code § 415.11.1.1.1",
+  "file": "title-28/chapter-7/article-701/subarticle-4/section-bc-415/415.11.1.1.1.json",
+  "heading": "Aggregate quantities.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Special Detailed Requirements Based on Use and Occupancy"
+    },
+    {
+      "level": "section",
+      "designator": "BC 415",
+      "heading": "Groups H-1, H-2, H-3, H-4 and H-5"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The aggregate quantities of hazardous materials stored and used in a single fabrication area shall not exceed the quantities set forth in Table 415.11.1.1.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: The quantity limitations for any hazard category in Table 415.11.1.1.1 shall not apply where the fabrication area contains quantities of hazardous materials not exceeding the maximum allowable quantities per control area established by Tables 307.1(1) and 307.1(2)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 415.11.1.1.1 Quantity Limits for Hazardous Materials in a Single Fabrication Area in Group H-5 a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Hazard Category",
+          "Solids (pounds per square foot)",
+          "Liquids (gallons per square foot)",
+          "Gas (cubic feet @ NTP/square foot)"
+        ],
+        [
+          "Physical-Hazard Materials"
+        ],
+        [
+          "Combustible dust",
+          "Note b",
+          "Not Applicable",
+          "Not Applicable"
+        ],
+        [
+          "Combustible fiber Loose Baled",
+          "Note b Notes b, c",
+          "Not Applicable",
+          "Not Applicable"
+        ],
+        [
+          "Combustible liquid II IIIA IIIB Combination Class I, II and IIIA",
+          "Not Applicable",
+          "0.01 0.02 Not Limited 0.04",
+          "Not Applicable"
+        ],
+        [
+          "Cryogenic gas Flammable Oxidizing",
+          "Not Applicable",
+          "Not Applicable",
+          "Note d 1.25"
+        ],
+        [
+          "Explosives",
+          "Note b",
+          "Note b",
+          "Note b"
+        ],
+        [
+          "Flammable gas Gaseous Liquefied",
+          "Not Applicable",
+          "Not Applicable",
+          "Note d Note d"
+        ],
+        [
+          "Flammable liquid IA IB IC Combination Class IA, IB and IC Combination Class I, II and IIIA",
+          "Not Applicable",
+          "0.0025 0.025 0.025 0.025 0.04",
+          "Not Applicable"
+        ],
+        [
+          "Flammable solid",
+          "0.001",
+          "Not Applicable",
+          "Not Applicable"
+        ],
+        [
+          "Organic peroxide Unclassified detonable Class I Class II Class III Class IV Class V",
+          "Note b Note b 0.025 0.1 Not Limited Not limited",
+          "Not Applicable",
+          "Not Applicable"
+        ],
+        [
+          "Oxidizing gas Gaseous Liquefied Combination of gaseous and liquefied",
+          "Not Applicable",
+          "Not Applicable",
+          "1.25 1.25 1.25"
+        ],
+        [
+          "Oxidizer Class 4 Class 3 Class 2 Class 1 Combination Class 1, 2, 3",
+          "Note b 0.003 0.003 0.003 0.003",
+          "Note b 0.03 0.03 0.03 0.03",
+          "Not Applicable"
+        ],
+        [
+          "Pyrophoric material",
+          "0.01",
+          "0.00125",
+          "Notes d and e"
+        ],
+        [
+          "Unstable reactive Class 4 Class 3 Class 2 Class 1",
+          "Note b 0.025 0.1 Not Limited",
+          "Note b 0.0025 0.01 Not Limited",
+          "Note b Note b Note b Not Limited"
+        ],
+        [
+          "Water reactive Class 3 Class 2 Class 1",
+          "Note b 0.25 Not Limited",
+          "0.00125 0.025 Not Limited",
+          "Not Applicable"
+        ],
+        [
+          "Health-Hazard Materials"
+        ],
+        [
+          "Corrosives",
+          "Not Limited",
+          "Not Limited",
+          "Not Limited"
+        ],
+        [
+          "Highly toxic",
+          "Not Limited",
+          "Not Limited",
+          "Note d"
+        ],
+        [
+          "Toxics",
+          "Not Limited",
+          "Not Limited",
+          "Note d"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 pound per square foot = 4.882 kg/m 2 , 1 gallon per square foot = 40.7 L/m 2 , 1 cubic foot @ NTP/square foot = 0.305 m 3 @ NTP/m 2 , 1 cubic foot = 0.02832 m 3"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Hazardous materials within piping shall not be included in the calculated quantities."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Quantity of hazardous materials in a single fabrication shall not exceed the maximum allowable quantities per control area in Tables 307.1(1) and 307.1(2)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Densely packed baled cotton that complies with the packing requirements of ISO 8115 shall not be included in this material class."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The aggregate quantity of flammable, pyrophoric, toxic and highly toxic gases shall not exceed 9,000 cubic feet at NTP."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The aggregate quantity of pyrophoric gases in the building shall not exceed the amounts set forth in Table 415.6.2."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-167892",
+    "sequence": 89418,
+    "version": "1254"
+  }
+}

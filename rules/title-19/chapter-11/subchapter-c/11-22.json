@@ -1,0 +1,78 @@
+{
+  "id": "rules/19/11-22",
+  "code": "rules",
+  "cite": "11-22",
+  "citation": "19 RCNY § 11-22",
+  "file": "title-19/chapter-11/subchapter-c/11-22.json",
+  "heading": "Use of Dollar Amounts in Computation.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "General Corporation Tax"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Computation of Tax"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Any amount required to be included in a report shall be entered at the nearest whole dollar amount. However, this does not apply to the items which must be taken into account in making the computations necessary to determine such amount. For example, each sale must be taken into account at its exact amount, including cents, in computing the amount of gross sales to be included in the tax report. A taxpayer may elect not to use whole dollar amounts by reporting all amounts in full, including cents, if a similar election is made for Federal tax purposes. Such election must be made at the time of filing the report and is irrevocable with respect to the taxable year covered by the report. A new election, however, may be made on any report for any subsequent taxable period."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For the purpose of the computation to the nearest dollar, a fractional part of a dollar shall be disregarded unless it amounts to one-half dollar or more, in which case the amount (determined without regard to the fractional part of a dollar) shall be increased by one dollar."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Example:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Exact amount",
+          "To be reported as"
+        ],
+        [
+          "$500,000.49",
+          "$500,000.00"
+        ],
+        [
+          "$500,000.50",
+          "$500,001.00"
+        ],
+        [
+          "$500,000.51",
+          "$500,001.00"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-36570.xml",
+    "record_id": "0-0-0-36721",
+    "sequence": 43965,
+    "version": "3"
+  }
+}

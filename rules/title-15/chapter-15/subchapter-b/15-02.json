@@ -1,0 +1,84 @@
+{
+  "id": "rules/15/15-02",
+  "code": "rules",
+  "cite": "15-02",
+  "citation": "15 RCNY § 15-02",
+  "file": "title-15/chapter-15/subchapter-b/15-02.json",
+  "heading": "Best Available Retrofit Technology Determination.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "15",
+      "heading": "Rules Concerning the Use of Ultra Low Sulfur Diesel Fuel and Emission Control Technology on City Motor Vehicles"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Use of Best Available Retrofit Technology and Ultra Low Sulfur Diesel Fuel"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Pursuant to § 24-163.4 of the Code, any diesel fuel-powered motor vehicle having a gross vehicle weight rating of more than 8,500 pounds that is owned or operated by a City agency must utilize the Best Available Retrofit Technology (\"BART\"), as defined in 15 RCNY § 15-01. In making their selections, agencies are directed to consult the EPA and CARB verified lists at http://www.epa.gov/ otaq/retrofit/retroverifiedlist.htm and http://www.arb.ca.gov/diesel/verdev/back-ground.htm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "City agencies must select BART for their diesel fuel-powered motor vehicles in accordance with 15 RCNY § 15-05. City agencies must notify the Department of their selections, and the Department will make a determination as to whether the BART selected may be utilized for the vehicle, engine and application for which it was selected. The Department will notify the selecting agency of its determination. City agencies are not required to select BART for their diesel fuel-powered motor vehicles in the following circumstances:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "If a vehicle will be retired within the next 12 months, the vehicle does not have to be retrofitted if vehicle usage is limited to 2,000 miles; if the agency does not limit such usage to 2,000 miles, a DOC must be installed; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If a vehicle will be retired within the next 36 months, the vehicle must have a DOC installed, and vehicle usage must be limited to yearly mileage of 3,000 miles or 30% of the mileage averaged over the last three years, whichever is less. Agencies that are retiring their vehicles pursuant to this section must provide the odometer or hour-meter reading and date it was taken to the Department and must maintain a mileage log for the vehicle(s)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-163.4"
+    },
+    {
+      "code": "rules",
+      "cite": "15-01"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "http://www.epa.gov/ otaq/retrofit/retroverifiedlist.htm"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "http://www.arb.ca.gov/diesel/verdev/back-ground.htm"
+    },
+    {
+      "code": "rules",
+      "cite": "15-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-25527.xml",
+    "record_id": "0-0-0-25541",
+    "sequence": 29738,
+    "version": "3"
+  }
+}

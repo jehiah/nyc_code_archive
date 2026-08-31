@@ -1,0 +1,67 @@
+{
+  "id": "rules/1/3610-04",
+  "code": "rules",
+  "cite": "3610-04",
+  "citation": "1 RCNY § 3610-04",
+  "file": "title-1/chapter-3600/subchapter-k/3610-04.json",
+  "heading": "Multicompartment Elevators. [Repealed]",
+  "status": "repealed",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "3600",
+      "heading": "Appendices"
+    },
+    {
+      "level": "subchapter",
+      "designator": "K",
+      "heading": "Modified Industry Standards For Elevators and Conveying Systems"
+    }
+  ],
+  "blocks": [],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2015,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": true,
+    "effective": "2022-11-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2015,
+          "state": false
+        },
+        "date": "2015-09-24",
+        "effective": "2015-10-24"
+      },
+      {
+        "action": "repealed",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-10-06",
+        "effective": "2022-11-07"
+      }
+    ],
+    "note": "(Added City Record 9/24/2015, eff. 10/24/2015; repealed City Record 10/6/2022, eff. 11/7/2022)"
+  },
+  "source": {
+    "file": "0-0-0-144645.xml",
+    "record_id": "0-0-0-5738",
+    "sequence": 7431,
+    "version": "2311"
+  }
+}

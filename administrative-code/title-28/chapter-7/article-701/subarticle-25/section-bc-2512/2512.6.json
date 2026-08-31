@@ -1,0 +1,102 @@
+{
+  "id": "administrative-code/2512.6",
+  "code": "administrative code",
+  "cite": "2512.6",
+  "citation": "NYC Admin. Code § 2512.6",
+  "file": "title-28/chapter-7/article-701/subarticle-25/section-bc-2512/2512.6.json",
+  "heading": "Curing and interval.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "25",
+      "heading": "Gypsum Board, Gypsum Panel Products and Plaster"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2512",
+      "heading": "Exterior Plaster"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "First and second coats of cement plaster shall be applied and moist cured as set forth in ASTM C 926 and Table 2512.6."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2512.6 Cement Plasters"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Coat",
+          "Minimum Period Moist Curing",
+          "Minimum Interval Between Coats"
+        ],
+        [
+          "First",
+          "48 hours a",
+          "48 hours b"
+        ],
+        [
+          "Second",
+          "48 hours",
+          "7 days c"
+        ],
+        [
+          "Finish",
+          "—",
+          "Note c"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The first two coats shall be as required for the first coats of exterior plaster, except that the moist-curing time period between the first and second coats shall not be less than 24 hours. Moist curing shall not be required where job and weather conditions are favorable to the retention of moisture in the cement plaster for the required time period."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Twenty-four-hour minimum interval between coats of interior cement plaster. For alternate method of application, see Section 2512.8."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Finish coat plaster is permitted to be applied to interior cement base coats after a 48-hour period."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-183048",
+    "sequence": 104829,
+    "version": "1254"
+  }
+}

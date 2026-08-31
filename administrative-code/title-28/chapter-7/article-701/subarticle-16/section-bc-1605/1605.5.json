@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/1605.5",
+  "code": "administrative code",
+  "cite": "1605.5",
+  "citation": "NYC Admin. Code § 1605.5",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1605/1605.5.json",
+  "heading": "Structural integrity load combinations – vehicular impact and gas explosions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1605",
+      "heading": "Load Combinations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where specifically required by Sections 1616.4 and 1616.5, elements and components shall be designed to resist the forces calculated using the following combination of factored loads:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "1.2D + A k (0.5L or 0.2S)",
+          "(Equation 16-28)"
+        ],
+        [
+          "0.9D + A k + 0.2W",
+          "(Equation 16-29)"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A k is the load effect of the vehicular impact or gas explosion."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177319",
+    "sequence": 98971,
+    "version": "1254"
+  }
+}

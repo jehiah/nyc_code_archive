@@ -1,0 +1,77 @@
+{
+  "id": "rules/43/23-08",
+  "code": "rules",
+  "cite": "23-08",
+  "citation": "43 RCNY § 23-08",
+  "file": "title-43/chapter-23/23-08.json",
+  "heading": "Scoring and fund allocation.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "43",
+      "heading": "Mayor"
+    },
+    {
+      "level": "chapter",
+      "designator": "23",
+      "heading": "Clean Energy Communities Re-Grant Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "CEC Re-Grant Program funds will be awarded in accordance with the following procedure:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Step one. Each application will be reviewed by the Steering Committee. Steering Committee members determine whether each applicant meets the eligibility requirements set forth in 43 RCNY § 23-03 and provide comments on the applications."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Step two. Subject to available grant funds, applicants that meet the eligibility requirements set forth in 43 RCNY § 23-03 and submit the required application materials set forth in 43 RCNY § 23-06 will be selected as awardees."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-05-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-04-09",
+        "effective": "2025-05-09"
+      }
+    ],
+    "note": "(Added City Record 4/9/2025, eff. 5/9/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "23-03"
+    },
+    {
+      "code": "rules",
+      "cite": "23-06"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-134172.xml",
+    "record_id": "0-0-0-150383",
+    "sequence": 97242,
+    "version": "2863"
+  }
+}

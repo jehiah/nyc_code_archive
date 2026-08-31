@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/1816.3",
+  "code": "administrative code",
+  "cite": "1816.3",
+  "citation": "NYC Admin. Code § 1816.3",
+  "file": "title-28/chapter-7/article-701/subarticle-18/section-bc-1816/1816.3.json",
+  "heading": "Foundation design analysis.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "18",
+      "heading": "Soils and Foundations"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1816",
+      "heading": "Liquefaction Analysis"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The foundation design analysis shall consider an assessment of the potential consequences of any liquefaction and soil strength loss, including an estimation of total and differential settlement, lateral movement or reduction in foundation soil-bearing capacity, and may incorporate the potential benefits of any proposed mitigation measures. Such measures may be given consideration in the design of the structure and may include, but are not limited to, ground improvement, pore pressure dissipation, selection of appropriate foundation type and depths, selection of appropriate structural systems to accommodate anticipated displacements, or any combination of these measures."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "In evaluating the potential for liquefaction, the effect of settlements induced by seismic motions and loss of soil strength shall be considered. The analysis performed shall incorporate the effects of the maximum considered earthquake (MCE) peak ground acceleration, appropriate earthquake magnitudes and duration consistent with the design earthquake ground motions as well as uncertainty and variability of soil properties across the site. The MCE peak ground acceleration, seismically induced cyclic stress ratios and pore pressure development may be determined from a site-specific study taking into account soil amplification effects and design ground motions appropriate for the seismic hazard. Other recognized methods of analysis may be used in the evaluation process subject to the approval of the commissioner. Effects of liquefaction shall be considered in the design except when the following conditions exist:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Structures classified as Risk Category I."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "When the calculated cyclic resistance ratio (CRR) is greater than or equal to the calculated cyclic stress ratio (CSR) for Risk Category II and III structures."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "When the calculated CRR is greater than 1.2 times the calculated CSR for Risk Category IV structures."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-179894",
+    "sequence": 101600,
+    "version": "1254"
+  }
+}

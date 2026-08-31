@@ -1,0 +1,106 @@
+{
+  "id": "rules/24/35-03",
+  "code": "rules",
+  "cite": "35-03",
+  "citation": "24 RCNY § 35-03",
+  "file": "title-24/chapter-35/35-03.json",
+  "heading": "Criteria for Designating Rat Mitigation Zones.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "35",
+      "heading": "Designating Rat Mitigation Zones"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The Department will consider the following criteria to determine whether a community district, or any part thereof, should be designated as a Rat Mitigation Zone:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Commissioner orders to abate. The number and percentage of inspections for properties within a given community district that resulted in an abatement order issued by the Department pursuant to 24 RCNY Health Code § 151.02 in a 12-month period, and the location of such properties within such community district."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "City agency referral letters. The number and percentage of inspections for properties within a given community district that resulted in the issuance of a city agency referral letter by the Department in a 12-month period, and the location of such properties within such community district."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Summonses. The number and percentage of inspections for rat activity for properties within a given community district that have resulted in the issuance of a summons pursuant to 24 RCNY Health Code § 3.05 or 24 RCNY Health Code § 151.02 in a 12-month period, and the location of such properties within such community district."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Rat exterminations. The number of rat baiting visits by the Department at properties within a given community district in a 12-month period, executed by the Department pursuant to § 17-147 of the Administrative Code following a failure to comply with an order issued pursuant to 24 RCNY Health Code § 151.02, and the location of such properties within such community district."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Reports to 311. The number and nature of 311 requests for service or complaints related to rat activity within any 12-month period within a given community district."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Susceptibility to rat infestation. The number of properties that are managed by the New York City Department of Parks and Recreation that are susceptible to rat infestation or have failed inspection for rat infestation in a 12-month period."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Availability of resources. The availability of resources to implement rat mitigation measures and the most efficient use of such resources."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-07-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-06-07",
+        "effective": "2023-07-07"
+      }
+    ],
+    "note": "(Added City Record 6/7/2023, eff. 7/7/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "151.02"
+    },
+    {
+      "code": "rules",
+      "cite": "3.05"
+    },
+    {
+      "code": "administrative code",
+      "cite": "17-147"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-136531.xml",
+    "record_id": "0-0-0-138869",
+    "sequence": 53367,
+    "version": "2515"
+  }
+}

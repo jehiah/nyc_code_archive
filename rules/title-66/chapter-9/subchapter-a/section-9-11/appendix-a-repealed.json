@@ -1,0 +1,58 @@
+{
+  "id": "rules/appendix-a-repealed",
+  "code": "rules",
+  "cite": "",
+  "citation": "",
+  "file": "title-66/chapter-9/subchapter-a/section-9-11/appendix-a-repealed.json",
+  "heading": "Appendix A [Repealed]",
+  "status": "repealed",
+  "path": [
+    {
+      "level": "title",
+      "designator": "66",
+      "heading": "Department of Small Business Services"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "Energy Services [Repealed]"
+    },
+    {
+      "level": "subchapter",
+      "designator": "A",
+      "heading": "Energy Office [Repealed]"
+    },
+    {
+      "level": "section",
+      "designator": "9-11",
+      "heading": "Actions of City Employees. [Repealed]"
+    }
+  ],
+  "blocks": [],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": true,
+    "effective": "2017-06-04",
+    "events": [
+      {
+        "action": "repealed",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-05-05",
+        "effective": "2017-06-04"
+      }
+    ],
+    "note": "(Repealed City Record 5/5/2017, eff. 6/4/2017)"
+  },
+  "source": {
+    "file": "0-0-0-99719.xml",
+    "record_id": "0-0-0-99730",
+    "sequence": 110870,
+    "version": "1958"
+  }
+}

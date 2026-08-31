@@ -1,0 +1,143 @@
+{
+  "id": "rules/38/24-05",
+  "code": "rules",
+  "cite": "24-05",
+  "citation": "38 RCNY § 24-05",
+  "file": "title-38/chapter-24/24-05.json",
+  "heading": "Permit Conditions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "38",
+      "heading": "Police Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "24",
+      "heading": "Permits for Take-Off and Landing of Unmanned Aircraft"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "An operator must comply with all applicable federal, state, and local laws, as well as rules and regulations promulgated thereunder, including, where applicable, Part 107 of Title 14 of the C.F.R.."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "At the date and time of take-off and landing, an operator must have in their physical possession and readily available for inspection, upon request from any federal, state, or local law enforcement official:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The permit issued pursuant to this chapter;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Documentation of FAA authorization to operate an unmanned aircraft pursuant to Part 107 of Title 14 of the C.F.R., including any certifications or waivers, or pursuant to an exemption authorized in accordance with Part 11 of Title 14 of the C.F.R.;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A copy of the FAA registration certificate for the unmanned aircraft; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "A copy of the insurance policies required by 38 RCNY § 24-06."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A permittee must inform the Department of any collision, crash, accident, or other unplanned incident involving the unmanned aircraft that occurs during the take-off, operation, or landing of the unmanned aircraft, including the date, time, and location of any such incident and whether such incident resulted in harm to any person or property. The applicant and operator, and any alternate operator, visual observer, or other natural person named in the application, must cooperate with the Department as necessary with respect to any investigation relating to such incident."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "In the event of a cybersecurity incident involving an unmanned aircraft or data collected by an unmanned aircraft operated pursuant to a permit issued under this chapter, the permittee must:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Notify NYC Cyber Command at the telephone number provided on the Department’s website within 24 hours of becoming aware of the cybersecurity incident; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Cooperate with the Department and NYC Cyber Command as necessary with respect to any investigation relating to such cybersecurity incident, including notifying third parties of such cybersecurity incident as required by law and responding to reasonable inquiries and requests for records from the Department or NYC Cyber Command."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Where an unmanned aircraft for which a permit has been issued pursuant to this chapter will capture or transmit still images, video, or audio during its operation, no later than 48 hours prior to the earliest date and time for take-off of the unmanned aircraft as set forth on such permit, the permittee must:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Notify each community board for the community district or districts where the unmanned aircraft is anticipated to capture or transmit still images, video, or audio of the following:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "That an unmanned aircraft capturing or transmitting still images, video, or audio will be utilized in their district;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The take-off and landing site designated on the permit, the date and time of the take-off of the unmanned aircraft, the date and time of the landing of the unmanned aircraft, and the expected duration of the operation of the unmanned aircraft; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Contact information, including the name and telephone number of a representative of the applicant that persons may contact with questions or concerns relating to the operation of the unmanned aircraft."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Post notices within one hundred (100) feet of the take-off and landing site designated on the permit advising businesses and residents that an unmanned aircraft capturing or transmitting still images, video, or audio will be utilized in the area, and setting forth the take-off and landing site, the date and time of the take-off and landing of the unmanned aircraft, the expected duration of the operation of the unmanned aircraft, and the name and telephone number of a representative of the applicant that persons may contact with questions or concerns relating to the operation of the unmanned aircraft. A permittee may post such notices on poles, trees, and other similar City-owned structures, provided that, if a permittee posts such notices on trees, elastic bands or string must be used; tape is prohibited. A permittee must remove all signs, including tape, upon completion of the permit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "The Department may suspend or revoke a permit for failure to comply with any of the terms and conditions of the permit, these rules, or other applicable laws or rules, or upon a determination by the Department that the permitted take-off or landing would pose a risk to the health or safety of the operator or others, or would violate a federal, state, or local law, rule, or regulation."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-07-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-07-21",
+        "effective": "2023-07-21"
+      }
+    ],
+    "note": "(Added City Record 7/21/2023, eff. 7/21/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "24-06"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-78596.xml",
+    "record_id": "0-0-0-139227",
+    "sequence": 90611,
+    "version": "2528"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "rules/24/175.22",
+  "code": "rules",
+  "cite": "175.22",
+  "citation": "24 RCNY § 175.22",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-b/part-175/subpart-ii/175.22.json",
+  "heading": "Records of Individual Monitoring Results.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "B",
+      "heading": "Control of Environment"
+    },
+    {
+      "level": "part",
+      "designator": "175",
+      "heading": "Radiation Control*"
+    },
+    {
+      "level": "subpart",
+      "designator": "II",
+      "heading": "Radiation Equipment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Recordkeeping. Each registrant must maintain records of doses received by all individuals for whom monitoring is required by this Article. These records must include, when applicable, the deep dose equivalent to the whole body, lens dose equivalent, shallow dose equivalent to the skin, and shallow dose equivalent to the extremities."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The registrant must make entries of the records of individual monitoring results at intervals not to exceed 1 year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The registrant must maintain individual monitoring results in clear and legible records containing all required information by the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The registrant must maintain the records of dose to an embryo/fetus with the records of dose to the declared pregnant worker. The declaration of pregnancy, including the estimated date of conception, must also be kept on file, but may be maintained separately from the dose records."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The registrant must retain each required form or record until the Department terminates the certified registration or registration requiring the record."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-05-24",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-04-24",
+        "effective": "2019-05-24"
+      }
+    ],
+    "note": "(Added City Record 4/24/2019, eff. 5/24/2019)"
+  },
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-117113",
+    "sequence": 59253,
+    "version": "1949"
+  }
+}

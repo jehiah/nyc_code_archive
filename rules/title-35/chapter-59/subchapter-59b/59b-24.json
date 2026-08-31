@@ -1,0 +1,67 @@
+{
+  "id": "rules/35/59B-24",
+  "code": "rules",
+  "cite": "59B-24",
+  "citation": "35 RCNY § 59B-24",
+  "file": "title-35/chapter-59/subchapter-59b/59b-24.json",
+  "heading": "Minimum Driver Payment Requirements. [Repealed]",
+  "status": "repealed",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "59",
+      "heading": "For-Hire Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "59B",
+      "heading": "For-Hire Base Owners"
+    }
+  ],
+  "blocks": [],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": true,
+    "effective": "2021-07-30",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-12-11",
+        "effective": "2019-01-10"
+      },
+      {
+        "action": "repealed",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-06-30",
+        "effective": "2021-07-30"
+      }
+    ],
+    "note": "(Added City Record 12/11/2018, eff. 1/10/2019; repealed City Record 6/30/2021, eff. 7/30/2021)"
+  },
+  "source": {
+    "file": "0-0-0-68003.xml",
+    "record_id": "0-0-0-69319",
+    "sequence": 81298,
+    "version": "2020"
+  }
+}

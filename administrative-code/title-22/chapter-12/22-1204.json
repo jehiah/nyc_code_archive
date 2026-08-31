@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/22-1204",
+  "code": "administrative code",
+  "cite": "22-1204",
+  "citation": "NYC Admin. Code § 22-1204",
+  "file": "title-22/chapter-12/22-1204.json",
+  "heading": "Applicability.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "22",
+      "heading": "Economic Affairs"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "Biometric Identifier Information"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Nothing in this chapter shall apply to the collection, storage, sharing or use of biometric identifier information by government agencies, employees or agents."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The disclosure required by subdivision a of section 22-1202 shall not apply to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Financial institutions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Biometric identifier information collected through photographs or video recordings, if: (i) the images or videos collected are not analyzed by software or applications that identify, or that assist with the identification of, individuals based on physiological or biological characteristics, and (ii) the images or video are not shared with, sold or leased to third-parties other than law enforcement agencies."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2021,
+      "number": 3,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-07-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 3,
+          "state": false
+        },
+        "date": "2021-01-10",
+        "effective": "2021-07-09"
+      }
+    ],
+    "note": "(L.L. 2021/003, 1/10/2021, eff. 7/9/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "22-1202"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42626.xml",
+    "record_id": "0-0-0-131283",
+    "sequence": 54832,
+    "version": "755"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "rules/6/5-303",
+  "code": "rules",
+  "cite": "5-303",
+  "citation": "6 RCNY § 5-303",
+  "file": "title-6/chapter-5/subchapter-t/5-303.json",
+  "heading": "Published Results.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Unfair Trade Practices"
+    },
+    {
+      "level": "subchapter",
+      "designator": "T",
+      "heading": "Automated Employment Decision Tools"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Before the use of an AEDT, an employer or employment agency in the city must make the following publicly available on the employment section of their website in a clear and conspicuous manner:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The date of the most recent bias audit of the AEDT and a summary of the results, which shall include the source and explanation of the data used to conduct the bias audit, the number of individuals the AEDT assessed that fall within an unknown category, and the number of applicants or candidates, the selection or scoring rates, as applicable, and the impact ratios for all categories; and,"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The distribution date of the AEDT."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The requirements of subdivision (a) of this section may be met with an active hyperlink to a website containing the required summary of results and distribution date, provided that the link is clearly identified as a link to results of the bias audit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "An employer or employment agency must keep the summary of results and distribution date posted for at least 6 months after its latest use of the AEDT for an employment decision."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-05-06",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-04-06",
+        "effective": "2023-05-06"
+      }
+    ],
+    "note": "(Added City Record 4/6/2023, eff. 5/6/2023)"
+  },
+  "source": {
+    "file": "0-0-0-144623.xml",
+    "record_id": "0-0-0-138528",
+    "sequence": 23020,
+    "version": "2427"
+  }
+}

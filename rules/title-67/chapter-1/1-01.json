@@ -1,0 +1,86 @@
+{
+  "id": "rules/67/1-01",
+  "code": "rules",
+  "cite": "1-01",
+  "citation": "67 RCNY § 1-01",
+  "file": "title-67/chapter-1/1-01.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "67",
+      "heading": "Department of Information Technology and Telecommunications"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Microtrenching"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The following terms are defined for purposes of this chapter:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "\"Conduit\" means equipment installed by means of microtrenching to house fiber-optic cabling in multiple enclosed pathways or pipes."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "\"Department\" means the Department of Information Technology and Telecommunications."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "\"Duct\" means one enclosed pathway or pipe within a conduit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "\"Excess capacity\" means ducts within a conduit that may not be used by the owner or for the owner's business. Each excess capacity duct must be no smaller than the largest duct within the conduit that is reserved for use by the owner, but in any event each excess capacity duct must have the capacity to house at least 96 strands of fiber-optic cable."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "\"Low density residential block\" means the side of a street on a City block that consists entirely of residential buildings with no more than three residential units each."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "\"Microtrenching\" means a technique for installing conduit to house fiberoptic cable to provide telecommunications services, utilizing a shallower and narrower cut that can be made in the expansion joint between the sidewalk and the curb as well as within the roadway."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "\"Owner\" means the holder of a current telecommunications franchise pursuant to Section 1072(c) of the Charter, that proposes to install or has installed conduit. A franchise is not \"current\" if the term of the franchise agreement has expired and the franchise is in holdover status."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "\"Telecommunications franchisee\" means the holder of a current franchise pursuant to Section 1072(c) of the Charter, or of a revocable consent from the City of New York for installation of telecommunications equipment above, below or on any of the streets within the City. A franchise is not \"current\" if the term of the franchise agreement has expired and the franchise is in holdover status."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "1072"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-93779.xml",
+    "record_id": "0-0-0-93780",
+    "sequence": 112842,
+    "version": "3"
+  }
+}

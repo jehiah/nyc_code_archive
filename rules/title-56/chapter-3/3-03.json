@@ -1,0 +1,68 @@
+{
+  "id": "rules/56/3-03",
+  "code": "rules",
+  "cite": "3-03",
+  "citation": "56 RCNY § 3-03",
+  "file": "title-56/chapter-3/3-03.json",
+  "heading": "Access.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "56",
+      "heading": "Department of Parks and Recreation"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Marinas Operated by the Department"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Marinas are open to Permittees, Permittee Family, Guests, contractors and other persons who have obtained the permission of the Department to enter. All private contractors must be properly licensed and insured, proof of which shall be registered with the Department. In addition, the Department shall establish and post regular hours during which the public shall have access to specified portions of the World's Fair Marina and Boat Basin."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Keys are issued to the World's Fair Marina and Boat Basin piers each year for Permittees. To receive a key, Permittees must have paid for the full seasonal dockage or mooring and have no other outstanding charges, and must sign an agreement regarding the Department's key policy. Permittees must also have completed a dockage or mooring permit application and provided all required Vessel insurance and registration as required by 56 RCNY § 3-06(d) and (q)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-08-31",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-01",
+        "effective": "2019-08-31"
+      }
+    ],
+    "note": "(Amended City Record 8/1/2019, eff. 8/31/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "3-06"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-88248.xml",
+    "record_id": "0-0-0-120453",
+    "sequence": 105575,
+    "version": "1555"
+  }
+}

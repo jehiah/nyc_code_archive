@@ -1,0 +1,67 @@
+{
+  "id": "rules/28/41-03",
+  "code": "rules",
+  "cite": "41-03",
+  "citation": "28 RCNY § 41-03",
+  "file": "title-28/chapter-41/41-03.json",
+  "heading": "Calculating the Maximum Resale Price for Homeownership Affordable Housing Units.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "41",
+      "heading": "Inclusionary Housing"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Maximum Resale Price for a Homeownership Affordable Housing Unit is the lesser of the Appreciated Price or Appreciation Cap."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Except as otherwise provided in Section 23-962(f) of the Zoning Resolution, the Appreciated Price is calculated by multiplying the Resale price of a Homeownership Affordable Housing Unit on the previous Sale Date by the Appreciation Index At Resale."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Only full calendar years from the previous Sale Date will be considered in calculating the Appreciated Price of a Homeownership Affordable Housing Unit. Notwithstanding the foregoing, if a Homeowner submits a notice of intent to sell form to the Administering Agent on a date that is no more than three (3) months prior to the anniversary of the previous Sale Date, a full calendar year may be utilized in calculating the Appreciation Index At Resale for such Affordable Housing Unit's Appreciated Price."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-12-19",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-11-19",
+        "effective": "2021-12-19"
+      }
+    ],
+    "note": "(Amended City Record 11/19/2021, eff. 12/19/2021)"
+  },
+  "source": {
+    "file": "0-0-0-58942.xml",
+    "record_id": "0-0-0-59020",
+    "sequence": 67415,
+    "version": "3"
+  }
+}

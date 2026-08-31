@@ -1,0 +1,132 @@
+{
+  "id": "administrative-code/308.5",
+  "code": "administrative code",
+  "cite": "308.5",
+  "citation": "NYC Admin. Code § 308.5",
+  "file": "title-28/chapter-6/article-601/subarticle-3/section-pc-308/308.5.json",
+  "heading": "Interval of support.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "3",
+      "heading": "General Regulations"
+    },
+    {
+      "level": "section",
+      "designator": "PC 308",
+      "heading": "Piping Support"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Pipe shall be supported in accordance with Table 308.5."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 308.5 Hanger Spacing"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Piping Material",
+          "Maximum Horizontal Spacing (feet)",
+          "Maximum Vertical Spacing (feet)"
+        ],
+        [
+          "Acrylonitrile butadiene styrene (ABS) pipe",
+          "4",
+          "10 b"
+        ],
+        [
+          "Brass pipe",
+          "10",
+          "10"
+        ],
+        [
+          "Cast-iron pipe",
+          "5 a",
+          "At base and at each story height no greater than 20"
+        ],
+        [
+          "Copper or copper-alloy pipe",
+          "12",
+          "At each story height no greater than 12"
+        ],
+        [
+          "Copper or copper-alloy tubing, 1 1/4-inch diameter and smaller",
+          "6",
+          "At each story height no greater than 10"
+        ],
+        [
+          "Copper or copper-alloy tubing, 1 1/2-inch diameter and larger",
+          "10",
+          "At each story height no greater than 10"
+        ],
+        [
+          "Polyvinyl chloride (PVC) pipe",
+          "4",
+          "10 b"
+        ],
+        [
+          "Stainless steel drainage systems",
+          "10",
+          "10 b"
+        ],
+        [
+          "Steel pipe",
+          "12",
+          "At base and at each story height no greater than 15"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The maximum horizontal spacing of cast-iron pipe hangers shall be increased to 10 feet where 10-foot lengths of pipe are installed."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For sizes 2 inches and smaller, a guide shall be installed midway between required vertical supports. Such guides shall prevent pipe movement in a direction perpendicular to the axis of the pipe."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-161289",
+    "sequence": 82721,
+    "version": "1254"
+  }
+}

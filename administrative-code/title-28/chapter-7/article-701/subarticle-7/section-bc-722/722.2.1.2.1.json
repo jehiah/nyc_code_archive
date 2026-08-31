@@ -1,0 +1,240 @@
+{
+  "id": "administrative-code/722.2.1.2.1",
+  "code": "administrative code",
+  "cite": "722.2.1.2.1",
+  "citation": "NYC Admin. Code § 722.2.1.2.1",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.2.1.2.1.json",
+  "heading": "Two or more wythes.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The fire-resistance rating for wall panels consisting of two or more wythes shall be permitted to be determined by the formula:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = (R 1 0.59 + R 2 0.59 + . . . + R n 0.59 )1.7 (Equation 7-4)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = The fire endurance of the assembly, minutes."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R 1 , R 2 , and R n = The fire endurances of the individual wythes, minutes. Values of R n 0.59 for use in Equation 7-4 are given in Table 722.2.1.2(1). Calculated fire-resistance ratings are shown in Table 722.2.1.2(2)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.2.1.2(1) Values of R n 0.59 for Use in Equation 7-4"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Material",
+          "Thickness of Material (inches)"
+        ],
+        [
+          "1 1/2",
+          "2",
+          "2 1/2",
+          "3",
+          "3 1/2",
+          "4",
+          "4 1/2",
+          "5",
+          "5 1/2",
+          "6",
+          "6 1/2",
+          "7"
+        ],
+        [
+          "Siliceous aggregate concrete",
+          "5.3",
+          "6.5",
+          "8.1",
+          "9.5",
+          "11.3",
+          "13.0",
+          "14.9",
+          "16.9",
+          "18.8",
+          "20.7",
+          "22.8",
+          "25.1"
+        ],
+        [
+          "Carbonate aggregate concrete",
+          "5.5",
+          "7.1",
+          "8.9",
+          "10.4",
+          "12.0",
+          "14.0",
+          "16.2",
+          "18.1",
+          "20.3",
+          "21.9",
+          "24.7",
+          "27.2 c"
+        ],
+        [
+          "Sand-lightweight concrete",
+          "6.5",
+          "8.2",
+          "10.5",
+          "12.8",
+          "15.5",
+          "18.1",
+          "20.7",
+          "23.3",
+          "26.0 c",
+          "Note c",
+          "Note c",
+          "Note c"
+        ],
+        [
+          "Lightweight concrete",
+          "6.6",
+          "8.8",
+          "11.2",
+          "13.7",
+          "16.5",
+          "19.1",
+          "21.9",
+          "24.7",
+          "27.8 c",
+          "Note c",
+          "Note c",
+          "Note c"
+        ],
+        [
+          "Insulating concrete a",
+          "9.3",
+          "13.3",
+          "16.6",
+          "18.3",
+          "23.1",
+          "26.5 c",
+          "Note c",
+          "Note c",
+          "Note c",
+          "Note c",
+          "Note c",
+          "Note c"
+        ],
+        [
+          "Airspace b",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 pound per cubic foot = 16.02 kg/m 3 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Dry unit weight of 35 pcf or less and consisting of cellular, perlite or vermiculite concrete."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The R n 0.59 value for one 1/2\" to 3 1/2\" airspace is 3.3. The R n 0.59 value for two 1/2\" to 3 1/2\" airspaces is 6.7."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The fire-resistance rating for this thickness exceeds 4 hours."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 722.2.1.2(2) Fire-resistance Ratings Based on R 0.59"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "R a , Minutes",
+          "R 0.59"
+        ],
+        [
+          "60 120 180 240",
+          "11.20 16.85 21.41 25.37"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Based on Equation 7-4."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170305",
+    "sequence": 91865,
+    "version": "1254"
+  }
+}

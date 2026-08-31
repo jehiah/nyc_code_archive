@@ -1,0 +1,89 @@
+{
+  "id": "rules/35/59E-18",
+  "code": "rules",
+  "cite": "59E-18",
+  "citation": "35 RCNY § 59E-18",
+  "file": "title-35/chapter-59/subchapter-59e/59e-18.json",
+  "heading": "Business Requirements – Maintenance of Interior Advertising System.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "59",
+      "heading": "For-Hire Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "59E",
+      "heading": "Interior Advertising Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Maintenance Service. The Interior Advertising Provider must provide to a Driver such maintenance services as are necessary to maintain the Interior Advertising System in good working order and in accordance with the requirements in 35 RCNY § 59E-22. Such maintenance services must include but not be limited to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Providing and installing replacement parts, and Hardware and Software Updates; and"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59E-18(a)(1)",
+          "Penalty: $500 - $1,500 fine and/or suspension up to 60 days or revocation for each paragraph violated.",
+          "Appearance REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-03-06",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-02-04",
+        "effective": "2025-03-06"
+      }
+    ],
+    "note": "(Added City Record 2/4/2025, eff. 3/6/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "59E-22"
+    },
+    {
+      "code": "rules",
+      "cite": "59E-18"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-68003.xml",
+    "record_id": "0-0-0-149511",
+    "sequence": 82272,
+    "version": "2849"
+  }
+}

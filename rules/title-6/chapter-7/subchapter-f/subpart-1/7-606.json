@@ -1,0 +1,100 @@
+{
+  "id": "rules/6/7-606",
+  "code": "rules",
+  "cite": "7-606",
+  "citation": "6 RCNY § 7-606",
+  "file": "title-6/chapter-7/subchapter-f/subpart-1/7-606.json",
+  "heading": "Consent.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Office of Labor Policy and Standards"
+    },
+    {
+      "level": "subchapter",
+      "designator": "F",
+      "heading": "Fair Workweek"
+    },
+    {
+      "level": "subpart",
+      "designator": "1",
+      "heading": "General Provisions"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "When an employer must seek an employee's written consent as set forth in the Fair Workweek Law §§ 20-1221(a) (consent for reduction of hours in regular schedule), 20-1221(d) (consent to work or be available to work for additional hours), 20-1231 (consent to work a clopening), and 20-1251(a)(3) (retail or utility safety employee's consent to work with fewer than 72 hours' notice), the employee must have a meaningful opportunity to decline, free from any interference, coercion, or risk of adverse action from the employer. The record of such employee's written consent must show that the employer obtained it in advance and must reference a specific schedule change or shift; general or ongoing consent is insufficient to meet this requirement. If an employer cannot obtain an employee's written consent before the additional time begins, such as when the schedule change involves an unscheduled addition of time at the end of a shift, the employee's written consent must be obtained no later than 15 minutes after the employee begins to work additional time."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "An employer is not required to obtain or maintain a written record of an employee's choice to decline to give consent as set forth in §§ 20-1221(a), 20-1221(d), 20-1231, and 20-1251(a)(3) of the Fair Workweek Law."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-06-23",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-11-28",
+        "effective": "2017-11-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-05-24",
+        "effective": "2022-06-23"
+      }
+    ],
+    "note": "(Added City Record 11/28/2017, eff. 11/28/2017; amended City Record 5/24/2022, eff. 6/23/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-1221"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-1231"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-1251"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98122.xml",
+    "record_id": "0-0-0-103870",
+    "sequence": 24113,
+    "version": "2247"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "administrative-code/915.2.2",
+  "code": "administrative code",
+  "cite": "915.2.2",
+  "citation": "NYC Admin. Code § 915.2.2",
+  "file": "title-28/chapter-6/article-601/subarticle-9/section-pc-915/915.2.2.json",
+  "heading": "Size and length.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "9",
+      "heading": "Vents"
+    },
+    {
+      "level": "section",
+      "designator": "PC 915",
+      "heading": "Combination Waste and Vent System"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The size of a combination waste and vent pipe shall be not less than that indicated in Table 915.2.2 . The horizontal length of a combination waste and vent system shall be unlimited."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 915.2.2 Size of Combination Waste and Vent Pipe"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Diameter Pipe (inches)",
+          "Maximum Number of Drainage Fixture Units (dfu)"
+        ],
+        [
+          "Connecting to a horizontal branch or stack",
+          "Connecting to a building drain or building subdrain"
+        ],
+        [
+          "2",
+          "3",
+          "4"
+        ],
+        [
+          "2 1/2",
+          "6",
+          "26"
+        ],
+        [
+          "3",
+          "12",
+          "31"
+        ],
+        [
+          "4",
+          "20",
+          "50"
+        ],
+        [
+          "5",
+          "160",
+          "250"
+        ],
+        [
+          "6",
+          "360",
+          "575"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-163176",
+    "sequence": 84643,
+    "version": "1254"
+  }
+}

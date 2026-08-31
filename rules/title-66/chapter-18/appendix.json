@@ -1,0 +1,91 @@
+{
+  "id": "rules/appendix",
+  "code": "rules",
+  "cite": "",
+  "citation": "",
+  "file": "title-66/chapter-18/appendix.json",
+  "heading": "Appendix",
+  "path": [
+    {
+      "level": "title",
+      "designator": "66",
+      "heading": "Department of Small Business Services"
+    },
+    {
+      "level": "chapter",
+      "designator": "18",
+      "heading": "Business Prep Risk Assessment and Grant Program"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "designator": "",
+      "text": "66RCNY18AppFig1",
+      "src": "66RCNY18AppFig1"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Figure 1: NYC Department of City Planning Flood Hazard Mapper"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "66RCNY18AppFig2",
+      "src": "66RCNY18AppFig2"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Figure 2: NYC Department of Environmental Protection NYC Stormwater Flood Maps. Public maps can be accessed at nyc.gov/resiliency."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-04-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-03-02",
+        "effective": "2023-04-01"
+      }
+    ],
+    "note": "(Added City Record 3/2/2023, eff. 4/1/2023)"
+  },
+  "references": [
+    {
+      "code": "external",
+      "cite": "",
+      "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdcp.maps.arcgis.com%2Fapps%2Fwebappviewer%2Findex.html%3Fid%3D1c37d271fba14163bbb520517153d6d5&data=05%7C01%7CDSancu%40sbs.nyc.gov%7Cfcd6c4d0d5414cac4bdd08da2edf0d4c%7C32f56fc75f814e22a95b15da66513bef%7C0%7C0%7C637873833681413966%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=L4Q%2B8JMU2xhBO8mLYB8PtFeixj0%2FKyXTzrqu1Yxf6Io%3D&reserved=0"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "https://experience.arcgis.com/experience/7c260f80c5d44d948d45051d7a2d6d77/page/Page-1/?views=View-1"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "nyc.gov/resiliency"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-123715.xml",
+    "record_id": "0-0-0-136847",
+    "sequence": 112694,
+    "version": "2380"
+  }
+}

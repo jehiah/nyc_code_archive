@@ -1,0 +1,96 @@
+{
+  "id": "administrative-code/17-167.1",
+  "code": "administrative code",
+  "cite": "17-167.1",
+  "citation": "NYC Admin. Code § 17-167.1",
+  "file": "title-17/chapter-1/17-167.1.json",
+  "heading": "Sex designation on birth records.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "17",
+      "heading": "Health"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Health and Mental Hygiene"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For the purposes of this section, \"x\" means a designation used to indicate a sex that is not exclusively male or female."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall make a new birth record when an applicant submits an application and supporting documentation pursuant to this subdivision and subdivision c of this section requesting the correction of sex designation to the applicant's birth record. Such application shall be made in a form or manner to be provided or approved by the department. If the department requests information, documentation or a copy of an acceptable current signed photographic identification, the department may not take into account the sex designation listed on such identification in reviewing such application."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "An application made pursuant to subdivision b of this section shall be accompanied by a signed and notarized statement from the applicant requesting that the sex designation be changed to female, male, or x in order to conform to the applicant's gender identity."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "In the event the applicant is less than 18 years old, an application made pursuant to subdivision b of this section requesting that the sex designation on the record be changed to female, male, or x to conform to the applicant's gender identity shall be made in a manner consistent with the requirements of section 207.05 of the New York city health code, or successor provision thereto."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2015,
+      "number": 1,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2018,
+      "number": 163,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-01-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2015,
+          "number": 1,
+          "state": false
+        },
+        "date": "2015-01-08",
+        "effective": "2015-02-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 163,
+          "state": false
+        },
+        "date": "2018-10-09",
+        "effective": "2019-01-01"
+      }
+    ],
+    "note": "(L.L. 2015/001, 1/8/2015, eff. 2/22/2015; Am. L.L. 2018/163, 10/9/2018, eff. 1/1/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "207.05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-27388.xml",
+    "record_id": "0-0-0-27613",
+    "sequence": 32999,
+    "version": "3"
+  }
+}

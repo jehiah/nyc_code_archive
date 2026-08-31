@@ -1,0 +1,101 @@
+{
+  "id": "rules/34/2-12",
+  "code": "rules",
+  "cite": "2-12",
+  "citation": "34 RCNY § 2-12",
+  "file": "title-34/chapter-2/2-12.json",
+  "heading": "Vacant Lots.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "34",
+      "heading": "Department of Transportation"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Highway Rules"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Property owners' responsibility. Whenever the Commissioner shall so order or direct, property owners shall, at their own expense:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "fence any vacant lot(s);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "fill any sunken lot(s) in compliance with 34 RCNY § 2-06 or other requirements of these rules;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "cut down any raised lot(s) in accordance with the Standard Specifications and 34 RCNY § 2-02."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Failure to comply. Upon the property owner's failure to comply with the requirements of paragraph (a), above, the Department may perform the work or cause it to be performed, the cost of which, together with the administrative expenses, shall constitute a debt recoverable from the owner by lien on the property affected, pursuant to § 19-152 of the Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Reinspection. Upon request of the property owner to the appropriate borough office, the Department shall provide a reinspection by a different departmental inspector than the one who conducted the first inspection."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Permit requirements. The property owner shall obtain a permit from the Department before performing any work pursuant to this section. All permits are subject to applicable provisions contained in 34 RCNY § 2-02."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-08-07",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-07-08",
+        "effective": "2016-08-07"
+      }
+    ],
+    "note": "(Amended City Record 7/8/2016, eff. 8/7/2016)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "2-06"
+    },
+    {
+      "code": "rules",
+      "cite": "2-02"
+    },
+    {
+      "code": "administrative code",
+      "cite": "19-152"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-61121.xml",
+    "record_id": "0-0-0-62740",
+    "sequence": 73443,
+    "version": "3"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/2404.3.5",
+  "code": "administrative code",
+  "cite": "2404.3.5",
+  "citation": "NYC Admin. Code § 2404.3.5",
+  "file": "title-29/chapter-2/subchapter-24/section-fc-2404/2404.3.5.json",
+  "heading": "Interlocks.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "24",
+      "heading": "Flammable Finishes"
+    },
+    {
+      "level": "section",
+      "designator": "FC 2404",
+      "heading": "Spray Finishing"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The spraying apparatus, drying apparatus and ventilating system for the spray room or spray booth shall be equipped with interlocks designed to automatically:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1. prevent operation of spraying apparatus while drying operations are in progress."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2. prevent the operation of the drying apparatus until the spray room or spray booth has been purged of vapors for a period of at least 3 minutes."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3. shut down the drying apparatus in the event that the ventilation system fails to operate within the spray room or spray booth during the drying process."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "4. shut down the drying apparatus if the air temperature within the spray room or spray booth exceeds 200°F (93°C)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "5. prevent the spraying operation unless the ventilation system is in operation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6. shut down the spraying operation in a spray booth equipped with a filter roll when the filter roll fails to automatically advance when the air velocity falls below the minimum design level."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "7. shut down the spraying operation, drying operation and workpiece conveyors into and out of the flammable vapor area, and notify the building fire alarm system, upon activation of the fire extinguishing systems protecting an automated spraying operation."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-146150",
+    "sequence": 135761,
+    "version": "1184"
+  }
+}

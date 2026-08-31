@@ -1,0 +1,103 @@
+{
+  "id": "rules/21/4-02",
+  "code": "rules",
+  "cite": "4-02",
+  "citation": "21 RCNY § 4-02",
+  "file": "title-21/chapter-4/4-02.json",
+  "heading": "Mandatory Denial of Review.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "21",
+      "heading": "Tax Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "4",
+      "heading": "Review and Determination"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The Tax Commission shall deny review of an application on any of the following grounds:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Two or more applications for review of the same assessment are pending."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The applicant failed to comply with Administrative Code § 11-208.1 for the applicable year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The applicant did not file a separate application for each separately assessed property that is not a condominium unit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The application does not contain the income and expense information required by Section 163 of the Charter or Section 164-a of the Charter, Administrative Code § 11-216(b), or 21 RCNY Chapter 3."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The application is illegible."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "The application is not typed, written or printed in ink."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "The application signed by an agent who is required to attach a power of attorney does not contain the agent's statement of personal knowledge."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "The applicant lost standing as a person aggrieved before the application is determined."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "If an assessment review proceeding is commenced in court before September 30, review of the application shall be deemed waived unless the application has been reviewed and determined by the Tax Commission or a hearing is scheduled after September 15."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-208.1"
+    },
+    {
+      "code": "charter",
+      "cite": "163"
+    },
+    {
+      "code": "charter",
+      "cite": "164-a"
+    },
+    {
+      "code": "administrative code",
+      "cite": "11-216"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42100.xml",
+    "record_id": "0-0-0-42110",
+    "sequence": 51031,
+    "version": "3"
+  }
+}

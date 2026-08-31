@@ -1,0 +1,65 @@
+{
+  "id": "administrative-code/5604.1.1.3",
+  "code": "administrative code",
+  "cite": "5604.1.1.3",
+  "citation": "NYC Admin. Code § 5604.1.1.3",
+  "file": "title-29/chapter-2/subchapter-56/section-fc-5604/5604.1.1.3.json",
+  "heading": "Combination of mass explosion hazard and non-mass explosion hazard explosives, except Division 1.4.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "56",
+      "heading": "Explosives, Fireworks and Special Effects"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5604",
+      "heading": "Explosives Storage and Handling"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "When Division 1.1 and 1.2 explosives are located in the same site, determine the distance for the total quantity considered first as if the total quantity were in Division 1.1 and then as if the total quantity were in Division 1.2. The required distance is the greater of the two. When the Division 1.1 requirements are controlling and the TNT equivalent of the Division 1.2 explosive is known, the TNT equivalent weight of the Division 1.2 explosives shall be added to the total explosive weight of Division 1.1 explosives to determine the net explosive weight for the Division 1.1 distance determination, for purposes of quantity-distance requirements in accordance with FC Table 5604.5.2(2)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "When Division 1.1 and 1.3 explosives are located in the same site, determine the distances for the total quantity considered first as if the total quantity were in Division 1.1 and then as if the total quantity were in Division 1.3. The required distance is the greater of the two. When the Division 1.1 requirements are controlling and the TNT equivalent of the Division 1.3 explosives is known, the TNT equivalent weight of the Division 1.3 explosives shall be added to the total explosive weight of Division 1.1 explosives to determine the net explosive weight for the Division 1.1 distance determination, for purposes of quantity-distance requirements in accordance with FC Table 5604.5.2(2) or 5604.5.2(3), as appropriate."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "When Division 1.1, 1.2 and 1.3 explosives are located in the same site, determine the distances for the total quantity considered first as if the total quantity were in Division 1.1, next as if the total quantity were in Division 1.2 and finally as if the total quantity were in Division 1.3. The required distance is the greatest of the three. When the Division 1.1 requirements are controlling and the TNT equivalent of the Division 1.2 and Division 1.3 explosives are known, the TNT equivalent weight of the Division 1.2 and Division 1.3 explosives shall be added to the total explosive weight of Division 1.1 explosives to determine the net explosive weight for the Division 1.1 distance determination, for purposes of quantity-distance requirements in accordance with FC Table 5604.5.2(2)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "For any composite pyrotechnic material and Division 1.1 or Division 1.3 explosives, the sum of the net weights of the pyrotechnic material and the explosives shall be used for the distance determination, for purposes of quantity-distance requirements in accordance with FC Tables 5604.5.2(2) and 5604.5.2(3)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-150407",
+    "sequence": 140018,
+    "version": "1184"
+  }
+}

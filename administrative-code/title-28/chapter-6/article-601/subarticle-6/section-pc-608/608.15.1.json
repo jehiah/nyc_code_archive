@@ -1,0 +1,110 @@
+{
+  "id": "administrative-code/608.15.1",
+  "code": "administrative code",
+  "cite": "608.15.1",
+  "citation": "NYC Admin. Code § 608.15.1",
+  "file": "title-28/chapter-6/article-601/subarticle-6/section-pc-608/608.15.1.json",
+  "heading": "Protection by air gap.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "6",
+      "heading": "Water Supply and Distribution"
+    },
+    {
+      "level": "section",
+      "designator": "PC 608",
+      "heading": "Protection of Potable Water Supply"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Openings and outlets shall be protected by an air gap between the opening and the fixture flood level rim as specified in Table 608.15.1. Openings and outlets equipped for hose connection shall be protected by means other than an air gap."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 608.15.1 Minimum Required Air Gaps"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Fixture",
+          "Minimum Air Gap"
+        ],
+        [
+          "Away from a Wall a (inches)",
+          "Close to a Wall (inches)"
+        ],
+        [
+          "Lavatories and other fixtures with effective openings not greater than 1/2 inch in diameter",
+          "1",
+          "1 1/2"
+        ],
+        [
+          "Sinks, laundry trays, gooseneck back faucets and other fixtures with effective openings not greater than 3/4 inch in diameter",
+          "1 1/2",
+          "2 1/2"
+        ],
+        [
+          "Over-rim bath fillers and other fixtures with effective openings not greater than 1 inch in diameter",
+          "2",
+          "3"
+        ],
+        [
+          "Drinking water fountains, single orifice not greater than 7/16 inch in diameter or multiple orifices with a total area of 0.150 square inch (area of circle 7/16 inch in diameter)",
+          "1",
+          "1 1/2"
+        ],
+        [
+          "Effective openings greater than 1 inch",
+          "Two times the diameter of the effective opening",
+          "Three times the diameter of the effective opening"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 square inch = 645 mm 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Applicable where walls or obstructions are spaced from the nearest inside-edge of the spout opening a distance greater than three times the diameter of the effective opening for a single wall, or a distance greater than four times the diameter of the effective opening for two intersecting walls."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-162310",
+    "sequence": 83764,
+    "version": "1254"
+  }
+}

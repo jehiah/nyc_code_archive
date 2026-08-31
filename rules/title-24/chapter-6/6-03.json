@@ -1,0 +1,124 @@
+{
+  "id": "rules/24/6-03",
+  "code": "rules",
+  "cite": "6-03",
+  "citation": "24 RCNY § 6-03",
+  "file": "title-24/chapter-6/6-03.json",
+  "heading": "Mobile Food Vending Unit Classifications.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Mobile Food Vending"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Mobile food vending units shall be classified based on the foods, processing and packaging of foods served. Class A and Class B units are processing units and Class C, Class D and Class E units are non-processing units for the purpose of payment of the permit fees set forth in § 17-308(c) of the Administrative Code, or successor provision, and 24 RCNY Health Code Article 5."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Class A mobile food vending unit means a processing unit on which raw, pre-cooked and/or manufactured potentially hazardous foods requiring temperature control as specified in 24 RCNY Health Code § 81.09 are stored, prepared and provided for individual service. Such foods include, but are not limited to, grilled or fried meats, sausages, poultry, shish kebab, hamburgers, eggs and gyros."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Class B mobile food vending unit means a processing unit in or on which pre-cooked and/or manufactured potentially hazardous foods requiring temperature control as specified in 24 RCNY Health Code § 81.09 are stored, prepared and provided for individual service. Such foods include, but are not limited to, sandwiches prepared on the unit, raw fruits, vegetables and salads, breads, bagels and rolls buttered or topped with cream cheese on the unit, smoothies and soft serve ice cream."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Class C mobile food vending unit means a non-processing unit in or on which only intact, prepackaged potentially hazardous foods requiring temperature control as specified in 24 RCNY Health Code § 81.09 are provided for individual service. Such foods include, but are not be limited to, prepackaged frozen desserts, prepackaged sandwiches, and prepackaged and presliced fruits and vegetables."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Class D mobile food vending unit means a non-processing unit in or on which non-potentially hazardous packaged or unpackaged foods not requiring temperature control for safety are provided or served. Such foods include, but are not limited to, brewed coffee and tea, donuts, pastries, rolls and bagels buttered or topped with cream cheese at a commissary, popcorn, cotton candy, nuts, candied nuts, soft pretzels, and chestnuts, regardless of whether such foods are heated for aesthetic purposes. However, mobile food vending units that prepare and serve any potentially hazardous foods, including but not limited to, dairy products, pre-cooked or manufactured knishes, boiled frankfurters and sausages are Class D mobile food units that require equipment or other means of holding potentially hazardous foods at the temperatures required by 24 RCNY Health Code Articles 81 and 89."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Class E mobile food vending unit means a green cart or mobile food vending unit in or on which only non-potentially hazardous uncut fruits and vegetables are sold or held for sale or service."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Only food to be served or sold. A permit to distribute or sell food from a mobile food vending unit does not authorize the sale of any other product or merchandise from such unit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If a vendor serves or prepares foods included in more than one Class of operation, the unit must be equipped in accordance with the classification that reflects the greater degree of food protection."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-08-27",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-11-09",
+        "effective": "2018-12-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-07-28",
+        "effective": "2022-08-27"
+      }
+    ],
+    "note": "(Amended City Record 11/9/2018, eff. 12/9/2018; amended City Record 7/28/2022, eff. 8/27/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "17-308"
+    },
+    {
+      "code": "rules",
+      "cite": "5.00"
+    },
+    {
+      "code": "rules",
+      "cite": "81.09"
+    },
+    {
+      "code": "rules",
+      "cite": "81.00"
+    },
+    {
+      "code": "rules",
+      "cite": "89.00"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-155091.xml",
+    "record_id": "0-0-0-111315",
+    "sequence": 51569,
+    "version": "1942"
+  }
+}

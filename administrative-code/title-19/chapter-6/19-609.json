@@ -1,0 +1,111 @@
+{
+  "id": "administrative-code/19-609",
+  "code": "administrative code",
+  "cite": "19-609",
+  "citation": "NYC Admin. Code § 19-609",
+  "file": "title-19/chapter-6/19-609.json",
+  "heading": "Global positioning systems on school buses.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Transportation"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "School Buses"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For purposes of this section, the term \"GPS\" means a global positioning system, or a comparable location tracking technology, that uses navigational satellites to determine a user's location and velocity in real time."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Any bus or other motor vehicle used to transport students to or from schools pursuant to a contract between a school bus vendor and the department of education shall, at all times that students are present on such vehicle, be equipped with a GPS tracking device."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A GPS tracking device installed on any bus or other motor vehicle used to transport students to or from schools shall be operational at all times such vehicle is in use pursuant to the contract."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "GPS data regarding the real time location and velocity of the bus or other motor vehicle used to transport students to or from schools shall be made available electronically to the department, as well as to authorized parents or guardians of students who are being transported by such bus or other motor vehicle."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Records created by any such GPS tracking devices shall be maintained in an electronic database."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "No information that is otherwise required to be reported or be made available electronically pursuant to this section shall be reported or be made available electronically in a manner that would violate any applicable provision of federal, state or local law related to the privacy of information or that would interfere with law enforcement investigations or otherwise conflict with the interests of law enforcement."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Beginning April 30, 2020, and on or before each October 31 and April 30 thereafter, the department shall submit to the speaker of the council for the relevant reporting period, as defined in section 21-993, the scheduled arrival and departure times for each transportation site, and data points, including the time of day corresponding with the actual arrival at the first and last transportation site of each special education school bus route and general education school bus route for each day of the reporting period. Such information shall also include the school bus vendor."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2019,
+      "number": 32,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2019,
+      "number": 26,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-09-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 32,
+          "state": false
+        },
+        "date": "2019-02-09",
+        "effective": "2019-09-05"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 26,
+          "state": false
+        },
+        "date": "2019-02-09",
+        "effective": "2019-09-05"
+      }
+    ],
+    "note": "(L.L. 2019/032, 2/9/2019, eff. 9/5/2019; Am. L.L. 2019/026, 2/9/2019, eff. 9/5/2019)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "21-993"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-233495.xml",
+    "record_id": "0-0-0-32274",
+    "sequence": 39984,
+    "version": "708"
+  }
+}

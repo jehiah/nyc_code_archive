@@ -1,0 +1,141 @@
+{
+  "id": "administrative-code/503.10.5",
+  "code": "administrative code",
+  "cite": "503.10.5",
+  "citation": "NYC Admin. Code § 503.10.5",
+  "file": "title-28/chapter-9/article-901/subarticle-5/section-fgc-503/503.10.5.json",
+  "heading": "Clearance.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Chimneys and Vents"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 503",
+      "heading": "Venting of Appliances"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Minimum clearances from vent connectors to combustible material shall be in accordance with Table 503.10.5."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: The clearance between a vent connector and combustible material shall be permitted to be reduced where the combustible material is protected as specified for vent connectors in Table 308.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 503.10.5 a Clearances for Connectors"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Appliance",
+          "Minimum Distance from Combustible Material"
+        ],
+        [
+          "Listed Type B Gas Vent Material",
+          "Listed Type L Vent Material",
+          "Single-Wall Metal Pipe",
+          "Factory- Built Chimney Sections"
+        ],
+        [
+          "Listed appliances with draft hoods and appliances listed for use with Type B gas vents",
+          "As listed",
+          "As listed",
+          "6 inches",
+          "As listed"
+        ],
+        [
+          "Residential boilers and furnaces with listed gas conversion burner and with draft hood",
+          "6 inches",
+          "6 inches",
+          "9 inches",
+          "As listed"
+        ],
+        [
+          "Residential appliances listed for use with Type L vents",
+          "Not permitted",
+          "As listed",
+          "9 inches",
+          "As listed"
+        ],
+        [
+          "Listed gas-fired toilets",
+          "Not permitted",
+          "As listed",
+          "As listed",
+          "As listed"
+        ],
+        [
+          "Unlisted residential appliances with draft hood",
+          "Not permitted",
+          "6 inches",
+          "9 inches",
+          "As listed"
+        ],
+        [
+          "Residential and low-heat equipment other than above",
+          "Not permitted",
+          "9 inches",
+          "18 inches",
+          "As listed"
+        ],
+        [
+          "Medium-heat appliances",
+          "Not permitted",
+          "Not permitted",
+          "36 inches",
+          "As listed"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "These clearances shall apply unless the manufacturer's installation instructions for a listed appliance or connector specify different clearances, in which case the listed clearances shall apply."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-198814",
+    "sequence": 121099,
+    "version": "1254"
+  }
+}

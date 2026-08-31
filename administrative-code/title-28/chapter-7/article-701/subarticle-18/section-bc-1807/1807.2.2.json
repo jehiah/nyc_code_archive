@@ -1,0 +1,60 @@
+{
+  "id": "administrative-code/1807.2.2",
+  "code": "administrative code",
+  "cite": "1807.2.2",
+  "citation": "NYC Admin. Code § 1807.2.2",
+  "file": "title-28/chapter-7/article-701/subarticle-18/section-bc-1807/1807.2.2.json",
+  "heading": "Safety factor.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "18",
+      "heading": "Soils and Foundations"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1807",
+      "heading": "Retaining Walls and Other Retaining Structures"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Retaining walls shall be designed to resist the lateral action of soil to produce sliding and overturning with a minimum safety factor of 1.5 in each case. The load combinations of Section 1605 shall not apply to this requirement. Instead, design shall be based on 0.7 times nominal earthquake loads, 1.0 times other nominal loads, and investigation with one or more of the variable loads set to zero. The safety factor against lateral sliding shall be taken as the available soil resistance at the base of the retaining wall foundation divided by the net lateral force applied to the retaining wall."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Where earthquake loads are included, the minimum safety factor for retaining wall sliding and overturning shall be 1.1."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-179112",
+    "sequence": 100814,
+    "version": "1254"
+  }
+}

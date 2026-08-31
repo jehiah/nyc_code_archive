@@ -1,0 +1,501 @@
+{
+  "id": "rules/15/34-04",
+  "code": "rules",
+  "cite": "34-04",
+  "citation": "15 RCNY § 34-04",
+  "file": "title-15/chapter-34/34-04.json",
+  "heading": "Fees for Work Permits and Certificates of Operation.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "34",
+      "heading": "[Air Pollution Control Code Fees]"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The fee for a new work permit required under § 24-121 of the Air Code, or for a new certificate of operation required under § 24-122 of the Air Code, or for a renewal of a certificate of operation, is as follows:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For boilers and water heaters using fuel oil grade # 2 or natural gas:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Input in MMBTU/HR",
+          "Fee"
+        ],
+        [
+          "4.2 To Less Than 10",
+          "$345"
+        ],
+        [
+          "10 To Less Than 20",
+          "$470"
+        ],
+        [
+          "20 To Less Than 35",
+          "$595"
+        ],
+        [
+          "35 To Less Than 50",
+          "$700"
+        ],
+        [
+          "50 To Less Than 70",
+          "$830"
+        ],
+        [
+          "70 To Less Than 100",
+          "$940"
+        ],
+        [
+          "100 To Less Than 140",
+          "$1,440"
+        ],
+        [
+          "140 Or More",
+          "$1,440 plus $125 per additional 10 MMBTU/HR Or Fraction Thereof Not To Exceed $10,000."
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For boilers and water heaters using fuel oil grade #4 or fuel oil grade #6:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Input in MMBTU/HR",
+          "Fee"
+        ],
+        [
+          "4.2 To Less Than 7",
+          "$470"
+        ],
+        [
+          "7 To Less Than 14",
+          "$595"
+        ],
+        [
+          "14 To Less Than 21",
+          "$700"
+        ],
+        [
+          "21 To Less Than 28",
+          "$830"
+        ],
+        [
+          "28 To Less Than 35",
+          "940"
+        ],
+        [
+          "35 To Less Than 42",
+          "$1,440"
+        ],
+        [
+          "42 Or More",
+          "$1,440 plus $125 per additional 10 MMBTU/HR Or Fraction Thereof Not To Exceed $10,000."
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For boiler using both fuel oil and natural gas, the fee imposed will be based on the grade of fuel oil used."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "For equipment used in a process with an environmental rating of C:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Emission in CFM",
+          "Fee"
+        ],
+        [
+          "2,001 thru 5,000",
+          "$250"
+        ],
+        [
+          "5,001 Thru 20,000",
+          "$470"
+        ],
+        [
+          "20,001 Thru 50,000",
+          "$700"
+        ],
+        [
+          "50,001 Thru 100,000",
+          "$940"
+        ],
+        [
+          "100,001 Or More",
+          "$1,405"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "For equipment used in a process with an environmental rating of B:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Emission in CFM",
+          "Fee"
+        ],
+        [
+          "5,000 Or Less",
+          "$280"
+        ],
+        [
+          "5,001 Thru 20,000",
+          "$525"
+        ],
+        [
+          "20,001 Thru 50,000",
+          "$795"
+        ],
+        [
+          "50,001 Thru 100,000",
+          "$1,060"
+        ],
+        [
+          "100,001 Or More",
+          "$1,580"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "For equipment used in a process with an environmental rating of A:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Emission in CFM",
+          "Fee"
+        ],
+        [
+          "5,000 Or Less",
+          "$315"
+        ],
+        [
+          "5,001 Thru 20,000",
+          "$590"
+        ],
+        [
+          "20,001 Thru 50,000",
+          "$875"
+        ],
+        [
+          "50,001 Thru 100,000",
+          "$1,175"
+        ],
+        [
+          "100,001 Or More",
+          "$1,750"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "For dry cleaning equipment, two hundred and fifty ($250) dollars per unit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "For cogeneration, and other fossil fuel burning equipment:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Total Heat Input in MMBTU/HR",
+          "Fee"
+        ],
+        [
+          "4.2 to less Than 10",
+          "$345"
+        ],
+        [
+          "10 To Less Than 20",
+          "$470"
+        ],
+        [
+          "20 To Less Than 35",
+          "$595"
+        ],
+        [
+          "35 To Less Than 50",
+          "$700"
+        ],
+        [
+          "50 To Less Than 70",
+          "$830"
+        ],
+        [
+          "70 To Less Than 100",
+          "$940"
+        ],
+        [
+          "100 To Less Than 140",
+          "$1,440"
+        ],
+        [
+          "140 Or More",
+          "$1,440 plus $125 per additional 10 MMBTU/HR Or Fraction Thereof Not To Exceed $10,000."
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "For generators:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Output in KW",
+          "Fee"
+        ],
+        [
+          "450 to less than 1,000",
+          "$345"
+        ],
+        [
+          "1,000 to less than 2,000",
+          "$470"
+        ],
+        [
+          "2,000 to less than 3,500",
+          "$595"
+        ],
+        [
+          "3,500 to less than 5,000",
+          "$700"
+        ],
+        [
+          "5,000 to less than 7,000",
+          "$830"
+        ],
+        [
+          "7,000 to less than 10,000",
+          "$940"
+        ],
+        [
+          "10,000 to less than 14,000",
+          "$1,440"
+        ],
+        [
+          "Over 14,000",
+          "$1,440 plus $125 per additional 1,000 KW Or Fraction Thereof Not To Exceed $10,000."
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "For engines:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Output in HP",
+          "Fee"
+        ],
+        [
+          "600 to less than 1,340",
+          "$345"
+        ],
+        [
+          "1,340 to less than 2,680",
+          "$470"
+        ],
+        [
+          "2,680 to less than 4,695",
+          "$595"
+        ],
+        [
+          "4,695 to less than 6,705",
+          "$700"
+        ],
+        [
+          "6,705 to less than 9,385",
+          "$830"
+        ],
+        [
+          "9,385 to less than 13,410",
+          "$940"
+        ],
+        [
+          "13,410 to less than 18,775",
+          "$1,440"
+        ],
+        [
+          "Over 18,775",
+          "$1,440 plus $125 per additional 1,350 HP Or Fraction Thereof Not To Exceed $10,000."
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "For refuse burning equipment, incinerators and crematoriums:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Cross Section of Chamber in SF",
+          "Fee"
+        ],
+        [
+          "8 Or Less",
+          "$300"
+        ],
+        [
+          "8.1 Through 25",
+          "$475"
+        ],
+        [
+          "25.1 Through 50",
+          "$750"
+        ],
+        [
+          "50.1 Through 75",
+          "$1,500"
+        ],
+        [
+          "75.1 Or More",
+          "$2,400"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "k",
+      "text": "The fee to amend a work permit or certificate of operation shall be sixty-five ($65) dollars."
+    },
+    {
+      "level": "subdivision",
+      "designator": "l",
+      "text": "The fee for an application to reinstate an expired permit to install or alter equipment or apparatus filed more than thirty days but less than one hundred eighty days after the expiration date of the permit shall be equal to fifty percent of the fee for the permit to install or alter equipment."
+    },
+    {
+      "level": "subdivision",
+      "designator": "m",
+      "text": "The fee for an application to reinstate an expired permit to install or alter equipment or apparatus more than one hundred eighty days after the expiration date of the permit shall be equal to the fee for a permit to install or alter equipment."
+    },
+    {
+      "level": "subdivision",
+      "designator": "n",
+      "text": "The fee for each field re-inspection required because of a notice of disapproval for a major deficiency shall be equal to the fee required in subdivisions (a) through (i) of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "o",
+      "text": "There shall be an additional fee imposed for each operating certificate issued or renewed on the basis of a notarized affidavit supplied in response to a notice of disapproval for a minor deficiency issued after a field inspection shall be equal to fifty percent of the fee required in subdivisions (a) through (i) of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "p",
+      "text": "The expiration date of a valid operating certificate may be abridged by the commissioner for the convenience of the department for good cause shown. The fee to renew the abridged operating certificate shall be reduced by one third per each full or partial year that the unabridged operating certificate would have been, as set forth in subdivisions (a) through (i) of this section."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-09-04",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-03-29",
+        "effective": "2016-04-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-08-05",
+        "effective": "2016-09-04"
+      }
+    ],
+    "note": "(Added City Record 3/29/2016, eff. 4/28/2016; amended City Record 8/5/2016, eff. 9/4/2016)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-121"
+    },
+    {
+      "code": "administrative code",
+      "cite": "24-122"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-29729.xml",
+    "record_id": "0-0-0-29767",
+    "sequence": 34501,
+    "version": "110"
+  }
+}

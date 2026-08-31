@@ -1,0 +1,100 @@
+{
+  "id": "rules/68/6-10",
+  "code": "rules",
+  "cite": "6-10",
+  "citation": "68 RCNY § 6-10",
+  "file": "title-68/chapter-6/6-10.json",
+  "heading": "Expiration and Renewal.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "IDNYC Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "IDNYC Cards issued after the effective date of this rule will expire five years from the date of application approval, except that cards issued pursuant to 68 RCNY § 6-04(e) will expire on the date that the cardholder is expected to graduate from middle school, and cards issued to any other individuals under 16 years of age will expire two years from date of application approval. IDNYC Cards issued prior to the effective date of this rule will be valid until the expiration date that appears on the face of the card unless invalidated pursuant to 68 RCNY § 6-12."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Renewal cards will be available to individuals who have previously been issued an IDNYC card that will expire in less than 60 days, or such other longer timeframe that HRA may designate in the future, or that expired less than six months ago, or such other longer timeframe that IDNYC may designate in the future, and who submit a renewal application on or after December 2, 2019 in a format and in a manner established by the Commissioner. In most instances, cardholders seeking renewal of their card will not be required to re-establish their identity pursuant to the provisions of 68 RCNY §§ 6-04 and 6-05 of this title, but if they are seeking to update their name or address must meet the requirements of subdivision (b) or (c) of 68 RCNY § 6-08, as applicable. However, IDNYC reserves the right to have cardholders re-establish their identity pursuant to 68 RCNY § 6-04 or 6-05 if the program cannot confirm by other means that the individual seeking renewal is the individual to whom the card was issued."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-12-02",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-03-24",
+        "effective": "2016-04-23"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-07-02",
+        "effective": "2018-08-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-09-20",
+        "effective": "2019-12-02"
+      }
+    ],
+    "note": "(Amended City Record 3/24/2016, eff. 4/23/2016; amended City Record 7/2/2018, eff. 8/1/2018; amended City Record 9/20/2019, eff. 12/2/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "6-04"
+    },
+    {
+      "code": "rules",
+      "cite": "6-12"
+    },
+    {
+      "code": "rules",
+      "cite": "6-05"
+    },
+    {
+      "code": "rules",
+      "cite": "6-08"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-94433.xml",
+    "record_id": "0-0-0-124278",
+    "sequence": 113641,
+    "version": "1617"
+  }
+}

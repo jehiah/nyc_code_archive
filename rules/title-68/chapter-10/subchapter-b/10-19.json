@@ -1,0 +1,97 @@
+{
+  "id": "rules/68/10-19",
+  "code": "rules",
+  "cite": "10-19",
+  "citation": "68 RCNY § 10-19",
+  "file": "title-68/chapter-10/subchapter-b/10-19.json",
+  "heading": "Renewals and Restorations.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "City Fighting Homelessness and Eviction Prevention Supplement (CityFHEPS)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "CityFHEPS – Project-Based Rental Assistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Subject to the availability of funding, a household receiving CityFHEPS rental assistance under this subchapter will receive annual renewals of such assistance for as long as it continues to meet the following eligibility requirements:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The household is in substantial compliance with program requirements; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The household continues to reside in the unit for which it was approved to receive CityFHEPS rental assistance payments, and the unit continues to be designated as a Subchapter B unit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Where a household is not in substantial compliance with program requirements, the Commissioner in the exercise of discretion may renew the household's participation in the CityFHEPS Program if the household establishes good cause for failure to comply with program requirements, consistent with Section 351.26 of Title 18 of the New York Codes, Rules and Regulations."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Subject to the availability of funding, if a household is not renewed for CityFHEPS under this subchapter, the household may be restored within one year of termination if it meets the renewal requirements under this subchapter at the time it applies for restoration, except that a household that has been terminated pursuant to 68 RCNY § 10-20(e) may be restored at any time if it meets the renewal requirements under this subchapter at the time it applies for restoration and its CityFHEPS rental assistance amount is calculated to be above zero. If more than one year has passed since termination, the household may have its participation in CityFHEPS under this subchapter restored only for good cause."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The Commissioner will determine a household's eligibility for renewal at the end of each year of the household's participation in the program under this subchapter, subject to the availability of funding. Prior to annual renewal, the Commissioner will recalculate the household's CityFHEPS rental assistance payments pursuant to 68 RCNY § 10-18. Except as provided in 68 RCNY § 10-20, the household's CityFHEPS rental assistance payments will not change during the one-year renewal period, regardless of changes in household composition or income."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-11-28",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-28",
+        "effective": "2021-11-28"
+      }
+    ],
+    "note": "(Added City Record 10/28/2021, eff. 11/28/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-20"
+    },
+    {
+      "code": "rules",
+      "cite": "10-18"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-110020.xml",
+    "record_id": "0-0-0-130740",
+    "sequence": 114304,
+    "version": "2132"
+  }
+}

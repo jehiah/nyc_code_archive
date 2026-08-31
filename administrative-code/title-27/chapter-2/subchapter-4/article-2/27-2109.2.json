@@ -1,0 +1,99 @@
+{
+  "id": "administrative-code/27-2109.2",
+  "code": "administrative code",
+  "cite": "27-2109.2",
+  "citation": "NYC Admin. Code § 27-2109.2",
+  "file": "title-27/chapter-2/subchapter-4/article-2/27-2109.2.json",
+  "heading": "Online portfolio report of registered property owners.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Housing Maintenance Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "4",
+      "heading": "Administration"
+    },
+    {
+      "level": "article",
+      "designator": "2",
+      "heading": "Registration"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The department shall maintain through the department's website a publicly accessible electronic interface that reports portfolio information based on the name of a property owner. The report shall be based on the last valid information registered with the department pursuant to section 27-2097. Such report shall include (i) the address of each registered property owned by such registered owner; (ii) the current number of outstanding violations issued by the department, disaggregated by class, for each property; (iii) the number of findings of harassment currently on record with the department; (iv) the number and types of departmental orders pending on each property; (v) the number of violations issued by the department of buildings pursuant to sections 28-207.2.6 or 28-213.1.2 for each property, including the status of each violation and the date each violation was issued; (vi) findings from the appropriate state agency of rent overcharges against a property, including the reasons provided by the owner for such overcharge, if available, or why such findings could not be included; and (vii) findings from the appropriate state agency indicating illegal removal from rent-regulation, if available, or why such findings could not be included. The department may provide the aggregate data used to create such website to the public advocate upon request in a form that permits automated processing and downloading."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2018,
+      "number": 62,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2019,
+      "number": 109,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-05-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 62,
+          "state": false
+        },
+        "date": "2018-01-19",
+        "effective": "2018-10-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 109,
+          "state": false
+        },
+        "date": "2019-06-08",
+        "effective": "2021-05-01"
+      }
+    ],
+    "note": "(L.L. 2018/062, 1/19/2018, eff. 10/16/2018; Am. L.L. 2019/109, 6/8/2019, eff. 5/1/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2097"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-207.2.6"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-213.1.2"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-60027.xml",
+    "record_id": "0-0-0-112577",
+    "sequence": 75782,
+    "version": "110"
+  }
+}

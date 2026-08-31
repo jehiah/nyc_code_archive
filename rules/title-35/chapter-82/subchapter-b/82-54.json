@@ -1,0 +1,102 @@
+{
+  "id": "rules/35/82-54",
+  "code": "rules",
+  "cite": "82-54",
+  "citation": "35 RCNY § 82-54",
+  "file": "title-35/chapter-82/subchapter-b/82-54.json",
+  "heading": "Requirements for Hack-up – Taximeters.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "82",
+      "heading": "Street Hail Livery Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Rules for Street Hail Livery Hack-up and Maintenance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Requirement. The vehicle must be equipped with a sealed, tamper-resistant Taximeter installed by a Licensed Taximeter Business according to the rules and regulations in 35 RCNY Chapter 64. The Taximeter must be installed in a location approved by the Chairperson which allows safe operation of the vehicle and visibility to the passenger."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Technical Specifications. The Taximeter must meet the specifications and tolerances published in the most recent National Institute of Standards and Technology Handbook, and must be approved for use in New York by the NYS Department of Agriculture and Markets and by the Commission. Any new Taximeter model will be subject to a minimum three month test period before approval."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Other Technical Requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The Roof Light must be controlled by engaging the Taximeter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The Taximeter must be capable of calculating and displaying all required rates of fare."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The Taximeter must be capable of transferring data to the Technology System manufactured by any Commission-licensed Technology System Provider which has chosen to use the Taximeter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The Taximeter and all connections must be secure and tamper proof. All switches, wiring and caps must meet applicable specifications of the Society of Automotive Engineers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The Taximeter must not allow a Driver to use an unauthorized rate code in an unauthorized area."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The Roof Light must be unlighted when the Taximeter is detached from its bracket."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-06-16",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      }
+    ],
+    "note": "(Amended City Record 5/17/2018, eff. 6/16/2018)"
+  },
+  "source": {
+    "file": "0-0-0-98179.xml",
+    "record_id": "0-0-0-131033",
+    "sequence": 88500,
+    "version": "2146"
+  }
+}

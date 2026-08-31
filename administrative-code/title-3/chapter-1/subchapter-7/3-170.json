@@ -1,0 +1,128 @@
+{
+  "id": "administrative-code/3-170",
+  "code": "administrative code",
+  "cite": "3-170",
+  "citation": "NYC Admin. Code § 3-170",
+  "file": "title-3/chapter-1/subchapter-7/3-170.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Elected officials"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Mayor"
+    },
+    {
+      "level": "subchapter",
+      "designator": "7",
+      "heading": "Office of Data Analytics"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "As used in this subchapter, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Agency. The term \"agency\" means any agency, office, department, division, or bureau, the head of which holds office upon appointment of the mayor and those units within the executive office of the mayor designated by the mayor to be covered by the provisions of chapter 16 of the charter. Such term does not include agencies headed by boards, commissions, or other multi-member bodies, whether appointed by the mayor or otherwise, nor to elected officials, nor to other agencies the heads of which are appointed by officials other than the mayor or by multi-member bodies."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Censored data. The term \"censored data\" means any data which is subject to redaction or withholding due to concerns that it may reveal personally identifying information, or any other legal concerns that may prohibit its distribution."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Director. The term \"director\" means the director of the office of data analytics."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Machine-readable format. The term \"machine-readable format\" means a non-proprietary format that permits automated processing."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Office. The term \"office\" means the office of data analytics."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Open source analytics library. The term \"open source analytics library\" means the website, and any other platform, where the source code for data analytics projects are shared and maintained by the mayor's office of data analytics."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Sanitized data. The term \"sanitized data\" means any data generated with or without the use of censored data that does not reveal personally identifying information and is not legally prohibited from publication for any other reason."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "All agencies shall cooperate with the office as may be necessary and proper to ensure compliance with this subchapter. The office may request information from any agency it deems necessary to enable it to properly carry out its functions."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The director may promulgate such rules as are necessary to carry out the provisions of this subchapter."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2019/018."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2019,
+      "number": 18,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 29,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-02-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 18,
+          "state": false
+        },
+        "date": "2019-01-20",
+        "effective": "2019-01-20"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 29,
+          "state": false
+        },
+        "date": "2023-02-21",
+        "effective": "2023-02-21"
+      }
+    ],
+    "note": "(L.L. 2019/018, 1/20/2019, eff. 1/20/2019; Am. L.L. 2023/029, 2/21/2023, eff. 2/21/2023)"
+  },
+  "source": {
+    "file": "0-0-0-108.xml",
+    "record_id": "0-0-0-684",
+    "sequence": 1133,
+    "version": "1100"
+  }
+}

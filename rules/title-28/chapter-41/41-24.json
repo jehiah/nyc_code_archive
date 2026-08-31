@@ -1,0 +1,156 @@
+{
+  "id": "rules/28/41-24",
+  "code": "rules",
+  "cite": "41-24",
+  "citation": "28 RCNY § 41-24",
+  "file": "title-28/chapter-41/41-24.json",
+  "heading": "MIH Affordable Housing Fund Contribution.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "41",
+      "heading": "Inclusionary Housing"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "General Provisions For the Payment of the Affordable Housing Fund Contribution."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Prior to the issuance of a Permit Notice for an MIH Development that is eligible and elects to make a contribution to the Affordable Housing Fund, the following must occur:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Approval of such MIH Development's MIH Application by HPD."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Recordation against the MIH Zoning Lot of a restrictive declaration setting forth the amount of the Affordable Housing Fund contribution and the amount of residential floor area to be constructed at the MIH Development. Such restrictive declaration must be approved in form and in substance by HPD."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Payment to HPD of the full amount of the MIH Development's contribution to the Affordable Housing Fund by a certified check or bank check payable to the New York City Housing Development Corporation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The Affordable Housing Fund contribution shall be held by HDC or such other depositary as HPD designates."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Methodology For Determining the Affordable Housing Fund Contribution. The amount of the Affordable Housing Fund contribution as listed in the table below is based upon the cost of providing Affordable Floor Area in the community district in which the eligible MIH Development is located. This amount varies by community district to approximate the cost differentials in providing Affordable Floor Area throughout the City of New York, as well as to satisfy the requirements of Zoning Resolution § 23-154(d)(3)(v). HPD uses Department of Finance sales data (\"DOF Data\") for residential condominium units and, where necessary, for one- to four-unit residential buildings to group together community districts with similar market characteristics (\"Fee Tiers\"). Each Fee Tier is associated with a different Affordable Housing Fund contribution amount."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Assigning Community Districts to Fee Tiers. The median sales price per square foot for each community district is calculated using DOF Data. Community districts are then grouped together into fee tiers using statistical clustering of their respective median sales price per square foot. If applicable, HPD will also take into account any known market abnormalities and weigh for geographic proximity with comparable sales in neighboring community districts."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Determining Contribution Per Square Foot. The amount of the Affordable Housing Fund contribution per square foot for each Fee Tier is determined by calculating the difference between the Market Price and the Affordable Price for each Fee Tier. However, HPD shall establish a minimum Affordable Housing Fund contribution amount per square foot based on the approximate maximum per square foot subsidy that HPD and HDC would contribute to newly constructed affordable housing under an affordable housing program serving predominantly low-income households."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Calculating Market Price. Market Price is an approximation of the market price per square foot for a residential development, enlargement or conversion. A Market Price is calculated for each Fee Tier using DOF Data for that Fee Tier. The Market Price for a Fee Tier is equal to the fortieth percentile sales price per square foot for units that are in developments meeting the unit count and maximum square footage eligibility criteria for the Affordable Housing Fund option."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Calculating Affordable Price. Affordable Price is an approximation of the price per square foot of affordable residential floor area. One Affordable Price serves all Fee Tiers. The Affordable Price is equal to the price calculated to be affordable to the mean of the maximum weighted averages of Income Bands associated with each of the options set forth in Zoning Resolution §§ 23-154(d)(3)(i)-(ii) divided by the median size of units in the DOF Data used to determine Market Prices."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Required Amount of Contribution to Affordable Housing Fund. The Affordable Housing Fund contribution made by an MIH Development equals the mean amount of Affordable Floor Area such MIH Development would have otherwise been required to provide under Zoning Resolution §§ 23-154(d)(3)(i)-(ii) multiplied by the applicable amount of contribution per square foot in effect at the time the MIH Application is submitted to HPD for the community district in which the MIH Development is located. The Affordable Housing Fund contribution per square foot of Affordable Floor Area for each community district shall be set forth in a schedule published on the HPD website that is updated no later than July 1st of each year."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-06-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-06-19",
+        "effective": "2017-07-19"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-06-29",
+        "effective": "2018-06-29"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-05-31",
+        "effective": "2019-06-30"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-06-30",
+        "effective": "2020-07-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-05-28",
+        "effective": "2021-06-27"
+      }
+    ],
+    "note": "(Added City Record 6/19/2017, eff. 7/19/2017; amended City Record 6/29/2018, eff. 6/29/2018; amended City Record 5/31/2019, eff. 6/30/2019; amended City Record 6/30/2020, eff. 7/1/2020; amended City Record 5/28/2021, eff. 6/27/2021)"
+  },
+  "source": {
+    "file": "0-0-0-58942.xml",
+    "record_id": "0-0-0-101724",
+    "sequence": 67531,
+    "version": "1997"
+  }
+}

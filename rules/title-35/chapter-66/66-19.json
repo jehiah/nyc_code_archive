@@ -1,0 +1,240 @@
+{
+  "id": "rules/35/66-19",
+  "code": "rules",
+  "cite": "66-19",
+  "citation": "35 RCNY § 66-19",
+  "file": "title-35/chapter-66/66-19.json",
+  "heading": "Business Requirements – Compliance with Technology System Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "66",
+      "heading": "Licensing and Rules for Technology System Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Credit, Debit, and Prepaid Card Payment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A Technology System Provider must ensure that a System that has been installed in a Taxicab or Street Hail Livery provides Credit, Debit, and Prepaid Card Services in compliance with the requirements of subdivision (a) of 35 RCNY § 66-24."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If the Technology System Provider maintains a credit card merchant account on behalf of the Medallion Owner or Street-Hail Livery Licensee, the Technology System Provider must ensure that, when Passengers pay by credit, debit, or prepaid card, the Medallion Owner or the Medallion Owner's authorized payee receives deposit of funds within forty-eight (48) business hours, excluding banking holidays, of transaction settlement."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-19(a)(1)-(2)",
+          "Penalty: $500 per day payment is late and/or suspension up to 60 days or revocation for each paragraph violated",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Trip Data Collection and Transmission."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A Technology System Provider must ensure that a System that has been installed in a Taxicab or Street Hail Livery provides Trip Data collection and transmission in compliance with the requirements of subdivision (f) of 35 RCNY § 66-24."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A Technology System Provider must transmit Trip Data to the Commission using the frequency, method, and naming convention defined by the Commission."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-19(b)",
+          "Penalty: $500 - $1,500 fine and/or suspension up to 60 days or revocation",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Vehicle Positioning. A Technology System Provider must ensure that a Technology System that has been installed in a Taxicab or Street Hail Livery provides Logged On Location Positioning and Logged On Hail Exclusionary Location Positioning."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-19(c)",
+          "Penalty: $500 - $1,500 fine and/or suspension up to 60 days or revocation",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Security. A Technology System Provider must ensure that every Technology System that has been installed in a Taxicab or Street Hail Livery is in compliance with the security requirements of subdivision (i) of 35 RCNY § 66-24."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-19(d)",
+          "Penalty: $500 - $1,500 fine and/or suspension up to 60 days or revocation",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Data Retention. A Technology System Provider must ensure that, for every Technology System that has been installed in a Taxicab or Street Hail Livery, all data required to be maintained pursuant to 35 RCNY § 66-24 is maintained for the period required in subdivision (j) of 35 RCNY § 66-24."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-19(e)",
+          "Penalty: $500 - $1,500 fine and/or suspension up to 60 days or revocation",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Cooperation with E-Hail Application Providers . A Technology System Provider must make available to an E-Hail Application Provider, at the E-Hail Application Provider's request, an API, test environment and simulator as described in subdivision (e) of 35 RCNY § 66-24. A newly licensed Technology System Provider must be able to satisfy the requirement of this subdivision within two (2) months of licensure."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-19(f)",
+          "Penalty: $500 - $1,500 fine and/or suspension up to 60 days or revocation",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Inspection by TLC. A Technology System Provider must ensure that every Technology System that has been installed in a Taxicab or Street Hail Livery can be inspected by Commission personnel as required in subdivision (k) of 35 RCNY § 66-24."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-19(g)",
+          "Penalty: $500 - $1,500 fine and/or suspension up to 60 days or revocation",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Commission Ordered Testing. In any proceeding where the Technology System Provider has been found guilty of a violation of subdivisions (a) through (g) of this section, the Commission may order the Technology System Provider to provide, within sixty (60) days of the final decision on the violation"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "documentation demonstrating that, subsequent to the violation, an independent third party with relevant expertise, acceptable to the Commission, has performed testing of the Technology System and related services to determine that the condition giving rise to the violation has been corrected, and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "certification by such third party of the successful results of such testing."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-04",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-19",
+        "effective": "2019-09-18"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-02",
+        "effective": "2023-03-04"
+      }
+    ],
+    "note": "(Added City Record 5/17/2018, eff. 6/16/2018; amended City Record 8/19/2019, eff. 9/18/2019; amended City Record 2/2/2023, eff. 3/4/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "66-24"
+    },
+    {
+      "code": "rules",
+      "cite": "66-19"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-106509.xml",
+    "record_id": "0-0-0-106806",
+    "sequence": 85269,
+    "version": "848"
+  }
+}

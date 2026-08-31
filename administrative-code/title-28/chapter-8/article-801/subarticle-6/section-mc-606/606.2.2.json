@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/606.2.2",
+  "code": "administrative code",
+  "cite": "606.2.2",
+  "citation": "NYC Admin. Code § 606.2.2",
+  "file": "title-28/chapter-8/article-801/subarticle-6/section-mc-606/606.2.2.json",
+  "heading": "Common supply and return air systems.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "6",
+      "heading": "Duct Systems"
+    },
+    {
+      "level": "section",
+      "designator": "MC 606",
+      "heading": "Smoke Detection Systems Control"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where multiple air-handling systems share common supply or return air ducts or plenums with a combined design capacity greater than 2,000 cfm (0.9 m 3 /s), the return air system shall be provided with smoke detectors in accordance with Section 606.2.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Individual smoke detectors shall not be required for each fan-powered terminal unit, provided that such units do not have an individual design capacity greater than 2,000 cfm (0.9 m 3 /s) and will be shut down by activation of one of the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Smoke detectors required by Sections 606.2.1 and 606.2.3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "An approved area smoke detector system located in the return air plenum serving such units."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "An area smoke detector system as prescribed in the exception to Section 606.2.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "In all cases, the smoke detectors shall comply with Sections 606.4 and 606.4.1."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-194434",
+    "sequence": 116620,
+    "version": "1254"
+  }
+}

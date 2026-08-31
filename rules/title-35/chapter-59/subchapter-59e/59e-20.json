@@ -1,0 +1,84 @@
+{
+  "id": "rules/35/59E-20",
+  "code": "rules",
+  "cite": "59E-20",
+  "citation": "35 RCNY § 59E-20",
+  "file": "title-35/chapter-59/subchapter-59e/59e-20.json",
+  "heading": "Business Requirements – Use of Personal Information and Certain Location-Based Data.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "59",
+      "heading": "For-Hire Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "59E",
+      "heading": "Interior Advertising Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The Interior Advertising Provider must only collect, use, and process Identifying Information in accordance with the information security and use of identifying information policy it has on file with the Commission pursuant to subdivision (b) of 35 RCNY § 59E-05."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59E-20",
+          "Penalty: $500 - $1,000 fine and suspension.",
+          "Appearance REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-03-06",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-02-04",
+        "effective": "2025-03-06"
+      }
+    ],
+    "note": "(Added City Record 2/4/2025, eff. 3/6/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "59E-05"
+    },
+    {
+      "code": "rules",
+      "cite": "59E-20"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-68003.xml",
+    "record_id": "0-0-0-149510",
+    "sequence": 82291,
+    "version": "2849"
+  }
+}

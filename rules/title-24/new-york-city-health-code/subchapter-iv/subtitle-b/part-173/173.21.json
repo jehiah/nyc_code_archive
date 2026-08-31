@@ -1,0 +1,87 @@
+{
+  "id": "rules/24/173.21",
+  "code": "rules",
+  "cite": "173.21",
+  "citation": "24 RCNY § 173.21",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-b/part-173/173.21.json",
+  "heading": "Sale of Toxic and Hazardous Substances Prohibited; Embargo or Seizure Authorized.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "B",
+      "heading": "Control of Environment"
+    },
+    {
+      "level": "part",
+      "designator": "173",
+      "heading": "Hazardous Substances"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "No person may sell, hold for sale, transport, or give away hazardous or toxic substances or products unless such items are capable of being labeled pursuant to this Article to prevent misuse or harm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "When in the opinion of the Department a substance or product is hazardous or toxic within the meaning of this Article, the Department may seize, embargo, or condemn such material pursuant to 24 RCNY Health Code § 3.03."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "In addition to other penalties imposed for violations of this Article, the Department may require persons to take an online safe products awareness training program developed by the Department."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-07-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-06-19",
+        "effective": "2019-07-19"
+      }
+    ],
+    "note": "(Added City Record 6/19/2019, eff. 7/19/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "3.03"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-119835",
+    "sequence": 58583,
+    "version": "1948"
+  }
+}

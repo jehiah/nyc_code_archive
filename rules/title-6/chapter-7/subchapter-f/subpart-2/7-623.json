@@ -1,0 +1,83 @@
+{
+  "id": "rules/6/7-623",
+  "code": "rules",
+  "cite": "7-623",
+  "citation": "6 RCNY § 7-623",
+  "file": "title-6/chapter-7/subchapter-f/subpart-2/7-623.json",
+  "heading": "Clopenings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Office of Labor Policy and Standards"
+    },
+    {
+      "level": "subchapter",
+      "designator": "F",
+      "heading": "Fair Workweek"
+    },
+    {
+      "level": "subpart",
+      "designator": "2",
+      "heading": "Fast Food"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A fast food employer's failure to pay a fast food employee the required $100 premium for working a clopening and a fast food employer's failure to obtain a fast food employee's written consent to work a clopening shall each constitute a separate violation of § 20-1231 of the Fair Workweek Law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For any pay period in which a fast food employee earned clopening premiums, the number of premiums paid and their amounts must be separately noted on the wage stub or other written form of documentation provided to the employee for that pay period."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If a fast food employee consents to work an unscheduled clopening, the fast food employer must obtain the employee's written consent at least 11 hours before the start of the second shift of the clopening."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-06-23",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-05-24",
+        "effective": "2022-06-23"
+      }
+    ],
+    "note": "(Added City Record 5/24/2022, eff. 6/23/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-1231"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-98122.xml",
+    "record_id": "0-0-0-133989",
+    "sequence": 24181,
+    "version": "2247"
+  }
+}

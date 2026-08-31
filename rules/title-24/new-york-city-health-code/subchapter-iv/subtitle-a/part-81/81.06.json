@@ -1,0 +1,127 @@
+{
+  "id": "rules/24/81.06",
+  "code": "rules",
+  "cite": "81.06",
+  "citation": "24 RCNY § 81.06",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-a/part-81/81.06.json",
+  "heading": "Prevention of Imminent or Public Health Hazards.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "A",
+      "heading": "Food and Drugs"
+    },
+    {
+      "level": "part",
+      "designator": "81",
+      "heading": "Food Preparation and Food Establishments"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Additional requirements. Whenever necessary to prevent the occurrence or recurrence of imminent or public health hazards the Department may, in specific instances, impose additional requirements on an establishment. The Department shall describe in writing the terms and conditions of operation that have been imposed, the reasons therefore, shall provide such document to the permit holder, and shall maintain such document with the records of the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Hazard Analysis and Critical Control Point (\"HACCP\") plans."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "To prevent the occurrence of an imminent or public health hazard, a HACCP plan shall be prepared by a food service establishment or non-retail processing establishment whenever such establishment prepares, processes, cooks, holds and stores foods in a manner other than as specified in this Code or other applicable law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Whenever a HACCP plan is required, such plan shall be submitted to and approved by the Department prior to its implementation, and shall thereafter be maintained at the establishment and be made available to Department inspectors for review upon request."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A HACCP plan shall include the following:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Types and categories of foods to be addressed by the plan."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Food flow diagram or plan identifying critical control points, specifying ingredients, materials and equipment used in processing, and addressing the food safety concerns identified at each such point."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Standard operating procedures for implementing the plan, including clearly identifying each critical control point; method and frequency of monitoring and controlling each critical control point by a foodworker trained in HACCP plan implementation who is designated by the person in charge of food operations; and the method and frequency whereby the person in charge of food operations routinely verifies that the foodworker is following standard operating procedures and the action to be taken by the responsible foodworker if the critical limits for each critical control point are not met."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "The critical limits for each critical control point, and the method and frequency for monitoring and controlling critical limits at each critical control point by the designated foodworker."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Records/logs shall be maintained by the permittee for at least 90 days after consumption of the food prepared pursuant to the HACCP plan to demonstrate that the HACCP plan has been properly implemented."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Prior approval required for certain foods and processing. Approval by the Department of a food service establishment's HACCP plan shall be obtained prior to processing any potentially hazardous food on the food service establishment's premises by means of reduced oxygen packaging methods, drying, fermentation, curing, or smoking food products. No HACCP plan is required for processes that are conducted in accordance with the time and temperature requirements of 24 RCNY Health Code § 81.09."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2015,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2015-08-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2015,
+          "state": false
+        },
+        "date": "2015-07-09",
+        "effective": "2015-08-08"
+      }
+    ],
+    "note": "( Amended City Record 7/9/2015, eff. 8/8/2015 )"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "81.09"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-46051",
+    "sequence": 56172,
+    "version": "1947"
+  }
+}

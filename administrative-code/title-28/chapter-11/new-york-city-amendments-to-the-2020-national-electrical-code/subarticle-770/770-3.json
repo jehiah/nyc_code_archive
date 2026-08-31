@@ -1,0 +1,79 @@
+{
+  "id": "administrative-code/770",
+  "code": "administrative code",
+  "cite": "770",
+  "citation": "NYC Admin. Code § 770",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-770/770-3.json",
+  "heading": "47",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "770",
+      "heading": "Optical Fiber Cables"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 770.47– Revise Section 770.47 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "770.47 Underground Optical Fiber Cables Entering Buildings. Underground optical fiber cables entering buildings shall comply with 770.47(A) and (B)."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Underground Systems with Electric Light, Power or Class 1 Circuit Conductors. Underground conductive optical fiber cables entering buildings with electric light, power, Class 1, or circuit conductors in a raceway, handhole enclosure, or manhole shall be located in a section separated from such conductors by means of brick, concrete, or tile partitions or by means of a suitable barrier."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Direct-Buried Cables and Raceways. Direct-buried conductive optical fiber cables shall be separated by at least 300 mm (12 in.) from conductors of any electric light, power or Class 1 circuit conductors."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception No. 1: Direct-buried conductive optical fiber cables shall not be required to be separated by at least 12 in. (300 mm) from electric service conductors where electric service conductors are installed in raceways or have metal cable armor."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception No. 2: Direct-buried conductive optical fiber cables shall not be required to be separated by at least 12 in. (300 mm) from electric light or power branch-circuit or feeder conductors, or Class 1 circuit conductors where electric light or power branch-circuit or feeder conductors or Class 1 circuit conductors are installed in a raceway or in metal-sheathed, metal-clad, or Type UF or Type USE cables."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Informational Note: Utility company installation standards may require more stringent separation clearance for underground communication cables."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-233090",
+    "sequence": 125298,
+    "version": "2186"
+  }
+}

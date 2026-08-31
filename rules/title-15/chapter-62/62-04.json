@@ -1,0 +1,87 @@
+{
+  "id": "rules/15/62-04",
+  "code": "rules",
+  "cite": "62-04",
+  "citation": "15 RCNY § 62-04",
+  "file": "title-15/chapter-62/62-04.json",
+  "heading": "Compliance Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "62",
+      "heading": "Emissions Reduction Technologies for Existing Cook Stoves"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Existing cook stoves that are solid fuel-fired ovens must be certified in accordance with UL 2162 (2001), “Outline of Investigation for Commercial Wood-Fired Baking Ovens-Refractory Type” and comply with the New York City Construction Codes."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Fans that are used in conjunction with an Emissions Control Device must be listed and labeled in accordance with UL 762 (2010) and UL 705 (2004)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Where a Type I hood, as defined in the New York City Construction Code, or other approved type of exhaust system acceptable by the Department of Buildings, is installed, the exhaust system must be designed and constructed so that the CFM rate of exhaust is equal to or greater than:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The manufacturer’s UL listed exhaust rate for the extra heavy duty class of appliance; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The lowest acceptable ventilation rate for the UL listed appliance exhaust requirement."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "A Type I hood must comply with Section 507 of the New York City Mechanical Code (2022). Listed and labeled UL solid fuel-fired ovens that are constructed of solid masonry or reinforced Portland or refractory cement concrete, that are vented by natural draft or a power chimney system in accordance with NFPA 211 (2013) and that are installed in accordance with the manufacturer’s instructions and NFPA 96 (2013) are exempt from using a Type I hood."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Only treated firewood, as defined in this rule, shall be used if the fuel source is for the cook stove is wood."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-04-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-10-27",
+        "effective": "2024-04-27"
+      }
+    ],
+    "note": "(Added City Record 10/27/2023, eff. 4/27/2024)"
+  },
+  "source": {
+    "file": "0-0-0-132051.xml",
+    "record_id": "0-0-0-144526",
+    "sequence": 36822,
+    "version": "2627"
+  }
+}

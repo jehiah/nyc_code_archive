@@ -1,0 +1,88 @@
+{
+  "id": "rules/38/3-12",
+  "code": "rules",
+  "cite": "3-12",
+  "citation": "38 RCNY § 3-12",
+  "file": "title-38/chapter-3/3-12.json",
+  "heading": "Disposal of Rifles and Shotguns.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "38",
+      "heading": "Police Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Rifle/Shotgun Permits"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The permittee may sell or dispose of their rifle/shotgun only to a licensed dealer in rifles and shotguns, to the holder of a valid rifle/shotgun permit, or to an individual who is exempt from the permit requirements of the City of New York. When the permittee sells their rifle or shotgun, they shall complete a certificate of registration. These forms may be obtained from the Rifle/Shotgun Section or the licensed dealer purchasing the rifle/shotgun and shall be forwarded to the Rifle/Shotgun Section within 72 hours of disposition."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Pursuant to New York City Administrative Code § 10-311(a), it shall be unlawful for any person or business enterprise to dispose of any rifle or shotgun which does not contain a safety locking device, defined as a design adaptation or attachable accessory that will prevent the use of the weapon by an unauthorized user. The following types of safety locking devices will be deemed to comply with this provision:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "a trigger lock, which prevents the pulling of the trigger without the use of a key; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "a combination handle, which prevents the use of the weapon without the alignment of the combination tumblers; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "a detachable or non-detachable locking device, composed primarily of steel or other metal of significant gauge to inhibit breaking, utilizing a metallic key or combination lock, rendering the weapon inoperable until the locking device is removed by an authorized person."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Reserved."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-01-05",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-12-06",
+        "effective": "2025-01-05"
+      }
+    ],
+    "note": "(Amended City Record 12/6/2024, eff. 1/5/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "10-311"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-77077.xml",
+    "record_id": "0-0-0-148682",
+    "sequence": 89062,
+    "version": "2819"
+  }
+}

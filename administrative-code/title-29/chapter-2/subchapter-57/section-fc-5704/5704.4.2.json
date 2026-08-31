@@ -1,0 +1,106 @@
+{
+  "id": "administrative-code/5704.4.2",
+  "code": "administrative code",
+  "cite": "5704.4.2",
+  "citation": "NYC Admin. Code § 5704.4.2",
+  "file": "title-29/chapter-2/subchapter-57/section-fc-5704/5704.4.2.json",
+  "heading": "Location on property.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "57",
+      "heading": "Flammable and Combustible Liquids"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5704",
+      "heading": "Storage"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Outdoor portable container storage areas shall be designed, installed, operated and maintained in accordance with FC Table 5704.4.2 and in compliance with the requirements of FC 5704.4.2.1 through 5704.4.2.4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5704.4.2 Outdoor Liquid Storage in Containers"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Class of Liquid",
+          "Container Storage – Maximum Per Pile",
+          "Minimum Distance Between Piles or Racks (feet)",
+          "Minimum Distance to Lot Line d (feet)",
+          "Minimum Distance to Public Street or Private Road d (feet)"
+        ],
+        [
+          "Quantity a, b (gallons)",
+          "Height (feet)"
+        ],
+        [
+          "IA IB IC II III",
+          "1,100 2,200 4,400 8,800 22,000",
+          "10 12 12 12 18",
+          "5 5 5 5 5",
+          "50 50 50 25 10",
+          "10 10 10 5 5"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 gallon = 3.785 L."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For mixed class storage, see FC 5704.4.2."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For storage in racks, the quantity limits per pile do not apply, but the rack arrangement shall be limited to a maximum of 50 feet in length and two rows or 9 feet in depth."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Reserved."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "When the total quantity stored does not exceed 50 percent of the maximum allowed per pile, the distances are allowed to be reduced 50 percent, but not less than 3 feet."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-151802",
+    "sequence": 141413,
+    "version": "1184"
+  }
+}

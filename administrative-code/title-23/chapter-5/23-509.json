@@ -1,0 +1,99 @@
+{
+  "id": "administrative-code/23-509",
+  "code": "administrative code",
+  "cite": "23-509",
+  "citation": "NYC Admin. Code § 23-509",
+  "file": "title-23/chapter-5/23-509.json",
+  "heading": "Status of all public data sets.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "23",
+      "heading": "Communications"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Accessibility To Public Data Sets"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "No later than September fifteen, 2018, the department shall provide, and update in real-time, the following information on each data set classified as a public data set on or after March 7, 2012:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "Each scheduled publication date;"
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "If such data set has been published, the date of such publication, the date of the most recent update to such data set, and the current location of the data set;"
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "Status of compliance with subdivision c of section 23-502 of this chapter;"
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "Status of compliance with subdivision c and subdivision d of section 23-505 of this chapter;"
+    },
+    {
+      "level": "clause",
+      "designator": "5",
+      "text": "Whether the data set is automated; and"
+    },
+    {
+      "level": "clause",
+      "designator": "6",
+      "text": "Whether the data set feasibly can be automated."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2017,
+      "number": 251,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-12-17",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2017,
+          "number": 251,
+          "state": false
+        },
+        "date": "2017-12-17",
+        "effective": "2017-12-17"
+      }
+    ],
+    "note": "(L.L. 2017/251, 12/17/2017, eff. 12/17/2017)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "23-502"
+    },
+    {
+      "code": "administrative code",
+      "cite": "23-505"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-216807.xml",
+    "record_id": "0-0-0-42769",
+    "sequence": 55206,
+    "version": "3"
+  }
+}

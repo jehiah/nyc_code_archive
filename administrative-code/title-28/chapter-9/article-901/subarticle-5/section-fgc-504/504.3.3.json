@@ -1,0 +1,65 @@
+{
+  "id": "administrative-code/504.3.3",
+  "code": "administrative code",
+  "cite": "504.3.3",
+  "citation": "NYC Admin. Code § 504.3.3",
+  "file": "title-28/chapter-9/article-901/subarticle-5/section-fgc-504/504.3.3.json",
+  "heading": "Connectors with longer lengths.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Chimneys and Vents"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 504",
+      "heading": "Sizing of Category I Appliance Venting Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Connectors with longer horizontal lengths than those listed in Section 504.3.2 are permitted under the following conditions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The maximum capacity (FAN Max or NAT Max) of the vent connector shall be reduced 10 percent for each additional multiple of the length allowed by Section 504.3.2. For example, the maximum length listed in Table 504.3.2 for a 4-inch (101.6 mm) connector is 6 feet (1828.8 mm). With a connector length greater than 6 feet (1828.8 mm) but not exceeding 12 feet (3657.6 mm), the maximum capacity must be reduced by 10 percent (0.90 × maximum vent connector capacity). With a connector length greater than 12 feet (3657.6 mm) but not exceeding 18 feet (5486 mm), the maximum capacity must be reduced by 20 percent (0.80 × maximum vent capacity)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For a connector serving a fan-assisted appliance, the minimum capacity (FAN Min) of the connector shall be determined by referring to the corresponding single appliance table. For Type B double-wall connectors, Table 504.2(1) shall be used. For single-wall connectors, Table 504.2(2) shall be used. The height (H) and lateral (L) shall be measured according to the procedures for a single-appliance vent, as if the other appliances were not present."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-199026",
+    "sequence": 121311,
+    "version": "1254"
+  }
+}

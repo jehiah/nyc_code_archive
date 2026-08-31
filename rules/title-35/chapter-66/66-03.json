@@ -1,0 +1,161 @@
+{
+  "id": "rules/35/66-03",
+  "code": "rules",
+  "cite": "66-03",
+  "citation": "35 RCNY § 66-03",
+  "file": "title-35/chapter-66/66-03.json",
+  "heading": "Definitions Specific to this Chapter.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "66",
+      "heading": "Licensing and Rules for Technology System Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Applicant in this Chapter means an Applicant for an original or renewal Technology System Provider License."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Credit, Debit, and Prepaid Card Services means the portion of the Technology System used to process Passenger payment of fare in a Taxicab or Street Hail Livery by credit, debit, or prepaid card as described in 35 RCNY § 66-24(a)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "License. When the term \"License\" is used by itself in this Chapter – and in this Chapter ONLY – it refers to a Technology System Provider License."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Licensee. When the term \"Licensee\" is used by itself, in this Chapter – and in this Chapter ONLY– it refers to a Technology System Provider Licensee."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Maintenance Service means all of the services required to be provided by the Technology System Provider pursuant to 35 RCNY § 66-18."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Modification of Technology System means any modification to the Technology System or related services after the Commission has issued a License for such Technology System that would materially alter the functionality, performance characteristics, security measures, or technical environment of the Technology System or related services. A Modification of Technology System excludes:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "fixes and/or maintenance patches necessary to conform the Technology System or any of its components or related services to the requirements set forth in 35 RCNY § 66-24; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "security patches to the extent such fixes or patches are necessary in the Technology System Provider's good faith judgment to maintain the continuity of the Technology System or related services or to correct an event or occurrence that would, if uncorrected, substantially prevent, hinder or delay proper operation of the Technology System or related services."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Logged On Hail Exclusionary Zone Positioning means the date, time and geographic position of a logged on Street Hail Livery (with or without Passengers) upon the point of entering and leaving the Hail Exclusionary Zone, and at each point in the vehicle's route within the Hail Exclusionary Zone in near real time at an interval no less frequent than every thirty (30) seconds."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Logged On Location Positioning. The date, time and geographic position of a logged on Taxicab or Street Hail Livery (with Passengers) at the commencement and end of each Passenger fare, and (with or without Passengers or logged on but unavailable for street-hail described in 35 RCNY § 66-24(b)(1)) at each point in the vehicle's route in near real time at an interval no less frequent than every thirty (30) seconds."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "PCI Standards. The Payment Card Industry Data Security Standards issued by the Payment Card Industry Security Standards Council as they may change from time to time. See www.pcisecuritystandards.org."
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "Personal Information. Any information that can specifically identify an individual, such as name, address, social security number, unmasked or non-truncated credit, debit, or prepaid card numbers, together with any other information that relates to an individual who has been so identified, and any other information that is otherwise subject to privacy or confidentiality laws and associated rules and regulations. The display or disclosure of only the last four digits of a credit, debit, or prepaid card number is not Personal Information. The name of a Driver and the Driver's Commission license number is not Personal Information."
+    },
+    {
+      "level": "subdivision",
+      "designator": "k",
+      "text": "Technical Standards means performance-based or design-specific technical specifications and related management systems practices."
+    },
+    {
+      "level": "subdivision",
+      "designator": "l",
+      "text": "TLC Driver License means the authority granted by the Commission to an individual to drive a Taxicab, For-Hire Vehicle or Street Hail Livery in the City of New York."
+    },
+    {
+      "level": "subdivision",
+      "designator": "m",
+      "text": "24 x 7 x 365 Basis means a level of effort provided by the Technology System Provider that makes the applicable service relating to the Technology System available 24 hours per day, 7 days per week, 365 days per year without regard to local, national, international holidays or other events."
+    },
+    {
+      "level": "subdivision",
+      "designator": "n",
+      "text": "Update means all revisions, updates, modifications, corrections, releases, versions, fixes and enhancements to Software or Hardware that is a component of the Technology System."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-04",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-02",
+        "effective": "2023-03-04"
+      }
+    ],
+    "note": "(Added City Record 5/17/2018, eff. 6/16/2018; amended City Record 2/2/2023, eff. 3/4/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "66-24"
+    },
+    {
+      "code": "rules",
+      "cite": "66-18"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": " www.pcisecuritystandards.org"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-106509.xml",
+    "record_id": "0-0-0-123123",
+    "sequence": 85035,
+    "version": "1578"
+  }
+}

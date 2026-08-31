@@ -1,0 +1,142 @@
+{
+  "id": "administrative-code/28-309.12.1",
+  "code": "administrative code",
+  "cite": "28-309.12.1",
+  "citation": "NYC Admin. Code § 28-309.12.1",
+  "file": "title-28/chapter-3/article-309/28-309.12.1.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Maintenance of Buildings"
+    },
+    {
+      "level": "article",
+      "designator": "309",
+      "heading": "Benchmarking Energy and Water Use and Disclosure of Energy Efficiency Scores and Grades"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "As used in section 28-309.12, the following terms shall have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ENERGY EFFICIENCY GRADE. The term \"energy efficiency grade\" means, for a covered building, a grade based on an energy efficiency score assigned through the benchmarking tool in accordance with this section as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "If such score is equal to or greater than 85 the energy efficiency grade shall be A;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If such score is equal to or greater than 70 but less than 85, the energy efficiency grade shall be B;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "If such score is equal to or greater than 55 but less than 70, the energy efficiency grade shall be C;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "If such score is less than 55, the energy efficiency grade shall be D;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "If the owner of such building has not complied with section 28-309.12.2, and such owner has had an opportunity to be heard with respect to such non-compliance, the energy efficiency grade shall be F; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "If, in accordance with the rules of the department, it is not feasible to obtain an energy efficiency score for such building or if such building is subject to the exception in section 28-309.8, the energy efficiency grade shall be N."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ENERGY EFFICIENCY SCORE. The term \"energy efficiency score\" means, for a building, the Energy Star rating for such building or a score that assesses the energy use of such building relative to similar buildings that is assigned through the benchmarking tool."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "ENERGY STAR RATING. The rating that a building earns using the United States Environmental Protection Agency ENERGY STAR portfolio manager to compare building energy performance to similar buildings in similar climates."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2018/033."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2018,
+      "number": 33,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2019,
+      "number": 95,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-05-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 33,
+          "state": false
+        },
+        "date": "2018-01-08",
+        "effective": "2018-01-08"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 95,
+          "state": false
+        },
+        "date": "2019-05-19",
+        "effective": "2019-05-19"
+      }
+    ],
+    "note": "(L.L. 2018/033, 1/8/2018, eff. 1/8/2018; Am. L.L. 2019/095, 5/19/2019, eff. 5/19/2019)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-309.12"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-309.12.2"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-309.8"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-231478.xml",
+    "record_id": "0-0-0-158502",
+    "sequence": 79463,
+    "version": "1254"
+  }
+}

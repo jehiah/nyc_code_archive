@@ -1,0 +1,86 @@
+{
+  "id": "rules/68/10-18",
+  "code": "rules",
+  "cite": "10-18",
+  "citation": "68 RCNY § 10-18",
+  "file": "title-68/chapter-10/subchapter-b/10-18.json",
+  "heading": "Calculation of the CityFHEPS Rental Assistance Payment Amount.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "City Fighting Homelessness and Eviction Prevention Supplement (CityFHEPS)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "CityFHEPS – Project-Based Rental Assistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The monthly CityFHEPS rental assistance payment amount on behalf of a household under this subchapter will be calculated pursuant to 68 RCNY § 10-06(a) and (b), using the maximum monthly rents set forth in 68 RCNY § 10-05."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Except as provided in 68 RCNY § 10-20, a household's CityFHEPS rental assistance payments will not change until renewal, regardless of changes in household composition, income, the maximum monthly rent, or the actual rent for the Subchapter B unit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Payment of the monthly CityFHEPS rental assistance amount will be made pursuant to contract between the City and the not-for-profit provider operating the Subchapter B unit. When a household leaves a Subchapter B unit, HRA will make all reasonable efforts to assist the provider in assigning the unit to another eligible household to minimize or eliminate any gap in rent payments to the provider."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-11-28",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-28",
+        "effective": "2021-11-28"
+      }
+    ],
+    "note": "(Added City Record 10/28/2021, eff. 11/28/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-06"
+    },
+    {
+      "code": "rules",
+      "cite": "10-05"
+    },
+    {
+      "code": "rules",
+      "cite": "10-20"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-110020.xml",
+    "record_id": "0-0-0-130741",
+    "sequence": 114299,
+    "version": "2132"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "rules/31/4-02",
+  "code": "rules",
+  "cite": "4-02",
+  "citation": "31 RCNY § 4-02",
+  "file": "title-31/chapter-4/4-02.json",
+  "heading": "In General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "31",
+      "heading": "Mayor's Office of Homelessness and Single Room Occupancy"
+    },
+    {
+      "level": "chapter",
+      "designator": "4",
+      "heading": "Income Savings Plan Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Individuals residing in a DHS shelter for single adults who receive earned income that exceeds the sum of the following amounts shall be required to participate in the ISP Program following the individual's receipt of notice of the terms of the program and of their enrollment in the program, which notice shall be provided in the month prior to the month in which they receive their first monthly savings statement:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "the statewide standard of monthly need for a one-person household set forth in Section 131-a(2)(a-4) of the New York Social Services Law;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "the monthly allowance for rent for a single person household without children in New York City set forth in Part 352.3(a)(1) of Title 18 of the New York Codes, Rules and Regulations;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "the statewide monthly home energy and supplemental home energy payments for a one-person household set forth in Part 352.2(d) of Title 18 of the New York Codes, Rules and Regulations; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "the amount of the earned income disregard set forth in Part 352.19(a) of Title 18 of the New York Codes, Rules and Regulations."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Except on a case-by-case basis where a household has been approved by DSS to use their own commercial bank account, savings of program participants pursuant to this chapter will be maintained in client accounts maintained by the New York City Department of Social Services and shall be made available to such individuals before or after their exit from DHS shelter as described in 31 RCNY § 4-05."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Participation in the ISP Program will be a shelter program requirement for such individuals."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-12-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-11-15",
+        "effective": "2019-12-15"
+      }
+    ],
+    "note": "(Added City Record 11/15/2019, eff. 12/15/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "4-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-124474.xml",
+    "record_id": "0-0-0-124573",
+    "sequence": 71464,
+    "version": "1626"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "rules/24/43.16",
+  "code": "rules",
+  "cite": "43.16",
+  "citation": "24 RCNY § 43.16",
+  "file": "title-24/new-york-city-health-code/subchapter-iii/part-43/43.16.json",
+  "heading": "Food Service.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "III",
+      "heading": "Maternal, Infant, Child and School Health Services"
+    },
+    {
+      "level": "part",
+      "designator": "43",
+      "heading": "School-based Programs For Children Ages Three Through Five"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "School programs that prepare and/or process food for service to children in their care must maintain a food service establishment permit issued in accordance with 24 RCNY Health Code § 81.05."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "All food must be stored, prepared and served to children in accordance with the requirements of 24 RCNY Health Code Article 81."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The school must designate as a supervisor of food service operations a person who has a certificate in food protection in accordance with 24 RCNY Health Code § 81.15(a). Such food protection certificate holder must be on-site to supervise all food storage, preparation, cooking, holding and cleaning activities, whenever such activities are in progress."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Food supplied to children must be wholesome, of good quality, properly prepared, age-appropriate in portion size and variety and served at regular hours at appropriate intervals."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Unless the program has a pending waiver application or has been issued a waiver, single-use expanded polystyrene (foam) food containers, such as cups and plates, are prohibited."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-01-25",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-12-26",
+        "effective": "2020-01-25"
+      }
+    ],
+    "note": "(Added City Record 12/26/2019, eff. 1/25/2020)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "81.05"
+    },
+    {
+      "code": "rules",
+      "cite": "81.00"
+    },
+    {
+      "code": "rules",
+      "cite": "81.15"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-124847",
+    "sequence": 54367,
+    "version": "1946"
+  }
+}

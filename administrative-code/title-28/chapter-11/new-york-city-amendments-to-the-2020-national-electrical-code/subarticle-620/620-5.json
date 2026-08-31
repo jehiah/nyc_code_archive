@@ -1,0 +1,79 @@
+{
+  "id": "administrative-code/620",
+  "code": "administrative code",
+  "cite": "620",
+  "citation": "NYC Admin. Code § 620",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-620/620-5.json",
+  "heading": "62",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "620",
+      "heading": "Elevators, Dumbwaiters, Escalators, Moving Walks, Platform Lifts, and Stairway Chairlifts"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 620.62 – Revise Section 620.62 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "620.62 Coordination of Overcurrent Protective Devices. Where more than 1 driving machine disconnecting means is supplied by the same source, the overcurrent protective devices in each disconnecting means shall be coordinated in accordance with either (A) or (B)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Selective coordination shall be selected by a licensed professional engineer or other qualified person engaged primarily in the design, installation, or maintenance of electrical systems. The selection and device setting shall be documented and made available to those authorized to design, install, inspect, maintain, and operate the system."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "New Elevator Systems. Elevator system(s) overcurrent devices shall be selectively coordinated with all supply-side overcurrent protective devices."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Modifications to Previously Approved Elevator Systems. Elevator system(s) overcurrent devices shall have limited level coordination with all supply-side overcurrent protective devices."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception No. 1: Selective coordination shall not be required between transformer primary and secondary overcurrent protective devices where only 1 overcurrent device or set of overcurrent devices exists on the transformer secondary."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception No. 2: Selective coordination shall not be required between overcurrent protective devices of the same rating located in series where no loads are connected in parallel with the downstream device."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-232553",
+    "sequence": 124761,
+    "version": "2186"
+  }
+}

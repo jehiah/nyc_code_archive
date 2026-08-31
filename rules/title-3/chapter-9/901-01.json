@@ -1,0 +1,441 @@
+{
+  "id": "rules/3/901-01",
+  "code": "rules",
+  "cite": "901-01",
+  "citation": "3 RCNY § 901-01",
+  "file": "title-3/chapter-9/901-01.json",
+  "heading": "Central Station Monitoring of Fire Alarm Systems.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Fire Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Scope. This section sets forth standards, requirements and procedures for:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "the monitoring and related maintenance of all fire alarm systems that are installed in premises located in New York City and that transmit an alarm signal to a central station that monitors such systems for the purpose of re-transmitting or otherwise reporting fire alarms to the Department; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "the operation of the central stations that monitor and maintain fire alarm systems."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Definitions. The following terms shall, for purposes of this section and used elsewhere in the rules, have the meanings shown herein:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Alarm service. The service provided by a central station company commencing upon the transmission from the protected premises of an alarm signal, a supervisory signal, or a trouble signal."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Approved central station company. A central station company that has been issued a valid certificate of operation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Central station company. A person or entity engaged in the operation of a central station."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Central station signaling system. A system comprised of the protective signaling system at the protected premises, the central station physical plant, the exterior communications channels, and satellite stations, if any."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Designated representative. A person or entity designated by the subscriber who shall be responsible for receiving notifications from the central station company concerning the status of the protective signaling system at the protected premises and who is authorized to take action with respect to such system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Mandatory system. A protective signaling system whose installation at a protected premises is required by law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Proprietary central station. A central station operated by or on behalf of the owner of the protected premises monitored by the central station, that monitors protected premises other than the premises in which the central station is located. For purposes of this section and 3 RCNY § 8104-01, unless otherwise specifically provided, reference to \"central station company\" shall be deemed to include proprietary central stations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Protective signaling system. A system or device installed at a protected premises and designed to transmit an alarm signal, a supervisory signal or a trouble signal."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Runner service. The dispatching to the protected premises of individuals designated by a central station company, other than the required number of operators on duty to monitor signals, to silence, reset and otherwise restore the protected signaling system to normal service. Such runners may be employees of the central station company, another approved central station company, or a service retained by the central station company, provided that the individuals are trained in and knowledgeable of the protective signaling systems for which they are providing runner service."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Subscriber. An owner of a protected premises, or an owner of a fire alarm system installed on such a premises, who has arranged for a central station company to monitor the fire alarm system on the protected premises for the purpose of reporting fire alarms to the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Terminal. A number assigned by the Department which indicates a specific location and/or type of alarm signal at a protected premises."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Transmitter. A component of a protective signaling system that provides the link between a fire alarm system and the transmission channels."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Voluntary system. A protective signaling system whose installation at a protected premises is not required by law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Prohibited Fire Alarm System Monitoring. It shall be unlawful for:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Any person or entity, pursuant to FC 901.6.3.5, to operate a central station company or central station that monitors fire alarm systems in protected premises without having first obtained a certificate of operation pursuant to 3 RCNY § 115-01. A central station company shall obtain a certificate of operation prior to operating any central station or transmitting any alarms to the Department received from a protected premises."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Any owner of a protected premises, or other person or entity to contract for, arrange, or otherwise cause or allow, a central station company to receive or retransmit alarm signals from a protected premises, unless such central station company possesses a valid certificate of operation. This provision shall apply whether the protective signaling system installed at a protected premises is a mandatory or voluntary system."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "General Provisions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Applicable provisions of law. All central stations and proprietary central stations shall be designed, installed, operated and maintained in compliance with the requirements of FC Chapter 9, this section and NFPA 72. The relationship between the provisions of the Fire Code, this section and such referenced standard shall be as set forth in FC 102.6.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Compliance with Building Code and Electrical Code. All central stations and proprietary central stations shall be designed, installed, operated and maintained in compliance with the requirements of the Building Code and the Electrical Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Central Stations. Central stations shall comply with the following design and installation requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Security. The central station operating room shall be locked at all times and access restricted to authorized persons only."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Emergency power. Emergency power shall be provided for the exclusive use of the operating room and other areas vital to the continuous operation of the central station and its provision of fire alarm monitoring services. The emergency power supply shall function automatically upon failure of the normal power supply system. Emergency power systems shall be maintained in accordance with FC 604."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Listed equipment. The central station shall be equipped with devices, equipment and systems capable of automatically receiving and recording signals, as required by NFPA 72. Such devices, equipment and systems shall be listed by Factory Mutual, Underwriters Laboratories or other approved nationally recognized testing laboratory."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Circuit adjusting equipment. Circuit adjusting instruments or equipment for emergency operations may be automatically initiated or manually operated upon receipt of a trouble signal."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Retransmission of alarm signals. The retransmission of an alarm signal received at the Department shall be effected as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "by the use of two (2) telephone lines provided with suitable voice transmitting, receiving and automatic recording equipment, provided that these lines shall not be used for any purpose except communication between the Department and the central station and shall have terminal equipment located at the central station and the Department and shall be provided with twenty-four hour standby power; or"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "any other means of retransmission deemed by the Commissioner to effect a retransmission at a level of reliability that equals or exceeds that under 3 RCNY § 901-01(e)(5)(A)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Alternative voice communication capabilities. The company shall maintain at each central station at least one cellular telephone available for communication with the Department and the protected premises in the event that telephone circuitry is inoperable."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "The central station company shall bear all costs associated with the retransmission of fire alarm signals to the Department, including any costs incurred by the Department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Central Station Operations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "General responsibilities. A central station company shall be accountable to its subscriber to provide all of the requirements of this section, and shall set forth such obligation in its contract with the subscriber. In all cases where an approved central station company has subcontracted with another entity to provide services, the central station company shall be responsible for ensuring that the services provided by the subcontractor comply with this section and with all other applicable laws, rules, regulations and reference standards. A central station company may not subcontract signal monitoring or retransmission services or maintenance to a separate entity unless said separate entity is itself an approved central station company."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Maintenance of central stations and transmitters."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "A central station company shall be responsible for the maintenance of its central stations and the transmitters at protected premises within New York City monitored by such central stations. A central station company shall have available at all times designated individuals trained and knowledgeable in the maintenance and repair of central station devices, equipment and systems, including transmitters, so as to prevent or minimize any disruptions in fire alarm system monitoring. Such individuals shall be employees of the central station company (other than the required number of operators on duty to monitor signals); another approved central station company; or of the holder of a fire alarm installer license issued by the New York Secretary of State pursuant to Article 6-D of the New York State General Business Law or a master electrician licensed by the Department of Buildings and registered with the New York Secretary of State in accordance with such Article 6-D, who has been retained to provide such service. In the event of a malfunction, repairs shall be immediately undertaken so as to restore proper operation and system monitoring as soon as possible."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "A central station company shall ensure that a complete and satisfactory test of all transmitters is conducted at each protected premises in compliance with the requirements of NFPA 72."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "A central station company shall test all paths of communication for the central station signaling system that are not supervised at least once every twelve hours. A record of such tests shall be maintained in the central station log."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Monitoring of fire alarm systems."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "A central station company shall have sufficient personnel on duty at all times to ensure immediate attention to all signals received. This shall include a minimum of two (2) operators at each central station, each of whom shall possess a certificate of fitness to operate central station equipment. A trainee functioning as an operator must work under the direct supervision and in the presence of an operator holding a certificate of fitness and may not be counted as one of the two (2) operators holding certificates of fitness as required by this section."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Central station operators shall monitor and process all fire alarm signals before any other signals, regardless of the order in which they are received."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Alarm signals shall be re-transmitted to the Department immediately upon receipt of the full signal at the central station. A full signal is deemed to be received at the time it is capable of being decoded."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Alarm signals transmitted to the Department shall indicate the type of alarm received (e.g., automatic, valve or manual)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Recordkeeping."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "All records required to be maintained under this section shall be entered in a central station log which shall be maintained at each central station. The central station log shall be available at all times to the Department for inspection and copies shall be provided upon the Department's request. The central station log shall be kept on a yearly basis and be maintained for six (6) years following the period of use."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "The format of the central station log shall be either:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "a bound (not spiral bound) logbook for each calendar year, with consecutively numbered lined pages with entries made in ink;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "a computer database with a legend or key to all symbols and abbreviations; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "any other format approved by the Commissioner. Where a computer format is used, the data may be stored on tape, disk or hard copy, provided that hard copies are maintained for 18 months following the period of use, in addition to the storage of the tape or disk for six (6) years following the period of use."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "A central station signaling system shall receive and retransmit all signals and information which the subscriber is required by law to transmit, such as the location of the alarm source (building, floor, section, zone, or subdivision) and/or the type of alarm signal (e.g., automatic, valve or manual). Central stations presently unable to determine the type of alarm signal received due to the lack of sufficient transmitters at the protected premises shall be granted a period of time, as the Department deems reasonable, to make the conversions necessary to comply with this requirement."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Subsequent alarm and supervisory signals received from the same building shall be retransmitted to the Department upon receipt."
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "A combination alarm signal that by its nature is indicative of waterflow in a sprinkler system at the protected premises shall be retransmitted in the same manner as a fire alarm signal. In addition, the designated representative for the protected premises shall be notified as soon as possible."
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "The dates and times of the receipt and retransmission of all signals shall be recorded in the central station log."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Runner service. A central station company shall ensure that a fire alarm system requiring manual silencing or resetting is restored to normal service no later than 90 minutes from receipt of an alarm signal. The central station company shall dispatch a runner to the protected premises for such purpose and shall immediately notify the Department once the system has been restored. A runner need not be dispatched and may be recalled if the central station confirms that the fire alarm system has already been restored, in which case the central station company shall immediately notify the Department of such fact."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Notification of service disruptions."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "It is imperative that disruptions in central station service be detected as soon as possible and that service be restored immediately. The Department shall be notified of any disruption of fire alarm monitoring services regardless whether the disruption is due to failure of a fire alarm system, a fire suppression system, a protective signaling system, or central station equipment. The central station company shall make the following notifications:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The central station company shall notify the Department whenever a fire alarm system or fire protection system is expected to be out of service for eight (8) hours or longer at a protected premises, where such information is available. This provision shall apply only to the installation of mandatory systems."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The central station company must notify the Department and the designated representative for the protected premises forthwith in the event that a central station is either unable to receive alarm signals from a protected premises or to retransmit signals to the Department due to inoperative central station equipment or telephone circuitry. In making the above-described notifications, the central station company shall identify to the Department the terminal assignment number(s) for the affected premises, where such information is available."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "A central station company shall record in the central station log the following information relating to disruptions in service:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "All instances in which a fire alarm system or fire protection system is out of service for eight (8) hours or more at a protected premises, where such information is ascertainable. This record shall identify the terminal assignment number for the protected premises, as well as the date, time and duration of the disruption of service."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "All instances in which a protective signaling system at a protected premises is out of service for two (2) hours or more. This record shall identify the terminal assignment number for the protected premises, as well as the date, time and duration of the disruption in service."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Posting of certificate. A copy of the certificate of operation shall be posted at each central station operated by the central station company."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Compensation. Every central station company shall pay compensation to the Department in accordance with the provisions of 3 RCNY § 8104-01. Failure to timely remit such compensation shall be grounds for non-renewal, suspension or revocation of a certificate of operation, or denial of a new certificate of operation, in addition to any and all other remedies provided by law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Registration of Central Station-Monitored Fire Alarm Systems."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Central station companies shall register each fire alarm system on each protected premises that it is monitoring by submitting to the Bureau of Fire Prevention, on the application form prescribed by the Department, the following information and such other information and documentation as the Department may require:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "The address of the protected premises in which the fire alarm system(s) are installed;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "The number and type of fire alarm systems monitored at the premises, regardless of the number of terminals associated with each such system;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "The floors, or portions thereof, monitored by each fire alarm system;"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "The name, address and telephone number of the owner or operator of each fire alarm system; and"
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "The type and location of each terminal, including manual fire alarm boxes, sprinkler and standpipe system flow alarms and tamper switches, and heat, smoke and carbon monoxide detectors, associated with each fire alarm system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A central station company shall register with the Department each fire alarm system it proposes to monitor prior to the commencement of the receipt or retransmission of alarm signals from the fire alarm system, including resumption of previously discontinued or suspended monitoring service."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The Department may deny a registration application upon a determination that the fire alarm system has not been installed and/or is not being operating in accordance with all applicable laws, rules and regulations, or other good cause. The Department may conduct an inspection of the protected premises to verify the proper installation and operation of the fire alarm system. A central station company shall not monitor any fire alarm system as to which the Department has denied registration."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "A central station company shall give prior written notice to the Department, on a form prescribed by the Department, of the discontinuance or temporary suspension of its monitoring of a fire alarm system, at least ten (10) days prior to such discontinuance or suspension. Five (5) additional days notice shall be provided if notice is given by mail."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "A central station company shall give written notice to the Department within seven (7) days of any change in any of the information set forth on its fire alarm system application form."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-10-20",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-09-20",
+        "effective": "2023-10-20"
+      }
+    ],
+    "note": "(Amended City Record 9/20/2023, eff. 10/20/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "8104-01"
+    },
+    {
+      "code": "rules",
+      "cite": "115-01"
+    },
+    {
+      "code": "rules",
+      "cite": "901-01"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-12213.xml",
+    "record_id": "0-0-0-12214",
+    "sequence": 14429,
+    "version": "3"
+  }
+}

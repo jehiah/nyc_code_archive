@@ -1,0 +1,80 @@
+{
+  "id": "rules/15/1-45",
+  "code": "rules",
+  "cite": "1-45",
+  "citation": "15 RCNY § 1-45",
+  "file": "title-15/chapter-1/subchapter-d/part-3/1-45.json",
+  "heading": "Action Criteria.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Asbestos Control Program"
+    },
+    {
+      "level": "subchapter",
+      "designator": "D",
+      "heading": "Air and Bulk Sampling, Monitoring and Analysis"
+    },
+    {
+      "level": "part",
+      "designator": "3",
+      "heading": "Monitoring Procedures"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "When visible emissions occur outside the work area, or any area air sample has indicated a determinant level of fiber concentrations greater than the larger of baseline levels or 0.01 f/cc, work shall stop for inspection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "For large or small asbestos projects, the integrity of barriers, if disturbed, shall be restored. Clean-up of surfaces outside of the work area using HEPA vacuums or wet cleaning techniques shall be done prior to resuming abatement activities."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For tent procedures, HVAC systems to or in the work area shall be shut down and the work area shall be wet cleaned or HEPA vacuumed until the area air samples indicate the fiber concentration is below the determinant level. If fiber concentrations remain above the determinant level for longer than 24 hours, isolation barriers and engineering controls shall be installed and maintained."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Clearance and/or reoccupancy criteria. (1) The clearance criteria shall be applied to each homogeneous work area independently."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For PCM analysis involved in alteration or renovation projects, the clearance air monitoring shall be considered satisfactory when every sample is less than or equal to 0.01 f/cc or less than the ambient concentration, whichever is larger."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "For TEM analysis, the clearance monitoring will be considered satisfactory if conducted in accordance with 40 C.F.R. Part 763, Subpart E, Appendix A Section IV – Mandatory Interpretation of Transmission Electron Microscopy Results to Determine Completion of Response Actions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Clearance air monitoring results shall be submitted directly to the Department within 24 hours of request."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-23189.xml",
+    "record_id": "0-0-0-23694",
+    "sequence": 27847,
+    "version": "1309"
+  }
+}

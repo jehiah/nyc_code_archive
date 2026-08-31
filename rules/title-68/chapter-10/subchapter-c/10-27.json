@@ -1,0 +1,72 @@
+{
+  "id": "rules/68/10-27",
+  "code": "rules",
+  "cite": "10-27",
+  "citation": "68 RCNY § 10-27",
+  "file": "title-68/chapter-10/subchapter-c/10-27.json",
+  "heading": "Additional Subchapter C Provisions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "68",
+      "heading": "Human Resources Administration"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "City Fighting Homelessness and Eviction Prevention Supplement (CityFHEPS)"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "CityFHEPS – Rent Stabilized Unit Repair Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "To lease a Subchapter C Unit, a household must meet the requirements set forth in 68 RCNY § 10-04, except that the household must have a lease for a term of one or two years, at the option of the tenant, for a residence in New York City that has passed a safety and habitability assessment by the CityFHEPS Subchapter C administering agencies pursuant to paragraph 4 of subdivision (c) of 28 RCNY § 60-02."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-12-16",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-11-16",
+        "effective": "2023-12-16"
+      }
+    ],
+    "note": "(Added City Record 11/16/2023, eff. 12/16/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-04"
+    },
+    {
+      "code": "rules",
+      "cite": "60-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-110020.xml",
+    "record_id": "0-0-0-144736",
+    "sequence": 114365,
+    "version": "2643"
+  }
+}

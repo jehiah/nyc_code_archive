@@ -1,0 +1,92 @@
+{
+  "id": "administrative-code/415.1",
+  "code": "administrative code",
+  "cite": "415.1",
+  "citation": "NYC Admin. Code § 415.1",
+  "file": "title-28/chapter-9/article-901/subarticle-4/section-fgc-415/415.1.json",
+  "heading": "Interval of support.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Gas Piping Installations"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 415",
+      "heading": "Piping Support Intervals"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Piping shall be supported at intervals not exceeding the spacing specified in Table 415.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 415.1 Support of Piping"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Steel Pipe, Nominal Size of Pipe (inches)",
+          "Spacing of Supports (feet)"
+        ],
+        [
+          "1/2",
+          "6"
+        ],
+        [
+          "3/4 or 1",
+          "8"
+        ],
+        [
+          "1 1/4 or larger (horizontal)",
+          "12"
+        ],
+        [
+          "All vertical piping",
+          "Every floor level"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-198326",
+    "sequence": 120586,
+    "version": "1254"
+  }
+}

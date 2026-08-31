@@ -1,0 +1,109 @@
+{
+  "id": "administrative-code/5705.3.8.2",
+  "code": "administrative code",
+  "cite": "5705.3.8.2",
+  "citation": "NYC Admin. Code § 5705.3.8.2",
+  "file": "title-29/chapter-2/subchapter-57/section-fc-5705/5705.3.8.2.json",
+  "heading": "Location.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "57",
+      "heading": "Flammable and Combustible Liquids"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5705",
+      "heading": "Handling and Use"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Dispensing activities which exceed the quantities set forth in FC Table 5705.3.8.2 shall not be conducted within 15 feet (4572 mm) of buildings or combustible materials or within 25 feet (7620 mm) of building openings, lot lines, public streets or private roads. Dispensing activities that exceed the quantities set forth in FC Table 5705.3.8.2 shall not be conducted within 15 feet (4572 mm) of storage of Class I, II or III liquids unless such liquids are stored in tanks which are listed and labeled as 2-hour protected tank assemblies in accordance with UL 2085. The commissioner may impose by rule, or as a condition of a permit, additional restrictions on dispensing activities, including dispensing locations, dispenser requirements, container requirements and fire protection requirements, upon a determination that such additional restrictions are required in the interest of public safety."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The requirements shall not apply to areas where only the following liquids are dispensed: Class III liquids; liquids that are heavier than water; water-miscible liquids; and liquids with viscosities greater than 10,000 centipoise (cp)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Flammable and combustible liquid dispensing in chemical plants, process facilities, oil blending and packaging facilities, bulk plants and terminals."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5705.3.8.2 Maximum Allowable Quantities for Dispensing of Flammable and Combustible Liquids in Outdoor Control Areas a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Class of Liquid",
+          "Quantity (gallons)"
+        ],
+        [
+          "Flammable Class IA Class IB Class IC Combination Class IA, IB and IC",
+          "10 15 20 30 c"
+        ],
+        [
+          "Combustible Class II Class IIIA Class IIIB",
+          "30 80 3,300"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 gallon = 3.785 L."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For definition of \"Outdoor Control Area\", see FC 202."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Reserved."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Containing not more than the maximum allowable quantity per control area of each individual class."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-151961",
+    "sequence": 141572,
+    "version": "1184"
+  }
+}

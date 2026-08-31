@@ -1,0 +1,67 @@
+{
+  "id": "rules/24/7-04",
+  "code": "rules",
+  "cite": "7-04",
+  "citation": "24 RCNY § 7-04",
+  "file": "title-24/chapter-7/7-04.json",
+  "heading": "Fines for Unspecified Violations of 24 RCNY Health Code Articles 43 and 47.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "Adjudicatory Hearings and Violation Fines and Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The penalty for a violation of any provision of 24 RCNY Health Code Article 47 (Child Care Programs) or Article 43 (School-Based Programs for Children Ages Three Through Five) that is not listed in Appendix 7-A of this Chapter shall be $200. The penalty must be doubled to $400 if the hearing officer finds the respondent in default."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-12-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-11-09",
+        "effective": "2018-12-09"
+      }
+    ],
+    "note": "(Added City Record 11/9/2018, eff. 12/9/2018)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "47.00"
+    },
+    {
+      "code": "rules",
+      "cite": "43.00"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42685.xml",
+    "record_id": "0-0-0-111272",
+    "sequence": 51880,
+    "version": "1942"
+  }
+}

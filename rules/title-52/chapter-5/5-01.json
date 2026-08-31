@@ -1,0 +1,105 @@
+{
+  "id": "rules/52/5-01",
+  "code": "rules",
+  "cite": "5-01",
+  "citation": "52 RCNY § 5-01",
+  "file": "title-52/chapter-5/5-01.json",
+  "heading": "Contribution Limits.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "52",
+      "heading": "Campaign Finance Board*"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Contributions, Loans, and Other Receipts"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Candidates may not accept contributions from a single source in excess of the limits set forth in § 3-703(1)(f) and (h) of the Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Adjustment. Pursuant to § 3-703 (7) of the Code, not later than the first day of March in the year 2022, and every fourth year thereafter, the Board will adjust the contribution limits. The adjustment will follow changes in the consumer price index for the metropolitan New York - New Jersey region published by the United States Bureau of Labor Statistics. The adjustment is the difference between the average consumer price index over the 12 months preceding the calendar year of such adjustment, and either (a) the calendar year preceding the year of the last such adjustment or (b) such other calendar year as may be appropriate pursuant to any amendment to the Act."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Contributions received prior to January 12, 2019. For candidates in covered elections held before the year 2022 who choose Option A, as defined in § 3-720(e)(1) of the Code, the contribution limits as stated in § 3-703(1)(f) of the Code will apply to all contributions received during the 2021 election cycle, regardless of when they are received. Such candidates shall refund the portion of any contribution that exceeds the limits, as provided in 52 RCNY § 5-07, even if the contribution was received before January 12, 2019. Failure to timely issue required refunds will be considered a violation of the Act and these rules."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-02-22",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-16",
+        "effective": "2019-09-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-05-22",
+        "effective": "2020-06-21"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-01-23",
+        "effective": "2026-02-22"
+      }
+    ],
+    "note": "(Added City Record 8/16/2019, eff. 9/15/2019; amended City Record 5/22/2020, eff. 6/21/2020; amended City Record 1/23/2026, eff. 2/22/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "3-703"
+    },
+    {
+      "code": "administrative code",
+      "cite": "3-720"
+    },
+    {
+      "code": "rules",
+      "cite": "5-07"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-121868.xml",
+    "record_id": "0-0-0-121869",
+    "sequence": 101300,
+    "version": "1567"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "rules/43/22-01",
+  "code": "rules",
+  "cite": "22-01",
+  "citation": "43 RCNY § 22-01",
+  "file": "title-43/chapter-22/22-01.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "43",
+      "heading": "Mayor"
+    },
+    {
+      "level": "chapter",
+      "designator": "22",
+      "heading": "Booking Service Requirements for Short-Term Rentals"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Administering agency. The term \"administering agency\" means the Office of Special Enforcement, as established under executive order number 96 for the year 2006, or such other agency as subsequently designated by executive order."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Application program interface. The term \"application program interface\" means a software intermediary that makes it possible for application programs to interact with each other and share data or successor technologies."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Class B multiple dwelling. The term \"class B multiple dwelling\" has the meaning ascribed to such term by subchapter 1 of the housing maintenance code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Booking Service. The term \"booking service\" has the meaning ascribed to such term by § 26-2101 of the Administrative Code of the City of New York, as added by local law number 146 for the year 2018."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Directly or indirectly. The term \"directly or indirectly\" has the meaning ascribed to such term by § 26-2101 of the Administrative Code of the City of New York, as added by local law number 146 for the year 2018."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Dwelling unit. The term \"dwelling unit\" has the meaning ascribed to such term by the housing maintenance code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Electronic verification system. The term \"electronic verification system\" means an application program interface created and maintained by the administering agency that a booking service may use to: (i) verify whether the housing accommodation or dwelling unit that is the subject of a short-term rental is included on the list of class B multiple dwellings published pursuant to § 26-2103 of the Administrative Code, as added by local law number 146 for the year 2018; or (ii) verify that the dwelling unit or housing accommodation that is the subject of such short-term rental has a currently valid short-term rental registration number, and that the full legal name of the host and the physical address of the dwelling unit associated with such short-term rental match the host and physical address information associated with such registration number, and that the uniform resource locator or listing identifier being used to offer the short term rental is associated with the currently valid short-term rental registration number; and (iii) obtain a unique confirmation number reflecting that such verification has occurred."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Full Legal Name. The term \"full legal name\" means either the actual legal name of a registered host or the chosen or preferred name provided by a registered host to the administering agency and accepted for use by the administering agency in relationship to the registration."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Listing. The term \"listing\" means an advertisement on a booking service that offers a short-term rental."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Listing identifier. The term \"listing identifier\" means a unique identification number assigned by the booking service to each listing."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Registered host or host. The term \"registered host\" or \"host\" means a natural person who is a permanent occupant of a dwelling unit registered in accordance with these rules."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Short-term rental. The term \"short-term rental\" has the meaning ascribed to such term in § 26-2101 of the Administrative Code of the City of New York, as added by local law number 146 for the year 2018."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Short-term rental registration number. The term \"short-term rental registration number\" means a registration number issued in accordance with the registration of a dwelling unit pursuant to § 26-3102 of the Administrative Code of the City of New York and 43 RCNY Chapter 21."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-03",
+        "effective": "2023-03-05"
+      }
+    ],
+    "note": "(Added City Record 2/3/2023, eff. 3/5/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "26-2101"
+    },
+    {
+      "code": "administrative code",
+      "cite": "26-2103"
+    },
+    {
+      "code": "administrative code",
+      "cite": "26-3102"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-136410.xml",
+    "record_id": "0-0-0-136353",
+    "sequence": 97066,
+    "version": "2357"
+  }
+}

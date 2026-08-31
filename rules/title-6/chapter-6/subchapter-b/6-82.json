@@ -1,0 +1,110 @@
+{
+  "id": "rules/6/6-82",
+  "code": "rules",
+  "cite": "6-82",
+  "citation": "6 RCNY § 6-82",
+  "file": "title-6/chapter-6/subchapter-b/6-82.json",
+  "heading": "Force-Fed Products Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All citations are to Title 20 of the Administrative Code of the City of New York or Title 6 of the Rules of the City of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified, the penalties set forth for each section of law or rule shall also apply to all subdivisions, paragraphs, subparagraphs, clauses, items, or any other provision contained therein. Each subdivision, paragraph, subparagraph, clause, item, or other provision charged in the Notice of Violation shall constitute a separate violation of the law or rule."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified by law, a second, or third and subsequent violation means a violation by the same respondent, whether by pleading guilty, being found guilty in a decision, or entering into a settlement agreement for violating the same provision of law or rule, within two years of the prior violation(s)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Each violation may be treated as a separate and distinct offense. Each day on which a respondent commits a violation may be treated as a separate and distinct offense."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Citation",
+          "Violation Description",
+          "First Violation",
+          "First Default",
+          "Second Violation",
+          "Second Default",
+          "Third and Subsequent Violation",
+          "Third and Subsequent Default"
+        ],
+        [
+          "Admin. Code § 17-1902",
+          "Failure to comply with prohibition on force-fed products or food containing force-fed products",
+          "$500",
+          "$500",
+          "$500",
+          "$500",
+          "$500",
+          "$500"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-08-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-07-06",
+        "effective": "2022-08-05"
+      }
+    ],
+    "note": "(Added City Record 7/6/2022, eff. 8/5/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "17-1902"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-134009",
+    "sequence": 23580,
+    "version": "2371"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "rules/28/6-04",
+  "code": "rules",
+  "cite": "6-04",
+  "citation": "28 RCNY § 6-04",
+  "file": "title-28/chapter-6/6-04.json",
+  "heading": "Determination of Initial Rent; Rent Increases.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Tax Exemption Pursuant to § 421-a(1) Through § 421-a(15) of the Real Property Tax Law and §§ 11-245, 11-245.1 and 11-245.1-b* of the Administrative Code of the City of New York"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Determining the initial adjusted monthly rent and the comparative adjusted monthly rent for rental dwelling units. No certification of eligibility shall be issued by the Department until the Department determines the initial adjusted monthly rent to be paid by tenants residing in rental dwelling units contained within the multiple dwelling. Except for affordable units, the initial adjusted monthly rent is determined in accordance with the provisions of paragraph (3) below."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The total expenses of the multiple dwelling shall be determined by the Department in order to calculate the initial adjusted monthly rent. Total expenses shall mean the annual total of the following:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "An amount for the annual cost of operation and maintenance, as established pursuant to the Annual Schedule of Reasonable Costs; plus,"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "An amount for vacancies, contingency reserves and management fees as established pursuant to the Annual Schedule of Reasonable Costs; plus,"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Projected real property taxes to be levied on the multiple dwelling and the land on which it is situated at the time of estimated initial occupancy; plus,"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "Fourteen percent of the total project cost, as determined pursuant to 28 RCNY § 6-05(b)(1)(i) and the Annual Schedule of Reasonable Costs, which amount will include debt service; less,"
+    },
+    {
+      "level": "subdivision",
+      "designator": "v",
+      "text": "The estimated annual income to be derived from any Floor Area of Commercial, Community Facilities, and Accessory Use Space in the multiple dwelling."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The adjusted monthly rent per room shall be determined by the Department by dividing the total expenses as determined pursuant to paragraph (1) above by twelve (12) and then dividing that amount by the Room Count as defined in subdivision (c) of 28 RCNY § 6-01 of this chapter; i.e.,"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Total Expenses 12",
+          "=",
+          "Total Monthly Expenses",
+          "",
+          "Total Monthly Expenses Room Count",
+          "=",
+          "Adjusted Monthly Rent Per Room"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The The initial adjusted monthly rent for each dwelling unit shall be determined by the Department by multiplying the adjusted monthly rent per room to be determined pursuant to paragraph (2) above by the Room Count, as defined in subdivision (c) of 28 RCNY § 6-01, of each rental dwelling unit. Adjustments to the initial adjusted monthly rent per room to be determined pursuant to paragraph (2) above by the Room Count, as defined in subdivision (c) of 28 RCNY § 6-01, of each rental dwelling unit. Adjustments to the initial adjusted monthly rent for any dwelling unit may be allowed by the Department provided that the total of the rentals charged in the multiple dwelling do not exceed the total expenses of such multiple dwelling, as determined pursuant to paragraph (1) above; i.e.,"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Adjusted Monthly Rent Per Room × Room Count Per Dwelling Unit",
+          "=",
+          "Initial Adjusted Monthly Rent for Such Dwelling Unit"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Rent increases. The owner of a multiple dwelling receiving partial tax exemption may insert in each lease to be effective during the period of gradual diminution of tax exemption, as defined in 28 RCNY § 6-06(e), a provision for an annual rent increase over the initial adjusted monthly rental at a rate not to exceed 2.2 percent per annum on the anniversary date of the first lease for the unit provided, however, that no increase shall be permitted pursuant to this subdivision (b) unless specifically provided for in each affected lease, and provided further that no more than one such increase per unit may be charged or collected in each given year regardless of the number of lease renewals or new leases which may pertain to that unit. The initial 2.2 percent escalation and all subsequent escalations shall be based solely on the actual rental amount in effect (regardless of whether the legal regulated rent may be greater) at the commencement of the period during which the increase may be charged and shall not be compounded from year to year but rather shall remain constant based on said rent. In addition, the increase shall be independent of any other escalation authorized by the Rent Guidelines Board and shall not be considered or included when a Rent Guidelines Board increase is effected, making the latter increase effective upon the base rent, excluding the 2.2 percent escalation. The maximum increase permitted by this subdivision (b) is 19.8 percent over the actual rental amount in effect at the commencement of the period during which the increase may be charged. The maximum increase permitted by this subdivision (b) may be charged in each year following the expiration of the tax benefit period, but shall not exceed 19.8 percent, or that amount charged in the last year of the exemption period, and shall not become part of the base rent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Annual rent schedule. Each year the owner shall make available to the Office a schedule of rents for each unit in the building."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "6-05"
+    },
+    {
+      "code": "rules",
+      "cite": "6-01"
+    },
+    {
+      "code": "rules",
+      "cite": "6-06"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-55055.xml",
+    "record_id": "0-0-0-55204",
+    "sequence": 63462,
+    "version": "3"
+  }
+}

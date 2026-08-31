@@ -1,0 +1,137 @@
+{
+  "id": "rules/15/1-37",
+  "code": "rules",
+  "cite": "1-37",
+  "citation": "15 RCNY § 1-37",
+  "file": "title-15/chapter-1/subchapter-d/part-2/1-37.json",
+  "heading": "Sampling Equipment Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Asbestos Control Program"
+    },
+    {
+      "level": "subchapter",
+      "designator": "D",
+      "heading": "Air and Bulk Sampling, Monitoring and Analysis"
+    },
+    {
+      "level": "part",
+      "designator": "2",
+      "heading": "Personnel Qualifications and Equipment Specifications"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Bulk sampling requirements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Bulk samples shall be taken by whatever method minimizes the potential for fiber release."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Any material which remains exposed as a result of the sampling procedure shall be sealed."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Area air sampling requirements. Area air sampling equipment for Phase Contrast Microscopy (PCM) shall be utilized in accordance with the equipment and sampling procedures specified within the NIOSH 7400 Method modified for area sampling."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Area air sampling equipment for Transmission Electron Microscopy (TEM) shall be utilized in accordance with the sampling procedures specified within 40 C.F.R. Part 763, Subpart E, Appendix A – Section II Mandatory Transmission Electron Microscopy Method, Subsection B - Sampling."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Air sampling pumps must have a constant controlled flow and must have the flow rate capacity to perform sampling as specified in these rules. A properly calibrated rotometer must be used to check the flow rate. A rotometer, along with its current calibration sheet, must be available at the work place for the duration of air sample collection. Primary and secondary calibration devices must be calibrated as per NYSDOH ELAP requirements."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Sampling pumps, cassettes, and tubing shall be checked before, during and after use. Cassettes must be labelled with a sample identification number prior to the commencement of air sampling. The sampling assembly shall be checked for leaks and occlusions throughout the shift and documented in the project air sampling log by the Asbestos Project Air Sampling Technician or project monitor."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "A project air sampling log must be created and maintained in a permanently bound book by the air monitoring company. The project air sampling log must be available at the work site. A copy of the project air sampling log must be submitted to the department within 72 hours of request. The project air sampling log must contain the following information for all area air samples collected on the asbestos project:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Name of the company and the Asbestos Project Air Sampling Technician performing the project air sampling, per work shift or day for all area air samples collected."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Dates of project air sample collection, per work shift or day of area air samples, with appropriate reference to the work area to which the air samples apply."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Sample location sketch, showing the sample ID numbers, identifying all project air sample locations, per work shift or day of area air samples. The sketch must be made within one hour of the beginning of sample collection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Flow rate primary or secondary calibration device identification number, method of flow rate primary or secondary device calibration and date of last calibration, per work shift or day of area air samples."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Flow rate of sampling pumps with pre and post calibration listed for each area air sample collected."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-05-28",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-12-07",
+        "effective": "2019-01-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-04-28",
+        "effective": "2022-05-28"
+      }
+    ],
+    "note": "(Amended City Record 12/7/2018, eff. 1/6/2019; amended City Record 4/28/2022, eff. 5/28/2022)"
+  },
+  "source": {
+    "file": "0-0-0-23189.xml",
+    "record_id": "0-0-0-23576",
+    "sequence": 27708,
+    "version": "1309"
+  }
+}

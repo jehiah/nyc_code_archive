@@ -1,0 +1,54 @@
+{
+  "id": "administrative-code/308.3.1",
+  "code": "administrative code",
+  "cite": "308.3.1",
+  "citation": "NYC Admin. Code § 308.3.1",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-3/section-ebc-308/308.3.1.json",
+  "heading": "Required loads for optional standby systems.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "3",
+      "heading": "Applicability and General Provisions"
+    },
+    {
+      "level": "section",
+      "designator": "EBC 308",
+      "heading": "Electrical"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where an optional standby power system is installed in an existing building, it shall supply power to the loads listed under Section 2702.4 of the New York City Building Code. Such loads shall be connected to the optional standby power system unless such loads are already supplied by a functioning emergency power system or legally required standby system. All installations and connections shall be in accordance with the New York City Electrical Code. If an optional standby power system is used to supply required standby power loads, it shall comply with Section 2702.4.2 and 2702.4.3 of New York City Building Code. Natural gas from the public utility shall be permitted as the fuel supply for optional standby power systems if such optional standby power system is supplying only optional standby loads. If an optional standby power system is supplying emergency or standby loads, the natural gas supply shall be taken ahead of the main, provided that an outside gas cut-off valve is separate from other gas services installed in accordance with Section E.6 of Appendix E of the New York City Fuel Gas Code."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-241232",
+    "sequence": 126265,
+    "version": "2400"
+  }
+}

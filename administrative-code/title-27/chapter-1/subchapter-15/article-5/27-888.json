@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/27-888",
+  "code": "administrative code",
+  "cite": "27-888",
+  "citation": "NYC Admin. Code § 27-888",
+  "file": "title-27/chapter-1/subchapter-15/article-5/27-888.json",
+  "heading": "Gas vent height and locations.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "15",
+      "heading": "Chimneys and Gas Vents"
+    },
+    {
+      "level": "article",
+      "designator": "5",
+      "heading": "Gas Vent Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Gas vents shall extend at least two feet above the highest construction, such as a roof ridge, parapet wall, or penthouse, within ten feet of the vent outlet whether the construction is on the same building as the chimney or on another building. However, such constructions do not include chimneys or other vents, or open structural framing. The vent shall be as high as such construction which is located beyond ten feet from the vent and up to and including the distance determined by the following formula:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D = 2 Ö A"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where: D = Distance in ft., measured from the center of the vent outlet to the nearest edge of the construction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A = Free area, in sq. in., of vent flue space."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Vents shall be subject to the following additional requirements:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "No gas vent shall terminate less than five feet in vertical height above the highest connected equipment draft hood outlet or flue collar."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "No type B-W gas vent serving a vented recessed heater shall terminate less than twelve feet in vertical height above the bottom of the heater."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "All gas vents shall terminate in an approved vent or cowl, which shall prevent down drafts and prevent rain and debris from entering the vent."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-52848",
+    "sequence": 67118,
+    "version": "3"
+  }
+}

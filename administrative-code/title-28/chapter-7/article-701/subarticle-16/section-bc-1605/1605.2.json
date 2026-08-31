@@ -1,0 +1,120 @@
+{
+  "id": "administrative-code/1605.2",
+  "code": "administrative code",
+  "cite": "1605.2",
+  "citation": "NYC Admin. Code § 1605.2",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1605/1605.2.json",
+  "heading": "Load combinations using strength design or load and resistance factor design.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1605",
+      "heading": "Load Combinations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where strength design or load and resistance factor design is used, buildings and other structures, and portions thereof, shall be designed to resist the most critical effects resulting from the following combinations of factored loads:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "1.4 (D + F)",
+          "(Equation 16-1)"
+        ],
+        [
+          "1.2 (D + F) + 1.6 (L + H) + 0.5 (L r or S or R)",
+          "(Equation 16-2)"
+        ],
+        [
+          "1.2 (D + F) + 1.6 (L r or S or R) + 1.6H + (f 1 L or 0.5W)",
+          "(Equation 16-3)"
+        ],
+        [
+          "1.2 (D + F) + 1.0W + f 1 L + 1.6H + 0.5 (L r or S or R)",
+          "(Equation 16-4)"
+        ],
+        [
+          "1.2 (D + F) + 1.0E + f 1 L + 1.6H +f 2 S",
+          "(Equation 16-5)"
+        ],
+        [
+          "0.9D + 1.0W + 1.6H",
+          "(Equation 16-6)"
+        ],
+        [
+          "0.9 (D + F) + 1.0E + 1.6H",
+          "(Equation 16-7)"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "f 1 = 1 for places of public assembly live loads in excess of 100 pounds per square foot (4.79 kN/m 2 ), and parking garages; and 0.5 for other live loads."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "f 2 = 0.7 for roof configurations (such as saw tooth) that do not shed snow off the structure, and 0.2 for other roof configurations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Where other factored load combinations are specifically required by other provisions of this code, such combinations shall take precedence."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Where the effect of H resists the primary variable load effect, a load factor of 0.9 shall be included with H where H is permanent and H shall be set to zero for all other conditions."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177280",
+    "sequence": 98928,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "rules/15/43-01",
+  "code": "rules",
+  "cite": "43-01",
+  "citation": "15 RCNY § 43-01",
+  "file": "title-15/chapter-43/43-01.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "43",
+      "heading": "Air Code Penalty Schedule"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Unless otherwise indicated, all citations are to the New York City Administrative Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Sections marked with an asterisk (*) indicate that the conduct or activity is subject to an aggravated penalty for excess profit, equal to twice the amount of money saved by respondent as a result of its failure to comply. When an aggravated penalty is sought, it will be indicated on the face of the summons and no stipulation will be offered. The respondent will be required to appear."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "\"Stipulation\" is abbreviated as \"Stip.\""
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "\"N/A\" means not applicable."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Except in connection with violations of § 24-163, a second or third offense means a violation of any section of the Air Code by the same respondent within two years of the date of occurrence of the prior violation, at the same premises (if premises-related), and involving the same equipment. In connection with violations of § 24-163, a second or third or subsequent offense is a violation by the same respondent within three years of the date of occurrence of the prior violation(s) and involving the same vehicle, where the prior violation(s) was for a violation of § 24-163."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "\"(Mitigation: 01)\" A zero penalty may be imposed for a first offense following a respondent's timely submission to DEP (within 45 days of the return date indicated on the Notice of Violation) of acceptable certification of compliance and admission of liability."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Each summons shall provide that a respondent may admit to such violation and pay the corresponding penalty amount set forth in 15 RCNY § 43-02."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-01-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-04-11",
+        "effective": "2016-05-11"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-03-27",
+        "effective": "2023-04-26"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-12-16",
+        "effective": "2025-01-15"
+      }
+    ],
+    "note": "(Added City Record 4/11/2016, eff. 5/11/2016; amended City Record 3/27/2023, eff. 4/26/2023; amended City Record 12/16/2024, eff. 1/15/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-163"
+    },
+    {
+      "code": "rules",
+      "cite": "43-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-30742.xml",
+    "record_id": "0-0-0-30743",
+    "sequence": 36199,
+    "version": "3"
+  }
+}

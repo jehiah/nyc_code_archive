@@ -1,0 +1,142 @@
+{
+  "id": "administrative-code/503.10.2.3.3",
+  "code": "administrative code",
+  "cite": "503.10.2.3.3",
+  "citation": "NYC Admin. Code § 503.10.2.3.3",
+  "file": "title-28/chapter-9/article-901/subarticle-5/section-fgc-503/503.10.2.3.3.json",
+  "heading": "Medium-heat appliances.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Chimneys and Vents"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 503",
+      "heading": "Venting of Appliances"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Vent connectors for medium-heat appliances shall be constructed of factory-built medium-heat chimney sections or steel of a thickness not less than that specified in Table 503.10.2.5 and shall comply with the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A steel vent connector for an appliance with a vent gas temperature in excess of 1,000°F (537.8°C) measured at the entrance to the connector shall be lined with medium-duty fire brick (ASTM C 64, Type F), or the equivalent."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The lining shall be not less than 2 1/2 inches (63.5 mm) thick for a vent connector having a diameter or greatest cross-sectional dimension of 18 inches (457.2 mm) or less."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The lining shall be not less than 4 1/2 inches (114.3 mm) thick laid on the 4 1/2-inch (114.3 mm) bed for a vent connector having a diameter or greatest cross-sectional dimension greater than 18 inches (457.2 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Factory-built chimney sections, if employed, shall be joined together in accordance with the chimney manufacturers' instructions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 503.10.2.5 Minimum Thickness for Steel Vent Connectors for Medium-Heat Appliances"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Vent Connector Size",
+          "Minimum Thickness (inch)"
+        ],
+        [
+          "Diameter (inches)",
+          "Area (square inches)"
+        ],
+        [
+          "Up to 14",
+          "Up to 154",
+          "0.053"
+        ],
+        [
+          "Over 14 to 16",
+          "154 to 201",
+          "0.067"
+        ],
+        [
+          "Over 16 to 18",
+          "201 to 254",
+          "0.093"
+        ],
+        [
+          "Over 18",
+          "Larger than 254",
+          "0.123"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm. 1 square inch = 645.16 mm 2 ."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2023/077."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2023,
+      "number": 77,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-06-11",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 77,
+          "state": false
+        },
+        "date": "2023-06-11",
+        "effective": "2023-06-11"
+      }
+    ],
+    "note": "(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)"
+  },
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-224744",
+    "sequence": 121068,
+    "version": "1860"
+  }
+}

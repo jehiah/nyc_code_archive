@@ -1,0 +1,110 @@
+{
+  "id": "administrative-code/21-145.4",
+  "code": "administrative code",
+  "cite": "21-145.4",
+  "citation": "NYC Admin. Code § 21-145.4",
+  "file": "title-21/chapter-1/21-145.4.json",
+  "heading": "Reporting on CityFHEPS rental assistance payments.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "21",
+      "heading": "Social Services"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Social Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For the purposes of this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "CityFHEPS rental assistance payments. The term “CityFHEPS rental assistance payments” means recurring payments made by the department to landlords on behalf of tenants pursuant to chapter 10 of title 68 of the rules of the city of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Scheduled payment date. The term “scheduled payment date” means the date when payments are to be made in accordance with section 10-14(b) of chapter 10 of title 68 of the rules of the city of New York."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "CityFHEPS rental assistance payments report. Beginning on March 1, 2024 and quarterly thereafter, the department shall submit to the speaker of the council and post on its website a report on the timeliness of CityFHEPS rental assistance payments for the prior completed quarter. The report shall include a table in which each row represents a unique rental voucher and shall include, but not be limited to, the following information:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Rental assistance payment amount;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Rental assistance payment month;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Zip code of rental assistance recipient;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Whether rental assistance payment was timely or sent after the scheduled payment date, and reason for late payment; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Where the late payment is caused by the agency, a description of the actions the department will take to ensure rental assistance payments are consistently made on or before the scheduled payment date for each late payment recipient."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "No information that is otherwise required to be reported pursuant to this section shall be reported in a manner that would violate any applicable law relating to the privacy of individual information."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2023,
+      "number": 145,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-11-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 145,
+          "state": false
+        },
+        "date": "2023-11-05",
+        "effective": "2023-11-05"
+      }
+    ],
+    "note": "(L.L. 2023/145, 11/5/2023, eff. 11/5/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "10-14"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-36823.xml",
+    "record_id": "0-0-0-226114",
+    "sequence": 47334,
+    "version": "1940"
+  }
+}

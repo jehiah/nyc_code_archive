@@ -1,0 +1,128 @@
+{
+  "id": "administrative-code/1605.3.1",
+  "code": "administrative code",
+  "cite": "1605.3.1",
+  "citation": "NYC Admin. Code § 1605.3.1",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1605/1605.3.1.json",
+  "heading": "Basic load combinations.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1605",
+      "heading": "Load Combinations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where allowable stress design (working stress design), as permitted by this code, is used, structures and portions thereof shall resist the most critical effects resulting from the following combinations of loads:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "D + F",
+          "(Equation 16-12)"
+        ],
+        [
+          "D + H + F + L",
+          "(Equation 16-13)"
+        ],
+        [
+          "D + H + F + (L r or S or R)",
+          "(Equation 16-14)"
+        ],
+        [
+          "D + H + F + 0.75 (L) + 0.75 (L r or S or R)",
+          "(Equation 16-15)"
+        ],
+        [
+          "D + H + F + (0.6W or 0.7E)",
+          "(Equation 16-16)"
+        ],
+        [
+          "D + H + F + 0.75 (W or 0.7E) + 0.75L + 0.75 (L r or S or R)",
+          "(Equation 16-17)"
+        ],
+        [
+          "D + H + F + 0.75 (0.7E) + 0.75L + 0.75S",
+          "(Equation 16-18)"
+        ],
+        [
+          "0.6D + 0.6W + H",
+          "(Equation 16-19)"
+        ],
+        [
+          "0.6 (D + F) + 0.7E + H",
+          "(Equation 16-20)"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Crane hook loads need not be combined with roof live load or with more than three-fourths of the snow load or one-half of the wind load."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Flat roof snow loads of 30 psf (1.44 kN/m 2 ) or less and roof live loads of 30 psf (1.44 kN/m 2 ) or less need not be combined with seismic loads. Where flat roof snow loads exceed 30 psf (1.44 kN/m 2 ), 20 percent shall be combined with seismic loads."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Where the effect of H resists the primary variable load effect, a load factor of 0.6 shall be included with H where H is permanent and H shall be set to zero for all other conditions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "In Equation 16-19, the wind load, W, is permitted to be reduced in accordance with Exception 2 of Section 2.4.1 of ASCE 7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "In Equation 16-20, 0.6D is permitted to be increased to 0.9D for the design of special reinforced masonry shear walls complying with Chapter 21."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177295",
+    "sequence": 98945,
+    "version": "1254"
+  }
+}

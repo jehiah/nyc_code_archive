@@ -1,0 +1,121 @@
+{
+  "id": "rules/1/3616-06",
+  "code": "rules",
+  "cite": "3616-06",
+  "citation": "1 RCNY § 3616-06",
+  "file": "title-1/chapter-3600/subchapter-q/3616-06.json",
+  "heading": "National Fire Protection Association (“NFPA”) 715 Amendment Relating to the Installation and Location of Natural Gas Alarms.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "3600",
+      "heading": "Appendices"
+    },
+    {
+      "level": "subchapter",
+      "designator": "Q",
+      "heading": "Modified National Standards For Automatic Sprinkler, Standpipe, and Fire Alarm Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Pursuant to § 28-103.19 of the New York City Administrative Code, NFPA 715 (2023 edition) is hereby amended as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "4.14.1 and 4.14.1.1 through 4.14.1.5 Delete and replace with the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Approval and Acceptance. The design and installation of natural gas detecting systems and components must be subject to the applicable permit requirements established in the Administrative Code and the New York City Electrical Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "9.5.1.2 Delete and replace with the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Electrically powered fuel gas warning equipment must be provided with a primary ac power source in accordance with 9.5.2.1 and a secondary power source in accordance with 9.5.4, unless otherwise permitted by the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Detectors may be powered by a monitored dc circuit of a control unit where power for the control unit meets the requirements of Section 9.5 and the circuit remains operable upon loss of primary ac power."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A detector and a wireless transmitter that serves only that detector may be powered from a monitored battery primary source where part of a listed, monitored, low-power radio wireless system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "A monitored battery primary power source in accordance with 9.5.3 may be installed in existing buildings, as defined in § 28-101.5 of the Administrative Code, that were completed before January 1, 2025."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-01-23",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-02-14",
+        "effective": "2024-03-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-12-24",
+        "effective": "2025-01-23"
+      }
+    ],
+    "note": "(Added City Record 2/14/2024, eff. 3/15/2024; amended City Record 12/24/2024, eff. 1/23/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-103.19"
+    },
+    {
+      "code": "administrative code",
+      "cite": "28-101.5"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144645.xml",
+    "record_id": "0-0-0-5990",
+    "sequence": 7484,
+    "version": "2672"
+  }
+}

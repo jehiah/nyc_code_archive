@@ -1,0 +1,86 @@
+{
+  "id": "administrative-code/1003.2",
+  "code": "administrative code",
+  "cite": "1003.2",
+  "citation": "NYC Admin. Code § 1003.2",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-10/section-ebc-1003/1003.2.json",
+  "heading": "Heights and areas.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "10",
+      "heading": "Change of Occupancy"
+    },
+    {
+      "level": "section",
+      "designator": "EBC 1003",
+      "heading": "Building Elements and Materials"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Hazard categories with regard to height and area shall be in accordance with Table 1003.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1003.2 Heights and Areas Hazard Categories"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "RELATIVE HAZARD",
+          "OCCUPANCY CLASSIFICATIONS"
+        ],
+        [
+          "1 (Highest Hazard)",
+          "H"
+        ],
+        [
+          "2",
+          "A-1, A-2, A-3, A-4, I, R-1, R-2"
+        ],
+        [
+          "3",
+          "E, F-1, S-1, M"
+        ],
+        [
+          "4 (Lowest Hazard)",
+          "B, F-2, S-2, A-5, R-3, U"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-242346",
+    "sequence": 127794,
+    "version": "2420"
+  }
+}

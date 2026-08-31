@@ -1,0 +1,143 @@
+{
+  "id": "administrative-code/1705.5.6",
+  "code": "administrative code",
+  "cite": "1705.5.6",
+  "citation": "NYC Admin. Code § 1705.5.6",
+  "file": "title-28/chapter-7/article-701/subarticle-17/section-bc-1705/1705.5.6.json",
+  "heading": "Type IV construction.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "17",
+      "heading": "Special Inspections and Tests"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1705",
+      "heading": "Required Special Inspections and Tests"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Special inspections of Type IV construction utilizing cross-laminated timber or structural composite lumber elements shall be in accordance with Table 1705.5.6."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1705.5.6 Required Special Inspections of Type IV Construction Utilizing Cross-Laminated Timber or Structural Composite Lumber"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type",
+          "Continuous Special Inspection",
+          "Periodic Special Inspection",
+          "Referenced Standard",
+          "Code References"
+        ],
+        [
+          "1. Inspection of anchorage and connections of mass timber construction to timber deep foundation systems",
+          "—",
+          "X",
+          "",
+          "1705.7, 2308.3, 2304.10"
+        ],
+        [
+          "2. Inspect erection of mass timber, including material verification",
+          "—",
+          "X",
+          "PRG-320, ASTM D 5456",
+          "2303.1.4, 2303.1.10"
+        ],
+        [
+          "3. Inspection of connections where installation methods are required to meet design loads",
+          "",
+          "",
+          "NDS 11-14 ANSI/ASME Standard B18.2.1, B18.6.1 As per connection manufacturer's installation instructions",
+          "2304.10, 2304.11.1.1 to 2304.11.4"
+        ],
+        [
+          "3.1. Threaded fasteners",
+          "—",
+          "X"
+        ],
+        [
+          "3.1.1. Verify use of proper installation equipment"
+        ],
+        [
+          "3.1.2. Verify use of pre-drilled holes where required"
+        ],
+        [
+          "3.1.3. Inspect screws, including diameter, length, head type, spacing, installation angle, and depth"
+        ],
+        [
+          "3.2. Adhesive anchors installed in horizontal or upwardly inclined orientation to resist sustained tension loads",
+          "X",
+          "—"
+        ],
+        [
+          "3.3. Adhesive anchors not defined in 3.2",
+          "—",
+          "X"
+        ],
+        [
+          "3.4. Bolted connections",
+          "—",
+          "X"
+        ],
+        [
+          "3.5. Concealed connections",
+          "—",
+          "X"
+        ],
+        [
+          "3.6. Other fastener types",
+          "—",
+          "X",
+          "",
+          ""
+        ],
+        [
+          "4. Inspection of connections where installation methods are required to meet the fire resistance design in 2304.10.8",
+          "—",
+          "X",
+          "NDS 16.3",
+          ""
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-178367",
+    "sequence": 100046,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "rules/1/3610-05",
+  "code": "rules",
+  "cite": "3610-05",
+  "citation": "1 RCNY § 3610-05",
+  "file": "title-1/chapter-3600/subchapter-k/3610-05.json",
+  "heading": "Capacity and Loading.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "3600",
+      "heading": "Appendices"
+    },
+    {
+      "level": "subchapter",
+      "designator": "K",
+      "heading": "Modified Industry Standards For Elevators and Conveying Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "New and altered elevator devices must comply with the requirements of this rule."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Pursuant to § 28-103.19 of the New York City Administrative Code, Section 2.16.10 of American Society of Mechanical Engineers A17.1-2013, as modified by Chapter K1 of Appendix K of the New York City Building Code, is amended to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "SECTION 2.16 CAPACITY AND LOADING"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Revise Section 2.16.10 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.16.10 Detection of Overload on Passenger Elevators and Freight Elevators Permitted by 2.16.4 to Carry Passengers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Passenger elevators and freight elevators permitted by 2.16.4 to carry passengers must be designed with the means to detect if the load exceeds the rated capacity of the elevator. If an overload is detected, the elevator doors shall reopen and remain open and a voice notification and visual signal must indicate that the car is overloaded."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: If Firefighters' Emergency Operations required in Sections 2.27.3 or 2.27.4 are initiated, the elevator shall operate in accordance with 2.27.3 or 2.27.4."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-11-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-08-28",
+        "effective": "2018-09-27"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-10-06",
+        "effective": "2022-11-07"
+      }
+    ],
+    "note": "(Added City Record 8/28/2018, eff. 9/27/2018; amended City Record 10/6/2022, eff. 11/7/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-103.19"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144645.xml",
+    "record_id": "0-0-0-109235",
+    "sequence": 7433,
+    "version": "1937"
+  }
+}

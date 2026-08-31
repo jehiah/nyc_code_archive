@@ -1,0 +1,133 @@
+{
+  "id": "administrative-code/1810.4.1.3",
+  "code": "administrative code",
+  "cite": "1810.4.1.3",
+  "citation": "NYC Admin. Code § 1810.4.1.3",
+  "file": "title-28/chapter-7/article-701/subarticle-18/section-bc-1810/1810.4.1.3.json",
+  "heading": "Compressive load test procedures.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "18",
+      "heading": "Soils and Foundations"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1810",
+      "heading": "Deep Foundations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Compressive load tests shall be conducted in accordance with ASTM D1143 standard procedures and the following conditions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Dial extensometer gages shall provide readings to the nearest 0.001 inch (0.025 mm). Electrical transducers may be used to make settlement observations, provided that backup measurements are made utilizing dial extensometers as described herein at sufficient times to validate the transducer readings."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If the allowable axial compressive load is less than or equal to the Basic Maximum Allowable Loads on Deep Foundations in Table 1810.4.1.3, the total test load shall remain in place for a minimum of 12 hours, and shall be held until the average rate of settlement as measured over a 12-hour period does not exceed 0.001 inches (0.025 mm) per hour. The total load shall be removed in decrements not exceeding 25 percent of the total load at 1 hour intervals or longer. For cases where the allowable load on the deep foundation is greater than the values prescribed in Table 1810.4.1.3, refer to Section 1810.4.1.5."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "In addition to observations required by ASTM D 1143, settlement observations shall be performed 24 hours after the entire test load has been removed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: A static load test for drilled deep foundations using an embedding load transfer mechanism shall be considered acceptable, provided that the test is performed in general accordance with ASTM D 1143 – Quick Load Test Method. The deep foundation shall be suitably instrumented to evaluate the load transfer through soil or rock at multiple locations along the shaft."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Any temporary supporting capacity that the soil might provide to the deep foundation during a load test, but which would be dissipated with time, shall be eliminated by casing off or by other suitable means, such as increasing the total test load to account for such temporary capacity."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1810.4.1.3 Basic Maximum Allowable Pile Loads"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Pile",
+          "Maximum Allowable Pile Load (tons)"
+        ],
+        [
+          "Caisson Piles",
+          "No upper limit"
+        ],
+        [
+          "Open-end pipe (or tube) piles bearing on rock of Class 1a, 1b, or 1c",
+          "18-in O.D. and greater 250 14-in to 18-in O.D. 200 12-in to 14-in 150 10-in to 12-in 100 8-in to 10-in 60"
+        ],
+        [
+          "Closed-end pipe (or tube) piles, H-piles, cast-in-place concrete, enlarged base piles, and precast concrete piles bearing on rock of Class 1a, 1b, or 1c",
+          "150"
+        ],
+        [
+          "Piles (other than timber or helical piles) bearing on soft rock of Class 1d",
+          "80"
+        ],
+        [
+          "Piles (other than timber or helical piles) that receive their principal support other than by direct bearing on rock of Class 1a through 1d",
+          "75"
+        ],
+        [
+          "Timber piles bearing on rock of Class 1a through 1d",
+          "25"
+        ],
+        [
+          "Timber piles bearing in suitable soils",
+          "40 tons maximum permissible with load test, 30 tons maximum without load test"
+        ],
+        [
+          "Helical piles",
+          "30 tons maximum permissible"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 ton = 907.18 kg."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-179292",
+    "sequence": 100994,
+    "version": "1254"
+  }
+}

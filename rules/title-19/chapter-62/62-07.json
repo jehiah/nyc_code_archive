@@ -1,0 +1,73 @@
+{
+  "id": "rules/19/62-07",
+  "code": "rules",
+  "cite": "62-07",
+  "citation": "19 RCNY § 62-07",
+  "file": "title-19/chapter-62/62-07.json",
+  "heading": "Notice of the surcharge amount.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "62",
+      "heading": "Surcharge on Property that Does Not Serve as a Primary Residence"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The statement of account required pursuant to § 11-129 of the Administrative Code and the assessment roll required pursuant to Chapter 58 of the New York City Charter shall collectively constitute notice of the imposition of the surcharge to an owner, provided that for the fiscal year beginning on July 1, 2026, notice that a payment is due and payable and such assessment roll shall constitute notice of imposition of the surcharge."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For the fiscal year beginning on July 1, 2026, no later than July 25 of such year, the department shall publish an addendum to such assessment roll. Such addendum shall include the phase one market value and information sufficient to identify each covered property or, in the case of a covered property that is a residential cooperative property, each residential cooperative dwelling unit that may be subject to the surcharge. On December 31, the department shall publish a final version of such addendum."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Notwithstanding any other provision of this section, residential cooperative dwelling units may be identified on an assessment roll by their street address and unit number. The commissioner may include any additional information on an assessment roll."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-07-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-07-14",
+        "effective": "2026-07-14"
+      }
+    ],
+    "note": "(Added City Record 7/14/2026, eff. 7/14/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-129"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-153979.xml",
+    "record_id": "0-0-0-156105",
+    "sequence": 50489,
+    "version": "3073"
+  }
+}

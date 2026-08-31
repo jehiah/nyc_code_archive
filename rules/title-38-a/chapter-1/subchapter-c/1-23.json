@@ -1,0 +1,106 @@
+{
+  "id": "rules/38-A/1-23",
+  "code": "rules",
+  "cite": "1-23",
+  "citation": "38-A RCNY § 1-23",
+  "file": "title-38-a/chapter-1/subchapter-c/1-23.json",
+  "heading": "Obtaining Documentary and Other Evidence.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "38-A",
+      "heading": "Civilian Complaint Review Board"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Rules of the Civilian Complaint Review Board"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Fact-Finding Process"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Board investigators may make written or oral requests for information or documents."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Board investigators or, as provided in 38-A RCNY § 1-32(b), a panel established pursuant to 38-A RCNY § 1-31, may interview the Complainant, Alleged Victim, the subject officer, and/or witnesses."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Board investigators may make field visits for purposes such as examining the site of alleged misconduct and interviewing witnesses."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Upon a majority vote of the members of the Full Board, subpoenas ad testificandum and duces tecum may be issued and served. Such subpoenas are enforceable pursuant to relevant provisions of Article 23 of the New York Civil Practice Law and Rules. Pursuant to New York City Charter Chapter 18-A Section 440(c)(3), the Board may, subject to Chapter 17 of the New York City Charter, institute subpoena enforcement proceedings or request that the Corporation Counsel institute subpoena enforcement proceedings. The Board may delegate its subpoena authority and its authority to institute subpoena enforcement proceedings to the Civilian Complaint Review Board's Executive Director, subject to any conditions deemed appropriate by the Board. The authority delegated to the Executive Director to issue and enforce subpoenas may be revoked by the Board."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The Board may obtain records and other materials from the Police Department which are necessary for investigations undertaken by the Board, except such records and materials that cannot be disclosed by law. In the event that requests for records or other evidence are not complied with, investigators may request that the Board issue a subpoena duces tecum or a subpoena ad testificandum."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-03-26",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-01-02",
+        "effective": "2018-02-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-02-24",
+        "effective": "2021-03-26"
+      }
+    ],
+    "note": "(Amended City Record 1/2/2018, eff. 2/1/2018; amended City Record 2/24/2021, eff. 3/26/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "1-32"
+    },
+    {
+      "code": "rules",
+      "cite": "1-31"
+    },
+    {
+      "code": "charter",
+      "cite": "440"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-78597.xml",
+    "record_id": "0-0-0-78626",
+    "sequence": 90736,
+    "version": "764"
+  }
+}

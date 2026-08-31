@@ -1,0 +1,151 @@
+{
+  "id": "rules/35/59E-19",
+  "code": "rules",
+  "cite": "59E-19",
+  "citation": "35 RCNY § 59E-19",
+  "file": "title-35/chapter-59/subchapter-59e/59e-19.json",
+  "heading": "Business Requirements – Record-Keeping and Reporting Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "59",
+      "heading": "For-Hire Service"
+    },
+    {
+      "level": "subchapter",
+      "designator": "59E",
+      "heading": "Interior Advertising Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Gross Revenue data and its component elements relating to any Approved Tablet must be stored, maintained, available, and accessible to the Commission and any designee at all times."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Except in accordance with law, no third party other than the Commission or its designee may access data for transactions in which such third party was not involved and for which it had no responsibility."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "In the event of a failure or interruption in transmission of Gross Revenue data to the Commission or its designee, the Interior Advertising System must be capable of saving and restoring transmission of the data without any degradation of data integrity or loss of data."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "All data required to be collected and transmitted pursuant to this section must be transmitted according to a schedule prescribed by the Commission."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Maintain Driver Information. An Interior Advertising Provider must maintain information of all Drivers with whom the Interior Advertising Provider has contracts or agreements."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59E-19(a) - (e)",
+          "Penalty: $500 - $1,000 fine and/or suspension up to 60 days or revocation.",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Record Retention Period. An Interior Advertising Provider must maintain the records required by this section for three (3) years."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59E-19(f)",
+          "Penalty: $500 - $1,000 fine and/or suspension up to 60 days or revocation.",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Examination of Records. An Interior Advertising Provider must allow any agent of the Commission or any law enforcement officer to examine at any time all of the records the Interior Advertising Provider is required to maintain under this subchapter."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59E-19(g)",
+          "Penalty: $500 fine and suspension until compliance.",
+          "Appearance REQUIRED"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Inspection of Premises. An Interior Advertising Provider must allow any agent of the Commission or any law enforcement officer to inspect any portion of its business premises at any time, as permitted by law."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 59E-19(h)",
+          "Penalty: $500 - $1,000 fine and suspension.",
+          "Appearance REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-03-06",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-02-04",
+        "effective": "2025-03-06"
+      }
+    ],
+    "note": "(Added City Record 2/4/2025, eff. 3/6/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "59E-19"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-68003.xml",
+    "record_id": "0-0-0-149512",
+    "sequence": 82277,
+    "version": "2849"
+  }
+}

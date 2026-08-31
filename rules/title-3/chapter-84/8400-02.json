@@ -1,0 +1,145 @@
+{
+  "id": "rules/3/8400-02",
+  "code": "rules",
+  "cite": "8400-02",
+  "citation": "3 RCNY § 8400-02",
+  "file": "title-3/chapter-84/8400-02.json",
+  "heading": "Schedule of Charges for Fire Department Ambulance Treatment and Transport Service.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Fire Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "84",
+      "heading": "Miscellaneous"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Scope. This section sets forth the charges for Fire Department ambulance treatment and transport service."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Effective July 1, 2026, the charges for Fire Department ambulance treatment and transport service are as follows:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Type of Service",
+          "Charge"
+        ],
+        [
+          "Basic Life Support Ambulance",
+          "$1,793.00"
+        ],
+        [
+          "Basic Life Support Ambulance Treatment in Place or Facilitation of Treatment in Place",
+          "$896.00"
+        ],
+        [
+          "Advanced Life Support Ambulance Service Level 1 (ALS1)",
+          "$2,196.00"
+        ],
+        [
+          "Advanced Life Support Ambulance Service Level 2 (ALS2)",
+          "$2,212.00"
+        ],
+        [
+          "Advanced Life Support Ambulance Treatment in Place or Facilitation of Treatment in Place",
+          "$1,098.00"
+        ],
+        [
+          "Additional Charges:",
+          ""
+        ],
+        [
+          "– Mileage (distance traveled to hospital or medical facility with patient)",
+          "$20.00/mile"
+        ],
+        [
+          "– Provision of Oxygen (as applicable)",
+          "$66.00"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-06-28",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-02-09",
+        "effective": "2017-03-11"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-11-30",
+        "effective": "2021-01-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-03-31",
+        "effective": "2023-04-30"
+      },
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-09-20",
+        "effective": "2023-10-20"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-05-29",
+        "effective": "2026-06-28"
+      }
+    ],
+    "note": "(Amended City Record 2/9/2017, eff. 3/11/2017; amended City Record 11/30/2020, eff. 1/1/2021; amended City Record 3/31/2023, eff. 4/30/2023; renumbered City Record 9/20/2023, eff. 10/20/2023; amended City Record 5/29/2026, eff. 6/28/2026)"
+  },
+  "source": {
+    "file": "0-0-0-143967.xml",
+    "record_id": "0-0-0-143982",
+    "sequence": 18492,
+    "version": "2593"
+  }
+}

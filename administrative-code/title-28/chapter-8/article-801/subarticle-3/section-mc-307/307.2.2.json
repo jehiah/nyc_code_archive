@@ -1,0 +1,96 @@
+{
+  "id": "administrative-code/307.2.2",
+  "code": "administrative code",
+  "cite": "307.2.2",
+  "citation": "NYC Admin. Code § 307.2.2",
+  "file": "title-28/chapter-8/article-801/subarticle-3/section-mc-307/307.2.2.json",
+  "heading": "Drain pipe materials and sizes.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "3",
+      "heading": "General Regulations"
+    },
+    {
+      "level": "section",
+      "designator": "MC 307",
+      "heading": "Condensate Disposal"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Components of the condensate disposal system shall be cast iron, galvanized steel, copper, cross-linked polyethylene, polyethylene, ABS, CPVC, or PVC pipe or tubing. Polypropylene tubing may be used in lengths that do not exceed 12 inches (304.8 mm) for an individual drain application. Components shall be selected for the pressure and temperature rating of the installation. Joints and connections shall be made in accordance with the applicable provisions of Chapter 7 of the New York City Plumbing Code relative to the material type. Condensate waste and drain line size shall be not less than 3/4-inch (19.1 mm) internal diameter and shall not decrease in size from the drain pan connection to the place of condensate disposal. Where the drain pipes from more than one unit are manifolded together for condensate drainage, the pipe or tubing shall be sized in accordance with Table 307.2.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 307.2.2 Condensate Drain Sizing"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Equipment Capacity",
+          "Minimum Condensate Pipe Diameter"
+        ],
+        [
+          "Up to 20 tons of refrigeration",
+          "3/4 inch"
+        ],
+        [
+          "Over 20 tons to 40 tons of refrigeration",
+          "1 inch"
+        ],
+        [
+          "Over 40 tons to 90 tons of refrigeration",
+          "1 1/4 inches"
+        ],
+        [
+          "Over 90 tons to 125 tons of refrigeration",
+          "1 1/2 inches"
+        ],
+        [
+          "Over 125 tons to 250 tons of refrigeration",
+          "2 inches"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 ton = 3.517 kW."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-193063",
+    "sequence": 115235,
+    "version": "1254"
+  }
+}

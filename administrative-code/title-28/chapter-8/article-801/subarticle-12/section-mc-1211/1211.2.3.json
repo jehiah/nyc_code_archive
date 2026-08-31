@@ -1,0 +1,55 @@
+{
+  "id": "administrative-code/1211.2.3",
+  "code": "administrative code",
+  "cite": "1211.2.3",
+  "citation": "NYC Admin. Code § 1211.2.3",
+  "file": "title-28/chapter-8/article-801/subarticle-12/section-mc-1211/1211.2.3.json",
+  "heading": "Testing.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "12",
+      "heading": "Hydronic Piping"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1211",
+      "heading": "High-Pressure Steam and High Temperature Hot Water Piping Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Hydrostatic testing shall be conducted on the completed installation at 150 percent of the design pressure for all piping pressure. Where the changes in an existing steam system involve less than 30 percent of the piping in the system, the testing may be in accordance with ASME B31.1."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-196247",
+    "sequence": 118472,
+    "version": "1254"
+  }
+}

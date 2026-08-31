@@ -1,0 +1,140 @@
+{
+  "id": "administrative-code/1607.11.2",
+  "code": "administrative code",
+  "cite": "1607.11.2",
+  "citation": "NYC Admin. Code § 1607.11.2",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1607/1607.11.2.json",
+  "heading": "Alternative uniform live load reduction.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1607",
+      "heading": "Live Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "As an alternative to Section 1607.11.1 and subject to the limitations of Table 1607.1, uniformly distributed live loads are permitted to be reduced in accordance with the following provisions. Such reductions shall apply to slab systems, beams, girders, columns, piers, walls and foundations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A reduction shall not be permitted where the live load exceeds 100 psf (4.79 kN/m 2 ) except that the design live load for members supporting two or more floors is permitted to be reduced by a maximum of 20 percent."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: For uses other than storage, where approved, additional live load reductions shall be permitted where shown by the registered design professional that a rational approach has been used and that such reductions are warranted."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A reduction shall not be permitted in passenger vehicle parking garages except that the live loads for members supporting two or more floors are permitted to be reduced by a maximum of 20 percent."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "For live loads not exceeding 100 psf (4.79 kN/m 2 ), the design live load for any structural member supporting 150 square feet (13.94 m 2 ) or more is permitted to be reduced in accordance with Equation 16-31."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "For one-way slabs, the area, A, for use in Equation 16-31 shall not exceed the product of the slab span and a width normal to the span of 0.5 times the slab span."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = 0.08 (A - 150) (Equation 16-31)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: R = 0.861 (A - 13.94)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Such reduction shall not exceed the smallest of:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1. 40 percent for horizontal members;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2. 60 percent for vertical members; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "R as determined by the following equation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = 23.1 (1 + D / L o ) (Equation 16-32)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "A = Area of floor or roof supported by the member, square feet (m 2 )."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "D = Dead load per square foot (m 2 ) of area supported."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L o = Unreduced live load per square foot (m 2 ) of area supported."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "R = Reduction in percent."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-224341",
+    "sequence": 99117,
+    "version": "1845"
+  }
+}

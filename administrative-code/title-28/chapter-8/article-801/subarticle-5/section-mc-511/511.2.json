@@ -1,0 +1,144 @@
+{
+  "id": "administrative-code/511.2",
+  "code": "administrative code",
+  "cite": "511.2",
+  "citation": "NYC Admin. Code § 511.2",
+  "file": "title-28/chapter-8/article-801/subarticle-5/section-mc-511/511.2.json",
+  "heading": "Exhaust outlets.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Exhaust Systems"
+    },
+    {
+      "level": "section",
+      "designator": "MC 511",
+      "heading": "Dust, Stock and Refuse Conveying Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Outlets for exhaust that exceed 600°F (315°C) shall be designed as a chimney in accordance with Table 511.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 511.2 Construction Clearance and Termination Requirements for Single-Wall Metal Dust, Stock and Refuse Conveying Systems"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Serving Temperature Range",
+          "Minimum Thickness",
+          "Termination",
+          "Clearance"
+        ],
+        [
+          "Walls (inch)",
+          "Lining",
+          "Above roof opening (feet)",
+          "Above any part of building within (feet)",
+          "Combustible construction (inches)",
+          "Noncombustible construction"
+        ],
+        [
+          "10",
+          "25",
+          "50",
+          "Interior inst.",
+          "Exterior inst.",
+          "Interior inst.",
+          "Exterior inst."
+        ],
+        [
+          "High-heat appliances (Over 2,000°F) a",
+          "0.127 (No. 10 MSG)",
+          "4 1/2\" laid on 4 1/2\" bed",
+          "20",
+          "—",
+          "—",
+          "20",
+          "See Note c"
+        ],
+        [
+          "Low-heat appliances (1,000°F normal operation)",
+          "0.127 (No. 10 MSG)",
+          "None",
+          "3",
+          "2",
+          "—",
+          "—",
+          "18",
+          "6",
+          "Up to 18\" diameter, 2\" Over 18\" diameter, 4\""
+        ],
+        [
+          "Medium-heat appliances (2,000°F maximum) b",
+          "0.127 (No. 10 MSG)",
+          "Up to 18\" dia. – 2 1/2\" Over 18\" – 4 1/2\" On 4 1/2\" bed",
+          "10",
+          "—",
+          "10",
+          "—",
+          "36",
+          "24",
+          "Up to 18\" diameter, 2\" Over 18\" diameter, 4\""
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm, °C = ((°F) - 32)/1.8."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Lining shall extend from bottom to top of outlet."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Lining shall extend from 24 inches below connector to 24 feet above."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Clearance shall be as specified by the design engineer and shall have sufficient clearance from buildings and structures to avoid overheating combustible materials (maximum 160°F)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-194146",
+    "sequence": 116327,
+    "version": "1254"
+  }
+}

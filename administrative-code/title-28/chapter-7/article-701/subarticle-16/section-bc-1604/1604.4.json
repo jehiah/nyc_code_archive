@@ -1,0 +1,75 @@
+{
+  "id": "administrative-code/1604.4",
+  "code": "administrative code",
+  "cite": "1604.4",
+  "citation": "NYC Admin. Code § 1604.4",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1604/1604.4.json",
+  "heading": "Analysis.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1604",
+      "heading": "General Design Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Load effects on structural members and their connections shall be determined by methods of structural analysis that take into account equilibrium, general stability, geometric compatibility and both short- and long-term material properties."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Members that tend to accumulate residual deformations under repeated service loads shall have included in their analysis the effects of added deformations expected to occur during their service life. Secondary stresses in trusses shall be considered and, where of significant magnitude, their effects shall be provided for in the design."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Any system or method of construction to be used shall be based on a rational analysis in accordance with well-established principles of mechanics. Such analysis shall result in a system that provides a complete load path capable of transferring loads from their point of origin to the load-resisting elements."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The total lateral force shall be distributed to the various vertical elements of the lateral force-resisting system in proportion to their rigidities, considering the rigidity of the horizontal bracing system or diaphragm. Rigid elements assumed not to be a part of the lateral force-resisting system are permitted to be incorporated into buildings provided that their effect on the action of the system is considered and provided for in the design. A diaphragm is rigid for the purpose of distribution of story shear and torsional moment when the lateral deformation of the diaphragm is less than or equal to two times the average story drift. Where required by ASCE 7, provisions shall be made for the increased forces induced on resisting elements of the structural system resulting from torsion due to eccentricity between the center of application of the lateral forces and the center of rigidity of the lateral force-resisting system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Every structure shall be designed to resist the effects caused by the forces specified in this chapter including overturning, uplift and sliding. Where sliding is used to isolate the elements, the effects of friction between sliding elements shall be included as a force."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177231",
+    "sequence": 98879,
+    "version": "1254"
+  }
+}

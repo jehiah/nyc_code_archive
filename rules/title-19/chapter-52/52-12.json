@@ -1,0 +1,97 @@
+{
+  "id": "rules/19/52-12",
+  "code": "rules",
+  "cite": "52-12",
+  "citation": "19 RCNY § 52-12",
+  "file": "title-19/chapter-52/52-12.json",
+  "heading": "Preferential Rent.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "52",
+      "heading": "Rules Relating to Senior Citizen Rent Increase Exemption and Disability Rent Increase Exemption Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A preferential rent, which is lower than the legal regulated rent, will be established as the frozen rent except as set forth in subdivision (b) of this section. The tax abatement credit for such preferential rent will be the difference between the frozen rent and the current preferential rent for all initial preferential rent increase exemption orders that are in effect as of July 1, 2019 or later."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Notwithstanding subdivision (a), the frozen rent for all program renewals whose initial eligibility was June 1, 2019 or earlier shall be the frozen rent in effect on July 1, 2019, except as otherwise adjusted by law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The tax abatement credit for preferential rent renewals whose initial eligibility was June 1, 2019 or earlier shall be the difference between the frozen rent in effect on July 1, 2019 and the Legal Regulated Rent for the period covered by the rent increase exemption approval order. The tax abatement credit for preferential rent whose initial eligibility was July 1, 2019 or later shall be the difference between the preferential rent in effect upon initial application and any lawful adjustments to the rent for the period covered by the rent increase exemption approval order."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "A preferential rent, which is lower than the legal regulated rent, will be established as the frozen rent if the tenant lives in a low income housing tax credit apartment in a low income tax credit building pursuant to section 42 of the Internal Revenue Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "A preferential rent, which is lower than the legal regulated rent, may not be the frozen rent for buildings subject to paragraph 14 of subdivision c of § 26-511 of the Administrative Code of the City of New York."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-26",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-05-14",
+        "effective": "2021-06-13"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-24",
+        "effective": "2023-03-26"
+      }
+    ],
+    "note": "(Added City Record 5/14/2021, eff. 6/13/2021; amended City Record 2/24/2023, eff. 3/26/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "26-511"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-41507.xml",
+    "record_id": "0-0-0-127902",
+    "sequence": 49664,
+    "version": "1989"
+  }
+}

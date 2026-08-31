@@ -1,0 +1,106 @@
+{
+  "id": "rules/39/2-01",
+  "code": "rules",
+  "cite": "2-01",
+  "citation": "39 RCNY § 2-01",
+  "file": "title-39/chapter-2/2-01.json",
+  "heading": "Additional Violent or Serious Crimes.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "39",
+      "heading": "Department of Correction"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Violent or Serious Crimes for Purposes of Honoring Civil Immigration Detainers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Department determines that the following Penal Law offenses shall be considered \"violent or serious crimes\" for purposes of §§ 9-205(a), 9-131(a)(7) and 14-154(a)(6) of the Administrative Code:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Section 135.37, aggravated labor trafficking."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Section 135.61, coercion in the second degree."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Section 230.08, patronizing a person for prostitution in a school zone."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Section 230.11, aggravated patronizing a minor for prostitution in the third degree."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Section 230.12, aggravated patronizing a minor for prostitution in the second degree."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Section 230.13, aggravated patronizing a minor for prostitution in the first degree."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Section 230.34-a, sex trafficking of a child."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-10-06",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-09-06",
+        "effective": "2019-10-06"
+      }
+    ],
+    "note": "(Added City Record 9/6/2019, eff. 10/6/2019)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "9-205"
+    },
+    {
+      "code": "administrative code",
+      "cite": "9-131"
+    },
+    {
+      "code": "administrative code",
+      "cite": "14-154"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-123703.xml",
+    "record_id": "0-0-0-123714",
+    "sequence": 91204,
+    "version": "1956"
+  }
+}

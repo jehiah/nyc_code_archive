@@ -1,0 +1,133 @@
+{
+  "id": "administrative-code/1211.2.2",
+  "code": "administrative code",
+  "cite": "1211.2.2",
+  "citation": "NYC Admin. Code § 1211.2.2",
+  "file": "title-28/chapter-8/article-801/subarticle-12/section-mc-1211/1211.2.2.json",
+  "heading": "Installation.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "12",
+      "heading": "Hydronic Piping"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1211",
+      "heading": "High-Pressure Steam and High Temperature Hot Water Piping Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The installation of new steam piping systems shall be conducted as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Installations, including any welding, shall be subject to special inspection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Welders shall be qualified for all required pipe sizes, wall thicknesses and positions in accordance with the ASME Boiler and Pressure Vessel Code, Section IX. Requalification is required every five years or sooner if the commissioner has a specific reason to doubt a welder's ability to make acceptable welds."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Welder qualification testing shall be performed by an approved agency listed with the department, and the inspector witnessing the test shall be an authorized AWS Certified Welding Inspector. If the testing is by radiography, the test specimen shall be evaluated by personnel having a minimum radiography qualification of Level II in accordance with the ASNT, Document No. SNT-TC-1A, Supplement A. A successful radiographic test of a production weld made within the 6 months prior to requalification may be considered as an acceptable requalification test."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Copies of the certified welder qualification reports shall be maintained by the responsible welding agency and the company performing the welding, and shall be made available upon request to the department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "No reports from any welding inspection agency shall be accepted unless such agency has first requested and obtained approval from the department in accordance with rules of the department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Pipe welding shall conform to the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6.1. All piping over 2 inches (50.8 mm) shall be butt-welded. Piping 2 inches (50.8 mm) and under may be socket-welded or threaded, providing Schedule 80 piping is utilized."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6.2. Threaded piping may continue to be used for existing construction in sizes of 6 inches (152.4 mm) and under."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "6.3. Where welding is not feasible, the commissioner may allow an acceptable alternative."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Radiographic examination, when required, shall be performed on butt-welds in accordance with ASME B31.1 based on the piping system design pressure and shall be as follows:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Piping System Design Pressure",
+          "Percentage"
+        ],
+        [
+          "90 psig (620.5 kPa) or below",
+          "Not Required"
+        ],
+        [
+          "91 psig (627.4 kPa) to 150 psig (1034.2 kPa)",
+          "10 at Random"
+        ],
+        [
+          "Over 150 psig (1034.2 kPa)",
+          "100"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "However, if, in the opinion of the engineer responsible for special inspection, radiographic examination is not required for piping at pressure between 90 psig (620.5 kPa) and 150 psig (1034.2 kPa), the engineer shall so specify in writing, and the final report on the installation may omit the foregoing, and be predicated on all of the other requirements noted in this section, and a hydrostatic test."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-196233",
+    "sequence": 118458,
+    "version": "1254"
+  }
+}

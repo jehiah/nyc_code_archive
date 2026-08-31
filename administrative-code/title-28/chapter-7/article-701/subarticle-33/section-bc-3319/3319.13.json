@@ -1,0 +1,138 @@
+{
+  "id": "administrative-code/3319.13",
+  "code": "administrative code",
+  "cite": "3319.13",
+  "citation": "NYC Admin. Code § 3319.13",
+  "file": "title-28/chapter-7/article-701/subarticle-33/section-bc-3319/3319.13.json",
+  "heading": "Measuring wind.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "33",
+      "heading": "Safeguards During Construction or Demolition"
+    },
+    {
+      "level": "section",
+      "designator": "BC 3319",
+      "heading": "Cranes and Derricks"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Wind speed during crane or derrick operations shall be determined in accordance with the requirements of Table 3319.13. Options 1, 2, and 3 in Table 3319.13 shall be in accordance with the requirements of Sections 3319.13.1 through 3319.13.3, respectively."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 3319.13 Wind measurement requirements for cranes and derricks"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Equipment type",
+          "Allowable options"
+        ],
+        [
+          "Option 1: Anemometer on the crane or derrick",
+          "Option 2: Anemometer at the site",
+          "Option 3: Nearest weather station"
+        ],
+        [
+          "Certificate of on-site inspection or supervision by a licensed master rigger required",
+          "Crane with lattice boom, jib, or mast (and not a pile driver or clamshell)",
+          "Yes",
+          "No (Except may utilize if anemometer on crane malfunctions)",
+          "No"
+        ],
+        [
+          "Crane utilizing only a telescoping boom",
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Crane utilizing only an articulating boom",
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Pile driver",
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Clamshell",
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Derrick",
+          "Yes",
+          "Yes",
+          "No"
+        ],
+        [
+          "A crane, derrick, pile driver, or clamshell that does not require a certificate of on-site inspection or supervision by a licensed master rigger",
+          "Yes",
+          "Yes",
+          "Yes"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2018,
+      "number": 13,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-04-30",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2018,
+          "number": 13,
+          "state": false
+        },
+        "date": "2017-12-31",
+        "effective": "2018-04-30"
+      }
+    ],
+    "note": "(L.L. 2018/013, 12/31/2017, eff. 4/30/2018)"
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-187857",
+    "sequence": 109766,
+    "version": "1254"
+  }
+}

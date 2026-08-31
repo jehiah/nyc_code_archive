@@ -1,0 +1,106 @@
+{
+  "id": "rules/24/207.01",
+  "code": "rules",
+  "cite": "207.01",
+  "citation": "24 RCNY § 207.01",
+  "file": "title-24/new-york-city-health-code/subchapter-v/part-207/207.01.json",
+  "heading": "Correction of Records; Application and Approval; Accompanying Documents.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "V",
+      "heading": "Vital Statistics"
+    },
+    {
+      "level": "part",
+      "designator": "207",
+      "heading": "General Vital Statistics Provisions"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Commissioner or the Commissioner's designee may approve the amendment of a birth, termination of pregnancy or death certificate, or of a confidential medical report of birth, spontaneous termination of pregnancy or death. Application shall be made on a form furnished by the Department. Application for amendment of a birth certificate may be made only by the person whose birth certificate is to be corrected if such person is 18 years of age or over, or by the parents or surviving parent of a child that is deceased, by the legal guardian of the person whose birth certificate is to be corrected, or by an agency in accordance with subdivision (e) of this section if such person is under 18 years of age. Application for amendment of a spontaneous termination of pregnancy shall be made by the parents or surviving parent. Application for amendment of a death certificate, or of a confidential medical report of death shall be made by the person in control of disposition as defined in 24 RCNY Health Code Article 205 or by the person identified on the death certificate as providing the personal particulars pursuant to 24 RCNY Health Code Article 205."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Every application shall be accompanied by supporting documentary evidence. An application for amendment of a birth certificate if made within one year of the date of birth, may be accompanied by a certificate of birth registration which, if the application is approved, shall be exchanged without charge for a new corrected certificate of birth registration except as provided in 24 RCNY Health Code § 207.13(5)(f)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "No application shall be approved unless the Commissioner or the Commissioner's designee is satisfied that the evidence submitted shows the true facts and that an error or omission was made at the time of preparing and filing of the certificate or confidential medical report of birth, spontaneous termination of pregnancy or death, or that the name of a person named in a birth certificate has been changed pursuant to court order. However, a funeral director, undertaker or the Office of Chief Medical Examiner who has taken control of human remains may, without approval by the Commissioner or the Commissioner's designee, use the Electronic Death Registration System to amend a certificate or confidential medical report of death if the funeral director, undertaker or the Office of Chief Medical Examiner is amending the name of the funeral establishment or the method, place, location, or date of disposition."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "As used in this Title, \"vital record\" shall mean any certificate or confidential medical report required to be filed with the Department pursuant to this Title, whether written or electronic."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "When a court of competent jurisdiction has remanded or placed a child to the care and custody of the Administration for Children's Services or an authorized government social services agency outside of the City of New York responsible for the welfare of a child, as determined by the department, such agency may make an application for correction of a first name when none or a placeholder was provided on the original birth certificate."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-19",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-03-25",
+        "effective": "2016-04-24"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-17",
+        "effective": "2023-03-19"
+      }
+    ],
+    "note": "(Amended City Record 3/25/2016, eff. 4/24/2016; amended City Record 2/17/2023, eff. 3/19/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "205.00"
+    },
+    {
+      "code": "rules",
+      "cite": "207.13"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-52960",
+    "sequence": 61176,
+    "version": "1950"
+  }
+}

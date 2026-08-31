@@ -1,0 +1,82 @@
+{
+  "id": "rules/3/2305-01",
+  "code": "rules",
+  "cite": "2305-01",
+  "citation": "3 RCNY § 2305-01",
+  "file": "title-3/chapter-23/2305-01.json",
+  "heading": "Underground Liquid Motor Fuel Storage Tanks at Motor Fuel-Dispensing Facilities.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "3",
+      "heading": "Fire Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "23",
+      "heading": "Motor Fuel Dispensing Facilities and Repair Garages"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Scope. This section sets forth standards, requirements and procedures for the maintenance of underground motor fuel storage tanks at liquid motor fuel-dispensing facilities."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "General Provisions. Underground storage tanks for liquid motor fuel at liquid motor fuel-dispensing facilities shall be periodically inspected, tested and otherwise maintained in accordance with FC 2205 and this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Periodic Maintenance Requirements. Underground storage tanks at liquid motor fuel dispensing facilities shall be maintained in accordance with the following procedures:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Overfill prevention devices. The overfill prevention devices required by FC 2206.10(18) shall be inspected for proper operation at least once every two (2) years by a person holding a certificate of license. Records of such inspection shall be maintained on the premises as set forth in FC 107.7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Cathodic protection systems. Tanks and piping systems provided with cathodic protection systems shall be inspected, tested and otherwise maintained to ensure continuous corrosion protection. Cathodic protection systems shall be inspected for proper operation by a trained person knowledgeable of the requirements of the United States Environmental Protection Agency for such systems. Cathodic protection systems other than impressed current cathodic protection systems shall be inspected within six (6) months of installation and at least once a year thereafter. Impressed current cathodic protection systems shall be inspected at least once every 60 days."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Leak detection systems. Leak detection systems shall be inspected for proper operation at least once a month by a certificate of fitness holder responsible for the supervision of the motor fuel-dispensing facility."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "repealed": false,
+    "effective": "2023-10-20",
+    "events": [
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-09-20",
+        "effective": "2023-10-20"
+      }
+    ],
+    "note": "(Renumbered City Record 9/20/2023, eff. 10/20/2023)"
+  },
+  "source": {
+    "file": "0-0-0-140001.xml",
+    "record_id": "0-0-0-140624",
+    "sequence": 14864,
+    "version": "2585"
+  }
+}

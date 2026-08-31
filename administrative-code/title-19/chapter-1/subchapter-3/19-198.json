@@ -1,0 +1,89 @@
+{
+  "id": "administrative-code/19-198",
+  "code": "administrative code",
+  "cite": "19-198",
+  "citation": "NYC Admin. Code § 19-198",
+  "file": "title-19/chapter-1/subchapter-3/19-198.json",
+  "heading": "Reporting on motor vehicle related injuries and fatalities.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Transportation"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Streets and Sidewalks"
+    },
+    {
+      "level": "subchapter",
+      "designator": "3",
+      "heading": "Pedestrian Rights and Safety"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For purposes of this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Fatality. The term \"fatality\" means a personal injury categorized as a \"K\" fatality by the New York state department of motor vehicles."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Injury. The term \"injury\" means a personal injury categorized as an \"A\", \"B\" or \"C\" injury by the New York state department of motor vehicles."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The commissioner shall publish on the department's website a map showing the approximate locations of motor vehicle related injuries and fatalities in the city. Such map shall allow users to disaggregate crashes that resulted in an injury or fatality by year, month and time of day of occurrence if known. Times of day shall be aggregated into eight three-hour windows, commencing with a window from midnight to 3:00 a.m. and concluding with a window from 9:00 p.m. to midnight. Such map shall display the speed limit of each street in the city."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The commissioner shall publish on the department's website summaries of recent design improvements that the department has made to the streets of the city for the purpose of enhancing motorist, passenger, cyclist or pedestrian safety."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The commissioner shall update all information published pursuant to this section not less than once a month."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2017,
+      "number": 240,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-07-31",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2017,
+          "number": 240,
+          "state": false
+        },
+        "date": "2017-12-17",
+        "effective": "2018-07-31"
+      }
+    ],
+    "note": "(L.L. 2017/240, 12/17/2017, eff. 7/31/2018)"
+  },
+  "source": {
+    "file": "0-0-0-30397.xml",
+    "record_id": "0-0-0-31356",
+    "sequence": 38746,
+    "version": "3"
+  }
+}

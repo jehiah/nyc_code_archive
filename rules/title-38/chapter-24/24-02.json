@@ -1,0 +1,92 @@
+{
+  "id": "rules/38/24-02",
+  "code": "rules",
+  "cite": "24-02",
+  "citation": "38 RCNY § 24-02",
+  "file": "title-38/chapter-24/24-02.json",
+  "heading": "Unmanned Aircraft Permit Requirement.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "38",
+      "heading": "Police Department"
+    },
+    {
+      "level": "chapter",
+      "designator": "24",
+      "heading": "Permits for Take-Off and Landing of Unmanned Aircraft"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A permit issued pursuant to this chapter is required to take off or land an unmanned aircraft within New York City, except as provided in subdivision (b) of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A permit issued pursuant to this chapter is not required:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "To take off or land an unmanned aircraft in an area designated by the Department of Parks and Recreation pursuant to § 18-146(c) of the Administrative Code;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "To take off or land an unmanned aircraft that is a public aircraft operated by an agency of the City or other governmental entity pursuant to a Certificate of Authorization issued by the FAA;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "In an emergency, which for purposes of this chapter includes emergency response operations conducted by a government agency or volunteer fire department; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "As otherwise authorized pursuant to § 10-126 of the Administrative Code."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-07-21",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-07-21",
+        "effective": "2023-07-21"
+      }
+    ],
+    "note": "(Added City Record 7/21/2023, eff. 7/21/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "18-146"
+    },
+    {
+      "code": "administrative code",
+      "cite": "10-126"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-78596.xml",
+    "record_id": "0-0-0-139236",
+    "sequence": 90557,
+    "version": "2528"
+  }
+}

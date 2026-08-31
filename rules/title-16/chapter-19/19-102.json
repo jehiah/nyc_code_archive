@@ -1,0 +1,190 @@
+{
+  "id": "rules/16/19-102",
+  "code": "rules",
+  "cite": "19-102",
+  "citation": "16 RCNY § 19-102",
+  "file": "title-16/chapter-19/19-102.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "16",
+      "heading": "Department of Sanitation"
+    },
+    {
+      "level": "chapter",
+      "designator": "19",
+      "heading": "Penalty Schedule"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Unless otherwise indicated, all citations are to the New York City Administrative Code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Sections marked with an asterisk (*) indicate that a repeat violation is:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "a violation by the same respondent of the same section of law; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "a violation that occurred within 12 months of the dates of 12 or more violations issued to the same respondent; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "a violation that occurred at the same place of occurrence as the previous 12 violations."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Sections marked with two asterisks (**) indicate that a second or third violation is:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "a violation by the same respondent of the same section of law as the previous violation(s); and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "a violation that occurred within 12 months of the date of the last violation issued to the same respondent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Sections marked with three asterisks (***) indicate that a second or third violation is:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "a violation by the same respondent of the same section of law as the previous violation(s); and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "a violation that occurred within 12 months of the date of the last violation issued to the same respondent; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "the violation was issued to a natural person."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Sections marked with five asterisks (*****) indicate that second or third violation is:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "a violation by the same respondent of the same section of law as the previous violation(s); and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "a violation that occurred within 18 months of the date of the last violation issued to the same respondent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "A second or third violation for those violations found in 16 RCNY § 19-104, shall be:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "a violation by the same respondent of the same section of law as the previous violation(s); and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "a violation that occurred within three years of the date of the last violation issued to the same respondent."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "A second or third violation for those violations found in 16 RCNY § 19-106, shall be:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "a violation by the same respondent of any provisions of the rules found in 16 RCNY Chapter 8, or of § 16-117.1 of the New York City Administrative Code, and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "where the date of occurrence of the current violation is within two years of the date of the prior violation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "For those violations found in 16 RCNY § 19-106, where a hearing officer finds that the respondent is a worker, defined as an individual employee working under the direction of another whose job duties permit no exercise of judgment or discretion), the penalty will be $500."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2017,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-11-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2017,
+          "state": false
+        },
+        "date": "2017-05-05",
+        "effective": "2017-06-04"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-10-15",
+        "effective": "2021-11-14"
+      }
+    ],
+    "note": "(Added City Record 5/5/2017, eff. 6/4/2017; amended City Record 10/15/2021, eff. 11/14/2021)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "19-104"
+    },
+    {
+      "code": "rules",
+      "cite": "19-106"
+    },
+    {
+      "code": "administrative code",
+      "cite": "16-117.1"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-99515.xml",
+    "record_id": "0-0-0-130033",
+    "sequence": 39223,
+    "version": "2117"
+  }
+}

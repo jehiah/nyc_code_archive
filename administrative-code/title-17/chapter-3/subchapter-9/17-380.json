@@ -1,0 +1,108 @@
+{
+  "id": "administrative-code/17-380",
+  "code": "administrative code",
+  "cite": "17-380",
+  "citation": "NYC Admin. Code § 17-380",
+  "file": "title-17/chapter-3/subchapter-9/17-380.json",
+  "heading": "Forfeiture and seizure.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "17",
+      "heading": "Health"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Licenses and Permits"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Pet Shops"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The commissioner or his or her designee may seize any animal in a pet shop operating without a permit required pursuant to section 17-372 of this subchapter."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Any animal in a pet shop operating without a permit required pursuant to section 17-372 of this subchapter or seized pursuant to subdivision a of this section shall be subject to forfeiture upon notice and hearing."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The commissioner shall provide for the appropriate disposition of each animal seized pursuant to this section. Such disposition may include impoundment at an animal shelter or animal rescue group as such terms are defined in section 17-802 of chapter eight of this title."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The commissioner may impose upon the owner of a pet shop from which an animal is seized pursuant to this section a fee representing expenses incurred in connection with impounding such animal."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2015/005."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2015,
+      "number": 5,
+      "state": false
+    },
+    "amended": {
+      "type": "local law",
+      "year": 2015,
+      "number": 53,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-01-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2015,
+          "number": 5,
+          "state": false
+        },
+        "date": "2015-01-17",
+        "effective": "2016-01-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2015,
+          "number": 53,
+          "state": false
+        },
+        "date": "2015-06-02",
+        "effective": "2016-01-01"
+      }
+    ],
+    "note": "(L.L. 2015/005, 1/17/2015, eff. 1/1/2016; Am. L.L. 2015/053, 6/2/2015, eff. 1/1/2016)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "17-372"
+    },
+    {
+      "code": "administrative code",
+      "cite": "17-802"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-28228.xml",
+    "record_id": "0-0-0-130149",
+    "sequence": 34973,
+    "version": "615"
+  }
+}

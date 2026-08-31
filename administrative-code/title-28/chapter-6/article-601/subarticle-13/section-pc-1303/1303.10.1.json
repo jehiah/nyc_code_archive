@@ -1,0 +1,92 @@
+{
+  "id": "administrative-code/1303.10.1",
+  "code": "administrative code",
+  "cite": "1303.10.1",
+  "citation": "NYC Admin. Code § 1303.10.1",
+  "file": "title-28/chapter-6/article-601/subarticle-13/section-pc-1303/1303.10.1.json",
+  "heading": "Location.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "13",
+      "heading": "Nonpotable Water Systems"
+    },
+    {
+      "level": "section",
+      "designator": "PC 1303",
+      "heading": "Nonpotable Rainwater Collection and Conveyance Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Storage tanks shall be located with a minimum horizontal distance between various elements as indicated in Table 1303.10.1 ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1303.10.1 Location of Rainwater Storage Tanks"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Element",
+          "Minimum Horizontal Distance from Storage Tank (feet)"
+        ],
+        [
+          "Critical root zone (CRZ) of protected trees",
+          "2"
+        ],
+        [
+          "Lot line adjoining private lots",
+          "5"
+        ],
+        [
+          "Seepage pits",
+          "5"
+        ],
+        [
+          "Septic tanks",
+          "5"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-163874",
+    "sequence": 85353,
+    "version": "1254"
+  }
+}

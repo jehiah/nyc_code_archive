@@ -1,0 +1,90 @@
+{
+  "id": "administrative-code/1609.3.2",
+  "code": "administrative code",
+  "cite": "1609.3.2",
+  "citation": "NYC Admin. Code § 1609.3.2",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1609/1609.3.2.json",
+  "heading": "Wind speed for serviceability design.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1609",
+      "heading": "Wind Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Table 1609.3.2 presents 3-second gust wind speeds for mean recurrence intervals (MRI) of 10, 25, 50 and 100 years. These wind speeds may be used for serviceability applications such as drift and habitability."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1609.3.2 Serviceability Design Wind Speed"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Mean Recurrence Interval (years)",
+          "Serviceability Design Wind Speed, mph (3-sec gust, 33 ft. for Exposure Category C)"
+        ],
+        [
+          "10",
+          "80"
+        ],
+        [
+          "25",
+          "87"
+        ],
+        [
+          "50",
+          "93"
+        ],
+        [
+          "100",
+          "100"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "Note: Values are 3-second gust wind speeds in miles per hour at 33 feet (10 058 mm) above ground for Exposure Category C."
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177652",
+    "sequence": 99311,
+    "version": "1254"
+  }
+}

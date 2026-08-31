@@ -1,0 +1,173 @@
+{
+  "id": "administrative-code/3208.2.2.1",
+  "code": "administrative code",
+  "cite": "3208.2.2.1",
+  "citation": "NYC Admin. Code § 3208.2.2.1",
+  "file": "title-29/chapter-2/subchapter-32/section-fc-3208/3208.2.2.1.json",
+  "heading": "Fire protection.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "32",
+      "heading": "High-Piled Combustible Storage"
+    },
+    {
+      "level": "section",
+      "designator": "FC 3208",
+      "heading": "Rack Storage"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Fire protection for racks with solid shelving shall be in accordance with NFPA 13, as modified by FC Appendix B."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 3208.3 Required Flue Spaces for Rack Storage"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Rack Configuration",
+          "Sprinkler Protection",
+          "Sprinkler at the Ceiling with or Without Minimumin-Rack Sprinklers",
+          "In-Rack Sprinklers at Every Tier",
+          "Non- sprinklered"
+        ],
+        [
+          "25 feet",
+          "> 25 feet",
+          "Any height",
+          "Any height"
+        ],
+        [
+          "Storage Height",
+          "Option 1",
+          "Option 2"
+        ],
+        [
+          "Single-row rack",
+          "Transverse flue space",
+          "Size b",
+          "3 inches",
+          "Not Applicable",
+          "3 inches",
+          "Not Required",
+          "Not Required"
+        ],
+        [
+          "Vertically aligned",
+          "Not Required",
+          "Not Applicable",
+          "Yes",
+          "Not Applicable",
+          "Not Required"
+        ],
+        [
+          "Longitudinal flue space",
+          "Not Required",
+          "Not Applicable",
+          "Not Required",
+          "Not Required",
+          "Not Required"
+        ],
+        [
+          "Double-row rack",
+          "Transverse flue space",
+          "Size b",
+          "6 inches a",
+          "3 inches",
+          "3 inches",
+          "Not Required",
+          "Not Required"
+        ],
+        [
+          "Vertically aligned",
+          "Not Required",
+          "Not Required",
+          "Yes",
+          "Not Applicable",
+          "Not Required"
+        ],
+        [
+          "Longitudinal flue space",
+          "Not Required",
+          "6 inches",
+          "6 inches",
+          "Not Required",
+          "Not Required"
+        ],
+        [
+          "Multi-row rack",
+          "Transverse flue space",
+          "Size b",
+          "6 inches",
+          "Not Applicable",
+          "6 inches",
+          "Not Required",
+          "Not Required"
+        ],
+        [
+          "Vertically aligned",
+          "Not Required",
+          "Not Applicable",
+          "Yes",
+          "Not Applicable",
+          "Not Required"
+        ],
+        [
+          "Longitudinal flue space",
+          "Not Required",
+          "Not Applicable",
+          "Not Required",
+          "Not Required",
+          "Not Required"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Three-inch transverse flue spaces shall be provided at least every 10 feet where ESFR sprinkler protection is provided."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Random variations are allowed, provided that the configuration does not obstruct water penetration."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-147481",
+    "sequence": 137092,
+    "version": "1184"
+  }
+}

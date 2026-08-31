@@ -1,0 +1,56 @@
+{
+  "id": "administrative-code/27-669",
+  "code": "administrative code",
+  "cite": "27-669",
+  "citation": "NYC Admin. Code § 27-669",
+  "file": "title-27/chapter-1/subchapter-11/article-3/27-669.json",
+  "heading": "Pile reactions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "11",
+      "heading": "Foundations"
+    },
+    {
+      "level": "article",
+      "designator": "3",
+      "heading": "Foundation Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The loads to be used in computing pile reactions shall be determined as provided in section 27-668 of this article except that where piles penetrate fill, clay, silt, peat, or similar compressible strata, the pile loads shall be increased by the amount of drag exerted by such material, and by any overlaying strata, during consolidation. Computation of the amount of drag shall consider the amount of added fill, the amount of shear strain between pile (or group) and the soil, the ratio of vertical to horizontal pressure in the soil, and the arrangement of the piles. The soil surrounding or underlying the pile cap shall not be considered as providing any vertical support for the cap."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-668"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-51285",
+    "sequence": 65552,
+    "version": "3"
+  }
+}

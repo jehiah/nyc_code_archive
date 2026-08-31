@@ -1,0 +1,95 @@
+{
+  "id": "administrative-code/27-647",
+  "code": "administrative code",
+  "cite": "27-647",
+  "citation": "NYC Admin. Code § 27-647",
+  "file": "title-27/chapter-1/subchapter-10/article-12/27-647.json",
+  "heading": "Special glasses.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "10",
+      "heading": "Structural Work"
+    },
+    {
+      "level": "article",
+      "designator": "12",
+      "heading": "Glass Panels"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For types of glass other than single annealed sheet and plate glass, allowable maximum areas may be determined by multiplying values in table 10-7 by the appropriate multiplying factor listed in table 10-8."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "TABLE 10-8 Multiplying Factors for Various Types of Glass"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Glass Type",
+          "Multiplying Factor"
+        ],
+        [
+          "Full tempered",
+          "4.0"
+        ],
+        [
+          "Heat strengthened",
+          "2.0"
+        ],
+        [
+          "Factory-fabricated double glazing",
+          "*1.5*"
+        ],
+        [
+          "Laminated",
+          "0.6"
+        ],
+        [
+          "Wired",
+          "0.5"
+        ],
+        [
+          "Sandblasted or etched",
+          "0.4"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "* For asymmetrical units base strength on thinner lite."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-51176",
+    "sequence": 65442,
+    "version": "3"
+  }
+}

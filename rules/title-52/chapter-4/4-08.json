@@ -1,0 +1,63 @@
+{
+  "id": "rules/52/4-08",
+  "code": "rules",
+  "cite": "4-08",
+  "citation": "52 RCNY § 4-08",
+  "file": "title-52/chapter-4/4-08.json",
+  "heading": "Write-In Candidates.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "52",
+      "heading": "Campaign Finance Board*"
+    },
+    {
+      "level": "chapter",
+      "designator": "4",
+      "heading": "Records and Reporting"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Any candidate who is seeking nomination or election as a write-in candidate must file all disclosure statements for the election as required by 52 RCNY § 4-05(b)."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-09-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-08-16",
+        "effective": "2019-09-15"
+      }
+    ],
+    "note": "(Added City Record 8/16/2019, eff. 9/15/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "4-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-121677.xml",
+    "record_id": "0-0-0-121858",
+    "sequence": 101289,
+    "version": "1957"
+  }
+}

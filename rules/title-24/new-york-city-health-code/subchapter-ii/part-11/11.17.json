@@ -1,0 +1,97 @@
+{
+  "id": "rules/24/11.17",
+  "code": "rules",
+  "cite": "11.17",
+  "citation": "24 RCNY § 11.17",
+  "file": "title-24/new-york-city-health-code/subchapter-ii/part-11/11.17.json",
+  "heading": "Control Measures; Duty to Isolate; and Isolation, Quarantine and Examination Orders.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "II",
+      "heading": "Control of Disease"
+    },
+    {
+      "level": "part",
+      "designator": "11",
+      "heading": "Reportable Diseases and Conditions"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "It shall be the duty of an attending physician, or a person in charge of a hospital, clinic, nursing home or other medical facility to isolate a case, carrier, suspect case, or suspect carrier of diphtheria, rubella (German measles), influenza with pandemic potential, invasive meningococcal disease, measles, mpox, mumps, pertussis, poliomyelitis, pneumonic form of plague, severe or novel coronavirus, vancomycin intermediate or resistant Staphylococcus aureus (VISA/VRSA), smallpox, tuberculosis (active), vaccinia disease, viral hemorrhagic fever, primary varicella (chickenpox) and disseminated zoster, or any other contagious disease that in the opinion of the Commissioner may pose an imminent and significant threat to the public health, in a manner consistent with recognized infection control principles and isolation procedures in accordance with State Department of Health regulations or guidelines pending further action by the Commissioner or designee."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Whenever the person in charge of a shelter, group residence, correctional facility, or other place providing medical care on site is not capable of implementing appropriate isolation precautions for the specific disease, upon discovering a case, carrier, suspect case or suspect carrier of a contagious disease of the kind as set forth in subdivision (a), such person in charge shall mask such individual, if indicated, and shall isolate the individual by placing him or her in a single room as instructed by the Department until such time as the individual can be transported to an appropriate healthcare facility that is capable of implementing appropriate isolation precautions for the specific disease."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The person in charge of a school, day care facility, camp or other congregate care setting with children under the age of six, homeless shelter, correctional facility, group residence or other congregate residential setting providing care or shelter shall, upon discovering a case, carrier, suspect case or suspect carrier of a contagious disease set forth in subdivision (a) shall mask such person, if indicated, and isolate the individual by placing him or her in a single room as instructed by the Department until the person can be safely transferred to an appropriate medical facility for evaluation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "A case, contact, carrier or suspect case, contact or carrier of a contagious disease set forth in subdivision (a) who is not hospitalized may, in accordance with the provisions of subdivision (k) of 24 RCNY Health Code § 11.23, be ordered by the Department to remain in isolation or quarantine at home or other residence of his or her choosing that is acceptable to the Department, under such conditions and for such duration as the Department may specify to prevent transmission of the disease to others."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-04-30",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-12-13",
+        "effective": "2017-01-12"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-03-31",
+        "effective": "2025-04-30"
+      }
+    ],
+    "note": "(Amended City Record 12/13/2016, eff. 1/12/2017; amended City Record 3/31/2025, eff. 4/30/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "11.23"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-44315",
+    "sequence": 53966,
+    "version": "1945"
+  }
+}

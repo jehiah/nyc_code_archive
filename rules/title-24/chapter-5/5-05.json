@@ -1,0 +1,86 @@
+{
+  "id": "rules/24/5-05",
+  "code": "rules",
+  "cite": "5-05",
+  "citation": "24 RCNY § 5-05",
+  "file": "title-24/chapter-5/5-05.json",
+  "heading": "Adoption Promotions with Certain Non-Profits.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Pet Shops"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A person or entity operating an establishment selling or offering for sale small animals other than dogs, cats, rabbits, and guinea pigs, may allow an animal shelter or non-profit animal rescue group to use its facilities to offer animals for adoption provided that it satisfies the following requirements:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Must obtain a copy of either a valid permit issued to the animal shelter by the Commissioner pursuant to 24 RCNY Health Code § 161.09, or proof of the animal rescue group’s incorporated not-for-profit status."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Whenever the animal shelter or animal rescue group is offering animals for adoption at the establishment, the establishment must have on site, and available for inspection upon request, a copy of the animal shelter’s permit or animal rescue group’s registration with the New York State Department of Agriculture and Markets Registered Rescues and Shelters List, and the animal shelter’s or animal rescue group’s proof of not-for-profit status, and the animal shelter or animal rescue group’s registration of such status and exemption from the definition of ‘pet dealer’, issued by the New York State Department of Agriculture and Markets pursuant to section 408 of the New York State Agriculture and Markets Law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A pet shop is not required to comply with the requirements of 24 RCNY §§ 5-03 and 5-04 regarding any dog or cat offered for adoption by an animal shelter or animal rescue group using such pet shop’s facilities, provided that such pet shop does not have an ownership interest in such animal."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-03-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-02-17",
+        "effective": "2026-03-19"
+      }
+    ],
+    "note": "(Added CIty Record 2/17/2026, eff. 3/19/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "161.09"
+    },
+    {
+      "code": "rules",
+      "cite": "5-03"
+    },
+    {
+      "code": "rules",
+      "cite": "5-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-105407.xml",
+    "record_id": "0-0-0-155089",
+    "sequence": 51497,
+    "version": "3025"
+  }
+}

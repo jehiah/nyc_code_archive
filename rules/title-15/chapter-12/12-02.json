@@ -1,0 +1,454 @@
+{
+  "id": "rules/15/12-02",
+  "code": "rules",
+  "cite": "12-02",
+  "citation": "15 RCNY § 12-02",
+  "file": "title-15/chapter-12/12-02.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "Perchloroethylene Dry Cleaning Facilities"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For the purpose of this Rule, the definitions of the New York City Air Pollution Control Code apply."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For the purpose of this Rule, the following definitions also apply:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Adsorptive cartridge filter. A replaceable cartridge filter that contains diatomaceous earth or activated clay as the filter medium."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Ancillary equipment. The equipment used with a dry cleaning machine in a dry cleaning system including, but not limited to, emission control devices, pumps, filters, muck cookers, stills, solvent tanks, solvent containers, water separators, exhaust dampers, diverter valves, interconnecting piping, hoses and ducts."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Articles. Clothing, garments, textiles, fabrics, leather goods, and the like, that are dry cleaned."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Azeotropic control device. A dry cleaning control system where the vapor stream from the dry cleaning machine drum is first cooled and condensed to reduce the concentration of perc in the vapor stream, and is then treated with water to further enhance the displacement of perc from the articles when the vapor stream is returned to the machine drum. There is no exhaust to the atmosphere during the drying cycle."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Carbon adsorber. An air cleaning device that consists of an inlet for exhaust gases from a dry cleaning machine; activated carbon in the form of a fixed bed, cartridge, or canister, as an adsorbent; an outlet for exhaust gases; and a system to regenerate, or reclaim saturated adsorbent."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Cartridge filter. A replaceable cartridge filter that contains one of the following as the filter medium: paper, activated carbon, or paper and activated carbon. A cartridge filter contains no diatomaceous earth or activated clay. Cartridge filters include, but are not limited to: standard filters, split filters, \"jumbo\" filters, and all carbon polishing filters."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "Closed-loop machine. Dry cleaning equipment in which washing, extraction, and drying are all performed in the same single unit (also known as a dry-to-dry unit) and which recirculates perc-laden vapor through a primary control system (e.g., refrigerated condenser) with no exhaust to the atmosphere during the drying cycle. A closed-loop machine may allow for venting to the ambient air through a local exhaust ventilation system, such as a door fan, after the drying cycle is complete and only while the machine door is open."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Co-located. Sharing a common wall, floor, or ceiling with a residence or business."
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "Colorimetric detector tube. A glass tube (sealed prior to use), containing material impregnated with a chemical that is sensitive to perc and is designed to measure the concentration of perc in air."
+    },
+    {
+      "level": "paragraph",
+      "designator": "10",
+      "text": "Commercial building. Any building where only commercial business is conducted, such as an office building or strip mall."
+    },
+    {
+      "level": "paragraph",
+      "designator": "11",
+      "text": "Condenser. An air cleaning device that removes condensable vapors by a reduction in the temperature of the exhaust gases or, in the case of a surface condenser, by contact of the exhaust gases with structures that are cooled by a circulating cooling fluid."
+    },
+    {
+      "level": "paragraph",
+      "designator": "12",
+      "text": "Converted machine. An existing vented machine that has been modified to be a closed-loop machine by eliminating the aeration step, installing a primary control system, and providing for recirculation of the perc-laden vapor with no exhaust to the atmosphere or workroom during the drying cycle. A converted machine may allow for venting to the ambient air through a local exhaust ventilation system, such as a door fan, after the drying cycle is complete and only while the machine door is open."
+    },
+    {
+      "level": "paragraph",
+      "designator": "13",
+      "text": "Cool-down. The portion of the drying cycle that begins when the heating mechanism deactivates and the refrigerated condenser continues to reduce the temperature of the air recirculating through the drum to reduce the concentration of perc in the drum."
+    },
+    {
+      "level": "paragraph",
+      "designator": "14",
+      "text": "Department. The New York City Department of Environmental Protection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "15",
+      "text": "Desorption. Regeneration or stripping of an activated carbon bed, or any other type of vapor adsorber by removal of the adsorbed solvent using hot air, steam, or other means."
+    },
+    {
+      "level": "paragraph",
+      "designator": "16",
+      "text": "Dip tank. A separate tank that contains perc and is used for purposes other than dry cleaning (e.g., waterproofing)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "17",
+      "text": "Diverter valve. A flow control device that prevents room air from passing through a refrigerated condenser when the door of a dry cleaning machine is open."
+    },
+    {
+      "level": "paragraph",
+      "designator": "18",
+      "text": "Door fan. A local exhaust ventilation system designed to provide for a minimum 100 fpm inward air velocity into the effective door open area of a dry cleaning machine whenever the door is opened, and where the perc emissions are controlled by a carbon adsorber or equivalent control prior to venting to the outer air."
+    },
+    {
+      "level": "paragraph",
+      "designator": "19",
+      "text": "Drum. The rotating cylinder or wheel of the dry cleaning machine that holds the articles being cleaned."
+    },
+    {
+      "level": "paragraph",
+      "designator": "20",
+      "text": "Dry cleaning. The process used to remove soil, greases, paints and other unwanted substances from articles with the use of perc or non perc."
+    },
+    {
+      "level": "paragraph",
+      "designator": "21",
+      "text": "Dry cleaning control system. Equipment (e.g., carbon adsorber, refrigerated condenser, azeotropic unit, etc.) or an air cleaning device used to reduce the amount of air pollutant(s) in an air stream prior to discharge to the atmosphere."
+    },
+    {
+      "level": "paragraph",
+      "designator": "22",
+      "text": "Dry cleaning equipment. Any machine, device, or apparatus used to dry clean articles."
+    },
+    {
+      "level": "paragraph",
+      "designator": "23",
+      "text": "Dry cleaning facility. A facility with one or more dry cleaning systems."
+    },
+    {
+      "level": "paragraph",
+      "designator": "24",
+      "text": "Dry cleaning system. All of the following equipment, devices, or apparatus associated with the perc dry cleaning operations, including, but not limited to: dry cleaning equipment; filter or purification systems; waste holding, treatment, or disposal systems; perc supply systems; dip tanks; pumps; gaskets; piping, ducting, fittings, valves, or flanges that convey perc-contaminated air; and dry cleaning control systems."
+    },
+    {
+      "level": "paragraph",
+      "designator": "25",
+      "text": "Drying cabinet. A housing in which materials that have been previously dry cleaned in perc are dried instead of being dried by tumbling in a dry cleaning machine."
+    },
+    {
+      "level": "paragraph",
+      "designator": "26",
+      "text": "Drying cycle. The operation used to actively remove the perc remaining in the materials after washing and extraction. For closed-loop machines, the heated portion of the cycle is followed by cool-down and may be extended beyond cool-down by the activation of a control system. The drying cycle begins when heating coils are activated and ends when the machine ceases rotation of the drum."
+    },
+    {
+      "level": "paragraph",
+      "designator": "27",
+      "text": "Drying sensor. A device that senses when articles being cleaned are relatively dry and automatically controls the drying cycle. Drying sensors include but are not limited to: infrared analyzers, float switches, and resistance probes. The device detects the concentration of synthetic solvents in the drying air or that the liquid solvent recovery rate is at a minimal rate. The drying sensor extends the drying cycle for a minimum time beyond the activation point to ensure dry articles."
+    },
+    {
+      "level": "paragraph",
+      "designator": "28",
+      "text": "Dry-to-dry machine. A one-machine dry cleaning operation in which drying and washing are performed in the same machine."
+    },
+    {
+      "level": "paragraph",
+      "designator": "29",
+      "text": "Dry-to-dry vented machine. Dry cleaning equipment in which washing, extraction, and drying are all performed in the same single unit and in which fresh air is introduced into the drum in the last step of the drying cycle and exhausted to the outdoor atmosphere, either directly or through a control device (2nd generation equipment)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "30",
+      "text": "Environmental Training Program. An initial course or a refresher course of the Environmental Training Program, described in 15 RCNY § 12-14 and § 232.14 of Title 6 of the Codes, Rules, and Regulations of the State of New York for owners and operators of perc dry cleaning operations that has been authorized by the New York State Department of Environmental Conservation or the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "31",
+      "text": "Equivalent closed-loop vapor recovery system. A device or combination of devices that achieves, in practice, a perc recovery performance equal to or exceeding that of refrigerated condensers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "32",
+      "text": "Existing facility. Any facility at which dry cleaning equipment was installed or operated prior to May 15, 1997."
+    },
+    {
+      "level": "paragraph",
+      "designator": "33",
+      "text": "Facility. All emission sources located at one or more adjacent or contiguous properties owned or operated by the same person or persons under common control."
+    },
+    {
+      "level": "paragraph",
+      "designator": "34",
+      "text": "Filter muck. The residue from a filter using loose diatomaceous earth, which must be replaced periodically."
+    },
+    {
+      "level": "paragraph",
+      "designator": "35",
+      "text": "First generation equipment. Transfer machines where cleaning and drying (reclaiming) take place in separate machines with the manual transfer of articles from one machine to another."
+    },
+    {
+      "level": "paragraph",
+      "designator": "36",
+      "text": "Fourth generation equipment. A primary closed-loop refrigerated dry cleaning machine that has a \"secondary control system\" (e.g., closed-loop refrigerated condenser with a drying sensor and an integral carbon adsorber)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "37",
+      "text": "Fugitive emissions. Emissions of air contaminants which could not reasonably pass through a stack, vent, chimney, or other functionally equivalent opening."
+    },
+    {
+      "level": "paragraph",
+      "designator": "38",
+      "text": "fpm. Feet per minute."
+    },
+    {
+      "level": "paragraph",
+      "designator": "39",
+      "text": "Full-size carbon unit. A carbon unit that is used to adsorb perc from a dry cleaning machine when the vapors are recirculating or venting from the drum during the drying cycle. (Normally used on first and second generation equipment.)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "40",
+      "text": "General exhaust ventilation system. A mechanical exhaust ventilation system consisting of fresh air makeup inlets and one or more exhaust fans in a dry cleaning facility. This type of system would commonly be used to exhaust a dry cleaning workroom or a room enclosure. This system shall be completely separate from the ventilation system(s) for the remainder of the building."
+    },
+    {
+      "level": "paragraph",
+      "designator": "41",
+      "text": "Halogenated-hydrocarbon detector. A portable device capable of detecting vapor concentrations of perc and indicating an increasing concentration by emitting an audible signal or visual indicator that varies as the concentration changes."
+    },
+    {
+      "level": "paragraph",
+      "designator": "42",
+      "text": "Liquid leak. A leak of liquid containing perc of more than one drop every three minutes."
+    },
+    {
+      "level": "paragraph",
+      "designator": "43",
+      "text": "Local exhaust ventilation system. A mechanical exhaust ventilation system connected directly to a dry cleaning machine or other related dry cleaning equipment. For example, the exhaust system on a door fan for a third generation machine constitutes a local exhaust ventilation system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "44",
+      "text": "Major source. A dry cleaning facility that emits or has the potential to emit more than 9.1 megagrams per year (10 tons per year) of perc to the atmosphere. In lieu of measuring a facility's potential to emit perc or determining a facility's potential to emit perc, a dry cleaning facility is a major source if: (1) it includes only dry-to-dry machine(s) and has a total yearly perc consumption greater than 8,000 liters (2,100 gallons) as determined according to 15 RCNY § 12-12, subdivision (b); or, (2) it includes only transfer machine system(s) or both dry-to-dry machine(s) and transfer machine system(s) and has a total yearly perc consumption greater than 6,800 liters (1,800 gallons) as determined according to 15 RCNY § 12-12, subdivision (b)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(44-a) Material safety data sheet. The material safety data sheet as defined in § 24-702 of the Administrative Code of the City of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "45",
+      "text": "Mixed-use facility. A facility that is co-located."
+    },
+    {
+      "level": "paragraph",
+      "designator": "46",
+      "text": "Muck cooker. A device for heating filter muck to drive off perc vapors for reclaiming."
+    },
+    {
+      "level": "paragraph",
+      "designator": "47",
+      "text": "New facility. A facility that was not used for the operation of any dry cleaning equipment prior to May 15, 1997."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(47-a) Non perc. Any chemical substance used in the dry cleaning process other than perc."
+    },
+    {
+      "level": "paragraph",
+      "designator": "48",
+      "text": "Occupancy. Any building or part of a building, excluding the dry cleaning facility."
+    },
+    {
+      "level": "paragraph",
+      "designator": "49",
+      "text": "Openings. Any window, door or air intake."
+    },
+    {
+      "level": "paragraph",
+      "designator": "50",
+      "text": "Perceptible leak. Any perc vapor or liquid leaks that are obvious from the odor of perc, pools or droplets of perc or the detection of gas flow by passing a finger over the surface of the equipment, or as detected by an appropriate portable monitoring instrument."
+    },
+    {
+      "level": "paragraph",
+      "designator": "51",
+      "text": "Perc. A colorless volatile chlorinated hydrocarbon. Perc is also known as perchloroethylene, tetrachloroethylene, tetrachloroethene, and PCE. The chemical formula for perc is C1 2 C:CC1 2 . The CAS registry number for perc is 00127-18-4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "52",
+      "text": "Perc-contaminated wastewater evaporator. A device that vaporizes wastewater through physical action or the addition of thermal energy."
+    },
+    {
+      "level": "paragraph",
+      "designator": "53",
+      "text": "ppb. Parts per billion by volume in air or by weight in water."
+    },
+    {
+      "level": "paragraph",
+      "designator": "54",
+      "text": "ppm. Parts per million by volume in air or by weight in water."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(54-a) Primary chemical. The chemical that is used in the greatest concentration in the dry cleaning process."
+    },
+    {
+      "level": "paragraph",
+      "designator": "55",
+      "text": "Primary control system. A refrigerated condenser or equivalent closed-loop vapor recovery system approved by the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "56",
+      "text": "Process ventilation emission. An emission from any dry cleaning machine normally vented to the outer air that occurs both during the aeration cycle and when the machine door is open, excluding any emissions from door fans on azeotropic control devices and third generation equipment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "57",
+      "text": "Refrigerated condenser. A closed-loop vapor recovery system into which perc vapors are condensed by cooling below the dew point of the perc using a mechanical refrigerated system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "58",
+      "text": "Residential building. Any dwelling or housing that is owned, rented, or occupied by the same person for a period of 180 days or more in a year, excluding short-term housing such as a motel or hotel room rented and occupied by the same person for a period of less than 180 days."
+    },
+    {
+      "level": "paragraph",
+      "designator": "59",
+      "text": "Room enclosure. A room that encloses the dry cleaning machine or equipment. It is constructed of material that is impermeable to perc and designed and operated to maintain negative pressure at all times that the equipment is operating and is used with a general exhaust ventilation system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "60",
+      "text": "Second generation equipment. A dry-to-dry vented-dry cleaning machine which is not vented to a refrigerated condenser. Typically these machines are properly vented to a control device which may, for example, consist of a carbon adsorber or azeotropic control device plus a small carbon adsorber."
+    },
+    {
+      "level": "paragraph",
+      "designator": "61",
+      "text": "Secondary control system. A device or apparatus that reduces the concentration of perc in the recirculating air at the end of the drying cycle beyond the level achievable with a refrigerated condenser alone. For example, an integral carbon adsorber used in fourth generation equipment constitutes a secondary control system."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "An \"integral\" secondary control system is designed and offered as an integral part of a production package with a single make and model of dry cleaning machine and primary control system."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "An \"add-on\" secondary control system is designed or offered as a separate retrofit system for use on multiple machine makes and models."
+    },
+    {
+      "level": "paragraph",
+      "designator": "62",
+      "text": "Self-service dry cleaning machine. A perc dry cleaning machine that is loaded, activated, or unloaded by the customer."
+    },
+    {
+      "level": "paragraph",
+      "designator": "63",
+      "text": "Small carbon adsorbers. A carbon unit that is used to adsorb perc from the machine drum when the machine door is opened to remove clothes at the end of the drying cycle. For example, the adsorbers used to control emissions from supplemental door fans or azeotropic control devices would constitute small carbon adsorbers."
+    },
+    {
+      "level": "paragraph",
+      "designator": "64",
+      "text": "Solvent mileage. The average weight of articles cleaned per volume of perc used."
+    },
+    {
+      "level": "paragraph",
+      "designator": "65",
+      "text": "Solvent tank. Any container that is used to store perc prior to use in the dry cleaning operation and from which the perc is introduced into the drum of the machine at the start of the cleaning cycle."
+    },
+    {
+      "level": "paragraph",
+      "designator": "66",
+      "text": "Stand-alone facility. A facility that is not co-located."
+    },
+    {
+      "level": "paragraph",
+      "designator": "67",
+      "text": "Still. Distillation equipment used to volatilize and recover perc from contaminated solvent removed from the cleaned materials."
+    },
+    {
+      "level": "paragraph",
+      "designator": "68",
+      "text": "Third generation equipment. A closed-loop dry cleaning machine equipped with a refrigerated condenser or other equivalent primary control system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "69",
+      "text": "Trained operator. A person who holds a certificate of completion for the initial course of an environmental training program and maintains her/his status by successfully completing refresher courses as required."
+    },
+    {
+      "level": "paragraph",
+      "designator": "70",
+      "text": "Transfer machine. Perc dry cleaning equipment in which washing and extraction are performed in one unit and drying is performed in a separate unit. (First generation equipment.)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "71",
+      "text": "Vapor adsorber. A bed of activated carbon or other adsorbent into which vapors are introduced and trapped for subsequent desorption."
+    },
+    {
+      "level": "paragraph",
+      "designator": "72",
+      "text": "Vapor barrier. A material surface or coating that is impermeable to perc."
+    },
+    {
+      "level": "paragraph",
+      "designator": "73",
+      "text": "Vapor leak. A fugitive emission of perc vapor from unintended openings in the dry cleaning system. A vapor leak can be indicated by a rapid audible signal or visual signal from a halogenated-hydrocarbon detector or other approved instrument."
+    },
+    {
+      "level": "paragraph",
+      "designator": "74",
+      "text": "Water separator. A vessel that uses gravity to physically separate liquid perc from liquid water."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "12-14"
+    },
+    {
+      "code": "rules",
+      "cite": "12-12"
+    },
+    {
+      "code": "administrative code",
+      "cite": "24-702"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-24914.xml",
+    "record_id": "0-0-0-24917",
+    "sequence": 29110,
+    "version": "3"
+  }
+}

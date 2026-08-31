@@ -1,0 +1,211 @@
+{
+  "id": "administrative-code/2704.2.2",
+  "code": "administrative code",
+  "cite": "2704.2.2",
+  "citation": "NYC Admin. Code § 2704.2.2",
+  "file": "title-29/chapter-2/subchapter-27/section-fc-2704/2704.2.2.json",
+  "heading": "Maximum aggregate quantities in fabrication areas.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "27",
+      "heading": "Semiconductor Fabrication Facilities"
+    },
+    {
+      "level": "section",
+      "designator": "FC 2704",
+      "heading": "Storage"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The aggregate quantities of hazardous materials stored, handled and used in a single fabrication area shall be limited as specified in this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Fabrication areas containing quantities of hazardous materials not exceeding the maximum allowable quantities per control area established by FC 5003.1.1, 5704.3.4 and 5704.3.5."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 2704.2.2.1 Quantity Limits for Hazardous Materials in a Single Fabrication Area in Group H-5 a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Hazard Category",
+          "Solids (pounds / square foot)",
+          "Liquids (gallons / square foot)",
+          "Gas (SCF / square foot)"
+        ],
+        [
+          "Physical-Hazard Materials"
+        ],
+        [
+          "Combustible dust",
+          "Note b",
+          "Not Applicable",
+          "Not Applicable"
+        ],
+        [
+          "Combustible fiber Loose Baled",
+          "Note b Notes b, c",
+          "Not Applicable",
+          "Not Applicable"
+        ],
+        [
+          "Combustible liquid Class II Class IIIA Class IIIB Combination Class I, II and IIIA",
+          "Not Applicable",
+          "0.01 0.02 Not Limited 0.04",
+          "Not Applicable"
+        ],
+        [
+          "Cryogenic gas Flammable Oxidizing",
+          "Not Applicable",
+          "Not Applicable",
+          "Note d 1.25"
+        ],
+        [
+          "Explosives",
+          "Note b",
+          "Note b",
+          "Note b"
+        ],
+        [
+          "Flammable gas Gaseous Liquefied",
+          "Not Applicable",
+          "Not Applicable",
+          "Note d Note d"
+        ],
+        [
+          "Flammable liquid Class IA Class IB Class IC Combination Class IA, IB and IC Combination Class I, II and IIIA",
+          "Not Applicable",
+          "0.0025 0.025 0.025 0.025 0.04",
+          "Not Applicable"
+        ],
+        [
+          "Flammable solid",
+          "0.001",
+          "Not Applicable",
+          "Not Applicable"
+        ],
+        [
+          "Organic peroxide Unclassified detonable Class I Class II Class III Class IV Class V",
+          "Note b Note b 0.025 0.1 Not Limited Not Limited",
+          "Not Applicable",
+          "Not Applicable"
+        ],
+        [
+          "Oxidizing gas Gaseous Liquefied Combination of Gaseous and Liquefied",
+          "Not Applicable",
+          "Not Applicable",
+          "1.25 1.25 1.25"
+        ],
+        [
+          "Oxidizer Class 4 Class 3 Class 2 Class 1 Combination oxidizer Class 1, 2, 3",
+          "Note b 0.003 0.003 0.003 0.003",
+          "Note b 0.03 0.03 0.03 0.03",
+          "Not Applicable"
+        ],
+        [
+          "Pyrophoric",
+          "Note b",
+          "0.00125",
+          "Notes d and e"
+        ],
+        [
+          "Unstable reactive Class 4 Class 3 Class 2 Class 1",
+          "Note b 0.025 0.1 Not Limited",
+          "Note b 0.0025 0.01 Not Limited",
+          "Note b Note b Note b Not Limited"
+        ],
+        [
+          "Water reactive Class 3 Class 2 Class 1",
+          "Note b 0.25 Not Limited",
+          "0.00125 0.025 Not Limited",
+          "Not Applicable"
+        ],
+        [
+          "Health-Hazard Materials"
+        ],
+        [
+          "Corrosives",
+          "Not Limited",
+          "Not Limited",
+          "Not Limited"
+        ],
+        [
+          "Highly toxics",
+          "Not Limited",
+          "Not Limited",
+          "Note d"
+        ],
+        [
+          "Toxics",
+          "Not Limited",
+          "Not Limited",
+          "Note d"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 pound per square foot = 4.882 kg/m 2 , 1 gallon per square foot = 0.025 L/m 2 , 1 cubic foot = 0.02832 m 3 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Hazardous materials within piping shall not be included in the calculated quantities."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Quantity of hazardous materials in a single fabrication area shall not exceed the maximum allowable quantities per control area in FC Tables 5003.1.1(1) and 5003.1.1(2)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Densely packed baled cotton that complies with the packing requirements of ISO 8115 shall not be included in this material class."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The aggregate quantity of flammable, pyrophoric, toxic and highly toxic gases shall not exceed 9,000 SCF."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The aggregate quantity of pyrophoric gases in the building shall not exceed the amounts set forth in FC Table 5003.8.2."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-146713",
+    "sequence": 136324,
+    "version": "1184"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "rules/1/3610-06",
+  "code": "rules",
+  "cite": "3610-06",
+  "citation": "1 RCNY § 3610-06",
+  "file": "title-1/chapter-3600/subchapter-k/3610-06.json",
+  "heading": "Maintenance, Repair, Replacement and Testing.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "3600",
+      "heading": "Appendices"
+    },
+    {
+      "level": "subchapter",
+      "designator": "K",
+      "heading": "Modified Industry Standards For Elevators and Conveying Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Pursuant to § 28-103.19 of the New York City Administrative Code, Section 8.6.4.20 of American Society of Mechanical Engineers A17.1-2013, as modified by Chapter K1 of Appendix K of the New York City Building Code, is amended to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "SECTION 8.6 MAINTENANCE, REPAIR, REPLACEMENT, AND TESTING"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "8.6.4 Maintenance and testing of electric elevators."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Add a new Section to 8.6.4.20 Periodic Test Requirements – Category 5"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "8.6.4.20.12 Rated Load Performance."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "In order to successfully complete the periodic tests specified in 8.6.4.20.1 through 8.6.4.20.11, passenger elevators and freight elevators permitted by 2.16.4 to carry passengers shall perform with loads up to 100% of the rated load. When loads exceed 100% of the rated load by not more than 25%, the passenger elevators and freight elevators shall operate in accordance with 2.16.8. The entity performing the Category 5 test must verify compliance with 2.16.10, where required."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-11-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-10-06",
+        "effective": "2022-11-07"
+      }
+    ],
+    "note": "(Added City Record 10/6/2022, eff. 11/7/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-103.19"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144645.xml",
+    "record_id": "0-0-0-134785",
+    "sequence": 7442,
+    "version": "2311"
+  }
+}

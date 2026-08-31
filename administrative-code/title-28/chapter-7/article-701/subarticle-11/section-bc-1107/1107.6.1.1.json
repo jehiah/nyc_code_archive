@@ -1,0 +1,139 @@
+{
+  "id": "administrative-code/1107.6.1.1",
+  "code": "administrative code",
+  "cite": "1107.6.1.1",
+  "citation": "NYC Admin. Code § 1107.6.1.1",
+  "file": "title-28/chapter-7/article-701/subarticle-11/section-bc-1107/1107.6.1.1.json",
+  "heading": "Accessible units.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "11",
+      "heading": "Accessibility"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1107",
+      "heading": "Dwelling Units and Sleeping Units"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Accessible dwelling units and sleeping units shall be provided in accordance with Table 1107.6.1.1. Where buildings contain more than 50 dwelling units or sleeping units, the number of Accessible units shall be determined per building. Where buildings contain 50 or fewer dwelling units or sleeping units, all dwelling units and sleeping units on a site shall be considered to determine the total number of Accessible units. Accessible units shall be dispersed among the various classes of units. Roll-in showers provided in Accessible units shall include a permanently mounted folding shower seat."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1107.6.1.1 Accessible Dwelling Units and Sleeping Units"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Total Number of Units Provided",
+          "Minimum Required Number of Accessible Units Without Roll-In Showers",
+          "Minimum Required Number of Accessible Units With Roll-In Showers",
+          "Total Number of Required Accessible Units"
+        ],
+        [
+          "1 to 25",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "26 to 50",
+          "2",
+          "0",
+          "2"
+        ],
+        [
+          "51 to 75",
+          "3",
+          "1",
+          "4"
+        ],
+        [
+          "76 to 100",
+          "4",
+          "1",
+          "5"
+        ],
+        [
+          "101 to 150",
+          "5",
+          "2",
+          "7"
+        ],
+        [
+          "151 to 200",
+          "6",
+          "2",
+          "8"
+        ],
+        [
+          "201 to 300",
+          "7",
+          "3",
+          "10"
+        ],
+        [
+          "301 to 400",
+          "8",
+          "4",
+          "12"
+        ],
+        [
+          "401 to 500",
+          "9",
+          "4",
+          "13"
+        ],
+        [
+          "501 to 1,000",
+          "2% of total",
+          "1% of total",
+          "3% of total"
+        ],
+        [
+          "Over 1,000",
+          "20, plus 1 for each 100, or fraction thereof, over 1,000",
+          "10 plus 1 for each 100, or fraction thereof, over 1,000",
+          "30 plus 2 for each 100, or fraction thereof, over 1,000"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-175159",
+    "sequence": 96774,
+    "version": "1254"
+  }
+}

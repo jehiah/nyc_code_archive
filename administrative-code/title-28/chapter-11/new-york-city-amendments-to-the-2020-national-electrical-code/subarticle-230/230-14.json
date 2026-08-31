@@ -1,0 +1,109 @@
+{
+  "id": "administrative-code/230",
+  "code": "administrative code",
+  "cite": "230",
+  "citation": "NYC Admin. Code § 230",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-230/230-14.json",
+  "heading": "64",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "230",
+      "heading": "Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 230.64 – Add a new Section 230.64 to Part V to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "230.64 Special Requirements. Where service equipment capacity is 1,000 kVA or larger, 230.64(A) through (F) shall apply."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Informational Note: See 110.2(B) to determine service equipment kVA capacity."
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Service rooms shall have a 2-hour fire rating and be constructed of non-combustible materials."
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Minimum working space in front of all service disconnecting means shall be 5 ft (1.52 m). When disconnecting means are located face-to-face, the minimum working space shall be 7 ft (2.13 m)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: This requirement shall not apply to service disconnecting means rated 100 amperes or less."
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "Minimum distance from the floor to uninsulated live parts within the equipment shall be 12 in. (300 mm)."
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "Service equipment requiring rear access shall have a minimum of 3 ft (914 mm) clearance on each side in addition to complying with 110.26(A) or 110.34(A) for rear working space."
+    },
+    {
+      "level": "item",
+      "designator": "E",
+      "text": "If the equipment does not require rear access and the distance from the rear of the equipment to the opposite wall is less than 3 ft (914 mm), then physical barriers shall be installed to prevent access behind the equipment."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Barriers shall not be required if the rear clearance is 12 in. (300 mm) or less."
+    },
+    {
+      "level": "item",
+      "designator": "F",
+      "text": "There shall be 2 means of egress from the required working space for electrical equipment. A means of egress shall be accessible from each end of the working space. A single means of egress from the working space shall be permitted where either of the conditions in 230.64(F)(1) or 230.64(F)(2) is met."
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "Unobstructed Egress. Where the location permits a continuous and unobstructed way of egress travel, a single entrance to the working space shall be permitted."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Extra Working Space. Where double the working space specified in Table 110.26(A)(1) or Table 110.34(A) is provided, a single means of egress shall be permitted. The single means of egress shall be located such that the distance from the equipment to the nearest edge of the egress doorway is not less than the minimum clear distance specified in Table 110.26(A)(1) or Table 110.34(A) for equipment operating at that voltage and in that condition. Working space in front of service disconnecting means shall not be less than that required in 230.64(B)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-232108",
+    "sequence": 124325,
+    "version": "2186"
+  }
+}

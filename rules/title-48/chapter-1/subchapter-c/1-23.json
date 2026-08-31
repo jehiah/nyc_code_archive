@@ -1,0 +1,83 @@
+{
+  "id": "rules/48/1-23",
+  "code": "rules",
+  "cite": "1-23",
+  "citation": "48 RCNY § 1-23",
+  "file": "title-48/chapter-1/subchapter-c/1-23.json",
+  "heading": "Service of the Petition.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "48",
+      "heading": "Office of Administrative Trials and Hearings (OATH)"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Rules of Practice Applicable to Cases at the OATH Trials Division"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Pre-Trial Matters"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The petitioner must serve the respondent with the petition. The petition must be accompanied by a notice of the following: the respondent's right to file an answer and the deadline to do so under 48 RCNY § 1-24; the respondent's right to representation by an attorney or other representative; and the requirement that a person representing the respondent must file a notice of appearance with OATH. The notice must include the statement that OATH's rules of practice and procedure are published in Title 48 of the Rules of the City of New York, and that copies of OATH's rules are available at OATH's offices or on OATH's website www.nyc.gov/oath."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Service of the petition must be made pursuant to statute, rule, contract, or other provision of law applicable to the type of proceeding being initiated. Absent any such applicable law, service of the petition must be made in a manner reasonably calculated to achieve actual notice to the respondent. Service by certified mail, return receipt requested, contemporaneously with service by regular first-class mail, will be presumed to be reasonably calculated to achieve actual notice. Appropriate proof of service must be maintained."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A copy of the petition and accompanying notices, with proof of service, must be filed with OATH at or before the commencement of the trial."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2016-08-07",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-07-08",
+        "effective": "2016-08-07"
+      }
+    ],
+    "note": "(Amended City Record 7/8/2016, eff. 8/7/2016)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "1-24"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "www.nyc.gov/oath"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-83290.xml",
+    "record_id": "0-0-0-83364",
+    "sequence": 98873,
+    "version": "3"
+  }
+}

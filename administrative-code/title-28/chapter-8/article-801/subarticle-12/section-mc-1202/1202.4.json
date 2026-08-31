@@ -1,0 +1,123 @@
+{
+  "id": "administrative-code/1202.4",
+  "code": "administrative code",
+  "cite": "1202.4",
+  "citation": "NYC Admin. Code § 1202.4",
+  "file": "title-28/chapter-8/article-801/subarticle-12/section-mc-1202/1202.4.json",
+  "heading": "Piping materials standards.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "New York City Mechanical Code"
+    },
+    {
+      "level": "article",
+      "designator": "801",
+      "heading": "Enactment and Update of the New York City Mechanical Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "12",
+      "heading": "Hydronic Piping"
+    },
+    {
+      "level": "section",
+      "designator": "MC 1202",
+      "heading": "Material"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Hydronic pipe shall conform to the standards listed in Table 1202.4. The exterior of the pipe shall be protected from corrosion and degradation."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1202.4 Hydronic Pipe"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Material",
+          "Standard (see Chapter 15)"
+        ],
+        [
+          "Acrylonitrile butadiene styrene (ABS) plastic pipe",
+          "ASTM D 1527; ASTM F 2806"
+        ],
+        [
+          "Chlorinated polyvinyl chloride (CPVC) plastic pipe",
+          "ASTM D 2846; ASTM F 441; ASTM F 442"
+        ],
+        [
+          "Copper, brass or copper-alloy pipe",
+          "ASTM B 42; ASTM B 43; ASTM B 302"
+        ],
+        [
+          "Copper, brass or copper-alloy tube (Type K, L or M)",
+          "ASTM B 75; ASTM B 88; ASTM B 135; ASTM B 251"
+        ],
+        [
+          "Cross-linked polyethylene/aluminum/cross-linked polyethylene (PEX-AL-PEX) pressure pipe",
+          "ASTM F 1281;CSA B137.10"
+        ],
+        [
+          "Cross-linked polyethylene (PEX) tubing",
+          "ASTM F 876; ASTM F 877"
+        ],
+        [
+          "Ductile iron pipe",
+          "AWWA C115/A21.15; AWWA C151/A21.51"
+        ],
+        [
+          "Polyethylene/aluminum/polyethylene (PE-AL-PE) pressure pipe",
+          "ASTM F 1282; CSA B137.9"
+        ],
+        [
+          "Polypropylene (PP) plastic pipe",
+          "ASTM F 2389"
+        ],
+        [
+          "Polyvinyl chloride (PVC) plastic pipe",
+          "ASTM D 1785; ASTM D 2241"
+        ],
+        [
+          "Raised temperature polyethylene (PE-RT)",
+          "ASTM F 2623; ASTM F 2769"
+        ],
+        [
+          "Steel pipe",
+          "ASTM A 53 / A 53M; ASTM A 106"
+        ],
+        [
+          "Steel tubing",
+          "ASTM A 254"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-230002.xml",
+    "record_id": "0-0-0-195937",
+    "sequence": 118158,
+    "version": "1254"
+  }
+}

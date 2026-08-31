@@ -1,0 +1,83 @@
+{
+  "id": "rules/73/2-08",
+  "code": "rules",
+  "cite": "2-08",
+  "citation": "73 RCNY § 2-08",
+  "file": "title-73/chapter-2/2-08.json",
+  "heading": "Final Selection Process.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "73",
+      "heading": "Civic Engagement Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "Procedures and Criteria for the Citywide Participatory Budgeting Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Commission will tabulate the total number of votes cast for each local project."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The Commission retains the final authority to select which local projects that were placed on the borough ballots receive funding from the Commission."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "In making such selection, the Commission must consider which local projects received the largest number of votes in each borough and the factors identified in 73 RCNY § 2-06."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For a local project that requires the use of city personnel or property or the substantial participation or cooperation of one or more city agencies, the Commission shall obtain the concurrence of the affected agency or agencies before making a final determination to select such local project. For a local project that relates to an area of expertise of a city agency, the Commission will inform such agency of such project’s selection."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The aggregate cost of all local projects selected by the Commission for funding shall not exceed the total amounts appropriated for local projects."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-07-30",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-06-30",
+        "effective": "2023-07-30"
+      }
+    ],
+    "note": "(Added City Record 6/30/2023, eff. 7/30/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "2-06"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-134038.xml",
+    "record_id": "0-0-0-139386",
+    "sequence": 114841,
+    "version": "2533"
+  }
+}

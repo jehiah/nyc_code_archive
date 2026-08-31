@@ -1,0 +1,95 @@
+{
+  "id": "administrative-code/605.5",
+  "code": "administrative code",
+  "cite": "605.5",
+  "citation": "NYC Admin. Code § 605.5",
+  "file": "title-28/chapter-6/article-601/subarticle-6/section-pc-605/605.5.json",
+  "heading": "Fittings.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "6",
+      "heading": "Water Supply and Distribution"
+    },
+    {
+      "level": "section",
+      "designator": "PC 605",
+      "heading": "Materials, Joints and Connections"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Pipe fittings shall be approved for installation with the piping material installed and shall comply with the applicable standards listed in Table 605.5 . Pipe fittings utilized in water supply systems shall also comply with NSF 61."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 605.5 Pipe Fittings"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Material",
+          "Standard"
+        ],
+        [
+          "Brass",
+          "ASTM B 62"
+        ],
+        [
+          "Cast-iron",
+          "ASTM B 42; ASTM B 302"
+        ],
+        [
+          "Copper or copper alloy",
+          "ASTM B 75; ASTM B 88; ASTM B 251; ASTM B 447"
+        ],
+        [
+          "Gray iron and ductile iron",
+          "AWWA C151/A21.51; AWWA C115/A21.15"
+        ],
+        [
+          "Stainless steel (Type 304/304L)",
+          "ASTM A 312; ASTM A 778"
+        ],
+        [
+          "Stainless steel (Type 316/316L)",
+          "ASTM A 312; ASTM A 778"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-162032",
+    "sequence": 83478,
+    "version": "1254"
+  }
+}

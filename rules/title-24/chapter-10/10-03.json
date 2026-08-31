@@ -1,0 +1,106 @@
+{
+  "id": "rules/24/10-03",
+  "code": "rules",
+  "cite": "10-03",
+  "citation": "24 RCNY § 10-03",
+  "file": "title-24/chapter-10/10-03.json",
+  "heading": "Smoking Tobacco, and Electronic Cigarette Use to Vape Nicotine, Not Regulated.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "Smoking Under the New York City Smoke-Free Air Act"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Smoking tobacco, and using electronic cigarettes to vape nicotine, are not regulated in:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Private residences, provided, however, that smoking tobacco, and using electronic cigarettes to vape nicotine, are prohibited in private residences housing child day care centers, as defined in § 17-502(d) of the Act, or health care facilities, in accordance with § 17-505 of the Act;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Hotel and motel guest rooms;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Private automobiles;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Registered retail tobacco stores, as defined in 24 RCNY § 10-01(z); and"
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Registered retail electronic cigarette stores, as defined in 24 RCNY § 10-01(z-1), provided however, that only the use of electronic cigarettes to vape nicotine is not regulated in such stores."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-05-12",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-07-07",
+        "effective": "2022-08-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-04-12",
+        "effective": "2024-05-12"
+      }
+    ],
+    "note": "(Amended City Record 7/7/2022, eff. 8/6/2022; amended City Record 4/12/2024, eff. 5/12/2024)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "17-502"
+    },
+    {
+      "code": "administrative code",
+      "cite": "17-505"
+    },
+    {
+      "code": "rules",
+      "cite": "10-01"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-42856.xml",
+    "record_id": "0-0-0-134128",
+    "sequence": 52153,
+    "version": "2259"
+  }
+}

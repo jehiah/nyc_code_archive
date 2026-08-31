@@ -1,0 +1,70 @@
+{
+  "id": "administrative-code/909.16.3",
+  "code": "administrative code",
+  "cite": "909.16.3",
+  "citation": "NYC Admin. Code § 909.16.3",
+  "file": "title-28/chapter-7/article-701/subarticle-9/section-bc-909/909.16.3.json",
+  "heading": "Control action and priorities.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "9",
+      "heading": "Fire Protection Systems"
+    },
+    {
+      "level": "section",
+      "designator": "BC 909",
+      "heading": "Smoke Control Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The firefighter's control panel actions shall be as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "ON-OFF and OPEN-CLOSE control actions shall have the highest priority of any control point within the building. Once issued from the firefighter's control panel, automatic or manual control from any other control point within the building shall not contradict the control action. Where automatic means are provided to interrupt normal, nonemergency equipment operation or produce a specific result to safeguard the building or equipment including, but not limited to, duct freezestats, duct smoke detectors, high-temperature cutouts, temperature-actuated linkage and similar devices, such means shall be capable of being overridden by the firefighter's control panel. The last control action as indicated by each firefighter's control panel switch position shall prevail. Control actions shall not require the smoke control system to assume more than one configuration at any one time."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Power disconnects required by the New York City Electrical Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Only the AUTO position of each three-position firefighter's control panel switch shall allow automatic or manual control action from other control points within the building. The AUTO position shall be the NORMAL, nonemergency, building control position. Where a firefighter's control panel is in the AUTO position, the actual status of the device (on, off, open, closed) shall continue to be indicated by the status indicator described in Section 909.16.1. Where directed by an automatic signal to assume an emergency condition, the NORMAL position shall become the emergency condition for that device or group of devices within the zone. Control actions shall not require the smoke control system to assume more than one configuration at any one time."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-172356",
+    "sequence": 93934,
+    "version": "1254"
+  }
+}

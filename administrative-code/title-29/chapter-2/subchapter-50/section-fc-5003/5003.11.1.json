@@ -1,0 +1,209 @@
+{
+  "id": "administrative-code/5003.11.1",
+  "code": "administrative code",
+  "cite": "5003.11.1",
+  "citation": "NYC Admin. Code § 5003.11.1",
+  "file": "title-29/chapter-2/subchapter-50/section-fc-5003/5003.11.1.json",
+  "heading": "Maximum allowable quantity per control area in Group M or S occupancies.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "50",
+      "heading": "Hazardous Materials – General Provisions"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5003",
+      "heading": "General Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The aggregate amount of nonflammable solid and nonflammable or noncombustible liquid hazardous materials stored and displayed within a single control area of a Group M occupancy or stored in a single control area of a Group S occupancy shall not exceed the amounts set forth in FC Table 5003.11.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5003.11.1 Maximum Allowable Quantity per Indoor and Outdoor Control Area in Group M and S Occupancies Nonflammable Solids, Nonflammable and Noncombustible Liquids d, e, f"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Condition",
+          "Maximum Allowable Quantity per Control Area"
+        ],
+        [
+          "Material a",
+          "Class",
+          "Solids pounds",
+          "Liquids gallons"
+        ],
+        [
+          "Health-Hazard Materials – Nonflammable and Noncombustible Solids and Liquids"
+        ],
+        [
+          "Corrosives b, c",
+          "Not Applicable",
+          "9,750",
+          "975"
+        ],
+        [
+          "Highly toxics",
+          "Not Applicable",
+          "20 b, c",
+          "2 b, c"
+        ],
+        [
+          "Toxics b, c",
+          "Not Applicable",
+          "1,000",
+          "100"
+        ],
+        [
+          "Physical-Hazard Materials – Nonflammable and Noncombustible Solids and Liquids"
+        ],
+        [
+          "Oxidizers b, c",
+          "4",
+          "Not Allowed",
+          "Not Allowed"
+        ],
+        [
+          "3",
+          "1,150 g",
+          "115"
+        ],
+        [
+          "2",
+          "2,250 h",
+          "225"
+        ],
+        [
+          "1",
+          "18,000 i, j",
+          "1,800 i, j"
+        ],
+        [
+          "Nondetonable unstable (reactives) b, c",
+          "4",
+          "Not Allowed",
+          "Not Allowed"
+        ],
+        [
+          "3",
+          "550",
+          "55"
+        ],
+        [
+          "2",
+          "1,150",
+          "115"
+        ],
+        [
+          "1",
+          "Not Limited",
+          "Not Limited"
+        ],
+        [
+          "Nondetonable water-reactives",
+          "3 b, c",
+          "550",
+          "55"
+        ],
+        [
+          "2 b, c",
+          "1,150",
+          "115"
+        ],
+        [
+          "1",
+          "Not Limited",
+          "Not Limited"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 pound = 0.454 kg, 1 gallon = 3.785 L, 1 cubic foot = 0.02832 m 3 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Hazard categories are as specified in FC 5001.2.2."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Maximum allowable quantities shall be increased 100 percent in buildings protected throughout by a sprinkler system. When Note c applies, amounts increased shall be as set forth in both notes."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Maximum allowable quantities shall be increased 100 percent when stored in approved storage cabinets in accordance with FC 5003.8. When Note b applies, amounts increased shall be as set forth in both notes."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "See FC Table 5003.8.3.3 for design and number of control areas."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Maximum allowable quantities for other hazardous material categories shall be in accordance with FC 5003.1."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Maximum allowable quantities shall be increased 100 percent in outdoor control areas."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Maximum allowable quantities may be increased to 2,250 pounds when individual packages are in the original sealed containers from the manufacturer or packager and do not exceed 10 pounds each."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Maximum allowable quantities may be increased to 4,500 pounds when individual packages are in the original sealed containers from the manufacturer or packager and do not exceed 10 pounds each."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Quantities are unlimited where protected by a sprinkler system."
+    },
+    {
+      "level": "subdivision",
+      "designator": "j",
+      "text": "Quantities are unlimited in an outdoor control area."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-148892",
+    "sequence": 138503,
+    "version": "1184"
+  }
+}

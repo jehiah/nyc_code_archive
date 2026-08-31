@@ -1,0 +1,83 @@
+{
+  "id": "rules/40/5-37",
+  "code": "rules",
+  "cite": "5-37",
+  "citation": "40 RCNY § 5-37",
+  "file": "title-40/chapter-5/subchapter-j/5-37.json",
+  "heading": "Access to Emergency Medical and Mental Health Services.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "40",
+      "heading": "Board of Correction"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Elimination of Sexual Abuse and Sexual Harassment in Correctional Facilities"
+    },
+    {
+      "level": "subchapter",
+      "designator": "J",
+      "heading": "Medical and Mental Care"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Inmate victims of sexual abuse shall receive timely, unimpeded access to emergency medical treatment and crisis intervention services, the nature and scope of which are determined by medical and mental health practitioners according to their professional judgment."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "If no qualified medical or mental health practitioners are on duty at the time a report of recent abuse is made, security staff first responders shall take preliminary steps to protect the victim pursuant to 40 RCNY § 5-24 and shall immediately notify the appropriate medical and mental health practitioners."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Inmate victims of sexual abuse while incarcerated shall be offered timely information about and timely access to emergency contraception and sexually transmitted infections prophylaxis, in accordance with professionally accepted standards of care, where medically appropriate."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Treatment services shall be provided to the victim without financial cost and regardless of whether the victim names the abuser or cooperates with any investigation arising out of the incident."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2017-01-02",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-11-25",
+        "effective": "2017-01-02"
+      }
+    ],
+    "note": "(Added City Record 11/25/2016, eff. 1/2/2017)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "5-24"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-80305.xml",
+    "record_id": "0-0-0-98265",
+    "sequence": 93131,
+    "version": "173"
+  }
+}

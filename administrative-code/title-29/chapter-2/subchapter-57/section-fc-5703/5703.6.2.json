@@ -1,0 +1,82 @@
+{
+  "id": "administrative-code/5703.6.2",
+  "code": "administrative code",
+  "cite": "5703.6.2",
+  "citation": "NYC Admin. Code § 5703.6.2",
+  "file": "title-29/chapter-2/subchapter-57/section-fc-5703/5703.6.2.json",
+  "heading": "Design and manufacture of piping system components.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "57",
+      "heading": "Flammable and Combustible Liquids"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5703",
+      "heading": "General Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Piping system components shall be designed and manufactured in accordance with the applicable standard listed in FC Table 5703.6.2 and NFPA 30, except as modified by this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5703.6.2 Piping Standards"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Piping Use",
+          "Standard"
+        ],
+        [
+          "Power Piping",
+          "ASME B31.1"
+        ],
+        [
+          "Process Piping",
+          "ASME B31.3"
+        ],
+        [
+          "Pipeline Transportation Systems for Liquid Hydrocarbons and Other Liquids",
+          "ASME B31.4"
+        ],
+        [
+          "Building Services Piping",
+          "ASME B31.9"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-151297",
+    "sequence": 140908,
+    "version": "1184"
+  }
+}

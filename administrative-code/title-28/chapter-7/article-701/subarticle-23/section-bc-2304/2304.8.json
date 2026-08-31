@@ -1,0 +1,558 @@
+{
+  "id": "administrative-code/2304.8",
+  "code": "administrative code",
+  "cite": "2304.8",
+  "citation": "NYC Admin. Code § 2304.8",
+  "file": "title-28/chapter-7/article-701/subarticle-23/section-bc-2304/2304.8.json",
+  "heading": "Floor and roof sheathing.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "23",
+      "heading": "Wood"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2304",
+      "heading": "General Construction Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Structural floor sheathing and structural roof sheathing shall comply with Sections 2304.8.1 and 2304.8.2, respectively."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2304.8(1) Allowable Spans for Lumber Floor and Roof Sheathing"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Span (inches)",
+          "Minimum Net Thickness (inches) of Lumber Placed"
+        ],
+        [
+          "Perpendicular to supports",
+          "Diagonally to supports"
+        ],
+        [
+          "Surfaced dry a",
+          "Surfaced unseasoned",
+          "Surfaced dry a",
+          "Surfaced unseasoned"
+        ],
+        [
+          "Floors"
+        ],
+        [
+          "24",
+          "3/4",
+          "25/32",
+          "3/4",
+          "25/32"
+        ],
+        [
+          "16",
+          "5/8",
+          "11/16",
+          "5/8",
+          "11/16"
+        ],
+        [
+          "Roofs"
+        ],
+        [
+          "24",
+          "5/8",
+          "11/16",
+          "3/4",
+          "25/32"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Maximum 19-percent moisture content."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2304.8(2) Sheathing Lumber, Minimum Grade Requirements: Board Grade"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Solid Floor or Roof Sheathing",
+          "Spaced Roof Sheathing",
+          "Grading Rules"
+        ],
+        [
+          "Utility",
+          "Standard",
+          "NLGA, WCLIB, WWPA"
+        ],
+        [
+          "4 common or utility",
+          "3 common or standard",
+          "NLGA, WCLIB, WWPA, NSLB or NELMA"
+        ],
+        [
+          "No. 3",
+          "No. 2",
+          "SPIB"
+        ],
+        [
+          "Merchantable",
+          "Construction common",
+          "RIS"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2304.8(3) Allowable Spans and Loads for Wood Structural Panel Sheathing and Single-Floor Grades Continuous over Two or More Spans with Strength Axis Perpendicular to Supports a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Sheathing Grades",
+          "Roof b",
+          "Floor c"
+        ],
+        [
+          "Panel span rating roof / floor span",
+          "Panel thickness (inches)",
+          "Maximum span (inches)",
+          "Load d (psf)",
+          "Maximum span (inches)"
+        ],
+        [
+          "With edge support e",
+          "Without edge support",
+          "Total load",
+          "Live load"
+        ],
+        [
+          "16/0",
+          "3/8",
+          "16",
+          "16",
+          "40",
+          "30",
+          "0"
+        ],
+        [
+          "20/0",
+          "3/8",
+          "20",
+          "20",
+          "40",
+          "30",
+          "0"
+        ],
+        [
+          "24/0",
+          "3/8, 7/16, 1/2",
+          "24",
+          "20 f",
+          "40",
+          "30",
+          "0"
+        ],
+        [
+          "24/16",
+          "7/16, 1/2",
+          "24",
+          "24",
+          "50",
+          "40",
+          "16"
+        ],
+        [
+          "32/16",
+          "15/32, 1/2, 5/8",
+          "32",
+          "28",
+          "40",
+          "30",
+          "16 g"
+        ],
+        [
+          "40/20",
+          "19/32, 5/8, 3/4, 7/8",
+          "40",
+          "32",
+          "40",
+          "30",
+          "20 g, h"
+        ],
+        [
+          "48/24",
+          "23/32, 3/4, 7/8",
+          "48",
+          "36",
+          "45",
+          "35",
+          "24"
+        ],
+        [
+          "54/32",
+          "7/8, 1",
+          "54",
+          "40",
+          "45",
+          "35",
+          "32"
+        ],
+        [
+          "60/32",
+          "7/8, 1 1/8",
+          "60",
+          "48",
+          "45",
+          "35",
+          "32"
+        ],
+        [
+          "Single Floor Grades",
+          "Roof b",
+          "Floor c"
+        ],
+        [
+          "Panel span rating",
+          "Panel thickness (inches)",
+          "Maximum span (inches)",
+          "Load d (psf)",
+          "Maximum span (inches)"
+        ],
+        [
+          "With edge support e",
+          "Without edge support",
+          "Total load",
+          "Live load"
+        ],
+        [
+          "16 o.c.",
+          "1/2, 19/32, 5/8",
+          "24",
+          "24",
+          "50",
+          "40",
+          "16 g"
+        ],
+        [
+          "20 o.c.",
+          "19/32, 5/8, 3/4",
+          "32",
+          "32",
+          "40",
+          "30",
+          "20 g, h"
+        ],
+        [
+          "24 o.c.",
+          "23/32, 3/4",
+          "48",
+          "36",
+          "35",
+          "25",
+          "24"
+        ],
+        [
+          "32 o.c.",
+          "7/8, 1",
+          "48",
+          "40",
+          "50",
+          "40",
+          "32"
+        ],
+        [
+          "48 o.c.",
+          "1 3/32, 1 1/8",
+          "60",
+          "48",
+          "50",
+          "40",
+          "48"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 pound per square foot = 0.0479 kN/m 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Applies to panels 24 inches or wider."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Uniform load deflection limitations 1/180 of span under live load plus dead load, 1/240 under live load only."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Panel edges shall have approved tongue-and-groove joints or shall be supported with blocking unless 1/4-inch minimum thickness underlayment or 1 1/2 inches of approved cellular or lightweight concrete is placed over the subfloor, or finish floor is 3/4-inch wood strip. Allowable uniform load based on deflection of 1/360 of span is 100 pounds per square foot except the span rating of 48 inches on center is based on a total load of 65 pounds per square foot."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Allowable load at maximum span."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Tongue-and-groove edges, panel edge clips (one midway between each support, except two equally spaced between supports 48 inches on center), lumber blocking or other. Only lumber blocking shall satisfy blocked diaphragm requirements."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "For 1/2-inch panel, maximum span shall be 24 inches."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Span is permitted to be 24 inches on center where 3/4-inch wood strip flooring is installed at right angles to joist."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "Span is permitted to be 24 inches on center for floors where 1 1/2 inches of cellular or lightweight concrete is applied over the panels."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2304.8(4) Allowable Span for Wood Structural Panel Combination Subfloor-Underlayment (Single Floor), a (Panels Continuous Over Two or More Spans and Strength Axis Perpendicular to Supports)"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Identification",
+          "Maximum Spacing of Joists (inches)"
+        ],
+        [
+          "16",
+          "20",
+          "24",
+          "32",
+          "48"
+        ],
+        [
+          "Species group b",
+          "Thickness (inches)"
+        ],
+        [
+          "1",
+          "1/2",
+          "5/8",
+          "3/4",
+          "—",
+          "—"
+        ],
+        [
+          "2, 3",
+          "5/8",
+          "3/4",
+          "7/8",
+          "—",
+          "—"
+        ],
+        [
+          "4",
+          "3/4",
+          "7/8",
+          "1",
+          "—",
+          "—"
+        ],
+        [
+          "Single floor span rating c",
+          "16 o.c.",
+          "20 o.c.",
+          "24 o.c.",
+          "32 o.c.",
+          "48 o.c."
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 pound per square foot = 0.0479 kN/m 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Spans limited to value shown because of possible effects of concentrated loads. Allowable uniform loads based on deflection of 1/360 of span is 100 pounds per square foot except allowable total uniform load for 1 1/8-inch wood structural panels over joists spaced 48 inches on center is 65 pounds per square foot. Panel edges shall have approved tongue-and-groove joints or shall be supported with blocking, unless 1/4-inch minimum thickness underlayment or 1 1/2 inches of approved cellular or lightweight concrete is placed over the subfloor, or finish floor is 3/4-inch wood strip."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Applicable to all grades of sanded exterior-type plywood. See DOC PS 1 for plywood species groups."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Applicable to Underlayment grade, C-C (Plugged) plywood, and Single Floor grade wood structural panels."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2304.8(5) Allowable Load (psf) for Wood Structural Panel Roof Sheathing Continuous over Two or More Spans and Strength Axis Parallel to Supports (Plywood Structural Panels Are Five-Ply, Five-Layer Unless Otherwise Noted) a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Panel Grade",
+          "Thickness (inch)",
+          "Maximum Span (inches)",
+          "Load at Maximum Span (psf)"
+        ],
+        [
+          "Live",
+          "Total"
+        ],
+        [
+          "Structural I sheathing",
+          "7/16",
+          "24",
+          "20",
+          "30"
+        ],
+        [
+          "15/32",
+          "24",
+          "35 b",
+          "45 b"
+        ],
+        [
+          "1/2",
+          "24",
+          "40 b",
+          "50 b"
+        ],
+        [
+          "19/32, 5/8",
+          "24",
+          "70",
+          "80"
+        ],
+        [
+          "23/32, 3/4",
+          "24",
+          "90",
+          "100"
+        ],
+        [
+          "Sheathing, other grades covered in DOC PS 1 or DOC PS 2",
+          "7/16",
+          "16",
+          "40",
+          "50"
+        ],
+        [
+          "15/32",
+          "24",
+          "20",
+          "25"
+        ],
+        [
+          "1/2",
+          "24",
+          "25",
+          "30"
+        ],
+        [
+          "19/32",
+          "24",
+          "40 b",
+          "50 b"
+        ],
+        [
+          "5/8",
+          "24",
+          "45 b",
+          "55 b"
+        ],
+        [
+          "23/32, 3/4",
+          "24",
+          "60 b",
+          "65 b"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 pound per square foot = 0.0479 kN/m 2 ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Uniform load deflection limitations 1/180 of span under live load plus dead load, 1/240 under live load only. Edges shall be blocked with lumber or other approved type of edge supports."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For composite and four-ply plywood structural panel, load shall be reduced by 15 pounds per square foot."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-181750",
+    "sequence": 103493,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "rules/19/11-39",
+  "code": "rules",
+  "cite": "11-39",
+  "citation": "19 RCNY § 11-39",
+  "file": "title-19/chapter-11/subchapter-c/11-39.json",
+  "heading": "Fair Market Value.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "General Corporation Tax"
+    },
+    {
+      "level": "subchapter",
+      "designator": "C",
+      "heading": "Computation of Tax"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The fair market value of any asset owned by the taxpayer is the price at which a willing seller, not compelled to sell, will sell and a willing purchaser, not compelled to buy, will buy. For determination of the fair market value of real property rented to the taxpayer, see 19 RCNY § 11-64(b), infra."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The fair market value, on any date, of stocks, bonds and other securities regularly dealt in on an exchange, or in the over-the-counter market, is the mean between the highest and lowest selling prices on that date. If there were no sales on the valuation date, such value is the mean between the highest and the lowest selling prices on the nearest date, within a reasonable time, on which there were sales. If actual sales within a reasonable time are not available, the fair market value is the mean between the bona fide bid and asked prices on the valuation date or the nearest date within a reasonable time."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If actual sales prices or bona fide bid and asked prices within a reasonable time are not available or if by reason of the character or extent of the taxpayer's investments or for any other reason such prices are not truly indicative of value, the fair market value is ascertained"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "in the case of shares of stock, on the basis of the issuing corporation's net worth, earning power, book value, dividends paid, and all other relevant factors, and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "in the case of bonds and other securities, by giving consideration to various factors including the soundness of the security, the interest yield, and the date of maturity."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "If a taxpayer consistently values its stocks, bonds and other securities on some other basis, such as the last selling price on the valuation date, such method of valuation may be accepted by the Commissioner of Finance. In all such cases, a complete explanation of the method of valuation must be included in the report."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "11-64"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-36570.xml",
+    "record_id": "0-0-0-36918",
+    "sequence": 44161,
+    "version": "3"
+  }
+}

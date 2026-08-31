@@ -1,0 +1,132 @@
+{
+  "id": "rules/24/207.05",
+  "code": "rules",
+  "cite": "207.05",
+  "citation": "24 RCNY § 207.05",
+  "file": "title-24/new-york-city-health-code/subchapter-v/part-207/207.05.json",
+  "heading": "Correction of Records; Filing of New Birth Certificates.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "V",
+      "heading": "Vital Statistics"
+    },
+    {
+      "level": "part",
+      "designator": "207",
+      "heading": "General Vital Statistics Provisions"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A new birth certificate shall be filed when:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A father/parent's name is added upon submission of proof that the parents of a child were married at any time during the pregnancy or at the time of birth of such child; or,"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Notification is received by the Department from the clerk of a court of competent jurisdiction or proof is submitted of a judgment, order or decree relating to the parentage of the person; or,"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Notification is received by the Department from the clerk of a court of competent jurisdiction or proof is submitted of a judgment, order or decree relating to the adoption of the person. Every new birth certificate filed because of adoption shall bear a statement that it is filed pursuant to § 17-167 of the Administrative Code; or,"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The parents of a child have completed, signed and filed with the Department an acknowledgment of paternity form pursuant to New York State Public Health Law § 4135-b; or,"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "(i) (A) A person who is at least 18 years old and named as the registrant on a birth record provides a notarized statement requesting that the sex designation on such birth record be changed to female, male, or X, to conform to the person's gender identity, where X signifies a sex designation that is not exclusively female nor exclusively male; or"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "The living parents named on the birth certificate of a registrant who is less than 18 years old or the legal guardians of such registrant provide a notarized statement or statements requesting that the sex designation on such birth record be changed to female, male, or X, where X signifies a sex designation that is not exclusively female nor exclusively male."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "If the request for a new birth certificate includes a name change, the person must also submit proof that his or her name has been changed pursuant to a court order."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "A request is made by either (i) a person who is at least 18 years old and named as the registrant on a birth certificate, or that person's legal representative or (ii) the parent or legal representative of a person under the age of eighteen and named as the registrant on a birth certificate to remove the name of the attending physician listed from the certificate, and the requester submits proof that that physician's license to practice medicine in the State of New York has been surrendered or revoked by the New York State Office of Professional Medical Conduct. Any issuance of this certificate subsequent to such request and submission shall not contain the identity of the attending physician."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "When a new birth certificate is filed pursuant to this section, the original birth certificate, the application for a new birth certificate and supporting documents shall be placed under physical or electronic seal, and such seal shall not be broken except by order of a court of competent jurisdiction. Thereafter, when a certified copy is requested of the certificate of birth of the person for whom a new certificate has been filed pursuant to the provisions of this section, a copy of the new certificate of birth shall be issued, except when an order of a court of competent jurisdiction requires the issuance of a copy of the original certificate of birth."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A new birth certificate may be filed when an application for amendment is submitted by a person required to file such certificate within twelve months after the date of birth, or when the Commissioner or the Commissioner's designee finds it desirable by reason of the nature and extent of the amendments. In such a case, the original certificate of birth registration may be submitted with the application for amendment."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-07-19",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-09-20",
+        "effective": "2019-01-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-06-19",
+        "effective": "2019-07-19"
+      }
+    ],
+    "note": "(Amended City Record 9/20/2018, eff. 1/1/2019; amended City Record 6/19/2019, eff. 7/19/2019)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "17-167"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-52969",
+    "sequence": 61186,
+    "version": "1950"
+  }
+}

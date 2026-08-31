@@ -1,0 +1,73 @@
+{
+  "id": "rules/15/51-03",
+  "code": "rules",
+  "cite": "51-03",
+  "citation": "15 RCNY § 51-03",
+  "file": "title-15/chapter-51/51-03.json",
+  "heading": "Classification Level to Select Best Available Retrofit Technology.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "51",
+      "heading": "[Retrofit Technology in Heavy Duty Trade Waste Hauling Vehicles]"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Level I"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "The BART selected to comply with 15 RCNY § 51-02 must meet the classification level specified in this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Any Diesel Particulate Filter (DPF) or other technology verified for a specific engine type from either EPA or CARB verified lists that reduces particulate matter emissions by 85 percent or more, or reduces engine emissions to less than or equal to 0.01 grams diesel particulate matter per brake horsepower-hour or applicable 2007 EPA standard for particulate matter as set forth in Section 86.007-11 of Title 40 of the United States Code of Federal Regulations or to any subsequent EPA standard for such pollutant that is at least as stringent shall be deemed to be in compliance with this regulation."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-08-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-07-10",
+        "effective": "2018-08-09"
+      }
+    ],
+    "note": "(Added City Record 7/10/2018, eff. 8/9/2018)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "51-02"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-108394.xml",
+    "record_id": "0-0-0-108415",
+    "sequence": 36449,
+    "version": "954"
+  }
+}

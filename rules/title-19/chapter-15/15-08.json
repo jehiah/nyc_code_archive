@@ -1,0 +1,105 @@
+{
+  "id": "rules/19/15-08",
+  "code": "rules",
+  "cite": "15-08",
+  "citation": "19 RCNY § 15-08",
+  "file": "title-19/chapter-15/15-08.json",
+  "heading": "Indirect Expenses of the IBF, Including Head Office Expenses.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "15",
+      "heading": "Treatment of an International Banking Facility for Purposes of the Financial Corporation Tax"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "(§ 11-641(f)(3), Administrative Code)"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Expenses of the taxpayer, including head office expenses, which cannot be specifically identified with the gross income, gains, losses, deductions, assets, liabilities, or other activities of the IBF or a place of business of the taxpayer, are indirect expenses and must be allocated on an indirect basis. Indirect expenses, including head office expenses, may include such items as compensation of officers, salaries, wages, travel expenses, pension plans, rents, taxes, depreciation, insurance, advertising, accounting, legal, charitable contributions, financing, operation supervision, technical, research, training, physical facilities, servicing, etc."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Expenses that cannot be specifically identified with the IBF or any particular place of business of the taxpayer but are indirectly related to the gross income, gains, losses, deductions, assets, liabilities, or other activities of the IBF, must be allocated by the method that properly reflects the allocation of such expenses to the IBF. Generally, the amount of indirect expenses allocable to the IBF is determined by multiplying such expenses by a fraction computed by either the gross asset method as described in paragraph (1) of this subdivision, or the gross income method as described in paragraph (2) of this subdivision."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Gross asset method. In the gross asset method the numerator of the fraction is the average of all gross assets, except interoffice gross assets and goodwill, of the IBF of the taxpayer, and the denominator is the average of all gross assets, except interoffice gross assets and goodwill, of the taxpayer. Where the numerator determined in the preceding sentence is zero, the numerator and denominator must be computed by including gross assets from interoffice transactions. In the case of a taxpayer which is a foreign corporation, \"all gross assets\" means such taxpayer's assets located in the United States and its other assets used in connection with its trade or business in the United States. The average of all gross assets must be computed on a quarterly basis or, at the option of the taxpayer, on a more frequent basis such as monthly, weekly, or daily. Loans and deposits are to be included on an average daily balance basis. When the taxpayer's usual accounting practice does not permit a quarterly or more frequent computation of the average of all gross assets, a semi-annual or annual computation will be allowed when it appears to the Commissioner of Finance that no distortion of the average of all gross assets will result. Different periods of averaging may be used for different classes of assets. If, because of variations in the amount or value of any class of assets, it appears to the Commissioner of Finance that averaging on an annual, semi-annual, or quarterly basis does not properly reflect the average of all gross assets, the Commissioner of Finance may require averaging on a more frequent basis. The method used to determine the average of all gross assets must be consistent and may not be changed on any subsequent return without the written consent of the Commissioner of Finance. Gross assets are valued at original cost. The term \"original cost\" means, if:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "the property was obtained for cash, the amount paid for the property in cash;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "the property was obtained for cash plus property, the amount paid in cash plus the fair market value at the time of the exchange of the property exchanged;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "the property was obtained in exchange for other property without any cash consideration, the fair market value at the time of the exchange of the property exchanged; or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iv",
+      "text": "none of the consideration for the property is cash or other property, the fair market value of the property acquired by the taxpayer as of the date of the acquisition by the taxpayer."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Gross income method. In the gross income method the numerator of the fraction is the gross income (excluding gross income from interoffice transactions) of the IBF of the taxpayer includible in the computation of entire net income for the taxable year, and the denominator is the gross income (excluding gross income from interoffice transactions) of the taxpayer includible in the computation of entire net income for the taxable year. Where the numerator determined in the preceding sentence is zero, the numerator and denominator must be computed by including gross income from interoffice trans- actions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Other method. Any other method that the taxpayer establishes to the Commissioner of Finance as a more appropriate method."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Expenses that can be identified with the IBF and one or more places of business of the taxpayer, but not all places of business of the taxpayer, must be allocated by the method that properly reflects the allocation of such expenses to the IBF. The amount of such expenses allocable to the IBF is determined by multiplying such expenses by a fraction computed as described in 19 RCNY § 15-08(b). However, in computing such fraction, the denominator is limited to the IBF and those places of business identified with such expenses."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "A taxpayer must use the same method in allocating all indirect expenses. The method a taxpayer uses in computing the allocation of indirect expenses as described in 19 RCNY § 15-08(b) may not be changed in subsequent years without the written consent of the Commissioner of Finance. If the Commissioner of Finance determines that the method used in allocating expenses, including head office expenses, does not properly reflect the expenses of the IBF, the Commissioner of Finance may require the taxpayer to allocate expenses by a different method."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-641"
+    },
+    {
+      "code": "rules",
+      "cite": "15-08"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-37851.xml",
+    "record_id": "0-0-0-37953",
+    "sequence": 45201,
+    "version": "3"
+  }
+}

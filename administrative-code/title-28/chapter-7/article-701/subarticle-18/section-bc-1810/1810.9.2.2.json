@@ -1,0 +1,65 @@
+{
+  "id": "administrative-code/1810.9.2.2",
+  "code": "administrative code",
+  "cite": "1810.9.2.2",
+  "citation": "NYC Admin. Code § 1810.9.2.2",
+  "file": "title-28/chapter-7/article-701/subarticle-18/section-bc-1810/1810.9.2.2.json",
+  "heading": "Connection to pile cap.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "18",
+      "heading": "Soils and Foundations"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1810",
+      "heading": "Deep Foundations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For deep foundations required to resist uplift forces or provide rotational restraint, design of anchorage of deep foundations into the pile cap shall be provided considering the combined effect of axial forces due to uplift and bending moments due to fixity to the pile cap. Anchorage into the pile cap shall be capable of developing the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "In the case of uplift, the lesser of the nominal tensile strength of the longitudinal reinforcement in a concrete pile, or the nominal tensile strength of a steel pile, or the deep foundation uplift soil nominal strength factored by 1.3 or the axial tension force resulting from the load combinations of Section 12.4 of ASCE 7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "In the case of rotational restraint, the lesser of the axial and shear forces, and moments resulting from the load combinations of Section 12.4 of ASCE 7 or development of the full axial, bending and shear nominal strength of the deep foundation."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-179401",
+    "sequence": 101103,
+    "version": "1254"
+  }
+}

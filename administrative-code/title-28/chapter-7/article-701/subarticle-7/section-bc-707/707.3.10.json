@@ -1,0 +1,92 @@
+{
+  "id": "administrative-code/707.3.10",
+  "code": "administrative code",
+  "cite": "707.3.10",
+  "citation": "NYC Admin. Code § 707.3.10",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-707/707.3.10.json",
+  "heading": "Fire areas.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 707",
+      "heading": "Fire Barriers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The fire barriers or horizontal assemblies, or both, separating a single occupancy into different fire areas shall have a fire-resistance rating of not less than that indicated in Table 707.3.10. The fire barriers or horizontal assemblies, or both, separating fire areas of mixed occupancies shall have a fire-resistance rating of not less than the highest value indicated in Table 707.3.10 for the occupancies under consideration."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: For fire-resistance ratings of public corridors, see Section 707.3.11."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 707.3.10 Fire-Resistance Rating Requirements for Fire Barrier Assemblies or Horizontal Assemblies Between Fire Areas"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Occupancy Group",
+          "Fire-Resistance Rating (hours)"
+        ],
+        [
+          "H-1, H-2",
+          "4"
+        ],
+        [
+          "F-1, H-3, S-1",
+          "3"
+        ],
+        [
+          "A, B, E, F-2, H-4, H-5, I, M, R, S-2",
+          "2"
+        ],
+        [
+          "U",
+          "1"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-169297",
+    "sequence": 90846,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "administrative-code/10-504",
+  "code": "administrative code",
+  "cite": "10-504",
+  "citation": "NYC Admin. Code § 10-504",
+  "file": "title-10/chapter-5/10-504.json",
+  "heading": "Agency disposal of electronics.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "10",
+      "heading": "Public Safety"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Disclosure of Security Breach"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Any agency that disposes of electronic equipment that contains a hard disk drive, solid state drive or similar device capable of storing information while powered off, including but not limited to printers, copiers and computers, shall ensure, before its disposal, the erasure of all information contained therein, either through degaussing, physical destruction of the drive, a data wiping that includes at least two full overwrites or another erasure method specified by the department of information technology and telecommunications after consultation with all relevant agencies. This requirement shall not apply to boot related firmware."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Each agency shall require any third party who disposes of electronic equipment on its behalf to provide the agency a written certification that the disposal complies with the requirements set forth in this section and shall forward such certification to the department of information technology and telecommunications. Every two years each agency that has disposed of electronic equipment itself shall submit a statement to the department of information technology and telecommunications certifying that its disposal of such electronic equipment complies with the requirements set forth in this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "For the purposes of this section, the term \"dispose\" includes a transfer of electronic equipment from one agency to another when such equipment has stored information that is confidential or sensitive in nature and is not relevant to the work of the agency receiving such equipment."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2017,
+      "number": 11,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-02-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2017,
+          "number": 11,
+          "state": false
+        },
+        "date": "2017-02-15",
+        "effective": "2018-02-15"
+      }
+    ],
+    "note": "(L.L. 2017/011, 2/15/2017, eff. 2/15/2018)"
+  },
+  "source": {
+    "file": "0-0-0-7095.xml",
+    "record_id": "0-0-0-209704",
+    "sequence": 9665,
+    "version": "1472"
+  }
+}

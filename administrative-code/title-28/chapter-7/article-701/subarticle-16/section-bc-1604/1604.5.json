@@ -1,0 +1,97 @@
+{
+  "id": "administrative-code/1604.5",
+  "code": "administrative code",
+  "cite": "1604.5",
+  "citation": "NYC Admin. Code § 1604.5",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1604/1604.5.json",
+  "heading": "Risk category.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1604",
+      "heading": "General Design Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Each building and structure shall be assigned a risk category in accordance with Table 1604.5 of this code. Where a referenced standard specifies an occupancy category, the risk category shall not be taken as lower than the occupancy category specified therein. Where a referenced standard specifies that the assignment of a risk category be in accordance with ASCE 7, Table 1.5-1, Table 1604.5 of this code shall be used in lieu of ASCE 7, Table 1.5-1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1604.5 Risk Category of Buildings and Other Structures"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Risk Category",
+          "Nature of Occupancy"
+        ],
+        [
+          "I",
+          "Buildings and other structures that represent a low hazard to human life in the event of failure, including but not limited to: 1. Agricultural facilities. 2. Certain temporary facilities. 3. Minor storage facilities."
+        ],
+        [
+          "II",
+          "Buildings and other structures except those listed in Risk Categories I, III and IV."
+        ],
+        [
+          "III",
+          "Buildings and other structures that represent a substantial hazard to human life in the event of failure, including but not limited to: 1. Buildings and other structures whose primary occupancy is Places of Assembly with an occupant load greater than 300. 2. Buildings and other structures containing a Group E occupancy with an occupant load greater than 250. 3. Buildings and other structures containing educational occupancies for students above the 12th grade with an occupant load greater than 500. 4. Group I-2 occupancies with an occupant load of 50 or more resident care recipients but not having surgery or emergency treatment facilities. 5. Group I-3 occupancies. 6. Any other occupancy with an occupant load greater than 5,000. a 7. Power-generating stations, water treatment facilities for potable water, waste water treatment facilities and other public utility facilities not included in Risk Category IV. 8. Buildings and other structures not included in Risk Category IV containing quantities of toxic or explosive materials that: Exceed maximum allowable quantities per control area as given in Table 307.1(1) or 307.1(2), or per outdoor control area in accordance with the New York City Fire Code; and Are sufficient to pose a threat to the public if released. b"
+        ],
+        [
+          "IV",
+          "Buildings and other structures designed as essential facilities, including but not limited to: 1. Group I-2 occupancies having surgery or emergency treatment facilities. 2. Fire, rescue, ambulance and police stations and emergency vehicle garages. 3. Designated earthquake, hurricane or other emergency shelters. 4. Designated emergency preparedness, communications and operations centers and other facilities required for emergency response. 5. Power-generating stations and other public utility facilities required as emergency backup facilities for Risk Category IV structures. 6. Buildings and other structures containing quantities of highly toxic materials that: Exceed maximum allowable quantities per control area as given in Table 307.1(2) or per outdoor control area in accordance with the New York City Fire Code; and Are sufficient to pose a threat to the public if released. b 7. Aviation control towers, air traffic control centers and emergency aircraft hangars. 8. Buildings and other structures having critical national defense functions. 9. Water storage facilities and pump structures required to maintain water pressure for fire suppression."
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For purposes of occupant load calculation, occupancies required by Table 1004.1.3 to use gross floor area calculations shall be permitted to use net floor areas to determine the total occupant load."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Where approved by the commissioner, the classification of buildings and other structures as Risk Category III or IV based on their quantities of toxic, highly toxic or explosive materials is permitted to be reduced to Risk Category II, provided it can be demonstrated by a hazard assessment in accordance with Section 1.5.3 of ASCE 7 that a release of the toxic, highly toxic or explosive materials is not sufficient to pose a threat to the public."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177237",
+    "sequence": 98885,
+    "version": "1254"
+  }
+}

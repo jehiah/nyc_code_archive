@@ -1,0 +1,81 @@
+{
+  "id": "administrative-code/1816.1",
+  "code": "administrative code",
+  "cite": "1816.1",
+  "citation": "NYC Admin. Code § 1816.1",
+  "file": "title-28/chapter-7/article-701/subarticle-18/section-bc-1816/1816.1.json",
+  "heading": "General.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "18",
+      "heading": "Soils and Foundations"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1816",
+      "heading": "Liquefaction Analysis"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "An assessment of the liquefaction potential shall be determined for each building site except Structural Occupancy/Risk Category I structures. The evaluation of liquefaction potential shall include the following considerations:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Noncohesive granular soils below groundwater table and less than 50 feet (15 240 mm) below the ground surface shall be considered to have potential for liquefaction."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The potential for liquefaction on level ground shall be determined on the basis of the risk categories associated with the values of N 60 at the site, as defined in Figure 1816.1, or a site-specific analysis performed by a geotechnical engineer."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Clays, silts and clayey silts below the groundwater table and less than 50 feet (15 240 mm) below the ground surface with a plasticity index less than 20 shall be considered to have potential for liquefaction. The susceptibility of the fine grained soils shall be evaluated in accordance with generally accepted engineering practice or a site-specific analysis performed by a geotechnical engineer."
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCFig1816-1",
+      "src": "BCFig1816-1"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Figure 1816.1 Liquefaction Assessment Diagram"
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-179881",
+    "sequence": 101587,
+    "version": "1254"
+  }
+}

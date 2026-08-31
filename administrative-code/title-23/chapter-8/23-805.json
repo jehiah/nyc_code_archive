@@ -1,0 +1,59 @@
+{
+  "id": "administrative-code/23-805",
+  "code": "administrative code",
+  "cite": "23-805",
+  "citation": "NYC Admin. Code § 23-805",
+  "file": "title-23/chapter-8/23-805.json",
+  "heading": "Website encryption.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "23",
+      "heading": "Communications"
+    },
+    {
+      "level": "chapter",
+      "designator": "8",
+      "heading": "City Websites"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Every website maintained by or on behalf of the city or a city agency shall encrypt all exchanges and transfers between a web server, maintained by or on behalf of the city or a city agency, and a web browser: (i) of hypertext; or (ii) of electronic information, and require web browsers to request such encrypted exchange or transfer at all times for such websites, provided that such encryption shall not be required if such exchanges or transfers are conducted in a manner that provides at least an equivalent level of confidentiality, data integrity and authentication."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2020,
+      "number": 79,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2020-02-28",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2020,
+          "number": 79,
+          "state": false
+        },
+        "date": "2020-08-28",
+        "effective": "2020-02-28"
+      }
+    ],
+    "note": "(L.L. 2020/079, 8/28/2020, eff. 2/28/2020)"
+  },
+  "source": {
+    "file": "0-0-0-42808.xml",
+    "record_id": "0-0-0-131319",
+    "sequence": 55269,
+    "version": "759"
+  }
+}

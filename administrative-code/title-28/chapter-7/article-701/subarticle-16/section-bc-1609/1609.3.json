@@ -1,0 +1,100 @@
+{
+  "id": "administrative-code/1609.3",
+  "code": "administrative code",
+  "cite": "1609.3",
+  "citation": "NYC Admin. Code § 1609.3",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1609/1609.3.json",
+  "heading": "Basic design wind speed.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1609",
+      "heading": "Wind Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The basic design wind speed, V, in mph, for determining wind speed shall be that of Table 1609.3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1609.3 Basic Design Wind Speed"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Risk Category",
+          "Basic Design Wind Speed, mph (3-sec gust, 33 ft. for Exposure Category C)",
+          "Mean Recurrence Interval, years",
+          "Probability of Exceedance in 50 years, %"
+        ],
+        [
+          "I",
+          "110",
+          "300",
+          "15"
+        ],
+        [
+          "II",
+          "117",
+          "700",
+          "7"
+        ],
+        [
+          "III",
+          "127",
+          "1,700",
+          "3"
+        ],
+        [
+          "IV",
+          "132",
+          "3,000",
+          "1.6"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "Note: Values are ultimate design 3-second gust wind speeds in miles per hour at 33 feet (10 058 mm) above ground for Exposure Category C."
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177644",
+    "sequence": 99303,
+    "version": "1254"
+  }
+}

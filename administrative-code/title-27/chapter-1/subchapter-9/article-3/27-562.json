@@ -1,0 +1,176 @@
+{
+  "id": "administrative-code/27-562",
+  "code": "administrative code",
+  "cite": "27-562",
+  "citation": "NYC Admin. Code § 27-562",
+  "file": "title-27/chapter-1/subchapter-9/article-3/27-562.json",
+  "heading": "Moving loads.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Loads"
+    },
+    {
+      "level": "article",
+      "designator": "3",
+      "heading": "Live Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Where applicable to the use or occupancy of the building, the design shall consider the moving loads described below."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "General. The loads established in subdivisions (a) and (b) of section 27-557 of this article shall be assumed to include allowance for ordinary impact conditions."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Passenger vehicles. Areas used for, and restricted by physical limitations of clearance to, the transit or parking of passenger vehicles shall be designed for the uniformly distributed and concentrated loads for parking areas for such vehicles as provided in reference standard RS 9-2, applied without impact. An exception is made for members or constructions which, because of physical limitations, cannot be subjected to direct load from the vehicle or from a jack or hoist used to raise or suspend the vehicle. Such members or constructions shall be designed for the loads corresponding to the actual usage."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Truck loads. Minimum loads (including vertical, lateral, and longitudinal) and the distribution thereof shall meet the applicable requirements of reference standard RS 9-3, except that impact shall be taken as ten per cent of the vertical reaction."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "Railroad equipment. Minimum loads (including vertical, lateral, longitudinal, and impact) and the distribution thereof shall meet the applicable requirements of reference standard RS 9-4."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "Crane runways and supports."
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "VERTICAL LOADS. Actual maximum wheel loads occurring when the crane is lifting its capacity load shall be used. To allow for impact, the lifted load shall be increased twenty-five per cent or the wheel loads increased fifteen per cent whichever produces greater stress condition."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "HORIZONTAL LOADS."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Lateral load (due to crane trolley travel) shall be twenty per cent of the sum of the capacity load and the trolley weight, applied one-half at the top of each rail and acting in either direction normal to the runway rail."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Longitudinal load (due to crane travel) shall be twenty per cent of the maximum total reaction (not including impact) on the rail being considered, applied at the top of the rail and acting parallel to the runway."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "f",
+      "text": "Monorail beams and supports."
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "Vertical loads shall be the sum of the capacity load and trolley weight. To allow for impact, the lifted load shall be increased ten per cent for hand-operated and twenty-five per cent electrically-operated trolleys."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Longitudinal loads shall be twenty per cent of the sum of the capacity load and the weight of the trolley."
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "Lateral load shall be twenty per cent of the sum of the capacity load and the weight of the trolley."
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "Centrifugal forces shall be considered for curved tracks."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "g",
+      "text": "Loads on supports for elevators, dumbwaiters, and escalators. The provisions of subchapter eighteen of this chapter shall apply."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "h",
+      "text": "Loads on machinery supports. Unless machinery is isolated from the support framing, the reactions of reciprocating or heavy power-driven units shall be increased at least fifty per cent and reactions of light shaft- or motor-driven units shall be increased at least twenty-five per cent to provide for impact."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "i",
+      "text": "Assembly structures. Seating areas in grandstands, stadiums, and similar assembly structures shall be designed to resist the simultaneous application of a horizontal swaying load of at least twenty-four plf of seats applied in a direction parallel to the row of the seats, and of at least ten plf of seats in a direction perpendicular to the row of the seats. When this load is used in combination with wind for outdoor structures, the wind load shall be one-half of the design wind load, and the provisions of subchapter ten of this chapter relating to infrequent stress conditions shall apply to this loading condition."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "j",
+      "text": "Heliports and helistops."
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "CONCENTRATED LOADS."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Landing area. Helicopter landing areas shall be designed for either of the following vertical loads acting at any location:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A single concentrated load equal to three quarters of the gross weight of the helicopter and acting on an area of one square foot."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Concentrated loads representing the gross wheel reactions of the helicopter acting simultaneously and increased one-third for impact."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Taxiing area Helicopter taxiing areas shall be designed for concentrated loads in accordance with clause two of this subparagraph."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "UNIFORM LIVE LOAD. The landing and taxiing areas shall be capable of supporting a uniformly distributed live load of forty psf acting nonconcurrently with the concentrated loads."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-557"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-50668",
+    "sequence": 64931,
+    "version": "3"
+  }
+}

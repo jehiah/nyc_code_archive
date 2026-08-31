@@ -1,0 +1,107 @@
+{
+  "id": "rules/24/131.07",
+  "code": "rules",
+  "cite": "131.07",
+  "citation": "24 RCNY § 131.07",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-b/part-131/131.07.json",
+  "heading": "Heating.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "B",
+      "heading": "Control of Environment"
+    },
+    {
+      "level": "part",
+      "designator": "131",
+      "heading": "Buildings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Any person who contracts to supply heat to a building or any part thereof shall furnish heat to every occupied portion of such building so that the minimum temperatures prescribed by subdivision (c) of this section are maintained during the times specified therein. The provisions of this section shall not apply to a building used for trades, businesses or occupations in which a lower temperature is essential and unavoidable."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Any owner, agent, lessee, superintendent or janitor of a building who has under her or his control a furnace, boiler or other heating device or equipment in such building shall be deemed to have contracted to supply heat pursuant to subdivision (a) of this section unless otherwise provided by written contract or lease. An owner, agent, lessee, superintendent or janitor who is required by this section to provide heat shall be liable for failure to comply with this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Unless otherwise provided by written contract or lease, or as provided by applicable law, including this Code, the minimum temperatures required by subdivision (a) of this section shall be maintained as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A minimum temperature shall be maintained as required in subdivision a of § 27-2029 of the Administrative Code in any dwelling covered by such section; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "In any other building, except for buildings in which educational, nutritional, geriatric, social, mental health, health care or similar services are provided directly to recipients when such services are being provided, a temperature of at least 65 degrees F (18.33 degrees C) shall be maintained when the outside temperature falls below 50 degrees F (10 degrees C) during the usual working hours of the occupants."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The owner, agent, lessee, superintendent or janitor of (l) a one- or two- family home which is occupied in whole or in part by a tenant or tenants and in which there was within the previous year a violation of subdivision (a), (b) or (c) of this section due to a breakdown in the heating system; or (2) a multiple dwelling shall ensure that the furnace, boiler or other heating equipment under her or his control in such building is inspected by a qualified person between May first and October first of each year. In addition to testing the efficiency of the heating system to produce the heat required by this section, the central heating system or water heating appliance and its flues, vents and dampers shall be inspected for escape of carbon monoxide gas. The findings on inspection shall be recorded on forms approved by DOB within 15 days following the inspection and shall be kept on file by the owner for a period of one year. Such inspection reports shall be made available upon request to authorized employees or agents of DOB, HPD and the Department. All defects found upon inspection shall be corrected prior to the fifteenth day of October of the year in which the inspection was conducted."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "In multiple dwellings, violations of and orders requiring compliance with this section may be issued by the Department, or by the Department of Housing Preservation and Development, or any successor agency."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2024,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-01-17",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2024,
+          "state": false
+        },
+        "date": "2024-12-18",
+        "effective": "2025-01-17"
+      }
+    ],
+    "note": "(Amended City Record 12/18/2024, eff. 1/17/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2029"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-46751",
+    "sequence": 56916,
+    "version": "3"
+  }
+}

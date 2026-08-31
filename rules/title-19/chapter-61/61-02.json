@@ -1,0 +1,80 @@
+{
+  "id": "rules/19/61-02",
+  "code": "rules",
+  "cite": "61-02",
+  "citation": "19 RCNY § 61-02",
+  "file": "title-19/chapter-61/61-02.json",
+  "heading": "Authorization to Provide Relocation Assistance Credit per Employee.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "61",
+      "heading": "Relocation Assistance Credit per Employee"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "An eligible business that relocates shall be allowed to receive a credit against a tax imposed by chapter 5 or subchapter 2, 3 or 3-A of chapter 6 of title 11 of the Administrative Code of the City of New York, as described in subdivision (r) of § 11-503, subdivision 24 of § 11-604, § 11-643.10, or subdivision 24 of § 11-654 of the Administrative Code of the City of New York."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "No eligible business shall be authorized to receive a credit against tax pursuant to subdivision (a) of this section, unless the premises with respect to which it is claiming the credit are eligible premises and until it has obtained an initial certification of eligibility from the commissioner and an annual certification from the commissioner as to the number of eligible aggregate employment shares maintained by such eligible business that may qualify for obtaining a tax credit for the eligible business’s taxable year."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-12-20",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-11-20",
+        "effective": "2025-12-20"
+      }
+    ],
+    "note": "(Added City Record 11/20/2025, eff. 12/20/2025)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-503"
+    },
+    {
+      "code": "administrative code",
+      "cite": "11-604"
+    },
+    {
+      "code": "administrative code",
+      "cite": "11-643.10"
+    },
+    {
+      "code": "administrative code",
+      "cite": "11-654"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-127541.xml",
+    "record_id": "0-0-0-154047",
+    "sequence": 50320,
+    "version": "2976"
+  }
+}

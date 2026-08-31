@@ -1,0 +1,150 @@
+{
+  "id": "administrative-code/1609.5.3",
+  "code": "administrative code",
+  "cite": "1609.5.3",
+  "citation": "NYC Admin. Code § 1609.5.3",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1609/1609.5.3.json",
+  "heading": "Rigid tile.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1609",
+      "heading": "Wind Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Wind loads on rigid tile roof coverings shall be determined in accordance with the following equation:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "M a = q h C L bLL a (1.0 - GC p ) (Equation 16-41)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: M a = q h C L bLL a (1.0 - GC p ) / 1,000"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b = Exposed width, feet (mm) of the roof tile."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "C L = Lift coefficient. The lift coefficient for concrete and clay tile shall be 0.2 or shall be determined by test in accordance with Section 1711.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "GC p = Roof pressure coefficient for each applicable roof zone determined from Chapter 30 of ASCE 7. Roof coefficients shall not be adjusted for internal pressure."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L = Length, feet (mm) of the roof tile."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "L a = Moment arm, feet (mm) from the axis of rotation to the point of uplift on the roof tile. The point of uplift shall be taken at 0.76L from the head of the tile and the middle of the exposed width. For roof tiles with nails or screws (with or without a tail clip), the axis of rotation shall be taken as the head of the tile for direct deck application or as the top edge of the batten for battened applications. For roof tiles fastened only by a nail or screw along the side of the tile, the axis of rotation shall be determined by testing. For roof tiles installed with battens and fastened only by a clip near the tail of the tile, the moment arm shall be determined about the top edge of the batten with consideration given for the point of rotation of the tiles based on straight bond or broken bond and the tile profile."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "M a = Aerodynamic uplift moment, feet-pounds (N-mm) acting to raise the tail of the tile."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "q h = Wind velocity pressure, psf (kN/m 2 ) determined from Section 26.10.2 of ASCE 7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Concrete and clay roof tiles complying with the following limitations shall be designed to withstand the aerodynamic uplift moment as determined by this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The roof tiles shall be either loose laid on battens, mechanically fastened, mortar set or adhesive set."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The roof tiles shall be installed on solid sheathing that has been designed as components and cladding."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "An underlayment shall be installed in accordance with Chapter 15."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The tile shall be single lapped interlocking with a minimum head lap of not less than 2 inches (50.8 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The length of the tile shall be between 1 and 1.75 feet (304.8 mm and 533.4 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The exposed width of the tile shall be between 0.67 and 1.25 feet (204.2 mm and 381 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "The maximum thickness of the tail of the tile shall not exceed 1.3 inches (33 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "8",
+      "text": "Roof tiles using mortar set or adhesive set systems shall have at least two-thirds of the tile's area free of mortar or adhesive contact."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177702",
+    "sequence": 99361,
+    "version": "1254"
+  }
+}

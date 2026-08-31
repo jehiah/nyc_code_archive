@@ -1,0 +1,124 @@
+{
+  "id": "administrative-code/26-3001",
+  "code": "administrative code",
+  "cite": "26-3001",
+  "citation": "NYC Admin. Code § 26-3001",
+  "file": "title-26/chapter-30/26-3001.json",
+  "heading": "Definitions.*",
+  "path": [
+    {
+      "level": "title",
+      "designator": "26",
+      "heading": "Housing and Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "30",
+      "heading": "Tenant Data Privacy"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "As used in this chapter, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Authentication data. The term \"authentication data\" means the data generated or collected at the point of authentication in connection with granting a user entry to a smart access building, common area or dwelling unit through such building's smart access system, except that it does not include data generated through or collected by a video or camera system that is used to monitor entrances but not grant entry."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Biometric identifier information. The term \"biometric identifier information\" means a physiological, biological or behavioral characteristic that is used to identify, or assist in identifying, an individual, including, but not limited to: (i) a retina or iris scan; (ii) a fingerprint; (iii) a voiceprint; (iv) a scan or record of a palm, hand or face geometry; (v) gait or movement patterns; or (vi) any other similar identifying characteristic."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Dwelling unit. The term \"dwelling unit\" has the same meaning as in section 27-2004 of the housing maintenance code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Minor. The term \"minor\" means a person under the age of 18 years, except a person over the age of 15 years who is married, a parent, serving in the military, or has been found financially independent by a court order."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Multiple dwelling. The term \"multiple dwelling\" has the same meaning as in section 27-2004 of the housing maintenance code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Owner. The term \"owner\" has the same meaning as in section 27-2004 of the housing maintenance code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Reference data. The term \"reference data\" means the information against which authentication data is verified at the point of authentication by a smart access system in order to grant a user entry to a smart access building, dwelling unit of such building or a common area of such building."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Smart access building. The term \"smart access building\" means a class A multiple dwelling, as such term is defined in section 27-2004 of the housing maintenance code, that utilizes a smart access system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Smart access system. The term \"smart access system\" means any system that uses electronic or computerized technology, a radio frequency identification card, a mobile phone application, biometric identifier information, or any other digital technology in order to grant entry to a class A multiple dwelling, common areas in such multiple dwelling or to an individual dwelling unit in such multiple dwelling."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Third party. The term \"third party\" means an entity that installs, operates or otherwise directly supports a smart access system, and has ongoing access to user data, excluding any entity that solely hosts such data."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "User. The term \"user\" means a tenant of a smart access building, and any person a tenant has requested, in writing or through a mobile application, be granted access to such tenant's dwelling unit and such building's smart access system."
+    }
+  ],
+  "notes": [
+    "* Editor's note: there are two sections designated as § 26-3001.",
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2021/063."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2021,
+      "number": 63,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-07-29",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2021,
+          "number": 63,
+          "state": false
+        },
+        "date": "2021-05-30",
+        "effective": "2021-07-29"
+      }
+    ],
+    "note": "(L.L. 2021/063, 5/30/2021, eff. 7/29/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-2004"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-130977.xml",
+    "record_id": "0-0-0-133490",
+    "sequence": 61908,
+    "version": "1143"
+  }
+}

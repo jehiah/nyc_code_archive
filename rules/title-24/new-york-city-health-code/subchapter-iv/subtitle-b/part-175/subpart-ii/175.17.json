@@ -1,0 +1,117 @@
+{
+  "id": "rules/24/175.17",
+  "code": "rules",
+  "cite": "175.17",
+  "citation": "24 RCNY § 175.17",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-b/part-175/subpart-ii/175.17.json",
+  "heading": "Conditions Requiring Individual Monitoring of External Occupational Dose.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "B",
+      "heading": "Control of Environment"
+    },
+    {
+      "level": "part",
+      "designator": "175",
+      "heading": "Radiation Control*"
+    },
+    {
+      "level": "subpart",
+      "designator": "II",
+      "heading": "Radiation Equipment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Each registrant must monitor exposures from sources of radiation to demonstrate compliance with the occupational dose limits of this Article."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Each registrant must supply and require the use of individual monitoring devices by:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "adults likely to receive, in 1 year from sources external to the body, a dose in excess of 10 percent of the limits in 24 RCNY Health Code § 175.13; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "minors and declared pregnant workers likely to receive, in 1 year from sources external to the body, a deep dose equivalent in excess of 10 percent of any of the applicable limits in 24 RCNY Health Code § 175.13; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "declared pregnant workers likely to receive during the entire pregnancy, from radiation sources external to the body, a deep dose equivalent in excess of 1 millisievert (0.1 rem); and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "all individuals working with medical fluoroscopic equipment, including equipment operators and other staff physically present at the treatment location who are not behind protective shielding."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "All personnel monitoring devices used to monitor fluoroscopic radiation exposures must be returned to the vendor for processing on a monthly basis, except that for individuals only working with mini-C arm fluoroscopy equipment, the monitoring devices must be returned at least quarterly."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The registrant must submit the dosimeter for processing with due diligence and never after the time specified by the manufacturer of the dosimeter. Where dosimeters are processed on the registrant's premises, the registrant must require monitored individuals to read their monitors monthly."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-05-24",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-04-24",
+        "effective": "2019-05-24"
+      }
+    ],
+    "note": "(Added City Record 4/24/2019, eff. 5/24/2019)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "175.13"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-117073",
+    "sequence": 59212,
+    "version": "1949"
+  }
+}

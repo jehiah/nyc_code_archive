@@ -1,0 +1,87 @@
+{
+  "id": "rules/17/7-07",
+  "code": "rules",
+  "cite": "7-07",
+  "citation": "17 RCNY § 7-07",
+  "file": "title-17/chapter-1/subchapter-g/7-07.json",
+  "heading": "Heavy Duty Trade Waste Vehicle Decal Requirement for Registrants.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "17",
+      "heading": "Business Integrity Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Trade Waste"
+    },
+    {
+      "level": "subchapter",
+      "designator": "G",
+      "heading": "Conduct of Class 1 Registrants Removing Their Own Waste and Class 2 Registrants Granted Exemption from Licensing Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Every registrant that owns or operates a heavy duty trade waste hauling vehicle that has a pre-2007 engine and utilizes \"best available retrofit technology\" or \"BART\" as defined in § 24-163.11(a) of the Administrative Code shall notify the New York City Department of Environmental Protection (DEP) of the best available retrofit technology installation by completing a Trade Waste Compliance Reporting form. If DEP approves the best available retrofit technology, DEP will issue a decal to the registrant for each vehicle that has a pre-2007 engine and utilizes BART."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A valid DEP decal must at all times be affixed to a visible part of the driver's or passenger's side door of the vehicle cab."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2020,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-04-26",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2020,
+          "state": false
+        },
+        "date": "2020-03-03",
+        "effective": "2020-04-02"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-03-27",
+        "effective": "2023-04-26"
+      }
+    ],
+    "note": "(Added City Record 3/3/2020, eff. 4/2/2020; amended City Record 3/27/2023, eff. 4/26/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-163.11"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-32877.xml",
+    "record_id": "0-0-0-33493",
+    "sequence": 40813,
+    "version": "1679"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "rules/35/66-26",
+  "code": "rules",
+  "cite": "66-26",
+  "citation": "35 RCNY § 66-26",
+  "file": "title-35/chapter-66/66-26.json",
+  "heading": "Trip Request Capabilities.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "66",
+      "heading": "Licensing and Rules for Technology System Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Technology System must be capable of servicing Accessible E-Hail Requests to Drivers of Taxis and Street Hail Liveries via a TLC-licensed E-Hail Application Provider or other solution approved by the TLC."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The Technology System must be capable of the following functions:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Automatically send Accessible E-Hail Requests to Drivers any time the taximeter or the Technology System, or both the taximeter and the Technology System, are on or engaged."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-26(a)",
+          "Fine: $500",
+          "Appearance NOT REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2025,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2025-05-02",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2025,
+          "state": false
+        },
+        "date": "2025-04-02",
+        "effective": "2025-05-02"
+      }
+    ],
+    "note": "(Added City Record 4/2/2025, eff. 5/2/2025)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "66-26"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-106509.xml",
+    "record_id": "0-0-0-136688",
+    "sequence": 85525,
+    "version": "2870"
+  }
+}

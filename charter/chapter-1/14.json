@@ -1,0 +1,85 @@
+{
+  "id": "charter/14",
+  "code": "charter",
+  "cite": "14",
+  "citation": "New York City Charter § 14",
+  "file": "chapter-1/14.json",
+  "heading": "Office of veteran' affairs. [Repealed]",
+  "status": "repealed",
+  "path": [
+    {
+      "level": "title",
+      "heading": "NEW YORK CITY CHARTER"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Mayor"
+    }
+  ],
+  "blocks": [],
+  "notes": [
+    "Editor's note: former Section 14, \"Office of veterans' affairs,\" was repealed effective 4/8/2016. A new Department of Veterans' Services was established as of that date. See L.L. 2015/113, 12/10/2015, eff. 4/8/2016, and Chapter 75 herein."
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2015,
+      "number": 25,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": true,
+    "effective": "2016-04-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2015,
+          "number": 24,
+          "state": false
+        },
+        "date": "2015-03-18",
+        "effective": "2015-04-17"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2015,
+          "number": 25,
+          "state": false
+        },
+        "date": "2015-03-18",
+        "effective": "2015-03-18"
+      },
+      {
+        "action": "repealed",
+        "law": {
+          "type": "local law",
+          "year": 2015,
+          "number": 113,
+          "state": false
+        },
+        "date": "2015-12-10",
+        "effective": "2016-04-08"
+      }
+    ],
+    "note": "(Am. L.L. 2015/024, 3/18/2015, eff. 4/17/2015; Am. L.L. 2015/025, 3/18/2015, eff. 3/18/2015; Repealed L.L. 2015/113, 12/10/2015, eff. 4/8/2016)"
+  },
+  "references": [
+    {
+      "code": "external",
+      "cite": "",
+      "url": "http://legistar.council.nyc.gov/LegislationDetail.aspx?ID=1739320&GUID=0D5918DB-F678-48A3-8EE5-D6165B32BF62&Options=ID|Text|&Search="
+    }
+  ],
+  "source": {
+    "file": "0-0-0-9.xml",
+    "record_id": "0-0-0-6230",
+    "sequence": 231,
+    "version": "541"
+  }
+}

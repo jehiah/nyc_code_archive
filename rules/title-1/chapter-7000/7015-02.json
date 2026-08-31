@@ -1,0 +1,98 @@
+{
+  "id": "rules/1/7015-02",
+  "code": "rules",
+  "cite": "7015-02",
+  "citation": "1 RCNY § 7015-02",
+  "file": "title-1/chapter-7000/7015-02.json",
+  "heading": "American Society of Heating, Refrigerating and Air-Conditioning Engineers (“ASHRAE”) 15 Amendment Relating to the Installation of Refrigerating Systems Utilizing Refrigerants Classified into Safety Group “A2L\".",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "7000",
+      "heading": "Mechanical Code"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Pursuant to Section 28-103.19 of the New York City Administrative Code, the Department of Buildings adopts the 2022 edition of the American Society of Heating, Refrigerating and Air-Conditioning Engineers (“ASHRAE”) 15 Safety Standard for Refrigeration Systems as it pertains to the installation of refrigerating systems utilizing refrigerants classified into safety group “A2L” in residential applications and amends it to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Delete and replace the definitions in Section 3.1 of air circulation and safety shutoff valve, as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Air circulation: mechanically inducing airflow within spaces connected by air ducts."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Safety shutoff valve: an automatically controlled refrigerant valve for the purpose of limiting the amount of refrigerant released into a space when a refrigerant leak is detected. Valves must be designed to close in an event of an electric power failure."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Revise Section 7.2.3.4 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "7.2.3.4 Connected Spaces via Mechanical Ventilation. Where two or more spaces are connected by a mechanical ventilation system complying with the requirements of section 7.6.4, the volume of all such connected spaces must be included in the effective dispersal volume used to calculate the EDVC."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Revise Section 7.6.2.4 (g) to read as follows:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Generate an output signal in not more than 30 seconds when exposed to a refrigerant concentration at or exceeding 25% of the LFL (+0%, –1%)."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-05-15",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-04-15",
+        "effective": "2026-05-15"
+      }
+    ],
+    "note": "(Added City Record 4/15/2026, eff. 5/15/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-103.19"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144669.xml",
+    "record_id": "0-0-0-155153",
+    "sequence": 8224,
+    "version": "3033"
+  }
+}

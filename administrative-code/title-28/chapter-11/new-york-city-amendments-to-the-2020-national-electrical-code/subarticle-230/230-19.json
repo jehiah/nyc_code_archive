@@ -1,0 +1,74 @@
+{
+  "id": "administrative-code/230",
+  "code": "administrative code",
+  "cite": "230",
+  "citation": "NYC Admin. Code § 230",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-230/230-19.json",
+  "heading": "96",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "230",
+      "heading": "Services"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 230.96 – Add a new Section 230.96 to Part VII to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "230.96 Electrical System Coordination. For systems 1,000 volts and below where the service overcurrent protective device (OCPD) rating or setting is 1200 amperes and above, limited level coordination at 0.1 seconds and above on the time-current curve shall be required between the service OCPD and the next downstream OCPD. For systems exceeding 1,000 volts, full selective coordination shall be required."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Informational Note: See definitions for Coordination, Selective and Coordination, Limited Level."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception No. 1: Coordination shall not be required between 2 OCPDs in series with 1 another when no loads are connected in parallel with the downstream device."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception No. 2: When the second level OCPD is a single main device having the same ampere rating or setting as the service OCPD, coordination shall be required between the third level devices and the 2 upstream devices."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception No. 3: When only 1 OCPD is provided on the transformer secondary, limited level coordination shall be required between the transformer primary and secondary OCPD’s and the third level devices."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-232154",
+    "sequence": 124371,
+    "version": "2186"
+  }
+}

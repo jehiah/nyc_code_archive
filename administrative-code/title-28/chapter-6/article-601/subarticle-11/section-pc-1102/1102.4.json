@@ -1,0 +1,121 @@
+{
+  "id": "administrative-code/1102.4",
+  "code": "administrative code",
+  "cite": "1102.4",
+  "citation": "NYC Admin. Code § 1102.4",
+  "file": "title-28/chapter-6/article-601/subarticle-11/section-pc-1102/1102.4.json",
+  "heading": "Building storm sewer pipe.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "11",
+      "heading": "Storm Drainage"
+    },
+    {
+      "level": "section",
+      "designator": "PC 1102",
+      "heading": "Materials"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Building storm sewer pipe shall conform to one of the standards listed in Table 1102.4 ."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1102.4 Building Storm Sewer Pipe"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Material",
+          "Standard"
+        ],
+        [
+          "Cast-iron pipe",
+          "ASTM A 74; ASTM A 888; CISPI 301"
+        ],
+        [
+          "Chlorinated polyvinyl chloride (CPVC) plastic b",
+          "ASTM F 437; ASTM F 438; ASTM F 439"
+        ],
+        [
+          "Concrete pipe",
+          "ASTM C 14; ASTM C 76; CSA A257.1M; CSA A257.2M"
+        ],
+        [
+          "Copper or copper-alloy tubing (Type K or L)",
+          "ASTM B 75; ASTM B 88; ASTM B 251"
+        ],
+        [
+          "Ductile-iron pipe",
+          "AWWA C151"
+        ],
+        [
+          "Galvanized steel pipe",
+          "ASTM A 53; ASTM A 123"
+        ],
+        [
+          "High density polyethylene pipe (HDPE) a",
+          "ASTM D 3350"
+        ],
+        [
+          "Polyvinyl chloride (PVC) plastic pipe (Type DWV, SDR26, SDR35, SDR41, PS50 or PS100) b",
+          "ASTM D 2665; ASTM D 3034; ASTM F 891; CSA B182.4; CSA B181.2; CSA B182.2"
+        ],
+        [
+          "Stainless steel drainage systems, Type 316L",
+          "ASME A112.3.1"
+        ],
+        [
+          "Vitrified clay pipe",
+          "ASTM C 4; ASTM C 700"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Approved plastic sewer for piping 12 inches and larger in accordance with Section 1101.10, Exception 2."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Limited to residential buildings five stories or less in height."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-163395",
+    "sequence": 84862,
+    "version": "1254"
+  }
+}

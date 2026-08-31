@@ -1,0 +1,64 @@
+{
+  "id": "administrative-code/110",
+  "code": "administrative code",
+  "cite": "110",
+  "citation": "NYC Admin. Code § 110",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-110/110-8.json",
+  "heading": "34",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "110",
+      "heading": "Requirements for Electrical Installations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 110.34(A) – Revise Section 110.34(A) to read as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Working Space. Except as elsewhere required or permitted in this Code, equipment likely to require examination, adjustment, servicing, or maintenance while energized shall have clear working space in the direction of access to live parts of the electrical equipment and shall be not less than specified in Table 110.34(A). Distances shall be measured from the live parts, if such are exposed, or from the enclosure front or opening if such are enclosed."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Working space shall not be required in back of equipment such as switchgear or control assemblies where there are no renewable or adjustable parts (such as fuses or switches) on the back and where all connections are accessible from locations other than the back. Where rear access is required to work on nonelectrical parts on the back of enclosed equipment, a minimum working space of 36 in. (900 mm) horizontally shall be provided."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Informational Note: For Service Rooms or areas with equipment totaling 1,000 kVA or larger, see 230.64 for minimum clearance requirements."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-231947",
+    "sequence": 124164,
+    "version": "2186"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "administrative-code/27-561",
+  "code": "administrative code",
+  "cite": "27-561",
+  "citation": "NYC Admin. Code § 27-561",
+  "file": "title-27/chapter-1/subchapter-9/article-3/27-561.json",
+  "heading": "Roof loads.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "27",
+      "heading": "Construction and Maintenance"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Building Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "9",
+      "heading": "Loads"
+    },
+    {
+      "level": "article",
+      "designator": "3",
+      "heading": "Live Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Roofs and marquees shall be designed for wind, live, and other loads as prescribed in subdivisions (a) through (d) of this section. It may be assumed that maximum wind load occurs with zero live load and that maximum live load occurs with zero wind load. For dwellings an exception is made for awnings, canopies, and patio covers, which may be designed for a live load of twenty psf of horizontal projection."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "Live load. Minimum design live loads shall be as follows:"
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "For roofs with slopes up to and including twenty degrees from the horizontal, thirty psf of horizontal projection."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "For roofs with slopes greater than twenty degrees from the horizontal, thirty psf of horizontal projection, reduced by one psf for each degree of slope in excess of twenty degrees."
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "For valleys, live loadings shall be increased to provide for accumulations of snow. The loading intensity shall be assumed to vary from forty-five psf at the low point to fifteen psf at the ridge."
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "For roofs having curved or pyramidal shapes, the proposed live load shall be established by the architect or engineer, subject to approval by the commissioner."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Wind load. The provisions of section 27-569 of article five of this subchapter shall apply."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Concentrated loads. The provisions of subdivision (b) of section 27-557 of this article shall apply."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "Special loads."
+    },
+    {
+      "level": "clause",
+      "designator": "1",
+      "text": "When used for purposes such as promenades, assembly areas, or roof gardens, design shall be made for live loads corresponding to the particular usage, as indicated in reference standard RS 9-2. Such loads shall be considered as nonconcurrent with the wind load or with the live load specified in subdivision (a) of this section. The design live and wind loads for roofs, as specified elsewhere in this subchapter, shall be deemed to provide for incidental use of the roof of a building by the occupants thereof."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "Where roofs are intended for the ponding of water, the roof shall be designed for the maximum possible depth of water which may be ponded thereon as determined by the relative levels of roof deck and overflow weirs or scuppers. Such load need not be considered as occurring simultaneously with wind or live load."
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "Girders and roof trusses (other than joists) over garage areas regularly utilized for the repair of vehicles and over manufacturing floors or storage floors used for commercial purposes shall be capable of supporting, in addition to the specified live and wind loads, a concentrated live load of two thousand pounds applied at any lower chord panel point for trusses, and at any point of the lower flange for girders."
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "Where roofs are landscaped, the uniform design live load on the landscaped portions shall be thirty psf. The weight of the landscaping materials shall be considered as dead load and shall be computed on the basis of saturation of the earth. The areas adjacent to the landscaped portions shall be considered as assembly areas, unless specific provision is made to prevent such use."
+    },
+    {
+      "level": "clause",
+      "designator": "5",
+      "text": "Where equipment is placed on roofs, the design shall provide for the support of such equipment."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "27-569"
+    },
+    {
+      "code": "administrative code",
+      "cite": "27-557"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-48176.xml",
+    "record_id": "0-0-0-50653",
+    "sequence": 64916,
+    "version": "3"
+  }
+}

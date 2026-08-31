@@ -1,0 +1,79 @@
+{
+  "id": "rules/35/66-21",
+  "code": "rules",
+  "cite": "66-21",
+  "citation": "35 RCNY § 66-21",
+  "file": "title-35/chapter-66/66-21.json",
+  "heading": "Business Requirements – Use of Personal Information and Certain Location-Based Data.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "66",
+      "heading": "Licensing and Rules for Technology System Providers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The Technology System Provider must collect, use, and process Personal Information in accordance with the information security and use of personal information policy it has on file with the TLC pursuant to subdivision (g) of 35 RCNY § 66-05."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "35 RCNY § 66-21",
+          "Penalty: $500 - $1,000 fine and suspension",
+          "Appearance REQUIRED"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-06-16",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-05-17",
+        "effective": "2018-06-16"
+      }
+    ],
+    "note": "(Added City Record 5/17/2018, eff. 6/16/2018)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "66-05"
+    },
+    {
+      "code": "rules",
+      "cite": "66-21"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-106509.xml",
+    "record_id": "0-0-0-106848",
+    "sequence": 85309,
+    "version": "848"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "administrative-code/11-3004",
+  "code": "administrative code",
+  "cite": "11-3004",
+  "citation": "NYC Admin. Code § 11-3004",
+  "file": "title-11/chapter-30/11-3004.json",
+  "heading": "Loan conditions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "11",
+      "heading": "Taxation and Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "30",
+      "heading": "New York City Sustainable Energy Loan Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Every loan shall be repaid over a term not to exceed the weighted average of the useful life of such systems and improvements as determined by the administering agency. The administering agency shall set a fixed rate of interest for the repayment of the principal amount of each loan at the time the loan is made."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For loans made to an owner of real property that is a commercial entity, not-for-profit organization, or entity other than an individual, the administering agency shall have the authority to impose requirements on the maximum amount that may be borrowed through such loan, which may consider factors including but not limited to the property value, projected savings, project cost, and existing indebtedness secured by such property."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "For loans made to an owner of real property who is an individual, the principal amount of each loan made under the program, excluding interest, shall not exceed the lesser of 10 percent of the appraised real property value of the real property benefitted by such loan or the actual cost of installing the renewable energy system and energy efficiency improvements, including the costs of necessary equipment, materials, and labor, the costs of each related energy audit and renewable energy system feasibility study, and the cost of verification of such renewable energy system and energy efficiency improvements."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "No loan shall be made for energy efficiency improvements unless determined to be appropriate through an energy audit, and no such loan shall be made for a renewable energy system unless determined to be feasible through a renewable energy system feasibility study."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "No loan shall be made unless the administering agency, any corporation managing or assisting in the implementation, administration and enforcement of the program pursuant to section 11-3002 and any lender to the program have agreed to the subordination of such lender's rights under the loan, including the subordination of the payment of any lien arising from the loan to the payment of all other liens and encumbrances on such real property arising out of taxes and assessments, sewer rents, sewer surcharges, water rents, other city charges and interest or penalty thereon levied or charged pursuant to law or rule."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "No loan shall be made to an owner of real property that has unpaid civil penalties or taxes or other debt owed to the city that is delinquent."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2019,
+      "number": 96,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-05-19",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2019,
+          "number": 96,
+          "state": false
+        },
+        "date": "2019-05-19",
+        "effective": "2019-05-19"
+      }
+    ],
+    "note": "(L.L. 2019/096, 5/19/2019, eff. 5/19/2019)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-3002"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-111848.xml",
+    "record_id": "0-0-0-111888",
+    "sequence": 19287,
+    "version": "68"
+  }
+}

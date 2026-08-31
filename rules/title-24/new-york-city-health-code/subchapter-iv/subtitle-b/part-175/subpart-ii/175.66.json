@@ -1,0 +1,126 @@
+{
+  "id": "rules/24/175.66",
+  "code": "rules",
+  "cite": "175.66",
+  "citation": "24 RCNY § 175.66",
+  "file": "title-24/new-york-city-health-code/subchapter-iv/subtitle-b/part-175/subpart-ii/175.66.json",
+  "heading": "Therapeutic Radiation Machines; Calibration of Survey Instruments.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "24",
+      "heading": "Department of Health and Mental Hygiene"
+    },
+    {
+      "level": "chapter",
+      "heading": "New York City Health Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "IV",
+      "heading": "Environmental Sanitation"
+    },
+    {
+      "level": "subtitle",
+      "designator": "B",
+      "heading": "Control of Environment"
+    },
+    {
+      "level": "part",
+      "designator": "175",
+      "heading": "Radiation Control*"
+    },
+    {
+      "level": "subpart",
+      "designator": "II",
+      "heading": "Radiation Equipment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The registrant must ensure that the survey instruments used to show compliance with this Article have been calibrated before first use, and annually thereafter, and following repair."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "To satisfy the requirements of subdivision (a) of this section, the registrant must:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "calibrate all required scale readings up to 10 mSv (1,000 mrem) per hour with an appropriate radiation source that is traceable to the National Institute of Standards and Technology (NIST);"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "calibrate at least 2 points on each scale to be calibrated. These points should be at approximately 1/3 and 2/3 of full-scale."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "To satisfy the requirements of subdivision (b) of this section., the registrant must:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "consider a point as calibrated if the indicated dose rate differs from the calculated dose rate by not more than 10 percent; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "consider a point as calibrated if the indicated dose rate differs from the calculated dose rate by not more than 20 percent if a correction factor or graph is conspicuously attached to the instrument."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The registrant must retain a record of each calibration required by subdivision (a) of this section for 3 years. The record must include:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "a description of the calibration procedure; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "a description of the source used and the certified dose rates from the source, and the rates indicated by the instrument being calibrated, the correction factors deduced from the calibration data, the signature of the individual who performed the calibration, and the date of calibration."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The registrant may obtain the services of individuals licensed by the Department, the US Nuclear Regulatory Commission or an Agreement State to perform calibrations of survey instruments. The registrant must maintain records of calibrations that contain information required by subdivision (d) of this section."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2019-05-24",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-04-24",
+        "effective": "2019-05-24"
+      }
+    ],
+    "note": "(Added City Record 4/24/2019, eff. 5/24/2019)"
+  },
+  "source": {
+    "file": "0-0-0-147482.xml",
+    "record_id": "0-0-0-118142",
+    "sequence": 60305,
+    "version": "1949"
+  }
+}

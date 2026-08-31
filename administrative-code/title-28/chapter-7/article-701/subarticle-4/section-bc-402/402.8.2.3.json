@@ -1,0 +1,80 @@
+{
+  "id": "administrative-code/402.8.2.3",
+  "code": "administrative code",
+  "cite": "402.8.2.3",
+  "citation": "NYC Admin. Code § 402.8.2.3",
+  "file": "title-28/chapter-7/article-701/subarticle-4/section-bc-402/402.8.2.3.json",
+  "heading": "Occupant load formula.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "4",
+      "heading": "Special Detailed Requirements Based on Use and Occupancy"
+    },
+    {
+      "level": "section",
+      "designator": "BC 402",
+      "heading": "Covered Mall and Open Mall Buildings"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "To determine the occupant load attributed to the mall, the gross leasable area (square feet), excluding any food court and anchor buildings, shall be divided by the occupant load factor (OLF) value determined by Equation 4-1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "OLF = (0.00007)(GLA) + 25 (Equation 4-1)"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "OLF = The occupant load factor (square feet per person)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "GLA = The gross leasable area (square feet)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Tenant spaces attached to a covered mall building but with a means of egress system that is totally independent of the covered mall building shall not be considered as gross leasable area for determining the required means of egress for the covered mall building."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-166608",
+    "sequence": 88110,
+    "version": "1254"
+  }
+}

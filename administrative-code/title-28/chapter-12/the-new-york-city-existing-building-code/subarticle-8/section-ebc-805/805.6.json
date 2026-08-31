@@ -1,0 +1,178 @@
+{
+  "id": "administrative-code/805.6",
+  "code": "administrative code",
+  "cite": "805.6",
+  "citation": "NYC Admin. Code § 805.6",
+  "file": "title-28/chapter-12/the-new-york-city-existing-building-code/subarticle-8/section-ebc-805/805.6.json",
+  "heading": "Dead-end corridors.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "12",
+      "heading": "The New York City Existing Building Code (effective July 17, 2027)"
+    },
+    {
+      "level": "article",
+      "heading": "The New York City Existing Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "8",
+      "heading": "Alterations – Level 1"
+    },
+    {
+      "level": "section",
+      "designator": "EBC 805",
+      "heading": "Means of Egress"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Dead-end corridors in any work area shall not exceed 20 feet (6096 mm)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exceptions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Existing buildings that are protected throughout by sprinkler and fire alarm systems shall be permitted to comply with the requirements of Chapter 10 of the New York City Building Code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Dead-end corridors in prior code buildings shall be permitted to comply with Table 805.6."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 805.6 Maximum Length of Dead-end Corridor (ft.)"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Occupancy Group",
+          "",
+          "Max. Dead-End Length (ft) a"
+        ],
+        [
+          "Assembly",
+          "A",
+          "30"
+        ],
+        [
+          "Business",
+          "B",
+          "50"
+        ],
+        [
+          "Educational",
+          "E",
+          "30 b"
+        ],
+        [
+          "Factory",
+          "F",
+          "50"
+        ],
+        [
+          "High Hazard",
+          "H",
+          "NP"
+        ],
+        [
+          "Institutional",
+          "I-1, I-2, I-4",
+          "30 c"
+        ],
+        [
+          "I-3",
+          "40"
+        ],
+        [
+          "Mercantile",
+          "M",
+          "50"
+        ],
+        [
+          "Residential",
+          "R-1, R-2",
+          "40"
+        ],
+        [
+          "R-3",
+          "NR"
+        ],
+        [
+          "Storage",
+          "S1",
+          "50"
+        ],
+        [
+          "S2",
+          "NR"
+        ],
+        [
+          "Utility",
+          "U",
+          "NR"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "NP – Not Permitted NR – Not Required"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Notes:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Except in occupancy group I, when a corridor is completely enclosed in construction having a two-hour fire resistance rating, with all corridor doors being self-closing and having a fire protection rating of 1 and one-half hours, the permissible length of dead ends may be increased 100 percent above the length listed in Table 805.6."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "There shall not be more than 1 classroom on each side of a corridor between an exit and the end of the corridor (dead end)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "There shall be no patient bedrooms between an exit and the end of the corridor (dead end)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-236654.xml",
+    "record_id": "0-0-0-242001",
+    "sequence": 127322,
+    "version": "2416"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "rules/53/3-05",
+  "code": "rules",
+  "cite": "3-05",
+  "citation": "53 RCNY § 3-05",
+  "file": "title-53/chapter-3/3-05.json",
+  "heading": "Record Retention.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "53",
+      "heading": "Conflicts of Interest Board"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Organizations Affiliated with Elected Officials"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Records to be Retained. An organization affiliated with an elected official must retain all documents that enable the Board to verify the accuracy of the reporting required pursuant to Administrative Code § 3-902. Organizations must maintain clear and accurate records sufficient to demonstrate compliance with Administrative Code §§ 3-901 to 3-907."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Retention Period. An organization affiliated with an elected official must retain all records and documents required to be kept pursuant to this rule for at least 6 years after filing the report pursuant to Administrative Code § 3-902 to which the records or documents relate."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Custodian of Records. An organization affiliated with an elected official must designate a custodian of the organization's records or documents that substantiate the reporting required pursuant to Administrative Code § 3-902 and must submit, at the time of each reporting pursuant to Administrative Code § 3-902, the name, address, email address, and telephone number of the custodian of the organization's records. If an organization is no longer subject to the annual reporting requirement pursuant to Administrative Code § 3-902, the organization must, for 6 years after the date of its last filing required by Administrative Code § 3-902, notify the Board, in writing, of any change of custodian, or of the custodian's address, email address, or telephone number, no later than 30 days after such change."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-02-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-02-14",
+        "effective": "2018-02-14"
+      }
+    ],
+    "note": "(Added City Record 2/14/2018, eff. 2/14/2018)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "3-902"
+    },
+    {
+      "code": "administrative code",
+      "cite": "3-901"
+    },
+    {
+      "code": "administrative code",
+      "cite": "3-907"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-104640.xml",
+    "record_id": "0-0-0-104643",
+    "sequence": 102951,
+    "version": "768"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "administrative-code/15-155",
+  "code": "administrative code",
+  "cite": "15-155",
+  "citation": "NYC Admin. Code § 15-155",
+  "file": "title-15/chapter-1/15-155.json",
+  "heading": "Publication of 911 call data on the open data portal.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Fire Prevention and Control"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Fire Department"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For purposes of this section, the term “B-HEARD” means the behavioral health emergency assistance response division program of the office of community mental health, or any successor division or program with the same or substantially similar functions."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Dispatch system randomly generated identifier columns. When publishing data to the open data portal regarding a 911 call, the department shall include a column indicating a randomly generated identifier, created for the purposes of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "B-HEARD team response columns. When publishing data to the open data portal regarding a 911 call, the department shall include a column indicating whether B-HEARD was dispatched in response to the call and a separate column indicating whether B-HEARD responded to such call. The department shall coordinate with any relevant agency to obtain such information."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Previously published data. No later than June 1, 2027, the department shall provide the information specified in subdivisions b and c of this section with respect to 911 calls for which data has already been published on the open data portal, to the extent such information is available to the department."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2026,
+      "number": 90,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-05-16",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 90,
+          "state": false
+        },
+        "date": "2026-05-16",
+        "effective": "2026-05-16"
+      }
+    ],
+    "note": "(L.L. 2026/090, 5/16/2026, eff. 5/16/2026)"
+  },
+  "source": {
+    "file": "0-0-0-25608.xml",
+    "record_id": "0-0-0-228773",
+    "sequence": 30601,
+    "version": "2479"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "rules/6/5-302",
+  "code": "rules",
+  "cite": "5-302",
+  "citation": "6 RCNY § 5-302",
+  "file": "title-6/chapter-5/subchapter-t/5-302.json",
+  "heading": "Data Requirements.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "5",
+      "heading": "Unfair Trade Practices"
+    },
+    {
+      "level": "subchapter",
+      "designator": "T",
+      "heading": "Automated Employment Decision Tools"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Historical Data. A bias audit conducted pursuant to 6 RCNY § 5-301 must use historical data of the AEDT. The historical data used to conduct a bias audit may be from one or more employers or employment agencies that use the AEDT. However, an individual employer or employment agency may rely on a bias audit of an AEDT that uses the historical data of other employers or employment agencies only in the following circumstances: if such employer or employment agency provided historical data from its own use of the AEDT to the independent auditor conducting the bias audit or if such employer or employment agency has never used the AEDT."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Test Data. Notwithstanding the requirements of subdivision (a) of this section, an employer or employment agency may rely on a bias audit that uses test data if insufficient historical data is available to conduct a statistically significant bias audit. If a bias audit uses test data, the summary of results of the bias audit must explain why historical data was not used and describe how the test data used was generated and obtained."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Example 1: An employer is planning to use an AEDT for the first time. The employer may rely on a bias audit conducted using the historical data of other employers or employment agencies, or on a bias audit conducted using test data."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Example 2: An employment agency has been using an AEDT for 6 months. The bias audit the employment agency relied on before its first use of the AEDT was conducted 10 months ago using test data. The employment agency will need an updated bias audit if it will continue to use the AEDT once 12 months have passed since the bias audit it first relied on was conducted. The employment agency's data from 6 months of use of the AEDT is not sufficient on its own to conduct a statistically significant bias audit. The employment agency may rely on a bias audit using the historical data of other employers and employment agencies if it provides its 6 months of historical data to the independent auditor for use and consideration. The employment agency may also rely on a bias audit that uses test data."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Example 3: An employer has been using an AEDT for 3 years and will soon need an updated bias audit. The employer has statistically significant data from its 3 years of use of the AEDT. The employer may rely on a bias audit conducted using historical data from multiple employers if it provides its 3 years of historical data to the independent auditor for use and consideration. The employer may also rely on a bias audit conducted using historical data from its own use of the AEDT, without any data from other employers or employment agencies. The employer may not rely on a bias audit conducted using test data."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-05-06",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-04-06",
+        "effective": "2023-05-06"
+      }
+    ],
+    "note": "(Added City Record 4/6/2023, eff. 5/6/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "5-301"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144623.xml",
+    "record_id": "0-0-0-138529",
+    "sequence": 23013,
+    "version": "2427"
+  }
+}

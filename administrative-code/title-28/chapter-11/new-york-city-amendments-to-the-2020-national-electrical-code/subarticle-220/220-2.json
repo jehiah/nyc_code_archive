@@ -1,0 +1,64 @@
+{
+  "id": "administrative-code/220",
+  "code": "administrative code",
+  "cite": "220",
+  "citation": "NYC Admin. Code § 220",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-220/220-2.json",
+  "heading": "14",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "220",
+      "heading": "Branch-Circuit, Feeder, and Service Load Calculations"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 220.14(A) – Revise Section 220.14(A) to read as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "Specific Appliances or Loads. An outlet for a specific appliance or other load not covered in 220.14(B) through (N) shall be calculated based on the ampere rating of the appliance or load served."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Section 220.14(N) – Add a new Section 220.14(N) to read as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "N",
+      "text": "Air Conditioning Circuits. A load of not less than 1500VA shall be calculated for each required branch circuit specified in 210.52(J). It shall be permitted to be included with the appliance load specified in 220.53."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-231988",
+    "sequence": 124205,
+    "version": "2186"
+  }
+}

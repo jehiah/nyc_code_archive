@@ -1,0 +1,55 @@
+{
+  "id": "administrative-code/722.2.3.3.1",
+  "code": "administrative code",
+  "cite": "722.2.3.3.1",
+  "citation": "NYC Admin. Code § 722.2.3.3.1",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.2.3.3.1.json",
+  "heading": "Calculating concrete cover.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The concrete cover for an individual tendon is the minimum thickness of concrete between the surface of the tendon and the fire-exposed surface of the beam, except that for ungrouted ducts, the assumed cover thickness is the minimum thickness of concrete between the surface of the duct and the fire-exposed surface of the beam. For beams in which two or more tendons are used, the cover is assumed to be the average of the minimum cover of the individual tendons. For corner tendons (tendons equal distance from the bottom and side), the minimum cover used in the calculation shall be one-half the actual value. For stemmed members with two or more prestressing tendons located along the vertical centerline of the stem, the average cover shall be the distance from the bottom of the member to the centroid of the tendons. The actual cover for any individual tendon shall be not less than one-half the smaller value shown in Tables 722.2.3(4) and 722.2.3(5), or 1 inch (25.4 mm), whichever is greater."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170427",
+    "sequence": 91987,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "administrative-code/722.2.1.1.4",
+  "code": "administrative code",
+  "cite": "722.2.1.1.4",
+  "citation": "NYC Admin. Code § 722.2.1.1.4",
+  "file": "title-28/chapter-7/article-701/subarticle-7/section-bc-722/722.2.1.1.4.json",
+  "heading": "Ribbed or undulating surfaces.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "7",
+      "heading": "Fire and Smoke Protection Features"
+    },
+    {
+      "level": "section",
+      "designator": "BC 722",
+      "heading": "Calculated Fire Resistance"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The equivalent thickness of panels with ribbed or undulating surfaces shall be determined by one of the following expressions:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For s ³ 4t, the thickness to be used shall be t"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For s £ 2t, the thickness to be used shall be t e"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For 4t > s > 2t, the thickness to be used shall be"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(Equation 7-3)"
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "BCEq7-3",
+      "src": "BCEq7-3"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "s = Spacing of ribs or undulations."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "t = Minimum thickness."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "t e = Equivalent thickness of the panel calculated as the net cross-sectional area of the panel divided by the width, in which the maximum thickness used in the calculation shall not exceed 2t."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-170290",
+    "sequence": 91850,
+    "version": "1254"
+  }
+}

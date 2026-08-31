@@ -1,0 +1,101 @@
+{
+  "id": "rules/28/53-03",
+  "code": "rules",
+  "cite": "53-03",
+  "citation": "28 RCNY § 53-03",
+  "file": "title-28/chapter-53/53-03.json",
+  "heading": "Criteria for the Building Qualification Index.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "53",
+      "heading": "Pilot Program Buildings Certifications of No Harassment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The criteria used to evaluate prospective Pilot Program Buildings for distress shall include:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The number of open and closed hazardous and immediately hazardous violations of the Housing Maintenance Code per adjusted dwelling unit that were issued by the Department within the five-year period prior to October 31, 2021, rated on a range of values from zero to ten. For the purposes of this section, \"adjusted dwelling unit\" refers to the natural logarithm of dwelling units in the building, calculated in order to limit underweighting of serious building-wide violations in very large buildings."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The total amount of paid or unpaid emergency repair charges per adjusted dwelling unit levied against the building within the five-year period prior to October 31, 2021, rated on a range of values from zero to ten."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The ratings in this section are based on the number of standard deviations above the average at the time of evaluation. Buildings above such average score 2.5 points, and an additional 2.5 points for each of up to 3 standard deviations above the average. The following scores will result in placement of a building on the Pilot Program List:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Buildings with no ownership changes within a five-year period prior to October 31, 2021, and a combined score of 15 or more for criteria in subdivisions (1) and (2) of this section;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Buildings with one ownership change within a five-year period prior to October 31, 2021 and a combined score of ten or more for criteria in subdivisions (1) and (2) of this section; and"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Buildings with two or more ownership changes within a five-year period prior to October 31, 2021, and a combined score of five or more for criteria in subdivisions (1) and (2) of this section."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-06-17",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-09-07",
+        "effective": "2018-10-07"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-06-17",
+        "effective": "2022-06-17"
+      }
+    ],
+    "note": "(Added City Record 9/7/2018, eff. 10/7/2018; amended City Record 6/17/2022, eff. 6/17/2022)"
+  },
+  "source": {
+    "file": "0-0-0-109650.xml",
+    "record_id": "0-0-0-109825",
+    "sequence": 68118,
+    "version": "1275"
+  }
+}

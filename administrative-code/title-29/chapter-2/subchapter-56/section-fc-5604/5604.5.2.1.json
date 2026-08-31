@@ -1,0 +1,340 @@
+{
+  "id": "administrative-code/5604.5.2.1",
+  "code": "administrative code",
+  "cite": "5604.5.2.1",
+  "citation": "NYC Admin. Code § 5604.5.2.1",
+  "file": "title-29/chapter-2/subchapter-56/section-fc-5604/5604.5.2.1.json",
+  "heading": "Location.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "29",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "chapter",
+      "designator": "2",
+      "heading": "New York City Fire Code"
+    },
+    {
+      "level": "subchapter",
+      "designator": "56",
+      "heading": "Explosives, Fireworks and Special Effects"
+    },
+    {
+      "level": "section",
+      "designator": "FC 5604",
+      "heading": "Explosives Storage and Handling"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All outdoor magazines, other than Type 3 magazines, shall be located so as to be in accordance with FC Table 5604.5.2(2), 5604.5.2(3) or 5604.5.2(4) as set forth in FC Table 5604.5.2(1)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5604.5.2(1) Application of Separation Distance Table a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "DOTn Division",
+          "American Table of Distances for Storage of Explosives 5604.5.2(2) (DOJ 27 CFR Part 555.218)",
+          "Table of Separation Distances for Low Explosives 5604.5.2(3) (DOJ 27 CFR Part 555.219)",
+          "Table of Distances for Outdoor Magazines or Buildings Containing Explosives Division 1.4 5604.5.2(4)"
+        ],
+        [
+          "1.1",
+          "X",
+          "—",
+          "—"
+        ],
+        [
+          "1.2",
+          "X",
+          "—",
+          "—"
+        ],
+        [
+          "1.3",
+          "—",
+          "X",
+          "—"
+        ],
+        [
+          "1.4G or 1.4S",
+          "—",
+          "—",
+          "X"
+        ],
+        [
+          "1.4B or 1.4S detonators",
+          "—",
+          "—",
+          "X"
+        ],
+        [
+          "1.5",
+          "X",
+          "—",
+          "—"
+        ],
+        [
+          "1.6",
+          "Not Applicable",
+          "Not Applicable",
+          "Not Applicable"
+        ]
+      ]
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Where adjacent magazines contain different classes of explosives the separation between magazines shall be as prescribed by FC Table 5604.5.2(2)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5604.5.2(2) American Table of Distances for Storage of Explosives (As Revised June 1991) a"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Quantity of Explosives b, e",
+          "Distances in Feet"
+        ],
+        [
+          "Inhabited buildings",
+          "Public highways with traffic volume less than 3,000 vehicles per day",
+          "Public highways with traffic volume greater than 3,000 vehicles per day and passenger railways",
+          "Separation of magazines d"
+        ],
+        [
+          "Pounds over",
+          "Pounds not over",
+          "Barricaded",
+          "Unbarricaded",
+          "Barricaded",
+          "Unbarricaded",
+          "Barricaded",
+          "Unbarricaded",
+          "Barricaded",
+          "Unbarricaded"
+        ],
+        [
+          "0 5 10 20 30",
+          "5 10 20 30 40",
+          "70 90 110 125 140",
+          "140 180 220 250 280",
+          "30 35 45 50 55",
+          "60 70 90 100 110",
+          "51 64 81 93 103",
+          "102 128 162 186 206",
+          "6 8 10 11 12",
+          "12 16 20 22 24"
+        ],
+        [
+          "40 50 75 100 125",
+          "50 75 100 125 150",
+          "150 170 190 200 215",
+          "300 340 380 400 430",
+          "60 70 75 80 85",
+          "120 140 150 160 170",
+          "110 127 139 150 159",
+          "220 254 278 300 318",
+          "14 15 16 18 19",
+          "28 30 32 36 38"
+        ],
+        [
+          "150 200 250 300 400",
+          "200 250 300 400 500",
+          "235 255 270 295 320",
+          "470 510 540 590 640",
+          "95 105 110 120 130",
+          "190 210 220 240 260",
+          "175 189 201 221 238",
+          "350 378 402 442 476",
+          "21 23 24 27 29",
+          "42 46 48 54 58"
+        ],
+        [
+          "500 600 700 800 900",
+          "600 700 800 900 1,000",
+          "240 355 375 390 400",
+          "480 710 750 780 800",
+          "135 145 150 155 160",
+          "270 290 300 310 320",
+          "253 266 278 289 300",
+          "506 532 556 578 600",
+          "31 32 33 35 36",
+          "62 64 66 70 72"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 pound = 0.454 kg."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "This table applies to the storage of explosives, except for temporary storage incidental to transportation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Storage of explosives in a quantity exceeding 1,000 pounds in one magazine is prohibited."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Reserved."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Where two or more storage magazines are located on the same property, each magazine shall comply with the minimum distance specified from inhabited buildings, railways and highways, and, in addition, they should be separated from each other by not less than the distances shown for separation of magazines, except that the quantity of explosives in detonator magazines shall govern in regard to the spacing of said detonator magazines from magazines containing other explosives. Where any two or more magazines are separated from each other by less than the specified separation of magazine distances, then two or more such magazines, as a group, shall be considered as one magazine, and the total quantity of explosives stored in such group shall be treated as if stored in a single magazine located on the site of any magazine in the group and shall comply with the minimum distances specified from other magazines, inhabited buildings, railways and highways."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The quantity of explosives refers to pounds of trinitrotoluene (TNT), or for other type explosives, the quantity of TNT with the equivalent explosive energy."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5604.5.2(3) Table of Distances for Outdoor Magazines or Buildings Containing Explosives – Division 1.3 – Mass-Fire Hazard a,b,c"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Quantity of Division 1.3 Explosives",
+          "Distances in Feet"
+        ],
+        [
+          "Pounds over",
+          "Pounds not over",
+          "Inhabited buildings, railways and public highways",
+          "Magazines"
+        ],
+        [
+          "0",
+          "1,000",
+          "75",
+          "50"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 pound = 0.454 kg."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Black powder, when stored in magazines, is defined as low explosive by the Bureau of Alcohol, Tobacco and Firearms (BATF)."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For quantities less than 1,000 pounds, the required distances are those specified for 1,000 pounds. The commissioner may authorize storage of such explosives in quantities less than 1, 000 pounds at lesser distances from protected exposures."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "No more than 50 pounds of explosives may be stored in a building."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "FC Table 5604.5.2(4) Table of Distances for Outdoor Magazines or Buildings Containing Explosives – Division 1.4 c,d"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Quantity of Division 1.4 Explosives",
+          "Distances in Feet"
+        ],
+        [
+          "Pounds Over",
+          "Pounds Not Over",
+          "From Inhabited Building",
+          "From Public Railroad and Highway",
+          "From Aboveground Magazine and Operating Buildings a, b"
+        ],
+        [
+          "50",
+          "1,000",
+          "100",
+          "100",
+          "50"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 foot = 304.8 mm, 1 pound = 0.454 kg."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A separation distance of 100 feet is required for buildings of other than Type I or Type II construction as defined in the Building Code ."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For earth-covered magazines, no specified separation is required."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Earth cover material used for magazines shall be relatively cohesive. Solid or wet clay and similar types of soil are too cohesive and shall not be used. Soil shall be free from unsanitary organic matter, trash, debris and stones heavier than 10 pounds or larger than 6 inches in diameter. Compaction and surface preparation shall be provided, as necessary, to maintain structural integrity and avoid erosion. Where cohesive material cannot be used, as in sandy soil, the earth cover over magazines shall be finished with a suitable material to ensure structural integrity."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The earth fill or earth cover between earth-covered magazines shall be either solid or sloped, in accordance with the requirements of other construction features, but a minimum of 2 feet of earth cover shall be maintained over the top of each magazine. To reduce erosion and facilitate maintenance operations, the cover shall have a slope of 2 horizontal to 1 vertical."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Restricted to articles, including articles packaged for shipment, that are not regulated as an explosive under Bureau of Alcohol, Tobacco and Firearms regulations, or unpacked articles used in process operations that do not propagate a detonation or deflagration between articles."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "No more than 50 pounds of explosives may be stored in a building."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139898.xml",
+    "record_id": "0-0-0-150465",
+    "sequence": 140076,
+    "version": "1184"
+  }
+}

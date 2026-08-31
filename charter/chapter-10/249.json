@@ -1,0 +1,94 @@
+{
+  "id": "charter/249",
+  "code": "charter",
+  "cite": "249",
+  "citation": "New York City Charter § 249",
+  "file": "chapter-10/249.json",
+  "heading": "Submission of the executive budget.",
+  "path": [
+    {
+      "level": "title",
+      "heading": "NEW YORK CITY CHARTER"
+    },
+    {
+      "level": "chapter",
+      "designator": "10",
+      "heading": "Budget Process"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Not later than the first day of May, the mayor shall submit to the council (1) a proposed executive budget for the ensuing fiscal year, and (2) a budget message, both of which, along with any accompanying reports and schedules, shall be printed forthwith. Copies of such proposed executive budget, budget message and any accompanying reports and schedules shall also be provided to the council not later than the first day of May in both a human-readable format or spreadsheet and in a non-proprietary format or spreadsheet that permits automated processing and renders such data capable of being downloaded in bulk or any other format mutually agreed upon between the mayor and the council."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "As soon after the submission of the executive budget as is practicable, the mayor shall submit to the council copies of all proposed local laws and all proposed home rule requests necessary to implement the recommendations made in the executive budget."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Adjustment of expense budget borough allocation. If the executive expense budget submitted by the mayor in accordance with this section includes an expense budget borough allocation which is greater or less than the expense budget borough allocation certified by the mayor to the borough presidents in accordance with subdivision d of section one hundred two, the mayor shall, concomitantly with the submission of the executive expense budget, notify each borough president of the difference between such amounts and of the portion of such difference allocable to each borough pursuant to the provisions of section one hundred two. Within seven days of receiving such notification, each borough president shall submit to the mayor and the council, in such form as the mayor shall prescribe, proposed additional appropriations or proposed reductions in appropriations equaling such portion of such difference."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Adjustments of capital budget borough allocations. If the executive capital budget submitted by the mayor in accordance with this section includes a capital budget borough allocation which is greater or less than the capital budget borough allocation certified by the mayor to the borough presidents in accordance with subdivision c of section two hundred eleven the mayor shall, concomitantly with the submission of such executive capital budget, notify each borough president of the difference between such amounts and of the portion of such difference allocable to each borough pursuant to the provisions of subdivision a of section two hundred eleven. Within seven days of receiving such notification, each borough president shall submit to the mayor and the council, in such form as the mayor shall prescribe, proposed additional appropriations or proposed reductions in appropriations equaling such portion of such difference."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "local law",
+      "year": 2024,
+      "number": 117,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2024-12-03",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2017,
+          "number": 218,
+          "state": false
+        },
+        "date": "2017-12-01",
+        "effective": "2017-12-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2024,
+          "number": 117,
+          "state": false
+        },
+        "date": "2024-12-03",
+        "effective": "2024-12-03"
+      }
+    ],
+    "note": "(Am. L.L. 2017/218, 12/1/2017, eff. 12/1/2017; Am. L.L. 2024/117, 12/3/2024, eff. 12/3/2024)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "102"
+    },
+    {
+      "code": "charter",
+      "cite": "211"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-5715.xml",
+    "record_id": "0-0-0-1201",
+    "sequence": 2178,
+    "version": "3"
+  }
+}

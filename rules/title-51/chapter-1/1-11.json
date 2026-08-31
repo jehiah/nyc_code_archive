@@ -1,0 +1,167 @@
+{
+  "id": "rules/51/1-11",
+  "code": "rules",
+  "cite": "1-11",
+  "citation": "51 RCNY § 1-11",
+  "file": "title-51/chapter-1/1-11.json",
+  "heading": "Extension of a Filing Deadline.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "51",
+      "heading": "City Clerk"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Lobbying"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Lobbyist or Client Extension Request."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A lobbyist or client may request an extension of the filing deadline of any Report. Requests for extensions must be received by the City Clerk prior to the filing deadline of the applicable Report. A request for an extension must be in writing and delivered by first-class mail, hand-delivery, email or fax to the Lobbying Bureau at the City Clerk's Address. Extensions will only be granted for good cause as determined by the City Clerk."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Technical Extension. If, on the date of the filing deadline, a lobbyist or client is unable to file a Report due to a technical failure of e-Lobbyist, the City Clerk may grant an extension only when:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The lobbyist or client contacts the Lobbying Bureau before the filing deadline by telephone or in person to resolve the technical issue that is preventing the filing of a Report by the filing deadline."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If, after the consultation described in paragraph one of this subdivision, the lobbyist or client remains unable to file the Report, the lobbyist or client must submit, by email or fax, proof of the technical failure, no later than the close of business on the date of the filing deadline."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Proof of a technical failure must include:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "A screenshot from e-Lobbyist containing the error message received when the filing was attempted;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "Evidence of electronic communications between the lobbyist or client and the Lobbying Bureau determining that a technical failure occurred and remains unresolved as of the filing deadline; or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Similar evidence of a technical failure that the City Clerk deems appropriate."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Lobbyists or clients who are unable to file a Report due to a technical failure of e-Lobbyist after the close of the Lobbying Bureau's office hours on the filing deadline may be granted a technical extension if they submit a screenshot from e-Lobbyist containing the error message. The screenshot must show that the time of the attempted filing was prior to the filing deadline."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Under no circumstances will the following be considered a technical failure:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "Failure of the lobbyist or the client to change its Principal Officer;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "The Principal Officer's inability to retrieve, change or reset his or her password;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "Any technical failure that is reported after the filing deadline; or (iv) The failure of the lobbyist or client to request an extension pursuant to 51 RCNY § 1-03(c)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "A technical failure that is reported after the filing deadline will be subject to late filing penalties starting from the date of the filing deadline until the date such failure was reported to the City Clerk. If the City Clerk can verify that a technical failure prevented the filing, an extension will be issued and the late filing penalties will be tolled until the technical failure has been resolved."
+    },
+    {
+      "level": "paragraph",
+      "designator": "7",
+      "text": "The City Clerk may verify the technical failure with DoITT. If DoITT concludes that a technical failure did not occur, the City Clerk will not provide a technical extension to the filer who submitted the request."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Automatic Extensions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "If the filing deadline of a Report falls on a Saturday, Sunday or City holiday, the filing deadline will be extended to the following business day."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If there is a system-wide problem with e-Lobbyist the City Clerk will notify all filers of such problem and the filing deadline may be extended to a date established by the City Clerk upon consideration of the nature and length of the system-wide problem."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2015,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-11-05",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2015,
+          "state": false
+        },
+        "date": "2015-10-05",
+        "effective": "2015-11-04"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-10-06",
+        "effective": "2022-11-05"
+      }
+    ],
+    "note": "(Added City Record 10/5/2015, eff. 11/4/2015; amended City Record 10/6/2022, eff. 11/5/2022)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "1-03"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-84774.xml",
+    "record_id": "0-0-0-97174",
+    "sequence": 100466,
+    "version": "66"
+  }
+}

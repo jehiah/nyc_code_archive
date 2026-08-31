@@ -1,0 +1,85 @@
+{
+  "id": "administrative-code/1613.3.4.1.1",
+  "code": "administrative code",
+  "cite": "1613.3.4.1.1",
+  "citation": "NYC Admin. Code § 1613.3.4.1.1",
+  "file": "title-28/chapter-7/article-701/subarticle-16/section-bc-1613/1613.3.4.1.1.json",
+  "heading": "Steps for classifying a site.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "16",
+      "heading": "Structural Design"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1613",
+      "heading": "Earthquake Loads"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The following steps shall be performed during the classification of a site:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Check for the four categories of Site Class F requiring site-specific evaluation. If the site corresponds to any of these categories, classify the site as Site Class F and conduct a site-specific evaluation according to ASCE 7 and the requirements of Section 1815."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Check for the existence of a total thickness of soft clay > 10 feet (3048 mm) where a soft clay layer is defined by: s u < 500 psf (24 kPa), w ³ 40 percent and PI > 20. If these criteria are satisfied, classify the site as Site Class E."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Categorize the site using one of the following three methods with v s , N, or s u and computed in all cases as specified."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3.1. v s for the top 100 feet (30 480 mm) ( v s method)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3.2. N for the top 100 feet (30 480 mm) (N method)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3.3. N ch for cohesionless soil layers (PI < 20) in the top 100 feet (30 480 mm) and average, s u , for cohesive soil layers (PI > 20) in the top 100 feet (30 480 mm) (s u method)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-177872",
+    "sequence": 99531,
+    "version": "1254"
+  }
+}

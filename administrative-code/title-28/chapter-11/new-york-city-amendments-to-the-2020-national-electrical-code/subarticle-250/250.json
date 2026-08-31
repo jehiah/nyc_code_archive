@@ -1,0 +1,54 @@
+{
+  "id": "administrative-code/250",
+  "code": "administrative code",
+  "cite": "250",
+  "citation": "NYC Admin. Code § 250",
+  "file": "title-28/chapter-11/new-york-city-amendments-to-the-2020-national-electrical-code/subarticle-250/250.json",
+  "heading": "35",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "11",
+      "heading": "The New York City Electrical Code"
+    },
+    {
+      "level": "article",
+      "heading": "New York City Amendments to the 2020 National Electrical Code."
+    },
+    {
+      "level": "subarticle",
+      "designator": "250",
+      "heading": "Grounding and Bonding"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Section 250.35(B) – Revise Section 250.35(B) to read as follows:"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "Nonseparately Derived System. If the generator is installed as a nonseparately derived system, and overcurrent protection is not integral with the generator assembly, a supply-side bonding jumper shall be installed between the generator equipment grounding terminal and the equipment grounding terminal, bar, or bus of the disconnecting mean(s). The supply-size bonding jumper shall be sized in accordance with 250.102(C) based on the size of the conductors supplied by the generator. Generators that supply 3 wire loads with no grounded conductor, or 4 wire loads with grounded conductor and supply conductors smaller than what is required in 250.102(C) and 445.13 shall be installed as a separately derived system in accordance with 250.35(A)."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-139887.xml",
+    "record_id": "0-0-0-232162",
+    "sequence": 124379,
+    "version": "2186"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "rules/15/51-01",
+  "code": "rules",
+  "cite": "51-01",
+  "citation": "15 RCNY § 51-01",
+  "file": "title-15/chapter-51/51-01.json",
+  "heading": "Definitions.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "51",
+      "heading": "[Retrofit Technology in Heavy Duty Trade Waste Hauling Vehicles]"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "\"Best Available Retrofit Technology\" or \"BART\" means technology verified by the United States Environmental Protection Agency (\"EPA\") or the California Air Resources Board (\"CARB\") for reducing the emission of pollutants that achieves reductions in particulate matter emissions at the highest classification level for diesel emission control strategies that is applicable to a particular engine and application that has been approved for use by the commissioner or is installed with an EPA certified engine year 2007 or later."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Commissioner\" means the Commissioner of the New York City Department of Environmental Protection or his or her designee."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Heavy duty trade waste hauling vehicle\" means any diesel-fuel powered vehicle with a gross weight of over sixteen thousand pounds that is owned or operated by an entity that is required to be licensed or registered by the New York City Business Integrity Commission pursuant to § 16-505 of the Administrative Code and that is operated in New York City for collection and/or removal of trade waste."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "\"Trade Waste\" shall have the same meaning as set forth in Subdivision f of § 16-501 of the Administrative Code."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2018,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2018-08-09",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2018,
+          "state": false
+        },
+        "date": "2018-07-10",
+        "effective": "2018-08-09"
+      }
+    ],
+    "note": "(Added City Record 7/10/2018, eff. 8/9/2018)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "16-505"
+    },
+    {
+      "code": "administrative code",
+      "cite": "16-501"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-108394.xml",
+    "record_id": "0-0-0-108405",
+    "sequence": 36440,
+    "version": "954"
+  }
+}

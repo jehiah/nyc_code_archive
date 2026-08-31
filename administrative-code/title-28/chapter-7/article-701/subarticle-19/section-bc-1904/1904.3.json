@@ -1,0 +1,103 @@
+{
+  "id": "administrative-code/1904.3",
+  "code": "administrative code",
+  "cite": "1904.3",
+  "citation": "NYC Admin. Code § 1904.3",
+  "file": "title-28/chapter-7/article-701/subarticle-19/section-bc-1904/1904.3.json",
+  "heading": "Concrete properties.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "19",
+      "heading": "Concrete"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1904",
+      "heading": "Durability Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Concrete mixtures shall conform to the most restrictive requirements of ACI 318, Section 19.3.2, based on the exposure classes assigned in Section 1904.2 of this chapter."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: For occupancies and appurtenances thereto in Group R occupancies that are in buildings less than four stories above grade plane, normal-weight aggregate concrete is permitted to comply with the requirements of Table 1904.3 of this chapter in lieu of the requirements of ACI 318, Table 19.3.2.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1904.3 Minimum Specified Compressive Strength ( f ' c )"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Location of Concrete Construction",
+          "Minimum Specified Compressive Strength ( f ' c at 28 days, psi)"
+        ],
+        [
+          "Basement walls, foundation walls, exterior walls and other vertical concrete surfaces, basement slabs, interior slabs on grade except for garage floor slabs, and foundations not exposed to the weather",
+          "3,000 a"
+        ],
+        [
+          "Driveways, curbs, walks, patios, porches, carport slabs, steps and other flatwork exposed to the weather, and garage floor slabs",
+          "3,500 b"
+        ],
+        [
+          "Structural concrete exposed to weather",
+          "4,500"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 pound per square inch = 0.00689 MPa."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Concrete in these locations that can be subjected to freezing and thawing during construction shall be of air-entrained concrete in accordance with Section 1904.2."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Concrete shall be air entrained in accordance with Section 1904.4.1."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-180169",
+    "sequence": 101895,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "id": "administrative-code/503.6.4",
+  "code": "administrative code",
+  "cite": "503.6.4",
+  "citation": "NYC Admin. Code § 503.6.4",
+  "file": "title-28/chapter-9/article-901/subarticle-5/section-fgc-503/503.6.4.json",
+  "heading": "Gas vent terminations.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "New York City Fuel Gas Code"
+    },
+    {
+      "level": "article",
+      "designator": "901",
+      "heading": "Enactment and Update of the New York City Fuel Gas Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "5",
+      "heading": "Chimneys and Vents"
+    },
+    {
+      "level": "section",
+      "designator": "FGC 503",
+      "heading": "Venting of Appliances"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "A gas vent shall terminate in accordance with one of the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Gas vents that are 12 inches (304.8 mm) or less in size and located not less than 8 feet (2438.4 mm) from a vertical wall or similar obstruction shall terminate above the roof in accordance with Figure 503.6.4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Gas vents that are over 12 inches (304.8 mm) in size or are located less than 8 feet (2438.4 mm) from a vertical wall or similar obstruction shall terminate not less than 2 feet (609.6 mm) above the highest point where they pass through the roof and not less than 2 feet (610 mm) above any portion of a building within 10 feet (3048 mm) horizontally."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "As provided for direct-vent systems in Section 503.2.3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "As provided for appliances with integral vents in Section 503.2.4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "As provided for mechanical draft systems in Section 503.3.3."
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "As provided for ventilating hoods and exhaust systems in Section 503.3.4."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "However, such constructions do not include chimneys or other vents, or open structural framing. The vent shall be as high as such construction which is located beyond 10 feet (3048 mm) from the vent and up to and including the distance determined by the following formula:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "D = 2 Ö A",
+          "(Equation 5-2)"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "where:"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "D",
+          "=",
+          "Distance, in feet, measured from the center of the vent outlet to the nearest edge of the construction."
+        ],
+        [
+          "A",
+          "=",
+          "Free area, in square inches, of vent flue space."
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "designator": "",
+      "text": "FGCFig503-6-4",
+      "src": "FGCFig503-6-4"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Roof Slope",
+          "H (min) ft"
+        ],
+        [
+          "Flat to 6/12",
+          "1.0"
+        ],
+        [
+          "Over 6/12 to 7/12",
+          "1.25"
+        ],
+        [
+          "Over 7/12 to 8/12",
+          "1.5"
+        ],
+        [
+          "Over 8/12 to 9/12",
+          "2.0"
+        ],
+        [
+          "Over 9/12 to 10/12",
+          "2.5"
+        ],
+        [
+          "Over 10/12 to 11/12",
+          "3.25"
+        ],
+        [
+          "Over 11/12 to 12/12",
+          "4.0"
+        ],
+        [
+          "Over 12/12 to 14/12",
+          "5.0"
+        ],
+        [
+          "Over 14/12 to 16/12",
+          "6.0"
+        ],
+        [
+          "Over 16/12 to 18/12",
+          "7.0"
+        ],
+        [
+          "Over 18/12 to 20/12",
+          "7.5"
+        ],
+        [
+          "Over 20/12 to 21/12",
+          "8.0"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Figure 503.6.4 Termination locations for Gas Vents with Listed Caps 12 Inches or Less in Size at least 8 Feet from a Vertical Wall"
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-196826.xml",
+    "record_id": "0-0-0-198657",
+    "sequence": 120926,
+    "version": "1254"
+  }
+}

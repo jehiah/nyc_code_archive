@@ -1,0 +1,158 @@
+{
+  "id": "administrative-code/2308.5.1",
+  "code": "administrative code",
+  "cite": "2308.5.1",
+  "citation": "NYC Admin. Code § 2308.5.1",
+  "file": "title-28/chapter-7/article-701/subarticle-23/section-bc-2308/2308.5.1.json",
+  "heading": "Stud size, height and spacing.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "23",
+      "heading": "Wood"
+    },
+    {
+      "level": "section",
+      "designator": "BC 2308",
+      "heading": "Conventional Light-Frame Construction"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The size, height and spacing of studs shall be in accordance with Table 2308.5.1."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Studs shall be continuous from a support at the sole plate to a support at the top plate to resist loads perpendicular to the wall. The support shall be a foundation or floor, ceiling or roof diaphragm or shall be designed in accordance with accepted engineering practice."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Jack studs, trimmer studs and cripple studs at openings in walls that comply with Table 2308.4.1.1(1) or 2308.4.1.1(2)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 2308.5.1 Size, Height and Spacing of Wood Studs c"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Stud Size (inches)",
+          "Bearing Walls",
+          "Nonbearing Walls"
+        ],
+        [
+          "Laterally unsupported stud height a (feet)",
+          "Supporting roof and ceiling only",
+          "Supporting one floor, roof and ceiling",
+          "Supporting two floors, roof and ceiling",
+          "Laterally unsupported stud height a (feet)",
+          "Spacing (inches)"
+        ],
+        [
+          "Spacing (inches)"
+        ],
+        [
+          "2 × 3 b",
+          "—",
+          "—",
+          "—",
+          "—",
+          "10",
+          "16"
+        ],
+        [
+          "2 × 4 10",
+          "10",
+          "24",
+          "16",
+          "—",
+          "14",
+          "24"
+        ],
+        [
+          "3 × 4 10",
+          "10",
+          "24",
+          "24",
+          "16",
+          "14",
+          "24"
+        ],
+        [
+          "2 × 5 10",
+          "10",
+          "24",
+          "24",
+          "—",
+          "16",
+          "24"
+        ],
+        [
+          "2 × 6 10",
+          "19",
+          "24",
+          "24",
+          "16",
+          "20",
+          "24"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Listed heights are distances between points of lateral support placed perpendicular to the plane of the wall. Increases in unsupported height are permitted where justified by an analysis."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Shall not be used in exterior walls."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Utility-grade studs shall not be spaced more than 16 inches on center or support more than a roof and ceiling, or exceed 8 feet in height for exterior walls and load-bearing walls or 10 feet for interior nonload-bearing walls."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-182240",
+    "sequence": 103990,
+    "version": "1254"
+  }
+}

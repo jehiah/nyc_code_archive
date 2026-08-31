@@ -1,0 +1,102 @@
+{
+  "id": "administrative-code/1504.1.1",
+  "code": "administrative code",
+  "cite": "1504.1.1",
+  "citation": "NYC Admin. Code § 1504.1.1",
+  "file": "title-28/chapter-7/article-701/subarticle-15/section-bc-1504/1504.1.1.json",
+  "heading": "Wind resistance of asphalt shingles.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "7",
+      "heading": "New York City Building Code"
+    },
+    {
+      "level": "article",
+      "designator": "701",
+      "heading": "Enactment and Update of the New York City Building Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "15",
+      "heading": "Roof Assemblies and Rooftop Structures"
+    },
+    {
+      "level": "section",
+      "designator": "BC 1504",
+      "heading": "Performance Requirements"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Asphalt shingles shall be tested in accordance with ASTM D 7158. Asphalt shingles shall meet the classification requirements of Table 1504.1.1 of this code for the appropriate maximum wind speed. Asphalt shingle packaging shall bear a label to indicate compliance with ASTM D 7158 and the required classification in Table 1504.1.1 of this code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Exception: Asphalt shingles that are not included in the scope of ASTM D 7158 shall be tested and labeled to indicate compliance with ASTM D 3161 and the required classification in Table 1504.1.1 of this code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 1504.1.1 Classification of Asphalt Shingles"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Maximum Allowable Stress Design Wind Speed, V asd",
+          "Maximum Basic Design Wind Speed, V, from Table 1609.3",
+          "ASTM D 7158 a Classification",
+          "ASTM D 3161 Classification"
+        ],
+        [
+          "88",
+          "110",
+          "D, G or H",
+          "A, D or F"
+        ],
+        [
+          "94",
+          "117",
+          "G or H",
+          "A, D or F"
+        ],
+        [
+          "102",
+          "127",
+          "G or H",
+          "F"
+        ],
+        [
+          "106",
+          "132",
+          "G or H",
+          "F"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-164231.xml",
+    "record_id": "0-0-0-176549",
+    "sequence": 98187,
+    "version": "1254"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": "administrative-code/604.3",
+  "code": "administrative code",
+  "cite": "604.3",
+  "citation": "NYC Admin. Code § 604.3",
+  "file": "title-28/chapter-6/article-601/subarticle-6/section-pc-604/604.3.json",
+  "heading": "Water distribution system design criteria.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "New York City Construction Codes"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "New York City Plumbing Code"
+    },
+    {
+      "level": "article",
+      "designator": "601",
+      "heading": "Enactment and Update of the New York City Plumbing Code"
+    },
+    {
+      "level": "subarticle",
+      "designator": "6",
+      "heading": "Water Supply and Distribution"
+    },
+    {
+      "level": "section",
+      "designator": "PC 604",
+      "heading": "Design of Building Water Distribution System"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The water distribution system shall be designed, and pipe sizes shall be selected such that under conditions of peak demand, the capacities at the fixture supply pipe outlets shall be not less than shown in Table 604.3 . The minimum flow rate and flow pressure provided to fixtures and appliances not listed in Table 604.3 shall be in accordance with the manufacturer's instructions."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Table 604.3 Water Distribution System Design Criteria Required Capacity at Fixture Supply Pipe Outlets"
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Fixture Supply Outlet Serving",
+          "Flow Rate a (gpm)",
+          "Flow Pressure b (psi)"
+        ],
+        [
+          "Bathtub, no shower",
+          "4",
+          "20"
+        ],
+        [
+          "Bathtub with anti-scald protection",
+          "4",
+          "20"
+        ],
+        [
+          "Bidet",
+          "1.5",
+          "20"
+        ],
+        [
+          "Combination fixture",
+          "4",
+          "8"
+        ],
+        [
+          "Dishwasher, residential",
+          "2.75",
+          "8"
+        ],
+        [
+          "Drinking fountain",
+          "0.75",
+          "8"
+        ],
+        [
+          "Laundry tray",
+          "4",
+          "8"
+        ],
+        [
+          "Lavatory, private",
+          "1.5",
+          "8"
+        ],
+        [
+          "Lavatory, private, mixing valve",
+          "1.5",
+          "8"
+        ],
+        [
+          "Lavatory, public",
+          "1.5",
+          "8"
+        ],
+        [
+          "Shower",
+          "2",
+          "8"
+        ],
+        [
+          "Shower, balanced-pressure, thermostatic or combination balanced-pressure/thermostatic mixing valve",
+          "2 b",
+          "20"
+        ],
+        [
+          "Sillcock, hose bibb",
+          "5",
+          "8"
+        ],
+        [
+          "Sink, residential",
+          "2.2",
+          "8"
+        ],
+        [
+          "Sink, service",
+          "3",
+          "8"
+        ],
+        [
+          "Urinal, valve",
+          "18",
+          "20"
+        ],
+        [
+          "Water closet, blow out, flushometer valve",
+          "25",
+          "25"
+        ],
+        [
+          "Water closet, flushometer tank",
+          "3",
+          "20"
+        ],
+        [
+          "Water closet, siphonic, flushometer valve",
+          "25",
+          "25"
+        ],
+        [
+          "Water closet, tank, close coupled",
+          "3",
+          "15"
+        ],
+        [
+          "Water closet, tank, one piece",
+          "3",
+          "20"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "For SI: 1 pound per square inch = 6.895 kPa, 1 gallon per minute = 3.785 L/m."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "For additional requirements for flow rates and quantities, see Section 604.4."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Where the shower mixing valve manufacturer indicates a lower flow rating for the mixing valve, the lower value shall be applied."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-229857.xml",
+    "record_id": "0-0-0-161971",
+    "sequence": 83417,
+    "version": "1254"
+  }
+}

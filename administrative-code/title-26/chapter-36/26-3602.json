@@ -1,0 +1,103 @@
+{
+  "id": "administrative-code/26-3602",
+  "code": "administrative code",
+  "cite": "26-3602",
+  "citation": "NYC Admin. Code § 26-3602",
+  "file": "title-26/chapter-36/26-3602.json",
+  "heading": "Building-level flood information.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "26",
+      "heading": "Housing and Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "36",
+      "heading": "Flooding Adaptation Information Sessions"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For the purposes of this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "10-year rainfall flood risk area. The term “10-year rainfall flood risk area” has the same meaning as set forth in subdivision a of section 24-809."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Department. The term “department” means the department of buildings."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For each property included in the New York city building information system, and any successor portal, the department shall provide on each property profile overview: (i) information indicating whether a building is located within the 10-year rainfall flood risk area; and (ii) a link to the webpage created by the department pursuant to subdivision c of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department shall create a webpage on the website of such department with information about the 10-year rainfall flood risk area including but not limited to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "General flood risks to property associated with stormwater flooding;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "A link to the 10-year rainfall flood risk area map published by the department of environmental protection in accordance with section 24-809; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Construction, retrofit, and design guidance for stormwater flood mitigation strategies applicable to buildings."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2026/012."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2026,
+      "number": 12,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2028-01-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 12,
+          "state": false
+        },
+        "date": "2026-01-03",
+        "effective": "2028-01-01"
+      }
+    ],
+    "note": "(L.L. 2026/012, 1/3/2026, eff. 1/1/2028)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "24-809"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-203188.xml",
+    "record_id": "0-0-0-233821",
+    "sequence": 62243,
+    "version": "2301"
+  }
+}

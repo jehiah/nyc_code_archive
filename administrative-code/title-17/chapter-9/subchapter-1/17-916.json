@@ -1,0 +1,90 @@
+{
+  "id": "administrative-code/17-916",
+  "code": "administrative code",
+  "cite": "17-916",
+  "citation": "NYC Admin. Code § 17-916",
+  "file": "title-17/chapter-9/subchapter-1/17-916.json",
+  "heading": "Report regarding objections to department orders.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "17",
+      "heading": "Health"
+    },
+    {
+      "level": "chapter",
+      "designator": "9",
+      "heading": "Lead"
+    },
+    {
+      "level": "subchapter",
+      "designator": "1",
+      "heading": "Lead Testing Requirements and Standards"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The department shall submit to the mayor and the speaker of the council, and make publicly available on the department’s website, a report on the number of objections to department orders for lead abatement or remediation received by the department pursuant to paragraph 3 of subdivision d of section 173.13 of the health code, or successor provision. Such report shall specify the number of such objections received from a housing development operated by the New York city housing authority. The department shall issue such report twice a year no later than August 30 for the period covering January through June of the same year, and no later than February 28 for the period covering July through December of the prior year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The report required pursuant to subdivision a of this section shall include the number of orders withdrawn in full by the department, disaggregated by the reasons such orders were withdrawn, including, but not limited to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Faulty paint sampling or testing by the department;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Inconclusive or contradicting test results; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Exemptions due to the date a tested dwelling was erected."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2023,
+      "number": 112,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-08-13",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2023,
+          "number": 112,
+          "state": false
+        },
+        "date": "2023-08-13",
+        "effective": "2023-08-13"
+      }
+    ],
+    "note": "(L.L. 2023/112, 8/13/2023, eff. 8/13/2023)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "173.13"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-114154.xml",
+    "record_id": "0-0-0-114123",
+    "sequence": 35717,
+    "version": "1909"
+  }
+}

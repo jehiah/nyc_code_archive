@@ -1,0 +1,77 @@
+{
+  "id": "rules/2/3-06",
+  "code": "rules",
+  "cite": "3-06",
+  "citation": "2 RCNY § 3-06",
+  "file": "title-2/chapter-3/3-06.json",
+  "heading": "Fireproof Windows.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "2",
+      "heading": "Board of Standards and Appeals"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Factory Regulations Pursuant to New York State Labor Law*"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Fireproof windows which meet the requirements of § 376 of the Building Code (as it existed before December 6, 1968), constructed of metal frames and sash equipped with non-corrodible hardware and fittings consisting of counterbalancing arms with rollers on both upper and lower sash operating in vertical grooves and permitting the free adjustment of the sash by a light pull on the lower sash handles may be installed for use, without an automatically closing device arranged to operate under the action of heat, in all exterior openings of factory buildings except those located as described in subdivisions (a), (b), (c) and (d) of this section, provided the window is fitted with an automatic sash-fast which holds the sash locked in the closed position:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Openings within thirty (30) feet in a direct line of another building not in the same vertical plane;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Openings on a court or space less than thirty (30) feet wide;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Openings within fifty (50) feet in a vertical direction above the roof of a building within thirty (30) feet thereof;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Openings along the course of fire-escape or other means of egress."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": {
+      "type": "city record",
+      "year": 2019,
+      "state": false
+    },
+    "repealed": false,
+    "effective": "2019-05-05",
+    "events": [
+      {
+        "action": "renumbered",
+        "law": {
+          "type": "city record",
+          "year": 2019,
+          "state": false
+        },
+        "date": "2019-04-04",
+        "effective": "2019-05-05"
+      }
+    ],
+    "note": "(Renumbered City Record 4/4/2019, eff. 5/5/2019)"
+  },
+  "source": {
+    "file": "0-0-0-6519.xml",
+    "record_id": "0-0-0-115354",
+    "sequence": 9086,
+    "version": "1473"
+  }
+}

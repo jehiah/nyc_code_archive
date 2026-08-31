@@ -1,0 +1,91 @@
+{
+  "id": "rules/15/31-03",
+  "code": "rules",
+  "cite": "31-03",
+  "citation": "15 RCNY § 31-03",
+  "file": "title-15/chapter-31/31-03.json",
+  "heading": "Stormwater Performance Standard for Connections to Combined or Storm Sewer Systems.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "15",
+      "heading": "Department of Environmental Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "31",
+      "heading": "Rule Governing House / Site Connections to the Sewer System"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Stormwater release rates. The following provisions apply to the issuance of permits for sewer availability certifications and connections to combined and storm sewer systems for new buildings and alterations as defined in the Construction/Plumbing Codes and related requirements for any horizontal building enlargement or any proposed increase in impervious surfaces."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The maximum Stormwater Release Rates are set forth in the following table."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Sewer Type",
+          "Maximum Stormwater Release Rate"
+        ],
+        [
+          "Storm Sewer System",
+          "1 cfs per acre or 0.046 cfs, whichever is greater"
+        ],
+        [
+          "Combined Sewer System",
+          "0.1 cfs per acre or 0.046 cfs, whichever is greater"
+        ]
+      ]
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "For applications where the site is part of a lot, the stormwater release rate for the altered area must be no more than the stormwater release rate for the entire site, determined in accordance with subparagraph (1) above, multiplied by the ratio of the altered area to the total site area. No new points of discharge are permitted."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "For sites where stormwater management facilities other than detention systems are proposed, applicants may be entitled to a reduction of the stormwater volume requirement. The NYC Stormwater Manual identifies eligible stormwater management facilities, which must provide a reliable reduction in peak runoff rates for large events, and sets forth methods for determining the amount of volume that may be reduced. Requests for any volume reduction must be shown on the site connection proposal application and reviewed by DEP and must be made in accordance with the NYC Stormwater Manual."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-02-15",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-02-15",
+        "effective": "2022-02-15"
+      }
+    ],
+    "note": "(Amended City Record 2/15/2022, eff. 2/15/2022)"
+  },
+  "source": {
+    "file": "0-0-0-29353.xml",
+    "record_id": "0-0-0-132090",
+    "sequence": 34222,
+    "version": "2195"
+  }
+}

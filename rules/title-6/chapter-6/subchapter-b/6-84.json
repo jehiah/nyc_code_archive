@@ -1,0 +1,114 @@
+{
+  "id": "rules/6/6-84",
+  "code": "rules",
+  "cite": "6-84",
+  "citation": "6 RCNY § 6-84",
+  "file": "title-6/chapter-6/subchapter-b/6-84.json",
+  "heading": "Electric Space Heater Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All citations are to Title 20 of the Administrative Code of the City of New York or Title 6 of the Rules of the City of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified, the penalties set forth for each section of law or rule shall also apply to all subdivisions, paragraphs, subparagraphs, clauses, items, or any other provision contained therein. Each subdivision, paragraph, subparagraph, clause, item, or other provision charged in the Notice of Violation shall constitute a separate violation of the law or rule."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified by law, a second, or third and subsequent violation means a violation by the same respondent, whether by pleading guilty, being found guilty in a decision, or entering into a settlement agreement for violating the same provision of law or rule, within two years of the prior violation(s)."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Each failure to comply with respect to any one stock keeping unit gives rise to a separate violation of subdivision a of § 20-699.11 of the Administrative Code."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Citation",
+          "Violation Description",
+          "First Violation",
+          "First Default",
+          "Second Violation",
+          "Second Default",
+          "Third Violation",
+          "Third Default",
+          "Fourth and Subsequent Violation",
+          "Fourth and Subsequent Default"
+        ],
+        [
+          "Admin. Code § 20-699.11",
+          "Distributing, selling, or offering for sale a non-compliant electric space heater",
+          "$0",
+          "$0",
+          "$750",
+          "$1,000",
+          "$900",
+          "$1,000",
+          "$1,000",
+          "$1,000"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2023,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2023-03-03",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2023,
+          "state": false
+        },
+        "date": "2023-02-01",
+        "effective": "2023-03-03"
+      }
+    ],
+    "note": "(Added City Record 2/1/2023, eff. 3/3/2023)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-699.11"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-136668",
+    "sequence": 23593,
+    "version": "2371"
+  }
+}

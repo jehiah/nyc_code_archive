@@ -1,0 +1,73 @@
+{
+  "id": "rules/19/62-03",
+  "code": "rules",
+  "cite": "62-03",
+  "citation": "19 RCNY § 62-03",
+  "file": "title-19/chapter-62/62-03.json",
+  "heading": "Sale or Transfers of Property.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "19",
+      "heading": "Department of Finance"
+    },
+    {
+      "level": "chapter",
+      "designator": "62",
+      "heading": "Surcharge on Property that Does Not Serve as a Primary Residence"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "For purposes of determining whether a residential condominium dwelling unit or residential cooperative dwelling unit constitutes excluded property, as defined in § 11-3201 of the Administrative Code, the date of sale of a residential condominium dwelling unit, or a transfer of an economic interest in a residential cooperative dwelling unit, is the date of:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "conveyance of a deed for such residential condominium dwelling unit; or"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "transfer of an economic interest in such residential condominium dwelling unit or such residential cooperative dwelling unit."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-07-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-07-14",
+        "effective": "2026-07-14"
+      }
+    ],
+    "note": "(Added City Record 7/14/2026, eff. 7/14/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "11-3201"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-153979.xml",
+    "record_id": "0-0-0-156109",
+    "sequence": 50383,
+    "version": "3073"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "administrative-code/20-1536",
+  "code": "administrative code",
+  "cite": "20-1536",
+  "citation": "NYC Admin. Code § 20-1536",
+  "file": "title-20/chapter-15/subchapter-3/20-1536.json",
+  "heading": "Provision of data.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "20",
+      "heading": "Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "15",
+      "heading": "Contracted Delivery Workers"
+    },
+    {
+      "level": "subchapter",
+      "designator": "3",
+      "heading": "Wrongful Deactivation of App-Based Contracted Delivery Workers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Upon the issuance of a notice of deactivation required pursuant to subdivision e of section 20-1532, a delivery service shall provide a deactivated contracted delivery worker with information and data relevant to such contracted delivery worker’s deactivation. Such information shall include, but need not be limited to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Performance data specific to such contracted delivery worker;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "All customer comments, ratings, and complaints received regarding the contracted delivery worker; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Anonymized and aggregated reports, covering the 12 months prior to such contracted delivery worker’s deactivation, regarding discipline, including deactivation, imposed by such delivery service on any other contracted delivery workers who engaged in the same or similar misconduct or failure to satisfactorily perform job duties forming a basis for the deactivation of the contracted delivery worker subject to such notice."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The information or data required by subdivision a of this section shall be redacted to remove the personally identifiable information of customers, provided that a factfinder may require disclosure of certain personally identifiable information if a contracted delivery worker could not otherwise meaningfully contest the basis for the deactivation."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Upon the issuance of the notice required pursuant to subdivision c of section 20-1533, a delivery service shall provide a deactivated contracted delivery worker with information and data relevant to such contracted delivery worker’s deactivation, including all information required under subdivision a of this section, to the extent that such information is available to such delivery service."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "For at least 6 years after deactivating a contracted delivery worker, a delivery service must continue to provide such contracted delivery worker with access to all information and data concerning such contracted delivery worker that such contracted delivery worker had access to prior to deactivation, including but not limited to such contracted delivery worker’s tax and payment records."
+    }
+  ],
+  "notes": [
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2026/034."
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2026,
+      "number": 34,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2027-01-17",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 34,
+          "state": false
+        },
+        "date": "2026-01-17",
+        "effective": "2027-01-17"
+      }
+    ],
+    "note": "(L.L. 2026/034, 1/17/2026, eff. 1/17/2027)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-1532"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-1533"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-134947.xml",
+    "record_id": "0-0-0-236775",
+    "sequence": 46309,
+    "version": "2311"
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "id": "rules/6/6-17",
+  "code": "rules",
+  "cite": "6-17",
+  "citation": "6 RCNY § 6-17",
+  "file": "title-6/chapter-6/subchapter-b/6-17.json",
+  "heading": "Sightseeing Guides Penalty Schedule.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "6",
+      "heading": "Department of Consumer and Worker Protection"
+    },
+    {
+      "level": "chapter",
+      "designator": "6",
+      "heading": "Administrative Hearings"
+    },
+    {
+      "level": "subchapter",
+      "designator": "B",
+      "heading": "Penalties"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "All citations are to Title 20 of the Administrative Code of the City of New York or Title 6 of the Rules of the City of New York."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified, the penalties set forth for each section of law or rule shall also apply to all subdivisions, paragraphs, subparagraphs, clauses, items, or any other provision contained therein. Each subdivision, paragraph, subparagraph, clause, item, or other provision charged in the Notice of Violation shall constitute a separate violation of the law or rule."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "In certain cases, the Department may ask for license suspension or revocation, as permitted by statute. If a respondent is found in violation of multiple provisions that require a suspension period, the suspension periods shall run concurrently."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Unless otherwise specified by law, a second or third or subsequent violation means a violation by the same respondent, whether by pleading guilty, being found guilty in a decision, or entering into a settlement agreement for violating the same provision of law or rule, within two years of the prior violation(s)."
+    },
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Citation",
+          "Violation Description",
+          "First Violation",
+          "First Default",
+          "Second Violation",
+          "Second Default",
+          "Third and Subsequent Violation",
+          "Third and Subsequent Default"
+        ],
+        [
+          "Admin. Code § 20-243",
+          "Operating as an unlicensed sightseeing guide",
+          "$100 per day",
+          "$100 per day",
+          "$100 per day",
+          "$100 per day",
+          "$100 per day",
+          "$100 per day"
+        ],
+        [
+          "Admin. Code § 20-247",
+          "Failure to comply with sightseeing guide regulations",
+          "$175",
+          "$175",
+          "$300",
+          "$300",
+          "$500",
+          "$500"
+        ],
+        [
+          ""
+        ],
+        [
+          "6 RCNY § 2-71",
+          "Improper documentation on receipts",
+          "$175",
+          "$175",
+          "$300",
+          "$300",
+          "$500",
+          "$500"
+        ],
+        [
+          "6 RCNY § 2-72",
+          "Improperly charged additional fees",
+          "$175",
+          "$175",
+          "$300",
+          "$300",
+          "$500",
+          "$500"
+        ],
+        [
+          "6 RCNY § 2-73",
+          "Improperly offered tie-in services",
+          "$175",
+          "$175",
+          "$300",
+          "$300",
+          "$500",
+          "$500"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2016,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2021,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2021-12-26",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2016,
+          "state": false
+        },
+        "date": "2016-08-22",
+        "effective": "2016-08-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2021,
+          "state": false
+        },
+        "date": "2021-11-26",
+        "effective": "2021-12-26"
+      }
+    ],
+    "note": "(Added City Record 8/22/2016, eff. 8/22/2016; amended City Record 11/26/2021, eff. 12/26/2021)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-243"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-247"
+    },
+    {
+      "code": "rules",
+      "cite": "2-71"
+    },
+    {
+      "code": "rules",
+      "cite": "2-72"
+    },
+    {
+      "code": "rules",
+      "cite": "2-73"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-131279.xml",
+    "record_id": "0-0-0-98073",
+    "sequence": 23150,
+    "version": "149"
+  }
+}

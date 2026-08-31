@@ -1,0 +1,75 @@
+{
+  "id": "rules/35/56-25",
+  "code": "rules",
+  "cite": "56-25",
+  "citation": "35 RCNY § 56-25",
+  "file": "title-35/chapter-56/56-25.json",
+  "heading": "Vehicle Equipment – Electronic Trip Record System.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "35",
+      "heading": "Taxi and Limousine Commission"
+    },
+    {
+      "level": "chapter",
+      "designator": "56",
+      "heading": "Paratransit Drivers"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The \"electronic Trip Record system\" is hardware and software that collects and stores the electronic trip record data required by the Commission. This includes the following:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The Driver's Paratransit Driver's License number"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The Paratransit Vehicle's state license plate number"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The date and time of pick-up of passengers"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The date and time of drop-off of passengers"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The locations of pick-ups and drop-offs"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "Any other entries required by the Commission and local, state or federal law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The specific pick-up and drop-off locations, dates and times must be collected in the vehicle during the trip; the Base Owner is permitted to make other entries."
+    }
+  ],
+  "history": {
+    "added": null,
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "note": ""
+  },
+  "source": {
+    "file": "0-0-0-65747.xml",
+    "record_id": "0-0-0-66152",
+    "sequence": 77839,
+    "version": "3"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "rules/1/3610-03",
+  "code": "rules",
+  "cite": "3610-03",
+  "citation": "1 RCNY § 3610-03",
+  "file": "title-1/chapter-3600/subchapter-k/3610-03.json",
+  "heading": "Emergency Operation and Signaling Devices.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "1",
+      "heading": "Department of Buildings"
+    },
+    {
+      "level": "chapter",
+      "designator": "3600",
+      "heading": "Appendices"
+    },
+    {
+      "level": "subchapter",
+      "designator": "K",
+      "heading": "Modified Industry Standards For Elevators and Conveying Systems"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Pursuant to § 28-103.19 of the New York City Administrative Code, Section 2.27 of American Society of Mechanical Engineers A17.1-2013, as modified by Chapter K1 of Appendix K of the New York City Building Code, is hereby amended to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "SECTION 2.27 EMERGENCY OPERATION AND SIGNALING DEVICES"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.27.3 Firefighters' Emergency Operation: Automatic elevators."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Revise Section 2.27.3.1.6(m) to read as follows:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "m",
+      "text": "No device that measures load shall prevent Phase I Emergency Recall Operation of the elevator."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Revise Section 2.27.3.3.1(l) to read as follows:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "l",
+      "text": "No device that measures load shall prevent Phase II Emergency In-car Operation of the elevator."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Revise Section 2.27.3.3.7 to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.27.3.3.7 The \"FIRE OPERATION\" switch (2.27.3.3), the \"CALL CANCEL\" button (2.27.3.3.1(h)), and the visual signal (2.27.3.1.6(h)), shall be grouped together exposed and accessible, on the cover of the main car operating panel and shall be located more than 1 220 mm (48 in.) and less than 1 830 mm (72 in.) above the floor as measured to the centerline of the \"CALL CANCEL\" button, \"FIRE OPERATION\" switch and visual signal."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Delete Figure 2.27.3.3.7."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2.27.4 Firefighters' Emergency Operation: Nonautomatic elevators."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Revise the last sentence of Section 2.27.4.1 Phase I Emergency Recall Operation to read as follows:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "* * *"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "No device, that measures load, shall prevent Firefighters' Emergency Operations for Non-automatic Elevators"
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2015,
+      "state": false
+    },
+    "amended": {
+      "type": "city record",
+      "year": 2022,
+      "state": false
+    },
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2022-11-07",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2015,
+          "state": false
+        },
+        "date": "2015-07-24",
+        "effective": "2015-08-23"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2022,
+          "state": false
+        },
+        "date": "2022-10-06",
+        "effective": "2022-11-07"
+      }
+    ],
+    "note": "(Added City Record 7/24/2015, eff. 8/23/2015; amended City Record 10/6/2022, eff. 11/7/2022)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "28-103.19"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-144645.xml",
+    "record_id": "0-0-0-5667",
+    "sequence": 7415,
+    "version": "3"
+  }
+}
