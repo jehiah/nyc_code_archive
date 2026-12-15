@@ -41,11 +41,7 @@
           "January 31 of Odd Years"
         ],
         [
-          "Electronic or Home Appliance Service Dealers",
-          "December 31 of Even Years"
-        ],
-        [
-          "Electronic Stores",
+          "Electronics",
           "December 31 of Even Years"
         ],
         [
@@ -91,6 +87,10 @@
         [
           "Secondhand Dealer",
           "July 31 of Odd Years"
+        ],
+        [
+          "Self-Storage Facility",
+          "April 1 of Even Years"
         ],
         [
           "Sightseeing Bus",
@@ -163,7 +163,7 @@
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2026-05-02",
+    "effective": "2026-09-17",
     "events": [
       {
         "action": "amended",
@@ -244,14 +244,34 @@
         },
         "date": "2026-04-02",
         "effective": "2026-05-02"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-18",
+        "effective": "2026-09-17"
       }
     ],
-    "note": "(Amended City Record 9/26/2016, eff. 10/26/2016; amended City Record 2/24/2020, eff. 3/25/2020; amended City Record 12/1/2020, eff. 12/31/2020; amended City Record 2/22/2021, eff. 3/24/2021; amended City Record 3/11/2022, eff. 4/10/2022; amended City Record 10/9/2024, eff. 11/8/2024; amended City Record 5/2/2025, eff. 5/2/2025; amended City Record 4/2/2026, eff. 5/2/2026)"
+    "note": "(Amended City Record 9/26/2016, eff. 10/26/2016; amended City Record 2/24/2020, eff. 3/25/2020; amended City Record 12/1/2020, eff. 12/31/2020; amended City Record 2/22/2021, eff. 3/24/2021; amended City Record 3/11/2022, eff. 4/10/2022; amended City Record 10/9/2024, eff. 11/8/2024; amended City Record 5/2/2025, eff. 5/2/2025; amended City Record 4/2/2026, eff. 5/2/2026; amended City Record 8/6/2026, eff. 9/8/2026; amended City Record 8/18/2026, eff. 9/17/2026)"
   },
   "source": {
     "file": "0-0-0-127529.xml",
     "record_id": "0-0-0-15811",
-    "sequence": 18510,
+    "sequence": 18614,
     "version": "1382"
   }
 }

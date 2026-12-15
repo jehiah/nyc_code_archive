@@ -36,7 +36,7 @@
     {
       "level": "paragraph",
       "designator": "4",
-      "text": "Each awardee shall provide organic waste collection services to all commercial establishments that: (i) are located within the commercial waste zone for which the awardee has been awarded an agreement pursuant to section 16-1002; (ii) are designated covered establishments pursuant to subdivision b of section 16-306.1 that have elected collection by a private carter of organic waste pursuant to subdivision c of such section; and (iii) select such awardee for removal of commercial waste or have been assigned such awardee pursuant to paragraph 4 of subdivision e of section 16-1002."
+      "text": "Each awardee shall provide organic waste collection services to all commercial establishments that: (i) are located within the commercial waste zone for which the awardee has been awarded an agreement pursuant to section 16-1002; (ii) are designated covered establishments pursuant to subdivision b of section 16-306.1 that have elected collection by a private carter of organic waste pursuant to subdivision c of such section; and (iii) select such awardee for removal of commercial waste or have been assigned such awardee pursuant to paragraph 4 of subdivision e of section 16-1002. Each awardee shall provide information regarding the donation of excess edible food to any commercial establishment to which such awardee provides organic waste collection services."
     },
     {
       "level": "paragraph",
@@ -120,7 +120,6 @@
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2026/118, 7/30/2026, eff. 11/27/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2019/199."
   ],
   "history": {
@@ -132,13 +131,13 @@
     },
     "amended": {
       "type": "local law",
-      "year": 2019,
-      "number": 196,
+      "year": 2026,
+      "number": 118,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2019-11-20",
+    "effective": "2026-11-27",
     "events": [
       {
         "action": "added",
@@ -161,16 +160,22 @@
         },
         "date": "2019-11-20",
         "effective": "2019-11-20"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 118,
+          "state": false
+        },
+        "date": "2026-07-30",
+        "effective": "2026-11-27"
       }
     ],
-    "note": "(L.L. 2019/199, 11/20/2019, eff. 11/20/2019; Am. L.L. 2019/196, 11/20/2019, eff. 11/20/2019)"
+    "note": "(L.L. 2019/199, 11/20/2019, eff. 11/20/2019; Am. L.L. 2019/196, 11/20/2019, eff. 11/20/2019; Am. L.L. 2026/118, 7/30/2026, eff. 11/27/2026)"
   },
   "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7861374&GUID=34505287-D0AC-48AF-95F0-055CA00F2BB3&Options=ID|Text|&Search="
-    },
     {
       "code": "administrative code",
       "cite": "16-1002"
@@ -195,7 +200,7 @@
   "source": {
     "file": "0-0-0-113744.xml",
     "record_id": "0-0-0-128600",
-    "sequence": 32573,
+    "sequence": 32847,
     "version": "497"
   }
 }

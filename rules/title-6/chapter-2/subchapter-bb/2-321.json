@@ -31,12 +31,12 @@
     {
       "level": "paragraph",
       "designator": "",
-      "text": "Bill for services. \"Bill for services\" means a writing signed by the storage warehouse operator or his authorized agent stating the total costs for the following:"
+      "text": "Bill for services. \"Bill for services\" means a document signed by the storage warehouse operator or his authorized agent stating the total costs for the following:"
     },
     {
       "level": "paragraph",
       "designator": "1",
-      "text": "the monthly charge for storage of the goods;"
+      "text": "the monthly storage fee for storage of the goods;"
     },
     {
       "level": "paragraph",
@@ -61,7 +61,7 @@
     {
       "level": "paragraph",
       "designator": "",
-      "text": "Written estimate. \"Written estimate\" means a writing signed by the storage warehouse operator or his authorized agent setting forth:"
+      "text": "Written estimate. \"Written estimate\" means a document signed by the storage warehouse operator or his authorized agent setting forth:"
     },
     {
       "level": "paragraph",
@@ -71,12 +71,12 @@
     {
       "level": "paragraph",
       "designator": "2",
-      "text": "a tally of the household goods included in the estimate, which shall not be construed to be an inventory as defined by 6 RCNY § 2-321 \"Inventory\""
+      "text": "a tally of the household goods included in the estimate, which shall not be construed to be an inventory as defined by 6 RCNY § 2-321 \"Inventory\";"
     },
     {
       "level": "paragraph",
       "designator": "3",
-      "text": "the estimated monthly charge for storage of the goods;"
+      "text": "the estimated monthly storage fee for storage of the goods;"
     },
     {
       "level": "paragraph",
@@ -86,7 +86,7 @@
     {
       "level": "paragraph",
       "designator": "5",
-      "text": "if applicable, the minimum monthly charge or the minimum number of months' storage charge;"
+      "text": "if applicable, the minimum monthly storage fee or the minimum number of months' storage charge;"
     },
     {
       "level": "paragraph",
@@ -108,12 +108,12 @@
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2018,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2018-08-25",
+    "effective": "2026-09-17",
     "events": [
       {
         "action": "amended",
@@ -124,9 +124,19 @@
         },
         "date": "2018-07-26",
         "effective": "2018-08-25"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-18",
+        "effective": "2026-09-17"
       }
     ],
-    "note": "(Amended City Record 7/26/2018, eff. 8/25/2018)"
+    "note": "(Amended City Record 7/26/2018, eff. 8/25/2018; amended City Record 8/18/2026, eff. 9/17/2026)"
   },
   "references": [
     {
@@ -137,7 +147,7 @@
   "source": {
     "file": "0-0-0-127530.xml",
     "record_id": "0-0-0-17515",
-    "sequence": 20186,
+    "sequence": 20324,
     "version": "3"
   }
 }

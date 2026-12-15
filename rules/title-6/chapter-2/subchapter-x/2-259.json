@@ -4,7 +4,7 @@
   "cite": "2-259",
   "citation": "6 RCNY § 2-259",
   "file": "title-6/chapter-2/subchapter-x/2-259.json",
-  "heading": "Return of Removed Parts.",
+  "heading": "Return of Removed Parts by Service Dealers.",
   "path": [
     {
       "level": "title",
@@ -19,14 +19,14 @@
     {
       "level": "subchapter",
       "designator": "X",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics"
     }
   ],
   "blocks": [
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "Unless a customer waives the right to have removed parts returned to him or her, pursuant to 6 RCNY § 2-259(c), all such parts shall be returned to him or to her, except such parts as the service dealer requires for return to the manufacturer or distributor under a warranty agreement and except as provided by 6 RCNY § 2-259(b)."
+      "text": "Unless a customer waives the right to have removed parts returned to them, pursuant to 6 RCNY § 2-259(c), all such parts must be returned to such customer, except such parts as the service dealer requires for return to the manufacturer or distributor under a warranty agreement and except as provided by 6 RCNY § 2-259(b)."
     },
     {
       "level": "subdivision",
@@ -46,17 +46,17 @@
     {
       "level": "subparagraph",
       "designator": "ii",
-      "text": "can be rebuilt and the licensee purchases it from the customer for that purpose and so notifies the customer by indicating the credited value in the Written Estimate; and"
+      "text": "can be rebuilt and the service dealer purchases it from the customer for that purpose and so notifies the customer by indicating the credited value in the Written Estimate; and"
     },
     {
       "level": "paragraph",
       "designator": "2",
-      "text": "where the licensee has so informed the customer; or"
+      "text": "where the service dealer has so informed the customer; or"
     },
     {
       "level": "paragraph",
       "designator": "3",
-      "text": "where the licensee has determined that the part is unsafe, he or she shall so inform the customer and give the customer the option of whether or not to accept the returned part."
+      "text": "where the service dealer has determined that the part is unsafe, provided that such service dealer must so inform the customer and give the customer the option of whether or not to accept the returned part."
     },
     {
       "level": "subdivision",
@@ -76,10 +76,27 @@
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Amended City Record 8/6/2026, eff. 9/8/2026)"
   },
   "references": [
     {
@@ -89,8 +106,8 @@
   ],
   "source": {
     "file": "0-0-0-127530.xml",
-    "record_id": "0-0-0-17184",
-    "sequence": 19895,
-    "version": "3"
+    "record_id": "0-0-0-156432",
+    "sequence": 20001,
+    "version": "3086"
   }
 }

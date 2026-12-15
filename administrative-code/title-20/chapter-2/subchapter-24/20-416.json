@@ -4,8 +4,7 @@
   "cite": "20-416",
   "citation": "NYC Admin. Code § 20-416",
   "file": "title-20/chapter-2/subchapter-24/20-416.json",
-  "heading": "Permit required for service dealer manager. [Repealed]",
-  "status": "repealed",
+  "heading": "Transferability.",
   "path": [
     {
       "level": "title",
@@ -20,32 +19,49 @@
     {
       "level": "subchapter",
       "designator": "24",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics Stores and Electronic or Home Appliance Service Dealers"
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "No license issued under this subchapter shall be transferred or assigned to any person or used by any person other than the licensee to whom it was issued."
+    }
+  ],
   "notes": [
-    "Editor's note: this section has been added by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1992/039 and L.L. 2025/183."
   ],
   "history": {
-    "added": null,
+    "added": {
+      "type": "local law",
+      "year": 2025,
+      "number": 183,
+      "state": false
+    },
     "amended": null,
     "redesignated": null,
-    "repealed": true,
-    "note": ""
+    "repealed": false,
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-134044",
-    "sequence": 41934,
-    "version": "967"
+    "sequence": 42317,
+    "version": "2537"
   }
 }

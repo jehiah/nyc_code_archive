@@ -4,7 +4,8 @@
   "cite": "20-485.3",
   "citation": "NYC Admin. Code § 20-485.3",
   "file": "title-20/chapter-2/subchapter-29/20-485.3.json",
-  "heading": "Renewal, suspension and revocation of licenses.",
+  "heading": "Renewal, suspension and revocation of licenses. [Repealed]",
+  "status": "repealed",
   "path": [
     {
       "level": "title",
@@ -19,62 +20,38 @@
     {
       "level": "subchapter",
       "designator": "29",
-      "heading": "Electronics Stores"
+      "heading": "Electronics Stores [Repealed]"
     }
   ],
-  "blocks": [
-    {
-      "level": "section",
-      "designator": "",
-      "text": "In addition to any powers of the commissioner and not in limitation thereof, the commissioner may refuse to renew any license required under this subchapter and may suspend or revoke any such license, after due notice and the opportunity to be heard, upon the occurrence of any one or more of the following conditions:"
-    },
-    {
-      "level": "subdivision",
-      "designator": "a",
-      "text": "The person holding a license to maintain or operate an electronics store or where applicable its officers, principals, directors, employees or stockholders owning more than ten percent of the outstanding stock of the corporation have been found to have violated any provision of this subchapter, or section 20-708 of this title, or any rules promulgated thereunder; or"
-    },
-    {
-      "level": "subdivision",
-      "designator": "b",
-      "text": "The person holding a license to maintain or operate an electronics store or where applicable its officers, principals, directors, employees or stockholders owning more than ten percent of the outstanding stock of the corporation have made a material false statement or concealed a material fact in connection with the filing of any application pursuant to this subchapter or have been found to have committed fraud or misrepresentation upon a customer; or"
-    },
-    {
-      "level": "subdivision",
-      "designator": "c",
-      "text": "The person holding a license to maintain or operate an electronics store or where applicable its officers, principals, directors, employees or stockholders owning more than ten percent of the outstanding stock of the corporation have been found to have engaged in untrue, misleading or deceptive advertising, or deceptive or unconscionable trade practices as described in chapter five of title twenty of this code and any rules promulgated thereunder; or"
-    },
-    {
-      "level": "subdivision",
-      "designator": "d",
-      "text": "The person holding a license to maintain or operate an electronics store or where applicable its officers, principals, directors, employees or stockholders owning more than ten percent of the outstanding stock of the corporation have not paid, within the time permitted by law, any civil penalty or judgment duly imposed pursuant to the provisions of this subchapter or any rule promulgated thereunder."
-    }
-  ],
+  "blocks": [],
   "notes": [
-    "Editor's note: this section has been repealed by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1992/038 and L.L. 2025/183."
   ],
   "history": {
     "added": null,
     "amended": null,
     "redesignated": null,
-    "repealed": false,
-    "note": ""
+    "repealed": true,
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "repealed",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Repealed L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    },
-    {
-      "code": "administrative code",
-      "cite": "20-708"
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-235733",
-    "sequence": 42432,
-    "version": "2276"
+    "sequence": 42794,
+    "version": "2537"
   }
 }

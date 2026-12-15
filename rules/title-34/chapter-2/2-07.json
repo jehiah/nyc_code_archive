@@ -61,7 +61,12 @@
     {
       "level": "paragraph",
       "designator": "8",
-      "text": "Flagpeople. Unless otherwise directed by the Commissioner, permittees whose work results in the closing of a moving traffic lane and requires traffic to be temporarily diverted to a travel lane in the opposite direction, shall, at all times while actively working at the site, post a flagperson or flagpersons or utilize an authorized plan for the maintenance and protection of traffic at the point where traffic is diverted to assist motorists, bicyclists, and pedestrians to proceed around the obstructed lane."
+      "text": "Flagpeople. Unless otherwise directed by the Commissioner, permittees whose work results in the closing of a moving traffic lane and/or bicycle lane and requires traffic to be temporarily diverted to a travel lane in the opposite direction (or, for bicycles, the same direction), must, at all times while actively working at the site, post a flagperson or flagpersons or utilize an authorized plan for the maintenance and protection of traffic at the point where traffic is diverted to assist motorists, bicyclists, and pedestrians to proceed around the obstructed lane."
+    },
+    {
+      "level": "paragraph",
+      "designator": "9",
+      "text": "Underground facility owners shall be responsible for any surface defects caused by their facility underneath the roadway. Responsibility for such surface defects may be established pursuant to Department approved testing mechanisms."
     },
     {
       "level": "subdivision",
@@ -76,7 +81,7 @@
     {
       "level": "paragraph",
       "designator": "2",
-      "text": "The owners of covers or gratings shall replace or repair any cover or grating found to be defective and shall repair any defective street condition found within an area extending twelve inches outward from the perimeter of the cover or grating. Such owner must obtain a permit to maintain a steel plate that is covering such cover or grating or such street condition."
+      "text": "The owners of covers or gratings shall replace or repair any cover or grating found to be defective and shall repair any defective street condition found within an area extending twelve inches outward from the perimeter of the cover, grating, or concrete pad. Such owner must obtain a permit to maintain a steel plate that is covering such cover or grating or such street condition."
     },
     {
       "level": "paragraph",
@@ -3516,12 +3521,12 @@
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2019,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2019-04-05",
+    "effective": "2026-09-24",
     "events": [
       {
         "action": "amended",
@@ -3542,9 +3547,19 @@
         },
         "date": "2019-03-06",
         "effective": "2019-04-05"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-25",
+        "effective": "2026-09-24"
       }
     ],
-    "note": "(Amended City Record 7/8/2016, eff. 8/7/2016; amended City Record 3/6/2019, eff. 4/5/2019)"
+    "note": "(Amended City Record 7/8/2016, eff. 8/7/2016; amended City Record 3/6/2019, eff. 4/5/2019; amended City Record 8/25/2026, eff. 9/24/2026)"
   },
   "references": [
     {
@@ -3559,7 +3574,7 @@
   "source": {
     "file": "0-0-0-61121.xml",
     "record_id": "0-0-0-61632",
-    "sequence": 72335,
+    "sequence": 72778,
     "version": "3"
   }
 }

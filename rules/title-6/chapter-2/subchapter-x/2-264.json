@@ -19,37 +19,44 @@
     {
       "level": "subchapter",
       "designator": "X",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics"
     }
   ],
   "blocks": [
     {
       "level": "section",
       "designator": "",
-      "text": "If any provision of 6 RCNY §§ 2-251 through 2-263 or the application of such provision to any person or circumstances is held invalid, the invalidity shall not affect other provisions or applications of these regulations which can be given effect without the invalid provision or application, and to this end the provisions of these regulations are severable."
+      "text": "If any provision of this subchapter or the application of such provision to any person or circumstances is held invalid, the invalidity shall not affect other provisions or applications of these regulations which can be given effect without the invalid provision or application, and to this end the provisions of these regulations are severable."
     }
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Amended City Record 8/6/2026, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "rules",
-      "cite": "2-251"
-    },
-    {
-      "code": "rules",
-      "cite": "2-263"
-    }
-  ],
   "source": {
     "file": "0-0-0-127530.xml",
-    "record_id": "0-0-0-17241",
-    "sequence": 19921,
-    "version": "3"
+    "record_id": "0-0-0-156444",
+    "sequence": 20031,
+    "version": "3086"
   }
 }

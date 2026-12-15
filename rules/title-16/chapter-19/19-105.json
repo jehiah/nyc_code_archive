@@ -55,7 +55,7 @@
           "16-120.1(d)",
           "Improper disposal of regulated household waste",
           "",
-          "100",
+          "250",
           "250"
         ],
         [
@@ -172,10 +172,14 @@
       "year": 2021,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "effective": "2021-11-14",
+    "effective": "2026-11-08",
     "events": [
       {
         "action": "added",
@@ -186,9 +190,19 @@
         },
         "date": "2021-10-15",
         "effective": "2021-11-14"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-10-09",
+        "effective": "2026-11-08"
       }
     ],
-    "note": "(Added City Record 10/15/2021, eff. 11/14/2021)"
+    "note": "(Added City Record 10/15/2021, eff. 11/14/2021; amended City Record 10/9/2026, eff. 11/8/2026)"
   },
   "references": [
     {
@@ -207,7 +221,7 @@
   "source": {
     "file": "0-0-0-99515.xml",
     "record_id": "0-0-0-130037",
-    "sequence": 39253,
+    "sequence": 39473,
     "version": "2117"
   }
 }

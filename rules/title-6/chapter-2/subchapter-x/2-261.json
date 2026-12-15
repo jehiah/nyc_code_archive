@@ -4,7 +4,7 @@
   "cite": "2-261",
   "citation": "6 RCNY § 2-261",
   "file": "title-6/chapter-2/subchapter-x/2-261.json",
-  "heading": "Warranties and Guarantees Given in Connection with Repairs.",
+  "heading": "Service Dealer Warranties and Guarantees Given in Connection with Repairs.",
   "path": [
     {
       "level": "title",
@@ -19,14 +19,14 @@
     {
       "level": "subchapter",
       "designator": "X",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics"
     }
   ],
   "blocks": [
     {
       "level": "section",
       "designator": "",
-      "text": "A licensee shall warrant or guarantee:"
+      "text": "A service dealer must warrant or guarantee:"
     },
     {
       "level": "subdivision",
@@ -41,15 +41,32 @@
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Amended City Record 8/6/2026, eff. 9/8/2026)"
   },
   "source": {
     "file": "0-0-0-127530.xml",
     "record_id": "0-0-0-136066",
-    "sequence": 19908,
-    "version": "2356"
+    "sequence": 20015,
+    "version": "3086"
   }
 }

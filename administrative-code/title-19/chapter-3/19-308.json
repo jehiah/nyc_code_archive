@@ -61,7 +61,7 @@
     {
       "level": "paragraph",
       "designator": "",
-      "text": "Student. The term \"student\" means any person who is enrolled in grade 9, 10, 11 or 12, or is enrolled without an assigned grade, in a school of the city school district of the city of New York or a charter school that is located within the city of New York."
+      "text": "Student. The term \"student\" means any person who is enrolled in grade 6, 7, 8, 9, 10, 11 or 12, or is enrolled without an assigned grade, in a school of the city school district of the city of New York or a charter school that is located within the city of New York."
     },
     {
       "level": "subdivision",
@@ -95,7 +95,7 @@
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2026/026, 1/17/2026, eff. 9/1/2026 and L.L. 2026/028, 1/17/2026, eff. 1/1/2027."
+    "Editor's note: this section has been amended by L.L. 2026/028, 1/17/2026, eff. 1/1/2027."
   ],
   "history": {
     "added": {
@@ -104,10 +104,15 @@
       "number": 47,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 26,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "effective": "2024-09-01",
+    "effective": "2026-09-01",
     "events": [
       {
         "action": "added",
@@ -117,22 +122,27 @@
           "number": 47,
           "state": false
         },
-        "date": "2023-04-16",
-        "effective": "2024-09-01"
+        "date": "2023-04-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 26,
+          "state": false
+        },
+        "date": "2026-01-17",
+        "effective": "2026-09-01"
       }
     ],
-    "note": "(L.L. 2023/047, 4/16/2023, eff. 9/1/2024)"
+    "note": "(L.L. 2023/047, 4/16/2023, eff. 9/1/202; Am. L.L. 2026/026, 1/17/2026, eff. 9/1/2026)"
   },
   "references": [
     {
       "code": "external",
       "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7028965&GUID=C0AC796E-1C67-40A9-B0E9-261CBFD39D00&Options=ID|Text|&Search="
-    },
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7075827&GUID=DFF44E22-1BD0-4139-8327-ED6403BA63E7&Options=ID|Text|&Search="
+      "url": "https://nyc.legistar.com/LegislationDetail.aspx?ID=8034440&GUID=BFF67CE8-6B39-4403-9074-534F9CA34923&Options=ID|Text|&Search="
     },
     {
       "code": "rules",
@@ -146,7 +156,7 @@
   "source": {
     "file": "0-0-0-137117.xml",
     "record_id": "0-0-0-224857",
-    "sequence": 39061,
+    "sequence": 39425,
     "version": "1870"
   }
 }

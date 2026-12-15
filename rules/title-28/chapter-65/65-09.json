@@ -1,0 +1,67 @@
+{
+  "id": "rules/28/65-09",
+  "code": "rules",
+  "cite": "65-09",
+  "citation": "28 RCNY § 65-09",
+  "file": "title-28/chapter-65/65-09.json",
+  "heading": "Calculation of Household Income.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "65",
+      "heading": "City Housing Assistance Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The department shall calculate household income and adjusted income pursuant to standards and methods established in sections 5.609 and 5.611 of title 24 of the code of federal regulations, or successor regulations."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Households must certify their income, assets and household composition at least annually. The department may require households to certify income, assets and household composition more frequently if the household composition or household income changes."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department shall change the amount of monthly rental assistance based on changes to the household’s income or household composition."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-12-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-11-27",
+        "effective": "2026-12-27"
+      }
+    ],
+    "note": "(Added City Record 11/27/2026, eff. 12/27/2026)"
+  },
+  "source": {
+    "file": "0-0-0-157089.xml",
+    "record_id": "0-0-0-157274",
+    "sequence": 69244,
+    "version": "3126"
+  }
+}

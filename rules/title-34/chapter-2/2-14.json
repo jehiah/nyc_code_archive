@@ -398,7 +398,7 @@
     {
       "level": "paragraph",
       "designator": "4",
-      "text": "The name, address and telephone number of the owner of the container shall be permanently affixed in characters at least three inches high both on the side of the container that faces the sidewalk area and also on the opposite side that faces the street, with such display being in a color contrasting with that of the container and placed approximately midway vertically."
+      "text": "The name, address and telephone number of the owner of the container must be permanently affixed in characters at least three inches high both on the side of the container that faces the sidewalk area and also on the opposite side that faces the street, with such display being in a color contrasting with that of the container and placed approximately midway vertically. This requirement does not apply to CONEX boxes, as defined in paragraph (2) of subdivision (g) of this section."
     },
     {
       "level": "paragraph",
@@ -428,7 +428,17 @@
     {
       "level": "subdivision",
       "designator": "g",
+      "text": "Placement or storage of material and equipment on the street."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
       "text": "Storage boxes. No person shall place on any street a box for the purpose of storing written matter or any other type of material or attach such box to any item of street furniture or to the pavement in any way."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "CONEX boxes. Placement of CONEX boxes on any street is prohibited, unless otherwise authorized by the Commissioner. For purposes of this paragraph CONEX boxes are metal shipping or cargo containers that are used for storage purposes."
     },
     {
       "level": "subdivision",
@@ -570,12 +580,12 @@
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2023,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2023-09-12",
+    "effective": "2026-09-24",
     "events": [
       {
         "action": "amended",
@@ -606,9 +616,19 @@
         },
         "date": "2023-09-12",
         "effective": "2023-09-12"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-25",
+        "effective": "2026-09-24"
       }
     ],
-    "note": "(Amended City Record 7/8/2016, eff. 8/7/2016; amended City Record 7/20/2022, eff. 8/19/2022; amended City Record 9/12/2023, eff. 9/12/2023)"
+    "note": "(Amended City Record 7/8/2016, eff. 8/7/2016; amended City Record 7/20/2022, eff. 8/19/2022; amended City Record 9/12/2023, eff. 9/12/2023; amended City Record 8/25/2026, eff. 9/24/2026)"
   },
   "references": [
     {
@@ -631,7 +651,7 @@
   "source": {
     "file": "0-0-0-61121.xml",
     "record_id": "0-0-0-62794",
-    "sequence": 73497,
+    "sequence": 73941,
     "version": "3"
   }
 }

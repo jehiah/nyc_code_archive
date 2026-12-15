@@ -273,6 +273,21 @@
       "text": "designing, constructing and maintaining a lighting system for streets, highways, parks and public places in the city."
     },
     {
+      "level": "paragraph",
+      "designator": "",
+      "text": "b-1. In implementing a project for the construction, maintenance or repair of a public road, street, highway, parkway, bridge or tunnel as described in subdivision b of this section, the commissioner shall consult with any agency as the commissioner may deem appropriate to ensure due regard for public safety."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Notwithstanding any provision of section 19-101.2 of the administrative code, where the department is required to consult another agency regarding a project described in this subdivision, such other agency shall confer with any other person or unit within such agency as in its discretion is warranted but shall not be required to confer with any other person or unit except the head of such agency, for purposes of such consultation. Failure of the commissioner to consult with any agency shall not affect the validity of any such project."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The commissioner may determine that a project described in this subdivision requires immediate implementation to preserve public safety for purposes of section 19-101.2 of the administrative code where, in the judgment of such commissioner, there is a risk of significant injury that may occur absent immediate implementation based on the incidence rate of crashes involving motor vehicles, pedestrians, cyclists or other persons or any other consideration relating to the need to preserve public safety. The commissioner shall make best efforts to promptly make any notification or presentation described in such section."
+    },
+    {
       "level": "subdivision",
       "designator": "c",
       "text": "Ferries and related facilities. The commissioner shall:"
@@ -333,10 +348,29 @@
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 172,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-12-01",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 172,
+          "state": false
+        },
+        "date": "2026-12-01",
+        "effective": "2026-12-01"
+      }
+    ],
+    "note": "(Am. L.L. 2026/172, 12/1/2026, eff. 12/1/2026)"
   },
   "references": [
     {
@@ -350,12 +384,16 @@
     {
       "code": "administrative code",
       "cite": "19-152"
+    },
+    {
+      "code": "administrative code",
+      "cite": "19-101.2"
     }
   ],
   "source": {
     "file": "0-0-0-4283.xml",
     "record_id": "0-0-0-6796",
-    "sequence": 6508,
+    "sequence": 6577,
     "version": "722"
   }
 }

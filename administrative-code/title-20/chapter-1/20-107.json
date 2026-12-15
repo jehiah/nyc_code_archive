@@ -32,25 +32,43 @@
       "level": "subdivision",
       "designator": "c",
       "text": "Except as specifically provided in chapter two, every application shall include the license fee for the full license term. If the license is not issued, the lesser of fifty dollars or one-half of the amount of the annual license fee shall be retained by the department as a non-returnable filing fee. In the event a license is issued for less than the full license term, the applicable fee shall be decreased proportionately to the nearest half year, except that in no case shall the fee be less than the fee for one-half year. Where a two year license is surrendered for a reason other than suspension or revocation and less than one year of the license term has expired, the licensee may apply for a refund of an amount equal to one year's license fee. Except as otherwise specifically provided for in chapter two, reference to fees, license fees or any other word of similar import shall be deemed to be the license fee for one year. Notwithstanding any inconsistent provision of this section, whenever the commissioner increases or decreases the term of a type of license pursuant to section 20-108 of this chapter, the fee for such license shall be increased or decreased proportionately and the amount of refund due upon surrender of such license before the expiration of the term for a reason other than suspension or revocation shall be prorated to the unexpired term."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "When a license is lost, destroyed, or mutilated, a duplicate license shall be issued free of charge and no fee shall be charged or collected therefor."
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1989/084 and L.L. 2025/183."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 183,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Am. L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
   "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    },
     {
       "code": "administrative code",
       "cite": "20-108"
@@ -59,7 +77,7 @@
   "source": {
     "file": "0-0-0-128171.xml",
     "record_id": "0-0-0-32545",
-    "sequence": 40312,
+    "sequence": 40676,
     "version": "3"
   }
 }

@@ -61,7 +61,7 @@
     {
       "level": "paragraph",
       "designator": "",
-      "text": "Embargo period. The term \"embargo period\" means a period of time designated by the OCMC during which there shall be a temporary suspension of work (except for emergency work) due to a holiday, special event or emergency."
+      "text": "Embargo period. The term “embargo period” means a period of time designated by the OCMC during which there shall be a temporary suspension of work (except for emergency work as provided in 34 RCNY § 2-02(m)) due to the “Holiday embargo” as defined herein, special event, or emergency."
     },
     {
       "level": "paragraph",
@@ -71,7 +71,12 @@
     {
       "level": "paragraph",
       "designator": "",
-      "text": "Emergency work. The term \"emergency work\" means work necessary to correct a situation endangering the public safety or causing or likely to cause the imminent interruption of service required by law, contract or franchise to be continuously maintained, for example, by a government agency, a public utility, a franchisee, etc. Such term shall not include work on new construction, regrades of existing hardware, continuation of an existing permit that has expired or will expire imminently or any other work which is not necessary to correct a condition likely to cause such imminent interruption."
+      "text": "Emergency work. The term “emergency work” means work undertaken in the street that is necessary to rectify a situation endangering the public safety or causing or likely to cause the imminent interruption of service required by law, contract or franchise to be continuously maintained, for example, by a government agency, a public utility, a franchisee, etc. Such term shall not include work on new construction, regrades of existing hardware, continuation of an existing permit that has expired or will expire imminently or any other work which is not necessary to correct a condition likely to cause such imminent interruption."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Holiday embargo. The term “holiday embargo” means a period of time within which work is suspended as designated by OCMC that shall extend annually from mid-November to the beginning of January. Information regarding holiday embargo will be available on the Department’s website."
     },
     {
       "level": "paragraph",
@@ -168,12 +173,12 @@
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2016,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2016-08-07",
+    "effective": "2026-09-24",
     "events": [
       {
         "action": "amended",
@@ -184,14 +189,30 @@
         },
         "date": "2016-07-08",
         "effective": "2016-08-07"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-25",
+        "effective": "2026-09-24"
       }
     ],
-    "note": "(Amended City Record 7/8/2016, eff. 8/7/2016)"
+    "note": "(Amended City Record 7/8/2016, eff. 8/7/2016; amended City Record 8/25/2026, eff. 9/24/2026)"
   },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "2-02"
+    }
+  ],
   "source": {
     "file": "0-0-0-61121.xml",
     "record_id": "0-0-0-61122",
-    "sequence": 71818,
+    "sequence": 72259,
     "version": "3"
   }
 }

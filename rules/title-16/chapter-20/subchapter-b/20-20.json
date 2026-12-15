@@ -71,7 +71,7 @@
     {
       "level": "subdivision",
       "designator": "g",
-      "text": "If a commercial establishment fails to enter into a written agreement with a zone awardee selected for the zone in which such commercial establishment is located or a containerized commercial waste awardee in accordance with the requirements of this section by the final implementation date for such zone, and the Department has determined that the commercial establishment stores its waste in a container that has a capacity of 10 cubic yards or more, the Department may assign a zone awardee or a containerized commercial waste awardee to such commercial establishment for containerized commercial waste collection services. The processes and terms of service set forth in subdivision (e) of 16 RCNY § 20-26 shall apply except that the Department shall determine the required minimum level of service for such commercial establishment."
+      "text": "If a commercial establishment fails to enter into a written agreement with a zone awardee selected for the zone in which such commercial establishment is located or a containerized commercial waste awardee in accordance with the requirements of this section by the final implementation date for such zone, and the Department has determined that the commercial establishment stores its waste in a container that has a capacity of 10 cubic yards or more, the Department may assign a zone awardee or a containerized commercial waste awardee to such commercial establishment for containerized commercial waste collection services. The processes and terms of service set forth in subdivision (e) of 16 RCNY § 20-26 shall apply except that the Department shall determine the required default level of service for such commercial establishment."
     }
   ],
   "notes": [
@@ -85,12 +85,12 @@
     },
     "amended": {
       "type": "city record",
-      "year": 2025,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2025-11-08",
+    "effective": "2026-10-16",
     "events": [
       {
         "action": "added",
@@ -131,9 +131,19 @@
         },
         "date": "2025-10-09",
         "effective": "2025-11-08"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-09-16",
+        "effective": "2026-10-16"
       }
     ],
-    "note": "(Added City Record 11/16/2021, eff. 12/16/2021*; amended City Record 4/19/2024, eff. 5/19/2024; amended City Record 3/28/2025, eff. 4/27/2025; amended City Record 10/9/2025, eff. 11/8/2025)"
+    "note": "(Added City Record 11/16/2021, eff. 12/16/2021*; amended City Record 4/19/2024, eff. 5/19/2024; amended City Record 3/28/2025, eff. 4/27/2025; amended City Record 10/9/2025, eff. 11/8/2025; amended City Record 9/16/2026, eff. 10/16/2026)"
   },
   "references": [
     {
@@ -148,7 +158,7 @@
   "source": {
     "file": "0-0-0-130034.xml",
     "record_id": "0-0-0-130164",
-    "sequence": 39329,
+    "sequence": 39549,
     "version": "2126"
   }
 }

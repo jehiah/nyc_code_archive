@@ -640,11 +640,6 @@
       "text": "half (50%) or more of the moving lanes per direction on any street or limited access roadway, for a duration of more than four minutes or two traffic light cycles of the nearest traffic signal, whichever is less, during all other hours, the permittee shall post at the site of the closing a public notification seven (7) calendar days prior to such closing in a manner directed by OCMC."
     },
     {
-      "level": "paragraph",
-      "designator": "4",
-      "text": "Underground facility owners will be responsible for any surface defects caused by their facility underneath the roadway."
-    },
-    {
       "level": "subdivision",
       "designator": "h",
       "text": "Work site safety. All obstructions on the street shall be protected by barricades, fencing, railing with flags, lights, and/or signs, placed at proper intervals and at prescribed hours pursuant to 34 RCNY § 2-01.1. During twilight hours the flags shall be replaced with amber lights. Permittees shall also comply with any additional work site safety requirements set forth in these rules or in the permit."
@@ -753,18 +748,28 @@
       "level": "subdivision",
       "designator": "n",
       "text": "Voiding and reissuing of permits. Permits may be voided and reissued only within three business days of issuance. See 34 RCNY § 2-03 for the fee for reissuance. Permits reissued after three business days shall be subject to the full permit fee."
+    },
+    {
+      "level": "subdivision",
+      "designator": "o",
+      "text": "Compliance. Applicants, permittees, and persons conducting business with the Department must comply with all applicable sections of these rules, the Standard Specifications, the Standard Detail Drawings, and all other applicable laws or rules. Any person who violates this provision may be liable for a separate and distinct offense each day that such violation is continued."
+    },
+    {
+      "level": "subdivision",
+      "designator": "p",
+      "text": "Prohibited act. It is strictly prohibited to tamper with or falsely alter a permit issued by the Department. If it is determined that false information was knowingly entered on a permit, the Commissioner may revoke or refuse to issue said permit to an applicant and/or permittee pursuant to the provisions of 34 RCNY § 2-02(k) and (l) above."
     }
   ],
   "history": {
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2023,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2023-07-26",
+    "effective": "2026-09-24",
     "events": [
       {
         "action": "amended",
@@ -795,9 +800,19 @@
         },
         "date": "2023-06-26",
         "effective": "2023-07-26"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-25",
+        "effective": "2026-09-24"
       }
     ],
-    "note": "(Amended City Record 7/8/2016, eff. 8/7/2016; amended City Record 7/20/2022, eff. 8/19/2022; amended City Record 6/26/2023, eff. 7/26/2023)"
+    "note": "(Amended City Record 7/8/2016, eff. 8/7/2016; amended City Record 7/20/2022, eff. 8/19/2022; amended City Record 6/26/2023, eff. 7/26/2023; amended City Record 8/25/2026, eff. 9/24/2026)"
   },
   "references": [
     {
@@ -839,12 +854,16 @@
     {
       "code": "rules",
       "cite": "2-07"
+    },
+    {
+      "code": "rules",
+      "cite": "2-02"
     }
   ],
   "source": {
     "file": "0-0-0-61121.xml",
     "record_id": "0-0-0-61155",
-    "sequence": 71851,
+    "sequence": 72293,
     "version": "3"
   }
 }

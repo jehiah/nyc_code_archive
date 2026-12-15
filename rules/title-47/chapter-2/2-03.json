@@ -21,25 +21,42 @@
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "Dressing rooms, toilets and shower rooms containing multiple facilities, and appurtenant rooms and facilities, and turkish baths and saunas, shall be exempt from the provisions of § 8-107, Paragraph 2 of the Administrative Code insofar as the use of such accommodations is restricted to one sex. This exemption shall not apply to swimming pools and other facilities for swimming."
+      "text": "Dressing rooms, toilets and shower rooms containing multiple facilities, and appurtenant rooms and facilities, and Turkish baths and saunas, shall be exempt from the provisions of § 8-107(4)(a) of the Code insofar as the use of such accommodations is restricted to one sex. This exemption shall not apply to swimming pools and other facilities for swimming."
     },
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "Rooming houses or residence hotels in which rental is restricted to one sex shall be exempt from the provisions of § 8-107, Paragraph 2 of the Administrative Code if such accommodation is regularly occupied on a permanent, as opposed to transient, basis by the majority of its guests."
+      "text": "Rooming houses or residence hotels in which rental is restricted to one sex shall be exempt from the provisions of § 8-107(4)(a) of the Code if such accommodation is regularly occupied on a permanent, as opposed to transient, basis by the majority of its guests."
     },
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "Lodging facilities in which the sleeping rooms and/or bathrooms are used in common, such as missions or dormitories designed for occupancy by members of the same sex, shall be exempt from the provisions of § 8-107, Paragraph 2 of the Administrative Code insofar as members of one sex are excluded from such accommodations."
+      "text": "Lodging facilities in which the sleeping rooms and/or bathrooms are used in common, such as missions or dormitories designed for occupancy by members of the same sex, shall be exempt from the provisions of § 8-107(4)(a) of the Code insofar as members of one sex are excluded from such accommodations."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The owner, lessee, proprietor, manager, superintendent or agent of a place or provider of public accommodation may make an application pursuant to § 8-107(4)(b) of the Code for an exemption for a gender-based restriction on access to or services provided by such public accommodation. Such application must be made in writing to the office of the chairperson of the New York City Commission on Human Rights. The application must set forth the specific basis for the exemption sought together with any supporting evidence. The chairperson may grant such exemption if, for example, they determine that the exemption promotes the health, safety or well-being of members of the public, or prevents undue disruption of the quiet enjoyment of a place of public accommodation and is not inconsistent with the goals and policies of the City Human Rights Law. The decision of the Chairperson shall be final."
     }
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "state": false
+        }
+      }
+    ],
+    "note": "(Amended City Record 9/30/25, eff. 10/30/26)"
   },
   "references": [
     {
@@ -50,7 +67,7 @@
   "source": {
     "file": "0-0-0-121424.xml",
     "record_id": "0-0-0-83271",
-    "sequence": 98438,
+    "sequence": 98932,
     "version": "3"
   }
 }

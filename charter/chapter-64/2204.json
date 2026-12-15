@@ -4,8 +4,7 @@
   "cite": "2204",
   "citation": "New York City Charter § 2204",
   "file": "chapter-64/2204.json",
-  "heading": "Consumers council. [Repealed]",
-  "status": "repealed",
+  "heading": "Office of insurance affordability.",
   "path": [
     {
       "level": "title",
@@ -17,35 +16,127 @@
       "heading": "Department of Consumer and Worker Protection"
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For the purposes of this section, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Consumer. The term “consumer” has the same meaning as set forth in subdivision d of section 20-701."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Insurance fraud. The term “insurance fraud” has the same meaning as set forth in section 176.05 of the penal law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Office. The term “office” means the office of insurance affordability."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Establishment of office. There shall be in the department of consumer and worker protection an office of insurance affordability."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Powers and duties. The powers and duties of the office shall apply to any type of consumer insurance except for health insurance and shall include, but not be limited to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Providing, on the office’s website in a simplified and publicly accessible format, information on types of consumer insurance and generalized guidance for consumers on selecting insurance plans;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Providing, on the office’s website in a simplified and publicly accessible format, information about the ways in which a consumer can make an insurance-related complaint to the New York state department of financial services;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Tracking legal actions alleging deceptive, fraudulent, or other unfair practices by insurance companies that harm consumers who purchase or seek to purchase insurance, and actions alleging insurance fraud or other unlawful practices by persons that harm consumers, including by increasing costs to consumers, who purchase or seek to purchase insurance, and publicizing legal developments that may be relevant to consumers purchasing insurance;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Studying and reporting on common issues facing consumers of insurance, in accordance with subdivision d; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Providing recommendations to the mayor, council, comptroller, and relevant state and federal entities regarding legislation and policies to benefit consumers of insurance."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Study and report."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The office shall conduct studies on consumer insurance and as a part of such studies, may hold public hearings, consult with experts, and perform research, as necessary."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "No later than 1 year from the effective date of the local law that added this section, the commissioner shall submit to the mayor and the speaker of the council, and shall post on the department of consumer and worker protection’s website, a report detailing common issues faced by insurance consumers and may include factors that contribute to the cost of insurance. Such report shall include a summary of study findings pursuant to paragraph 1 of this subdivision. The report shall also include recommendations for legislation and policies to benefit consumers of insurance."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Following publication of the report required by paragraph 2 of this subdivision, the commissioner shall develop and publish a plan for the schedule of additional reports produced by the office, if any. Any such additional reports shall conform to the requirements of subdivision c and this subdivision."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Insurance affordability advocate. Within the office there shall be a unit that provides assistance to consumers of insurance. The unit shall be headed by an insurance affordability advocate. Such advocate shall be appointed by the commissioner."
+    }
+  ],
   "notes": [
-    "Editor's note: For related unconsolidated provisions, see Administrative Code Appendix A at L.L. 2020/080."
+    "Editor's note: Former Section 2204, regarding the consumers council, was repealed by L.L. 2020/080, 8/28/2020, eff. 8/28/2020. For related unconsolidated provisions, see Administrative Code Appendix A at L.L. 2020/080."
   ],
   "history": {
-    "added": null,
+    "added": {
+      "type": "local law",
+      "year": 2026,
+      "number": 137,
+      "state": false
+    },
     "amended": null,
     "redesignated": null,
-    "repealed": true,
-    "effective": "2020-08-28",
+    "repealed": false,
+    "effective": "2027-09-12",
     "events": [
       {
-        "action": "repealed",
+        "action": "added",
         "law": {
           "type": "local law",
-          "year": 2020,
-          "number": 80,
+          "year": 2026,
+          "number": 137,
           "state": false
         },
-        "date": "2020-08-28",
-        "effective": "2020-08-28"
+        "date": "2026-09-12",
+        "effective": "2027-09-12"
       }
     ],
-    "note": "(Repealed L.L. 2020/080, 8/28/2020, eff. 8/28/2020)"
+    "note": "(L.L. 2026/137, 9/12/2026, eff. 9/12/2027)"
   },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "20-701"
+    }
+  ],
   "source": {
     "file": "0-0-0-3884.xml",
     "record_id": "0-0-0-5732",
-    "sequence": 5953,
-    "version": "427"
+    "sequence": 6006,
+    "version": "1065"
   }
 }

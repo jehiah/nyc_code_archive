@@ -1,0 +1,102 @@
+{
+  "id": "rules/28/65-08",
+  "code": "rules",
+  "cite": "65-08",
+  "citation": "28 RCNY § 65-08",
+  "file": "title-28/chapter-65/65-08.json",
+  "heading": "Monthly Rental Assistance and Rental Contribution.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "65",
+      "heading": "City Housing Assistance Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The department shall provide monthly rental assistance to an owner on behalf of a household meeting the criteria in paragraphs (2) and (3) of subdivision (b) of 28 RCNY § 65-04 in an amount equal to the lowest of the following, after subtracting the household’s monthly rent contribution as described in subdivision (c) of this section: (i) the actual monthly rent of the leased unit; (ii) the maximum monthly rental allowance; or (iii) a reasonable rent. For households meeting the criteria in paragraph (1) of subdivision (b) of 28 RCNY § 65-04, the monthly rental assistance at the time the initial HAP contract becomes effective must be equal to the lower of the following, after subtracting the household’s monthly rent contribution as described in subdivision (c) of this section: (i) the actual monthly rent of the leased unit; or (ii) the maximum monthly rental allowance. If a household moves to another unit at any time during their participation in the program, the department shall use the method set out in the first sentence of this subdivision."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The maximum monthly rental allowance shall be set by the department in accordance with section 982.503 of title 24 of the code of federal regulations regarding voucher payment standard amounts, or a successor provision, at the payment standards used for the housing choice voucher program administered by the department pursuant to section 1437f of title 42 of the United States code."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The monthly rent contribution for a household receiving assistance pursuant to this chapter shall be the greater of:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "30 percent of the monthly adjusted income of such household; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If such household is receiving payments for public assistance as defined in § 21-134 of Title 21 of the Administrative Code, and a part of those payments, adjusted in accordance with the actual housing costs of the household, is specifically designated to meet the housing costs of the household, the portion of those payments that is so designated. These payments include, but are not limited to, any shelter assistance or housing assistance administered by any federal, state or local agency."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "When a household rents a unit and all utilities are not included in the rent, the household rent contribution shall be:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "If such household is not receiving payments for public assistance as defined in § 21-134 of Title 21 of the Administrative Code, 30 percent of the monthly adjusted income of the household minus the utility allowance. If the utility allowance exceeds 30 percent of such household’s monthly adjusted income, the department shall issue a payment to the household in the amount of the difference to pay for utilities; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "If such household is receiving payments for public assistance as defined in § 21-134 of Title 21 of the Administrative Code and a part of those payments, adjusted in accordance with the actual housing costs of the household, is specifically designated by that agency to meet the housing costs of the household, the portion of those payments that is so designated, plus 30 percent of the monthly adjusted non-public assistance income of such household. If the utility allowance exceeds 30 percent of such household’s monthly adjusted income or such household’s sole income is from cash assistance, the department will issue a payment to the household in the amount of the difference to pay for utilities."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-12-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-11-27",
+        "effective": "2026-12-27"
+      }
+    ],
+    "note": "(Added City Record 11/27/2026, eff. 12/27/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "65-04"
+    },
+    {
+      "code": "administrative code",
+      "cite": "21-134"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-157089.xml",
+    "record_id": "0-0-0-157275",
+    "sequence": 69234,
+    "version": "3126"
+  }
+}

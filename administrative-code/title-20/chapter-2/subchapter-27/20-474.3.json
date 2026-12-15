@@ -24,18 +24,12 @@
   ],
   "blocks": [
     {
-      "level": "subdivision",
-      "designator": "a",
+      "level": "section",
+      "designator": "",
       "text": "In any action or proceeding, failure by a general vendor who is required to be licensed pursuant to the provisions of this subchapter to exhibit upon demand a general vendor's license in accordance with the provisions of this subchapter to any police officer or authorized officer or employee of the department or other city agency shall be presumptive evidence that such general vendor is not duly licensed."
-    },
-    {
-      "level": "subdivision",
-      "designator": "b",
-      "text": "In any action or proceeding, failure by any person who is required to obtain a distributor's license pursuant to the provisions of this subchapter, or failure by the driver of such person, to exhibit upon demand a distributor's license in accordance with the provisions of this subchapter to any police officer or authorized officer or employee of the department or other city agency shall be presumptive evidence that such person is not duly licensed."
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2025/122 and L.L. 2025/183."
   ],
   "history": {
@@ -43,12 +37,12 @@
     "amended": {
       "type": "local law",
       "year": 2025,
-      "number": 122,
+      "number": 183,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2026-03-09",
+    "effective": "2026-09-08",
     "events": [
       {
         "action": "amended",
@@ -60,21 +54,25 @@
         },
         "date": "2025-09-10",
         "effective": "2026-03-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
       }
     ],
-    "note": "(Am. L.L. 2025/122, 9/10/2025, eff. 3/9/2026)"
+    "note": "(Am. L.L. 2025/122, 9/10/2025, eff. 3/9/2026; Am. L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-235717",
-    "sequence": 42359,
+    "sequence": 42740,
     "version": "2276"
   }
 }

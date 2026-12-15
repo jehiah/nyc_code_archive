@@ -61,6 +61,11 @@
     {
       "level": "paragraph",
       "designator": "",
+      "text": "Existing roadway cafe. The term “existing roadway cafe” shall mean a roadway cafe operating on August 15, 2026 that has been granted a revocable consent by the commissioner prior to such date, or a roadway cafe granted such a revocable consent after such date but for which a public hearing pursuant to section 371 of the charter for such roadway cafe to operate other than as a year-round roadway cafe has been held prior to November 29, 2026."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
       "text": "Fee rate. The term \"fee rate\" shall mean the compensation to be paid per square foot to the city during the continuance of the revocable consent in an amount equal to the applicable sector rate, reduced, as determined by the department, to account for factors including, but not limited to, the impact historical weather patterns may have on the operation of a sidewalk cafe or roadway cafe and any area of such roadway cafe occupied by barriers demarcating such cafe from the curb lane or parking lane."
     },
     {
@@ -91,7 +96,7 @@
     {
       "level": "paragraph",
       "designator": "",
-      "text": "Roadway cafe. The term \"roadway cafe\" shall mean an open-air portion of a ground floor restaurant containing readily removable tables, chairs and other removable decorative items, which is located in the curb lane or parking lane of a roadway fronting the restaurant and is designed and operated pursuant to rules of the department."
+      "text": "Roadway cafe. The term “roadway cafe” shall mean a portion of a ground floor restaurant which is located in the curb lane or parking lane of a roadway fronting the restaurant and is designed and operated pursuant to rules of the department."
     },
     {
       "level": "paragraph",
@@ -102,6 +107,11 @@
       "level": "paragraph",
       "designator": "",
       "text": "Sector rate. The term \"sector rate\" shall mean a dollar amount determined by the department for each sector, based on the median annual rent for a square foot of a ground floor commercial premises in such sector, as determined in accordance with information published by the department of finance pursuant to subdivision h of section 11-3101, or other similar data that the department determines accurately reflects such median annual rent in such sector."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Seasonal roadway cafe. The term “seasonal roadway cafe” shall mean a roadway cafe that has been granted a license and revocable consent by the commissioner to operate between April 1 and November 29 only."
     },
     {
       "level": "paragraph",
@@ -122,6 +132,11 @@
       "level": "paragraph",
       "designator": "",
       "text": "Street. The term \"street\" has the same meaning ascribed to such term in subdivision 13 of section 1-112 of this code."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Year-round roadway cafe. The term “year-round roadway cafe” shall mean a roadway cafe that has been granted a license and revocable consent by the commissioner to operate on any day of a year, including any day between November 30 and March 31."
     }
   ],
   "notes": [
@@ -131,13 +146,13 @@
     "added": null,
     "amended": {
       "type": "local law",
-      "year": 2023,
-      "number": 121,
+      "year": 2026,
+      "number": 135,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2023-06-20",
+    "effective": "2026-08-31",
     "events": [
       {
         "action": "amended",
@@ -149,11 +164,26 @@
         },
         "date": "2023-08-16",
         "effective": "2023-06-20"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 135,
+          "state": false
+        },
+        "date": "2026-08-31",
+        "effective": "2026-08-31"
       }
     ],
-    "note": "(Am. L.L. 2023/121, 8/16/2023, retro. eff. 6/20/2023)"
+    "note": "(Am. L.L. 2023/121, 8/16/2023, retro. eff. 6/20/2023; Am. L.L. 2026/135, 8/31/2026, eff. 8/31/2026)"
   },
   "references": [
+    {
+      "code": "charter",
+      "cite": "371"
+    },
     {
       "code": "administrative code",
       "cite": "11-3101"
@@ -166,7 +196,7 @@
   "source": {
     "file": "0-0-0-30397.xml",
     "record_id": "0-0-0-225728",
-    "sequence": 37179,
+    "sequence": 37496,
     "version": "1912"
   }
 }

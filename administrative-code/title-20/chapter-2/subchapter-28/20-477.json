@@ -4,7 +4,7 @@
   "cite": "20-477",
   "citation": "NYC Admin. Code § 20-477",
   "file": "title-20/chapter-2/subchapter-28/20-477.json",
-  "heading": "Duties of warehouse operator.",
+  "heading": "Storage fee disclosure.",
   "path": [
     {
       "level": "title",
@@ -26,36 +26,53 @@
     {
       "level": "section",
       "designator": "",
-      "text": "Every storage warehouse operator shall comply with the provisions of this subchapter and regulations promulgated by the commissioner setting forth requirements for estimates and any other rules and regulations promulgated to implement and enforce this subchapter."
+      "text": "At least 60 days prior to increasing a consumer storage fee, a storage warehouse shall provide the consumer written notice of the new storage fee."
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/162, 11/28/2025, eff. 8/25/2026 and L.L. 2025/171, 11/28/2025, eff. 8/25/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2025/162."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 171,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-08-25",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 162,
+          "state": false
+        },
+        "date": "2025-11-28",
+        "effective": "2026-08-25"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 171,
+          "state": false
+        },
+        "date": "2025-11-28",
+        "effective": "2026-08-25"
+      }
+    ],
+    "note": "(Am. L.L. 2025/162, 11/28/2025, eff. 8/25/2026; Am. L.L. 2025/171, 11/28/2025, eff. 8/25/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=6558133&GUID=60A5FCB6-B638-42C2-A057-FF1EDF1ADC6A&Options=ID%7cText%7c&Search="
-    },
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7411700&GUID=8F84A101-6EF9-4BFF-AE09-16C0C0930CB0&Options=ID%7cText%7c&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
-    "record_id": "0-0-0-34365",
-    "sequence": 42375,
-    "version": "3"
+    "record_id": "0-0-0-246589",
+    "sequence": 42755,
+    "version": "2529"
   }
 }

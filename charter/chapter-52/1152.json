@@ -626,6 +626,51 @@
       "level": "clause",
       "designator": "4",
       "text": "The amendments to the charter amending subdivision 3 of section 82 and section 198, approved by the electors on November 4, 2025, shall take effect immediately upon certification that the electors have approved such amendments to the charter, except that the amendments to subdivision d of section 198 shall take effect on January 1, 2027."
+    },
+    {
+      "level": "subdivision",
+      "designator": "q",
+      "text": "(1) The amendments to the charter amending sections 364, 371, 372 and 375, asapproved by the electors on November 3, 2026, shall take effect on March 1, 2027, provided that such amendments shall not apply to a petition for the grant of a revocable consent that has been submitted to the responsible agency at the time such amendments take effect."
+    },
+    {
+      "level": "clause",
+      "designator": "2",
+      "text": "The amendments to the charter amending section 20-t and section 325, and renumbering section 20-t as section 20-v, as approved by the electors on November 3, 2026, shall take effect immediately upon certification that the electors have approved such amendments to the charter."
+    },
+    {
+      "level": "clause",
+      "designator": "3",
+      "text": "The amendments to the charter amending section 311, as approved by the electors on November 3, 2026, shall take effect on January 1, 2027."
+    },
+    {
+      "level": "clause",
+      "designator": "4",
+      "text": "The amendments to the charter amending section 326, as approved by the electors on November 3, 2026, shall take effect on October 1, 2030."
+    },
+    {
+      "level": "clause",
+      "designator": "5",
+      "text": "The amendments to the charter repealing section 195, amending sections 197-e, 218, 824, and 2903, and adding section 824.1, as approved by the electors on November 3, 2026, shall take effect immediately upon certification that the electors have approved such amendments to the charter."
+    },
+    {
+      "level": "clause",
+      "designator": "6",
+      "text": "The amendments to the charter adding paragraph 4-a to subdivision b of section 384,as approved by the electors on November 3, 2026, shall take effect on December 31, 2030."
+    },
+    {
+      "level": "clause",
+      "designator": "7",
+      "text": "The amendments to the charter amending sections 643 and 1301, and adding section 643.1, as approved by the electors on November 3, 2026, shall take effect on December 31, 2030 or upon the effective date of a code that applies to the construction, alteration and demolition of waterfront structures, whichever is sooner."
+    },
+    {
+      "level": "clause",
+      "designator": "8",
+      "text": "The amendments to the charter amending sections 642, 645, 648, 649 and 666, as approved by the electors on November 3, 2026, shall take effect immediately upon certification that the electors have approved such amendments to the charter."
+    },
+    {
+      "level": "clause",
+      "designator": "9",
+      "text": "The amendment to the charter amending section 1528, as approved by the electors on November 3, 2026, shall take effect immediately upon certification that the electors have approved such amendments to the charter."
     }
   ],
   "notes": [
@@ -635,13 +680,13 @@
     "added": null,
     "amended": {
       "type": "local law",
-      "year": 2025,
-      "number": 177,
+      "year": 2026,
+      "number": 172,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2025-12-02",
+    "effective": "2026-12-01",
     "events": [
       {
         "action": "amended",
@@ -719,9 +764,20 @@
         },
         "date": "2025-12-02",
         "effective": "2025-12-02"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 172,
+          "state": false
+        },
+        "date": "2026-12-01",
+        "effective": "2026-12-01"
       }
     ],
-    "note": "(Am. L.L. 2018/211, 12/3/2018, eff. 12/3/2018; Am. L.L. 2019/001, 1/2/2019, eff. 1/2/2019; Am. L.L. 2019/128, 7/14/2019, eff. 7/14/2019; Am. L.L. 2019/215, 12/11/2019, eff. 12/11/2019; Am. L.L. 2022/121, 12/2/2022, eff. 12/2/2022; Am. L.L. 2024/117, 12/3/2024, eff. 12/3/2024; Am. L.L. 2025/177, 12/2/2025, eff. 12/2/2025)"
+    "note": "(Am. L.L. 2018/211, 12/3/2018, eff. 12/3/2018; Am. L.L. 2019/001, 1/2/2019, eff. 1/2/2019; Am. L.L. 2019/128, 7/14/2019, eff. 7/14/2019; Am. L.L. 2019/215, 12/11/2019, eff. 12/11/2019; Am. L.L. 2022/121, 12/2/2022, eff. 12/2/2022; Am. L.L. 2024/117, 12/3/2024, eff. 12/3/2024; Am. L.L. 2025/177, 12/2/2025, eff. 12/2/2025; Am. L.L. 2026/172, 12/1/2026, eff. 12/1/2026)"
   },
   "references": [
     {
@@ -1187,12 +1243,84 @@
     {
       "code": "charter",
       "cite": "197-g"
+    },
+    {
+      "code": "charter",
+      "cite": "364"
+    },
+    {
+      "code": "charter",
+      "cite": "371"
+    },
+    {
+      "code": "charter",
+      "cite": "372"
+    },
+    {
+      "code": "charter",
+      "cite": "375"
+    },
+    {
+      "code": "charter",
+      "cite": "20-t"
+    },
+    {
+      "code": "charter",
+      "cite": "325"
+    },
+    {
+      "code": "charter",
+      "cite": "2"
+    },
+    {
+      "code": "charter",
+      "cite": "326"
+    },
+    {
+      "code": "charter",
+      "cite": "824"
+    },
+    {
+      "code": "charter",
+      "cite": "824.1"
+    },
+    {
+      "code": "charter",
+      "cite": "384"
+    },
+    {
+      "code": "charter",
+      "cite": "643"
+    },
+    {
+      "code": "charter",
+      "cite": "1301"
+    },
+    {
+      "code": "charter",
+      "cite": "643.1"
+    },
+    {
+      "code": "charter",
+      "cite": "642"
+    },
+    {
+      "code": "charter",
+      "cite": "645"
+    },
+    {
+      "code": "charter",
+      "cite": "648"
+    },
+    {
+      "code": "charter",
+      "cite": "649"
     }
   ],
   "source": {
     "file": "0-0-0-3316.xml",
     "record_id": "0-0-0-6355",
-    "sequence": 5120,
+    "sequence": 5153,
     "version": "613"
   }
 }

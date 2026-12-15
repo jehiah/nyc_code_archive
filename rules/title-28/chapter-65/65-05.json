@@ -1,0 +1,67 @@
+{
+  "id": "rules/28/65-05",
+  "code": "rules",
+  "cite": "65-05",
+  "citation": "28 RCNY § 65-05",
+  "file": "title-28/chapter-65/65-05.json",
+  "heading": "Issuance of Voucher Certificates.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "65",
+      "heading": "City Housing Assistance Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "Subsequent to a determination by the department that a household is income-eligible and meets the eligibility criteria in 28 RCNY § 65-04, the department shall issue the household a voucher certificate for the appropriate unit size for the household pursuant to the occupancy standards in 28 RCNY § 65-10. Issuance of a voucher certificate by the department shall not constitute an obligation by the department to make assistance payments for the household."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-12-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-11-27",
+        "effective": "2026-12-27"
+      }
+    ],
+    "note": "(Added City Record 11/27/2026, eff. 12/27/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "65-04"
+    },
+    {
+      "code": "rules",
+      "cite": "65-10"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-157089.xml",
+    "record_id": "0-0-0-157278",
+    "sequence": 69220,
+    "version": "3126"
+  }
+}

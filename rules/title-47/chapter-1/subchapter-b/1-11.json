@@ -121,17 +121,22 @@
     {
       "level": "paragraph",
       "designator": "3",
-      "text": "a plain and concise statement of the specific facts constituting the alleged violation of the Code, set forth in consecutively numbered paragraphs. The statement of facts must contain, to the extent known to the complainant, the exact or approximate date or dates of the alleged discriminatory practices and, if the alleged violation of the Code is of a continuing nature, the dates between which that violation is alleged to have occurred; and the addresses or approximate locations of any places where the acts complained of are alleged to have occurred; and"
+      "text": "a plain and concise statement of the specific facts constituting the alleged violation of the Code, set forth in consecutively numbered paragraphs. The statement of facts must contain, to the extent known to the complainant, the exact or approximate date or dates of the alleged discriminatory practices and, if the alleged violation of the Code is of a continuing nature, the dates between which that violation is alleged to have occurred; and the addresses or approximate locations of any places where the acts complained of are alleged to have occurred;"
     },
     {
       "level": "paragraph",
       "designator": "4",
-      "text": "whether complainant has previously filed any other civil or administrative action alleging an unlawful discriminatory practice, act of discriminatory harassment or violence, or act of bias-based profiling with respect to the allegations that are the subject of the complaint. In the event of a prior filing, a statement of the title, docket number, or similar identifying number, and forum before which such other claim was filed, and a statement of the status or disposition of such other action or proceeding should be included."
+      "text": "whether complainant has previously filed any other civil or administrative action alleging an unlawful discriminatory practice, act of discriminatory harassment or violence, or act of bias-based profiling with respect to the allegations that are the subject of the complaint. In the event of a prior filing, a statement of the title, docket number, or similar identifying number, and forum before which such other claim was filed, and a statement of the status or disposition of such other action or proceeding should be included; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "the signatures of the complainant(s)."
     },
     {
       "level": "subdivision",
       "designator": "d",
-      "text": "What constitutes filing of a complaint or answer. A signed, verified complaint or answer is filed when it is mailed to or personally served on the Law Enforcement Bureau."
+      "text": "What constitutes filing of a complaint or answer. A signed, verified complaint or answer is filed when it is mailed to or personally served on the Law Enforcement Bureau. A verified complaint or answer is a complaint or answer that is notarized or that includes a signed affirmation pursuant to CPLR § 2106."
     },
     {
       "level": "subdivision",
@@ -145,7 +150,10 @@
       "year": 2019,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
     "effective": "2019-09-05",
@@ -159,9 +167,16 @@
         },
         "date": "2019-08-06",
         "effective": "2019-09-05"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "state": false
+        }
       }
     ],
-    "note": "(Added City Record 8/6/2019, eff. 9/5/2019)"
+    "note": "(Added City Record 8/6/2019, eff. 9/5/2019; amended City Record 9/30/25, eff. 10/30/26)"
   },
   "references": [
     {
@@ -176,7 +191,7 @@
   "source": {
     "file": "0-0-0-83143.xml",
     "record_id": "0-0-0-121188",
-    "sequence": 98128,
+    "sequence": 98598,
     "version": "1556"
   }
 }

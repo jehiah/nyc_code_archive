@@ -20,7 +20,7 @@
     {
       "level": "subparagraph",
       "designator": "a",
-      "text": "There shall be a main office of the department and in each borough at least one branch office and a borough superintendent. Persons appointed as inspectors to perform functions of the department shall have such qualifications as shall be prescribed by the commissioner of citywide administrative services after consultation with the commissioner; provided however that, for inspections related to work on medical and natural gas piping systems, backflow prevention, electrical work and other work as the department may include through rule, such qualifications shall include:"
+      "text": "There shall be a main office of the department and in each borough at least one branch office. There shall be one borough commissioner for each of the five borough branch offices, provided that the commissioner may appoint one or more additional borough commissioners who may exercise such powers as are delegated by the commissioner throughout the city. Persons appointed as inspectors to perform functions of the department shall have such qualifications as shall be prescribed by the commissioner of citywide administrative services after consultation with the commissioner; provided however that, for inspections related to work on medical and natural gas piping systems, backflow prevention, electrical work and other work as the department may include through rule, such qualifications shall include:"
     },
     {
       "level": "clause",
@@ -145,7 +145,7 @@
     {
       "level": "subparagraph",
       "designator": "c",
-      "text": "The commissioner may, by instrument in writing filed in the department, designate a borough superintendent of the department to possess within a borough any of the powers granted to the commissioner by subdivision (b) of this section and to exercise the same within such borough in the name of the commissioner for such times and under such conditions as he may specify. The borough superintendent shall also perform such other duties as the commissioner may direct."
+      "text": "The commissioner may, by instrument in writing filed in the department, designate borough commissioners of the department to possess within a borough or citywide, as applicable, any of the powers granted to the commissioner by subdivision (b) of this section and to exercise the same within such borough or citywide, as applicable, in the name of the commissioner for such times and under such conditions as such commissioner may specify. The borough commissioners shall also perform such other duties as the commissioner may direct."
     },
     {
       "level": "subparagraph",
@@ -161,6 +161,11 @@
       "level": "clause",
       "designator": "2",
       "text": "a statement by the subdivision applicant assuring compliance of the proposed subdivision with applicable zoning laws."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "e",
+      "text": "City agencies that issue permits and approvals with respect to new construction, including but not limited to the department of buildings, the department of environmental protection, the fire department and the department of transportation, shall cooperate with the commissioner of buildings in the development of a system, subject to appropriations, that will accommodate the submission of applications for and the issuance of permits and approvals for construction projects by all such agencies. Such agencies shall accept such applications through such system. The system shall be established by December 1, 2029 or within such further period of time as the commissioner determines may be feasible."
     }
   ],
   "notes": [
@@ -170,13 +175,13 @@
     "added": null,
     "amended": {
       "type": "local law",
-      "year": 2017,
-      "number": 219,
+      "year": 2026,
+      "number": 172,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2017-12-01",
+    "effective": "2026-12-01",
     "events": [
       {
         "action": "amended",
@@ -188,14 +193,25 @@
         },
         "date": "2017-12-01",
         "effective": "2017-12-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 172,
+          "state": false
+        },
+        "date": "2026-12-01",
+        "effective": "2026-12-01"
       }
     ],
-    "note": "(Am. L.L. 2017/219, 12/1/2017, eff. 12/1/2017)"
+    "note": "(Am. L.L. 2017/219, 12/1/2017, eff. 12/1/2017; Am. L.L. 2026/172, 12/1/2026, eff. 12/1/2026)"
   },
   "source": {
     "file": "0-0-0-2231.xml",
     "record_id": "0-0-0-2247",
-    "sequence": 3446,
+    "sequence": 3462,
     "version": "3"
   }
 }

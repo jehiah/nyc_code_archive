@@ -62,6 +62,11 @@
       "level": "subdivision",
       "designator": "h",
       "text": "\"Participant\" means an individual who is currently enrolled in the Program."
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "“Public Assistance” means Cash Assistance or Supplemental Nutrition Assistance program benefits."
     }
   ],
   "history": {
@@ -72,12 +77,12 @@
     },
     "amended": {
       "type": "city record",
-      "year": 2020,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2020-10-30",
+    "effective": "2026-11-28",
     "events": [
       {
         "action": "added",
@@ -98,14 +103,24 @@
         },
         "date": "2020-09-30",
         "effective": "2020-10-30"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-10-29",
+        "effective": "2026-11-28"
       }
     ],
-    "note": "(Added City Record 12/27/2019, eff. 1/26/2020; amended City Record 9/30/2020, eff. 10/30/2020)"
+    "note": "(Added City Record 12/27/2019, eff. 1/26/2020; amended City Record 9/30/2020, eff. 10/30/2020; amended City Record 10/29/2026, eff. 11/28/2026)"
   },
   "source": {
     "file": "0-0-0-125220.xml",
     "record_id": "0-0-0-125222",
-    "sequence": 114482,
+    "sequence": 115282,
     "version": "1647"
   }
 }

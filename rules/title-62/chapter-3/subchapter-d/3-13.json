@@ -1,0 +1,80 @@
+{
+  "id": "rules/62/3-13",
+  "code": "rules",
+  "cite": "3-13",
+  "citation": "62 RCNY § 3-13",
+  "file": "title-62/chapter-3/subchapter-d/3-13.json",
+  "heading": "Schedule of Charges.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "62",
+      "heading": "City Planning"
+    },
+    {
+      "level": "chapter",
+      "designator": "3",
+      "heading": "Fees and Contributions"
+    },
+    {
+      "level": "subchapter",
+      "designator": "D",
+      "heading": "Street Number Applications"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "designator": "",
+      "text": "",
+      "rows": [
+        [
+          "Street Number Verification Application",
+          "$245"
+        ],
+        [
+          "Street Number Assignment Application",
+          "Initial Fee: $340 Final Fee: $195"
+        ],
+        [
+          "Street Number Assignment Application for 1 & 2 Family Homes",
+          "$195"
+        ],
+        [
+          "Vanity Address Assignment Application",
+          "$4,910"
+        ]
+      ]
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2027-01-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-12-02",
+        "effective": "2027-01-01"
+      }
+    ],
+    "note": "(Added City Record 12/2/2026, eff. 1/1/2027)"
+  },
+  "source": {
+    "file": "0-0-0-89338.xml",
+    "record_id": "0-0-0-157424",
+    "sequence": 107539,
+    "version": "3130"
+  }
+}

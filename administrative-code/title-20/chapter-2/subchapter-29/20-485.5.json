@@ -4,7 +4,8 @@
   "cite": "20-485.5",
   "citation": "NYC Admin. Code § 20-485.5",
   "file": "title-20/chapter-2/subchapter-29/20-485.5.json",
-  "heading": "Duties of licensees.",
+  "heading": "Duties of licensees. [Repealed]",
+  "status": "repealed",
   "path": [
     {
       "level": "title",
@@ -19,78 +20,11 @@
     {
       "level": "subchapter",
       "designator": "29",
-      "heading": "Electronics Stores"
+      "heading": "Electronics Stores [Repealed]"
     }
   ],
-  "blocks": [
-    {
-      "level": "subdivision",
-      "designator": "a",
-      "text": "Posting of information. Every person holding a license to maintain or operate an electronics store shall conspicuously post such license."
-    },
-    {
-      "level": "subdivision",
-      "designator": "b",
-      "text": "Display of selling price."
-    },
-    {
-      "level": "paragraph",
-      "designator": "1",
-      "text": "All merchandise sold, exposed for sale or offered for sale at retail in a store licensed under this subchapter shall have conspicuously displayed, at the point of exposure or offering for sale, the total selling price exclusive of tax by means of a stamp, tag or label attached to the item, or a sign at the point of display which indicates the item to which the price refers; provided that this information is plainly visible, without the assistance of store personnel."
-    },
-    {
-      "level": "paragraph",
-      "designator": "2",
-      "text": "This subdivision shall not apply to merchandise displayed in the window of the electronics store."
-    },
-    {
-      "level": "paragraph",
-      "designator": "3",
-      "text": "Notwithstanding the provisions of section 20-485.6 of this subchapter, the civil penalties imposed for a violation of this subdivision shall be those provided for violations of section 20-708 of this title; except that a person shall be subject to a civil penalty of zero dollars for a first violation of subdivision b of section 20-485.5 of this subchapter or any rule or regulation promulgated thereunder, if such person proves to the satisfaction of the department, within thirty days of the issuance of the notice of violation and prior to the commencement of an adjudication of the violation, that the violation has been cured. The submission of proof of a cure, if accepted by the department as proof that the violation has been cured, shall be deemed an admission of liability for all purposes. The option of presenting proof that the violation has been cured shall be offered as part of any settlement offer made by the department to a person who has received, for the first time, a notice of violation of subdivision b of section 20-485.5 of this subchapter or any rule or regulation promulgated thereunder. The department shall permit such proof to be submitted electronically or in person. A person may seek review, in the department's administrative tribunal, of the determination that the person has not submitted proof of a cure within fifteen days of receiving written notification of such determination."
-    },
-    {
-      "level": "subdivision",
-      "designator": "c",
-      "text": "Receipts. Receipts must be provided for any retail purchase if the amount of the purchase is twenty dollars or more. Receipts must be provided on request for any retail purchase if the amount of the purchase is between five and twenty dollars. Such receipts shall contain:"
-    },
-    {
-      "level": "paragraph",
-      "designator": "",
-      "text": "1. the amount of money paid for each item;"
-    },
-    {
-      "level": "paragraph",
-      "designator": "",
-      "text": "2. the total amount of money paid including a separate statement of tax;"
-    },
-    {
-      "level": "paragraph",
-      "designator": "",
-      "text": "3. the date of the purchase;"
-    },
-    {
-      "level": "paragraph",
-      "designator": "",
-      "text": "4. the name and address of the electronics store as listed on the license;"
-    },
-    {
-      "level": "paragraph",
-      "designator": "",
-      "text": "5. the license number of the licensee; and"
-    },
-    {
-      "level": "paragraph",
-      "designator": "",
-      "text": "6. a full description of each item purchased, including the type, color, size; the style or model number and year; and the brand name and manufacturer's name."
-    },
-    {
-      "level": "subdivision",
-      "designator": "d",
-      "text": "Records. Every person licensed to maintain or operate an electronics store shall maintain records, ledgers, receipts, bills and such other written records as the commissioner may prescribe by rule. Such records shall be made available for inspection by the commissioner at his or her request at either the licensee's place of business or at the offices of the department."
-    }
-  ],
+  "blocks": [],
   "notes": [
-    "Editor's note: this section has been repealed by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1992/038, L.L. 2021/080, and L.L. 2025/183."
   ],
   "history": {
@@ -102,8 +36,8 @@
       "state": false
     },
     "redesignated": null,
-    "repealed": false,
-    "effective": "2021-11-15",
+    "repealed": true,
+    "effective": "2026-09-08",
     "events": [
       {
         "action": "amended",
@@ -115,33 +49,25 @@
         },
         "date": "2021-07-18",
         "effective": "2021-11-15"
+      },
+      {
+        "action": "repealed",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
       }
     ],
-    "note": "(Am. L.L. 2021/080, 7/18/2021, eff. 11/15/2021)"
+    "note": "(Am. L.L. 2021/080, 7/18/2021, eff. 11/15/2021; Repealed L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    },
-    {
-      "code": "administrative code",
-      "cite": "20-485.6"
-    },
-    {
-      "code": "administrative code",
-      "cite": "20-708"
-    },
-    {
-      "code": "administrative code",
-      "cite": "20-485.5"
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-235730",
-    "sequence": 42444,
-    "version": "2276"
+    "sequence": 42800,
+    "version": "2537"
   }
 }

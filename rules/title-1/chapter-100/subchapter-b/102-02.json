@@ -26,15 +26,32 @@
     {
       "level": "section",
       "designator": "",
-      "text": "In accordance with the provisions of Administrative Code § 28-216.6, registered design professionals appointed by a recognized professional organization to act on any survey or appointed to resolve disagreement between surveyors shall each be paid the sum of one hundred dollars."
+      "text": "In accordance with the provisions of Administrative Code § 28-216.6, registered design professionals appointed by a recognized professional organization to act on any survey or appointed to resolve disagreement between surveyors shall each be paid the sum of one hundred fifty dollars."
     }
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-11-21",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-10-22",
+        "effective": "2026-11-21"
+      }
+    ],
+    "note": "(Amended City Record 10/22/2026, eff. 11/21/2026)"
   },
   "references": [
     {
@@ -45,7 +62,7 @@
   "source": {
     "file": "0-0-0-2190.xml",
     "record_id": "0-0-0-145263",
-    "sequence": 2203,
+    "sequence": 2233,
     "version": "2663"
   }
 }

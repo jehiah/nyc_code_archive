@@ -4,7 +4,7 @@
   "cite": "3-209",
   "citation": "NYC Admin. Code § 3-209",
   "file": "title-3/chapter-2/subchapter-1/3-209.json",
-  "heading": "[Young adult voter registration.]",
+  "heading": "Young adult voter registration.",
   "path": [
     {
       "level": "title",
@@ -31,46 +31,78 @@
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "Registration of voters. Each public or private high school within the city shall make available during the school year to seniors such materials as may be published by the board of elections relating to voter registration and, where appropriate, shall provide applications for registration and enrollment, and may assist in the execution of such applications."
+      "text": "Coded voter registration forms. The department of education of the city of New York shall request from the board of elections of the city of New York: (i) voter registration forms containing a code corresponding to the such department of education; and (ii) written materials about different methods of voting and the use of ballot marking devices. Such forms and materials shall be accessible to persons with disabilities, and be in printed form or in a format that allows a person to print such forms or materials."
     },
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "Registration of graduating seniors. The department of education of the city of New York shall provide a postage paid board of elections of the city of New York voter registration form to each graduating student who receives a high school diploma, including but not limited to a Regents, local, general equivalency or Individualized Education Program diploma. The department shall deliver such voter registration form to each graduating student at the same time and in the same manner as it delivers diplomas to each such student."
+      "text": "Provision of voter registration materials to students and graduates."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Each public or private high school within the city shall distribute during the school year to seniors such materials as may be published by the board of elections relating to voter registration and, where appropriate, shall provide coded voter registration forms and the written materials described in subdivision b of this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The city department of education shall provide a postage paid coded voter registration form as described in subdivision b to each graduating student who receives a high school diploma, including but not limited to a Regents, local, general equivalency or Individualized Education Program diploma. The department shall deliver such voter registration form to each graduating student no later than the date on which it delivers diplomas to each such student."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The city department of education shall ensure that postage paid coded voter registration forms as described in subdivision b of this section are available in the main or central office of each high school under the jurisdiction of the department for students who wish to obtain one. The department shall also ensure that each such high school provides adequate notice to its students of the availability of such forms in its main or central office, and that each such high school makes available information regarding different methods of voting and about the use of ballot marking devices."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The city department of education shall request from the city board of elections a sufficient quantity of voter registration forms to meet the requirements of this subdivision."
     },
     {
       "level": "subdivision",
       "designator": "d",
-      "text": "Forms to be available at school. The department of education of the city of New York shall ensure that postage paid board of elections voter registration forms are available in the main or central office of each high school under the jurisdiction of the department for students who wish to obtain one. The department shall also ensure that each such high school provides adequate notice to its students of the availability of such forms in its main or central office."
-    },
-    {
-      "level": "subdivision",
-      "designator": "e",
-      "text": "Sufficient quantity of forms. The department shall request from the board of elections of the city of New York a sufficient quantity of voter registration forms to meet the requirements of this subdivision."
+      "text": "Reporting. The city department of education shall include, in each report required pursuant to subdivision b of section 522 of the New York city charter, information about steps such department has taken to comply with this section. Such report shall include information about the manner in which the department distributed or made available voter registration materials to students."
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/189, 12/25/2025, eff. 9/1/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2004/034."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 189,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-01",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 189,
+          "state": false
+        },
+        "date": "2025-12-25",
+        "effective": "2026-09-01"
+      }
+    ],
+    "note": "(Am. L.L. 2025/189, 12/25/2025, eff. 9/1/2026)"
   },
   "references": [
     {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=6558097&GUID=23455802-1286-43E9-9347-608FC3017AA8&Options=ID|Text|&Search="
+      "code": "charter",
+      "cite": "522"
     }
   ],
   "source": {
     "file": "0-0-0-245295.xml",
     "record_id": "0-0-0-826",
-    "sequence": 1497,
-    "version": "3"
+    "sequence": 1544,
+    "version": "2531"
   }
 }

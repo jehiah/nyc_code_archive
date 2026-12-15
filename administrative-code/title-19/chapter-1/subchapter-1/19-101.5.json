@@ -4,7 +4,7 @@
   "cite": "19-101.5",
   "citation": "NYC Admin. Code § 19-101.5",
   "file": "title-19/chapter-1/subchapter-1/19-101.5.json",
-  "heading": "Electric vehicle advisory committee. [Repealed]",
+  "heading": "Posting of signs in advance of disruptive work.",
   "status": "repealed",
   "path": [
     {
@@ -23,13 +23,104 @@
       "heading": "Construction, Maintenance, Repair, Obstruction and Closure of Streets"
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. For purposes of this section, the term “disruptive work” means:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Work that is performed by the department, or by a permittee, that the department or such permittee expects to involve any of the following conditions for at least 14 days:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "A full roadway closure;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "A sidewalk closure where no alternative path for pedestrian access, including a temporary accessible walkway, exists without requiring a pedestrian to cross a street;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "A temporary relocation of a bus stop or public bicycle sharing station; or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "Work occurring between 8:00 p.m. and 8:00 a.m. that includes noise, vibrations, or bright lighting."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Notwithstanding subparagraph (c) of paragraph 1 of this subdivision, the term “disruptive work” does not include a temporary relocation of a public bicycle sharing station when such relocation is at the request of the department or a permittee, other than the permittee in control of relocating such station, in order to facilitate the disruptive work of the department or of a permittee."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Signs required."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Except as provided in subdivision c of this section, at least 48 hours in advance of the anticipated start of disruptive work, the department or permittee, whichever is performing the disruptive work, shall post at least 1 sign at each end of every block where the disruptive work will occur. Such signs shall provide notice that the disruptive work will occur, and shall be maintained until the completion of such disruptive work."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The signs required to be posted pursuant to this subdivision shall be easily visible and readable by pedestrians, in a form and manner prescribed by rules of the department, and shall include:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "The name and contact information of the department or permittee, whichever is performing the disruptive work;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "The anticipated start date and end date of the disruptive work; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "The location, nature, and extent of the disruptive work."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "If the relocation of a public bicycle sharing station is necessary to accommodate such disruptive work, such signs shall also include the new location of such relocated public bicycle sharing station."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The department or the permittee, whichever is performing the disruptive work, shall remove the signs required to be posted pursuant to this subdivision upon the completion of such disruptive work."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "The inadvertent failure to comply with a requirement to post a sign pursuant to this section shall not serve as a basis for any order to halt or delay any work."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Emergency work. When the department determines disruptive work to be emergency work, the department or permittee, whichever is performing the disruptive work, shall post signs as required pursuant to subdivision b of this section within 48 hours after the commencement of such emergency work."
+    }
+  ],
   "history": {
-    "added": null,
+    "added": {
+      "type": "local law",
+      "year": 2026,
+      "number": 153,
+      "state": false
+    },
     "amended": null,
     "redesignated": null,
     "repealed": true,
-    "effective": "2023-06-28",
+    "effective": "2027-04-08",
     "events": [
       {
         "action": "repealed",
@@ -41,14 +132,25 @@
         },
         "date": "2023-05-29",
         "effective": "2023-06-28"
+      },
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 153,
+          "state": false
+        },
+        "date": "2026-10-10",
+        "effective": "2027-04-08"
       }
     ],
-    "note": "(Repealed L.L. 2023/068, 5/29/2023, eff. 6/28/2023)"
+    "note": "(Repealed L.L. 2023/068, 5/29/2023, eff. 6/28/2023; Added L.L. 2026/153, 10/10/2026, eff. 4/8/2027)"
   },
   "source": {
     "file": "0-0-0-30397.xml",
     "record_id": "0-0-0-30457",
-    "sequence": 37256,
-    "version": "1868"
+    "sequence": 37576,
+    "version": "2559"
   }
 }

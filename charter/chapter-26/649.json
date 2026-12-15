@@ -20,20 +20,39 @@
     {
       "level": "section",
       "designator": "",
-      "text": "The commissioner, any deputy commissioner, borough superintendents, inspectors, or any officer of the department authorized in writing by the commissioner or a borough superintendent to act in his borough may, in accordance with law, for the purpose of performing their respective official duties, enter and inspect any building, structure, enclosure, premises or any part thereof or anything therein or attached thereto; and any refusal to permit such entry or inspection shall be a misdemeanor triable in criminal court and punishable upon conviction by not more than thirty days imprisonment or by a fine of not more than one hundred dollars, or both."
+      "text": "The commissioner, any deputy commissioner, borough commissioner, inspectors, or any officer of the department authorized in writing by the commissioner or a borough commissioner may, in accordance with law, for the purpose of performing their respective official duties, enter and inspect any building, structure, enclosure, premises or any part thereof or anything therein or attached thereto; and any refusal to permit such entry or inspection shall be a misdemeanor triable in criminal court and punishable upon conviction by not more than thirty days imprisonment or by a fine of not more than one hundred dollars, or both."
     }
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 172,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-12-01",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 172,
+          "state": false
+        },
+        "date": "2026-12-01",
+        "effective": "2026-12-01"
+      }
+    ],
+    "note": "(Am. L.L. 2026/172, 12/1/2026, eff. 12/1/2026)"
   },
   "source": {
     "file": "0-0-0-2231.xml",
     "record_id": "0-0-0-6554",
-    "sequence": 3485,
+    "sequence": 3503,
     "version": "665"
   }
 }

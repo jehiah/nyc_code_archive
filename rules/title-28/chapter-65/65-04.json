@@ -1,0 +1,112 @@
+{
+  "id": "rules/28/65-04",
+  "code": "rules",
+  "cite": "65-04",
+  "citation": "28 RCNY § 65-04",
+  "file": "title-28/chapter-65/65-04.json",
+  "heading": "Eligibility.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "65",
+      "heading": "City Housing Assistance Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A household must be income-eligible to receive assistance under the program."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "A household must meet the following criteria to be eligible for the program:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "An income-eligible household with a member who is a tenant or occupant of a unit subject to rent stabilization who is named as a respondent in a pending eviction proceeding for nonpayment of rent in housing court. A household is not eligible if such unit is subject to a regulatory agreement, as defined in § 26-3901 of the Administrative Code; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "An income-eligible household residing in a shelter operated by or on behalf of an agency other than the department of social services, the department of homeless services, or human resources administration; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "An income-eligible household residing in a shelter operated by or on behalf of the department of social services, the department of homeless services, or human resources administration whose income exceeds 200 percent of the federal poverty level or who does not work enough hours to meet the work requirements set forth in clause (i) of subparagraph (A) of paragraph (8) of subdivision (a) of 68 RCNY § 10-04 or successor provision."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A household shall not be eligible for assistance under the program if 30 percent of the household’s monthly adjusted income is equal to or greater than the gross rent for the unit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The department shall verify that a household is income-eligible."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "The department shall not consider whether a member of the household is employed as a condition of eligibility."
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "In determining the eligibility of a household under subdivision (b) of this section, the department may rely on a certification from a city agency, non-profit organization, or legal services provider that such household meets the program’s eligibility criteria, other than income-eligibility criteria."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "A household which receives rental assistance under this program shall annually certify its income and assets and provide any necessary documentation for the purpose of determining continued eligibility and any adjustments to the amount of rental assistance."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-12-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-11-27",
+        "effective": "2026-12-27"
+      }
+    ],
+    "note": "(Added City Record 11/27/2026, eff. 12/27/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "26-3901"
+    },
+    {
+      "code": "rules",
+      "cite": "10-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-157089.xml",
+    "record_id": "0-0-0-157279",
+    "sequence": 69208,
+    "version": "3126"
+  }
+}

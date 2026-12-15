@@ -4,7 +4,7 @@
   "cite": "207.05",
   "citation": "24 RCNY § 207.05",
   "file": "title-24/new-york-city-health-code/subchapter-v/part-207/207.05.json",
-  "heading": "Correction of Records; Filing of New Birth Certificates.",
+  "heading": "Correction of Records; Filing of New Birth and Death Certificates.",
   "path": [
     {
       "level": "title",
@@ -75,19 +75,23 @@
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "When a new birth certificate is filed pursuant to this section, the original birth certificate, the application for a new birth certificate and supporting documents shall be placed under physical or electronic seal, and such seal shall not be broken except by order of a court of competent jurisdiction. Thereafter, when a certified copy is requested of the certificate of birth of the person for whom a new certificate has been filed pursuant to the provisions of this section, a copy of the new certificate of birth shall be issued, except when an order of a court of competent jurisdiction requires the issuance of a copy of the original certificate of birth."
+      "text": "A new death certificate shall be filed when the Department receives supporting documentation, as defined by § 17-166.1 of the Administrative Code of the City of New York, that the decedent’s sex designation should be changed to conform with the decedent’s gender identity."
     },
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "A new birth certificate may be filed when an application for amendment is submitted by a person required to file such certificate within twelve months after the date of birth, or when the Commissioner or the Commissioner's designee finds it desirable by reason of the nature and extent of the amendments. In such a case, the original certificate of birth registration may be submitted with the application for amendment."
+      "text": "When a new birth or death certificate is filed pursuant to this section, the original birth or death certificate, the application for a new birth or death certificate, and supporting documents shall be placed under physical or electronic seal, and such seal shall not be broken except by order of a court of competent jurisdiction. Thereafter, when a certified copy is requested of the certificate of birth or death of the person for whom a new certificate has been filed pursuant to the provisions of this section, a copy of the new certificate of birth or death shall be issued, except when an order of a court of competent jurisdiction requires the issuance of a copy of the original certificate of birth or death."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "A new birth or death certificate may be filed when an application for amendment is submitted by a person required to file such certificate within twelve months after the date of birth or death, or when the Commissioner or the Commissioner’s designee finds it desirable by reason of the nature and extent of the amendments. In such a case, the original certificate of birth or death registration may be submitted with the application for amendment."
     }
   ],
   "history": {
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2019,
       "state": false
     },
     "redesignated": null,
@@ -113,20 +117,31 @@
         },
         "date": "2019-06-19",
         "effective": "2019-07-19"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "state": false
+        }
       }
     ],
-    "note": "(Amended City Record 9/20/2018, eff. 1/1/2019; amended City Record 6/19/2019, eff. 7/19/2019)"
+    "note": "(Amended City Record 9/20/2018, eff. 1/1/2019; amended City Record 6/19/2019, eff. 7/19/2019; amended City Record 9/29/25, eff. 10/29/26)"
   },
   "references": [
     {
       "code": "administrative code",
       "cite": "17-167"
+    },
+    {
+      "code": "administrative code",
+      "cite": "17-166.1"
     }
   ],
   "source": {
     "file": "0-0-0-147482.xml",
-    "record_id": "0-0-0-52969",
-    "sequence": 61186,
-    "version": "1950"
+    "record_id": "0-0-0-156801",
+    "sequence": 61426,
+    "version": "3115"
   }
 }

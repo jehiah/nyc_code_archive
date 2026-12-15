@@ -19,43 +19,59 @@
     {
       "level": "subchapter",
       "designator": "24",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics Stores and Electronic or Home Appliance Service Dealers"
     }
   ],
   "blocks": [
     {
-      "level": "paragraph",
-      "designator": "1",
-      "text": "No person shall represent or hold himself or herself out to be, or engage in business as, a service dealer, unless duly licensed pursuant to this subchapter."
+      "level": "subdivision",
+      "designator": "a",
+      "text": "No person shall maintain or operate an electronics store unless duly licensed pursuant to this subchapter."
     },
     {
-      "level": "paragraph",
-      "designator": "2",
-      "text": "The commissioner shall require that applicants for licenses issued pursuant to this subchapter be fingerprinted for the purpose of securing criminal history records from the state division of criminal justice services. The applicant shall pay a processing fee as required by the state division of criminal justice services. Fingerprints shall be taken of the individual owner if the applicant is a sole proprietorship; the general partners if the applicant is a partnership; and the officers, principals, directors, and stockholders owning more than ten percent of the outstanding stock of the corporation if the applicant is a corporation. Any person required to be fingerprinted hereunder shall furnish to the department three current passport-size photographs of such person. Notwithstanding the foregoing, the commissioner need not require applicants for licenses required under this subchapter to be fingerprinted if criminal history records concerning such applicants are not available from the state division of criminal justice services."
+      "level": "subdivision",
+      "designator": "b",
+      "text": "No person shall claim or advertise to be, or engage in business as, a service dealer, unless duly licensed pursuant to this subchapter."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Notwithstanding subdivisions a and b of this section, a person that maintains or operates an electronics store and claims or advertises to be, or engages in business as, a service dealer shall be required to obtain only the license required by such subdivision a or such subdivision b."
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1992/039 and L.L. 2025/183."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 183,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Am. L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-235702",
-    "sequence": 41917,
+    "sequence": 42299,
     "version": "2276"
   }
 }

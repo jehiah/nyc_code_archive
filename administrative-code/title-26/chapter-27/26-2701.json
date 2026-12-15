@@ -36,6 +36,16 @@
     {
       "level": "paragraph",
       "designator": "",
+      "text": "Veteran. The term “veteran” has the same meaning as set forth in section 85 of the civil service law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Veteran preference. The term “veteran preference” means the preference in admission for veterans and surviving spouses of veterans as set forth in subdivision 7 of section 31 of the private housing finance law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
       "text": "Waiting list. The term \"waiting list\" means a list of applicants from which the managing agent of a Mitchell-Lama development is required to process potential tenants or shareholders as applicable for subsequent occupancies of such development."
     }
   ],
@@ -46,10 +56,15 @@
       "number": 218,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 175,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "effective": "2019-12-15",
+    "effective": "2026-12-12",
     "events": [
       {
         "action": "added",
@@ -61,14 +76,25 @@
         },
         "date": "2019-12-15",
         "effective": "2019-12-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 175,
+          "state": false
+        },
+        "date": "2026-12-12",
+        "effective": "2026-12-12"
       }
     ],
-    "note": "(L.L. 2019/218, 12/15/2019, eff. 12/15/2019)"
+    "note": "(L.L. 2019/218, 12/15/2019, eff. 12/15/2019; Am. L.L. 2026/175, 12/12/2026, eff. 12/12/2026)"
   },
   "source": {
     "file": "0-0-0-114071.xml",
     "record_id": "0-0-0-114072",
-    "sequence": 61842,
+    "sequence": 62545,
     "version": "235"
   }
 }

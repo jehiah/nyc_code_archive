@@ -31,7 +31,7 @@
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "It is a deceptive practice for the storage warehouse operator to charge or attempt to charge the consumer any additional amount for transportation of the consumer's goods which has not been requested by the consumer, unless the storage warehouse shall have first given the consumer 45 days written notice of the amount of such charge prior to the date of such transportation."
+      "text": "It is a deceptive practice for the storage warehouse operator to charge or attempt to charge the consumer any additional amount for transportation of the consumer's goods which has not been requested by the consumer, unless the storage warehouse shall have first given the consumer 60 days written notice of the amount of such charge prior to the date of such transportation."
     },
     {
       "level": "subdivision",
@@ -41,15 +41,32 @@
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-17",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-18",
+        "effective": "2026-09-17"
+      }
+    ],
+    "note": "(Amended City Record 8/18/2026, eff. 9/17/2026)"
   },
   "source": {
     "file": "0-0-0-127530.xml",
-    "record_id": "0-0-0-17570",
-    "sequence": 20243,
-    "version": "3"
+    "record_id": "0-0-0-156475",
+    "sequence": 20383,
+    "version": "3092"
   }
 }

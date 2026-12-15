@@ -18,9 +18,59 @@
   ],
   "blocks": [
     {
-      "level": "section",
-      "designator": "",
-      "text": "The city may maintain a revenue stabilization fund to serve as a year-to-year reserve account, subject to the New York state financial emergency act for the city of New York as amended from time to time or any successor statute. Such fund shall be created and operated in accordance with any applicable state law."
+      "level": "paragraph",
+      "designator": "1",
+      "text": "The city may maintain a revenue stabilization fund to serve as a year-to-year reserve account, subject to the New York state financial emergency act for the city of New York as amended from time to time or any successor statute. Such fund shall be created and operated in accordance with this section and any applicable state law."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The target amount of moneys held in reserve, which shall consist of the sum of funds held in a revenue stabilization fund and any other reserve fund maintained by the city that is identified in the methodology described in subdivision three of this section, shall be at least twelve percent of the revenue received by the city from taxes in the preceding fiscal year. The city shall deposit money, in accordance with the methodology described in subdivision three of this section, to such revenue stabilization fund if the amount of moneys held in reserve is below twelve percent of the revenue received by the city from taxes in the preceding fiscal year unless pursuant to such methodology no such deposit is required."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "No later than May 1, 2027, the city shall publish a final methodology that describes how to determine the amount of moneys held in reserve and the required deposits into a revenue stabilization fund when the amount of moneys held in reserve is less than the target amount of such moneys described in subdivision two of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Such methodology shall take into account revenue growth trends, the amount of the city’soperating surplus, and any other factor deemed relevant for the purpose of ensuring sound fiscal management to determine the amount, if any, of required deposits into a revenue stabilization fund."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "In each fiscal year commencing on or after July 1, 2027, the city shall make a deposit, if any, as required by such final methodology, pursuant to paragraph c of this subdivision. The city shall publish any updates to the final methodology no later than May 1, 2030, and continue to do so no less frequently than every four years thereafter."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Any deposit made pursuant to paragraph b of this subdivision shall be made subject to appropriations by means of the procedures set forth in this charter for adoption or modification of the expense budget, as applicable."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The office of management and budget, in consultation with the comptroller, shall prepare and publish the methodology required pursuant to subdivision three of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Prior to publishing a final methodology, such office shall publish in the City Record a proposed methodology and notice for opportunity to comment and a public hearing at least thirty days prior to such public hearing. Such notice shall include the final date for receipt of written comments."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Such office shall make such proposed methodology available to the speaker of the council, the director of the independent budget office, the state comptroller and the New York state financial control board at least thirty days prior to publication of such proposed methodology as described in paragraph a of this subdivision."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "After consideration of the relevant comments and consultations received pursuant to this subdivision, such office shall publish a final methodology in accordance with subdivision three."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Withdrawals from the revenue stabilization fund may be made by means of the procedures set forth in this charter for adoption or modification of the expense budget, as applicable, provided that no more than fifty percent of the total amount of such fund may be withdrawn in any fiscal year unless the mayor has certified that there is a compelling fiscal need, which may be based on circumstances including, but not be limited to, a national or regional recession, a reduction in total revenues from the preceding fiscal year as projected in the financial plan, a natural or other disaster, or a declared state of emergency in the city or state."
     }
   ],
   "history": {
@@ -30,10 +80,15 @@
       "number": 215,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 172,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "effective": "2019-12-11",
+    "effective": "2026-12-01",
     "events": [
       {
         "action": "added",
@@ -45,14 +100,25 @@
         },
         "date": "2019-12-11",
         "effective": "2019-12-11"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 172,
+          "state": false
+        },
+        "date": "2026-12-01",
+        "effective": "2026-12-01"
       }
     ],
-    "note": "(L.L. 2019/215, 12/11/2019, eff. 12/11/2019)"
+    "note": "(L.L. 2019/215, 12/11/2019, eff. 12/11/2019; Am. L.L. 2026/172, 12/1/2026, eff. 12/1/2026)"
   },
   "source": {
     "file": "0-0-0-6213.xml",
     "record_id": "0-0-0-5582",
-    "sequence": 5775,
+    "sequence": 5818,
     "version": "328"
   }
 }

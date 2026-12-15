@@ -30,7 +30,7 @@
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "Except as provided in 24 RCNY Health Code §§ 201.07, 203.07 and 205.07, and 207.21, inspection of vital records or data filed with the Department pursuant to this Title may be made and transcripts of records may be obtained pursuant to the provisions of 24 RCNY Health Code § 3.25 and § 17-169 of the Administrative Code, respectively. The request to inspect vital records may be granted only if the Commissioner or the Commissioner's designee agree that the requested information is necessary for a proper purpose. Inspection of any vital records or data for the collection of information for sale or release to the public, or for other speculative purposes shall not be deemed a proper purpose. The Department may impose reasonable conditions as to the use and redisclosure of information, and may limit access to the minimum necessary to fulfill the purpose for which information is requested."
+      "text": "Except as provided in 24 RCNY Health Code §§ 201.07, 203.07 and 205.07, and 207.21, inspection of vital records or data filed with the Department pursuant to this Title may be made and transcripts of records may be obtained pursuant to the provisions of 24 RCNY Health Code § 3.25 and § 17-169 of the Administrative Code, respectively. The request to inspect vital records may be granted only if the Commissioner or the Commissioner's designee agree that the requested information is necessary for a proper purpose. Inspection of any vital records or data for the collection of information for sale or release to the public, or for other speculative purposes shall not be deemed a proper purpose. The Department may impose reasonable conditions as to the use and redisclosure of information and may limit access to the minimum necessary to fulfill the purpose for which information is requested."
     },
     {
       "level": "paragraph",
@@ -40,7 +40,32 @@
     {
       "level": "paragraph",
       "designator": "2",
-      "text": "A request for a certification of birth made by the following persons must be accompanied by proof that the individual named on such certification of birth is deceased: spouse, domestic partner, parent of a child over the age of 18, child, sibling, niece, nephew, aunt, uncle, grandchild, great grandchild, grandniece, or grandnephew. Proof of death for this purpose may include, but is not limited to, certified copies of death certificates and letters testamentary."
+      "text": "A request for a certification of birth made by the following persons must be accompanied by proof that the individual named on such certification of birth is deceased: spouse, domestic partner, child, sibling, niece, nephew, aunt, uncle, grandchild, great grandchild, grandniece, or grandnephew. Proof of death for this purpose may include, but is not limited to, certified copies of death certificates and letters testamentary."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Upon a request, a certification of birth shall be provided to the person for whom the record of birth relates if such person is eighteen years of age or older, or to a parent named on the certification, or to a legal representative or legal guardian of the person to whom the record of birth relates, or by an attorney authorized in writing by the person to whom the record of birth relates if such person is eighteen years of age or older."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Notwithstanding 24 RCNY Health Code § 207.01(b), upon application and proof of identity, a copy of an original long form birth certificate, including any change attached to such certificate by a birth parent or parents and any information provided to the Department for an adoption pursuant to New York State Domestic Relations Law § 114(1), shall be issued to:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "an adopted person, if eighteen years of age or older, or"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "if the adopted person is deceased, the adopted person’s direct line descendants, or"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "the lawful representatives of such adopted person, or lawful representatives of such deceased adopted person’s direct line descendants."
     },
     {
       "level": "subdivision",
@@ -87,7 +112,6 @@
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2018,
       "state": false
     },
     "redesignated": null,
@@ -103,9 +127,16 @@
         },
         "date": "2018-06-12",
         "effective": "2019-01-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "state": false
+        }
       }
     ],
-    "note": "(Amended City Record 6/12/2018, eff. 1/1/2019)"
+    "note": "(Amended City Record 6/12/2018, eff. 1/1/2019; amended City Record 9/29/25, eff. 10/29/26)"
   },
   "references": [
     {
@@ -131,12 +162,16 @@
     {
       "code": "administrative code",
       "cite": "17-169"
+    },
+    {
+      "code": "rules",
+      "cite": "207.01"
     }
   ],
   "source": {
     "file": "0-0-0-147482.xml",
     "record_id": "0-0-0-52983",
-    "sequence": 61202,
+    "sequence": 61443,
     "version": "1950"
   }
 }

@@ -131,7 +131,7 @@
     {
       "level": "item",
       "designator": "C",
-      "text": "it displays the registrant's name and address permanently affixed in characters at least three inches high on both sides of the vehicle, with such display being in a color contrasting with that of the vehicle and placed approximately midway vertically on doors or side panels."
+      "text": "it displays the registrant's name in accordance with Section 390.21 of Title 49 of the Code of Federal Regulations."
     },
     {
       "level": "subparagraph",
@@ -448,7 +448,7 @@
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2026-08-13",
+    "effective": "2026-12-06",
     "events": [
       {
         "action": "amended",
@@ -629,9 +629,19 @@
         },
         "date": "2026-07-14",
         "effective": "2026-08-13"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-11-06",
+        "effective": "2026-12-06"
       }
     ],
-    "note": "(Amended City Record 6/2/2016, eff. 6/2/2016; amended City Record 1/20/2017, eff. 2/19/2017; amended City Record 3/21/2017, eff. 4/20/2017; amended City Record 6/28/2018, eff. 7/28/2018; amended City Record 7/2/2018, eff. 8/1/2018; amended City Record 7/17/2018, eff. 8/16/2018; amended City Record 7/26/2018, eff. 8/25/2018; amended City Record 1/4/2019, eff. 2/15/2019; amended City Record 4/30/2019, eff. 5/30/2019; amended City Record 5/17/2019, eff. 6/16/2019; amended City Record 1/10/2020, eff. 2/9/2020; amended City Record 12/9/2021, eff. 12/9/2021; amended City Record 7/18/2022, eff. 8/17/2022; amended City Record 2/28/2024, eff. 3/29/2024; amended City Record 3/27/2024, eff. 4/26/2024; amended City Record 9/24/2025, eff. 10/24/2025; amended City Record 10/3/2025, eff. 11/2/2025; amended City Record 7/14/2026, eff. 8/13/2026)"
+    "note": "(Amended City Record 6/2/2016, eff. 6/2/2016; amended City Record 1/20/2017, eff. 2/19/2017; amended City Record 3/21/2017, eff. 4/20/2017; amended City Record 6/28/2018, eff. 7/28/2018; amended City Record 7/2/2018, eff. 8/1/2018; amended City Record 7/17/2018, eff. 8/16/2018; amended City Record 7/26/2018, eff. 8/25/2018; amended City Record 1/4/2019, eff. 2/15/2019; amended City Record 4/30/2019, eff. 5/30/2019; amended City Record 5/17/2019, eff. 6/16/2019; amended City Record 1/10/2020, eff. 2/9/2020; amended City Record 12/9/2021, eff. 12/9/2021; amended City Record 7/18/2022, eff. 8/17/2022; amended City Record 2/28/2024, eff. 3/29/2024; amended City Record 3/27/2024, eff. 4/26/2024; amended City Record 9/24/2025, eff. 10/24/2025; amended City Record 10/3/2025, eff. 11/2/2025; amended City Record 7/14/2026, eff. 8/13/2026; amended City Record 11/6/2026, eff. 12/6/2026)"
   },
   "references": [
     {
@@ -666,7 +676,7 @@
   "source": {
     "file": "0-0-0-102231.xml",
     "record_id": "0-0-0-63487",
-    "sequence": 74242,
+    "sequence": 74688,
     "version": "3"
   }
 }

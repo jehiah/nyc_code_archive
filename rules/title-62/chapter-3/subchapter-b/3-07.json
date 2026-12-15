@@ -19,14 +19,14 @@
     {
       "level": "subchapter",
       "designator": "B",
-      "heading": "Uniform Land Use Review (ULURP)"
+      "heading": "Land Use Review (ULURP and ELURP)"
     }
   ],
   "blocks": [
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "Applications for Special Permits and Zoning Map amendments pursuant to Section 197-c of the Charter:"
+      "text": "Applications for Special Permits pursuant to Section 197-c and Zoning Map amendments pursuant to Section 197-c or 197-e of the Charter:"
     },
     {
       "level": "paragraph",
@@ -284,12 +284,12 @@
     {
       "level": "paragraph",
       "designator": "1",
-      "text": "The fee for an application which requests a modification of a previously approved application, where the new application is subject to Section 197-c of the Charter, shall be the same as the current fee for an initial application, as set forth in this Schedule of Charges."
+      "text": "The fee for an application which requests a modification of a previously approved application, where the new application is subject to Section 197-c or 197-e of the Charter, shall be the same as the current fee for an initial application, as set forth in this Schedule of Charges."
     },
     {
       "level": "paragraph",
       "designator": "2",
-      "text": "The fee for an application which requests a modification of a previously approved application, where the new application is not subject to Section 197-c of the Charter, shall be one-half of the current fee for an initial application, as set forth in this Schedule of Charges."
+      "text": "The fee for an application which requests a modification of a previously approved application, where the new application is not subject to Section 197-c or 197-e of the Charter, shall be one-half of the current fee for an initial application, as set forth in this Schedule of Charges."
     },
     {
       "level": "paragraph",
@@ -335,12 +335,12 @@
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2022,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2022-03-19",
+    "effective": "2026-11-14",
     "events": [
       {
         "action": "amended",
@@ -351,14 +351,28 @@
         },
         "date": "2022-02-17",
         "effective": "2022-03-19"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-10-15",
+        "effective": "2026-11-14"
       }
     ],
-    "note": "(Amended City Record 2/17/2022, eff. 3/19/2022)"
+    "note": "(Amended City Record 2/17/2022, eff. 3/19/2022; amended City Record 10/15/2026, eff. 11/14/2026)"
   },
   "references": [
     {
       "code": "charter",
       "cite": "197-c"
+    },
+    {
+      "code": "charter",
+      "cite": "197-e"
     },
     {
       "code": "administrative code",
@@ -372,7 +386,7 @@
   "source": {
     "file": "0-0-0-89338.xml",
     "record_id": "0-0-0-89348",
-    "sequence": 107000,
+    "sequence": 107491,
     "version": "825"
   }
 }

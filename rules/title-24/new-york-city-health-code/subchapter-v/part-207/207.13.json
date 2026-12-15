@@ -35,7 +35,7 @@
     {
       "level": "paragraph",
       "designator": "1",
-      "text": "For a search of two consecutive calendar years under one name and for issuance of a certified copy of a certificate of birth, death, or spontaneous termination of pregnancy, or a certification of birth or death, or a certification that the record cannot be found, the fee is $15.00 for each copy in accordance with § 4179 of the New York State Public Health Law."
+      "text": "For a search of two consecutive calendar years under one name and for issuance of a certified copy of a certificate of birth or death, or a certification of birth or death, or a certification that the record cannot be found, the fee is $15.00 for each copy in accordance with § 4179 of the New York State Public Health Law."
     },
     {
       "level": "paragraph",
@@ -152,7 +152,6 @@
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2016,
       "state": false
     },
     "redesignated": null,
@@ -168,9 +167,16 @@
         },
         "date": "2016-03-25",
         "effective": "2016-04-24"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "state": false
+        }
       }
     ],
-    "note": "(Amended City Record 3/25/2016, eff. 4/24/2016)"
+    "note": "(Amended City Record 3/25/2016, eff. 4/24/2016; amended City Record 9/29/25, eff. 10/29/26)"
   },
   "references": [
     {
@@ -181,7 +187,7 @@
   "source": {
     "file": "0-0-0-147482.xml",
     "record_id": "0-0-0-52993",
-    "sequence": 61215,
+    "sequence": 61461,
     "version": "1950"
   }
 }

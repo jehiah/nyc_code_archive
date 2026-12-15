@@ -26,20 +26,37 @@
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "Any individual violating subdivision a of this section shall be subject to a civil penalty of not less than $50.00 nor more than $250.00."
+      "text": "Any individual violating subdivision a of this section shall be subject to a civil penalty of $250.00."
     }
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-11-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-10-09",
+        "effective": "2026-11-08"
+      }
+    ],
+    "note": "(Amended City Record 10/9/2026, eff. 11/8/2026)"
   },
   "source": {
     "file": "0-0-0-30861.xml",
     "record_id": "0-0-0-30996",
-    "sequence": 37240,
+    "sequence": 37459,
     "version": "3"
   }
 }

@@ -4,7 +4,7 @@
   "cite": "20-483",
   "citation": "NYC Admin. Code § 20-483",
   "file": "title-20/chapter-2/subchapter-28/20-483.json",
-  "heading": "Penalties.",
+  "heading": "Enforcement.",
   "path": [
     {
       "level": "title",
@@ -26,50 +26,59 @@
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "The commissioner may suspend or revoke the license of any warehouse operator who is found to have committed five or more violations of this subchapter within a two year period."
+      "text": "In addition to any powers of the commissioner and not in limitation thereof, the commissioner may suspend or revoke the license of any storage warehouse operator, after due notice and opportunity to be heard, who is found to have committed 5 or more violations of this subchapter within a 2-year period."
     },
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "In addition to any penalties or remedies provided for in chapter one of this title, a storage warehouse operator who shall violate or fail to comply with any provisions of this subchapter or who fails, omits or neglects to obey, observe or comply with any order, rule, direction, demand or requirement of the department or who shall fail to maintain and comply with the schedule of rates and charges filed shall be subject to a penalty not to exceed the sum of one thousand dollars for each and every offense. Every violation of any such order, rule, direction, demand or requirement of the department, or of any provision of this subchapter, shall be a separate and distinct offense and in case of a continuing violation, every day's continuance thereof shall be deemed to be a separate and distinct offense."
+      "text": "In addition to any penalties or remedies provided for in chapter one of this title, a storage warehouse operator who violates any provision of this subchapter or any rule promulgated thereunder is subject to a civil penalty not to exceed $1,000 for each violation. Each such violation is a separate and distinct violation and in case of a continuing violation, every day’s continuance thereof is a separate and distinct violation."
     },
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "Any person who is not a licensed warehouse operator under the provisions of this subchapter who shall operate a warehouse shall be subject to a penalty of one thousand dollars for each day of operation without a license."
+      "text": "Any person who is not a licensed storage warehouse operator under the provisions of this subchapter who operates a storage warehouse is subject to a civil penalty not to exceed $1,000 for each day of operation without a license."
     },
     {
       "level": "subdivision",
       "designator": "d",
-      "text": "Any person who is not a licensed warehouse operator who shall advertise, represent in any manner, or claim to operate a storage warehouse shall be subject to a penalty of one thousand dollars."
+      "text": "Any person who is not a licensed storage warehouse operator who advertises, represents in any manner, or claims to operate a storage warehouse is subject to a civil penalty not to exceed $1,000 for each violation."
     },
     {
       "level": "subdivision",
       "designator": "e",
-      "text": "Any person who shall willfully make any false entry in the accounts or in any record or memorandum kept by a storage warehouse operator, who shall willfully destroy or falsify a record of any such account, record, or memorandum, or who shall willfully neglect or fail to make full, true or correct entries in such accounts, records, or memoranda of all facts and transactions pertaining to the business of the warehouse operator or shall keep any accounts or records with the intent to evade the provisions of this subchapter shall be guilty of a misdemeanor and upon conviction thereof shall be punished by a fine of not more than one thousand dollars or imprisonment of not more than thirty days, or by both such fine and imprisonment."
+      "text": "Any person who willfully makes any false entry in the records kept by a storage warehouse operator pertaining to the storage warehouse operator’s business, who willfully destroys or falsifies such records, or who willfully neglects or fails to make full, true, or correct entries in such records or keeps any records with the intent to evade the provisions of this subchapter is guilty of a misdemeanor and upon conviction thereof shall be punished by a fine of not more than $1,000 or imprisonment of not more than 30 days, or by both such fine and imprisonment."
     }
-  ],
-  "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/171, 11/28/2025, eff. 8/25/2026."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 171,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-08-25",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 171,
+          "state": false
+        },
+        "date": "2025-11-28",
+        "effective": "2026-08-25"
+      }
+    ],
+    "note": "(Am. L.L. 2025/171, 11/28/2025, eff. 8/25/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7411700&GUID=8F84A101-6EF9-4BFF-AE09-16C0C0930CB0&Options=ID%7cText%7c&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
-    "record_id": "0-0-0-34377",
-    "sequence": 42394,
-    "version": "3"
+    "record_id": "0-0-0-246595",
+    "sequence": 42772,
+    "version": "2529"
   }
 }

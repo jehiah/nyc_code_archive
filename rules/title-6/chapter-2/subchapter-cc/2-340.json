@@ -4,7 +4,8 @@
   "cite": "2-340",
   "citation": "6 RCNY § 2-340",
   "file": "title-6/chapter-2/subchapter-cc/2-340.json",
-  "heading": "Audio Equipment.",
+  "heading": "Audio Equipment. [Repealed]",
+  "status": "repealed",
   "path": [
     {
       "level": "title",
@@ -19,33 +20,34 @@
     {
       "level": "subchapter",
       "designator": "CC",
-      "heading": "Electronic Stores"
+      "heading": "Electronic Stores [Repealed]"
     }
   ],
-  "blocks": [
-    {
-      "level": "section",
-      "designator": "",
-      "text": "The meaning of the term \"audio equipment\" specified in § 20-484(d) of the New York City Administrative Code includes devices such as telephones, cellular telephones, beepers or pagers."
-    }
-  ],
+  "blocks": [],
   "history": {
     "added": null,
     "amended": null,
     "redesignated": null,
-    "repealed": false,
-    "note": ""
+    "repealed": true,
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "repealed",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Repealed City Record 8/6/2026, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "administrative code",
-      "cite": "20-484"
-    }
-  ],
   "source": {
     "file": "0-0-0-127530.xml",
-    "record_id": "0-0-0-17608",
-    "sequence": 20281,
-    "version": "3"
+    "record_id": "0-0-0-156465",
+    "sequence": 20423,
+    "version": "3086"
   }
 }

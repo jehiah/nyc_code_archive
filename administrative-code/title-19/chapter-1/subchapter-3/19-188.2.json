@@ -31,12 +31,32 @@
     {
       "level": "paragraph",
       "designator": "",
+      "text": "Covered safety treatment. The term “covered safety treatment” means a stop sign, speed reducer, traffic control signal, or school loading zone."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
       "text": "Intersection. The term \"intersection\" has the same meaning as such term is defined in section 120 of the vehicle and traffic law."
     },
     {
       "level": "paragraph",
       "designator": "",
+      "text": "Major transportation project. The term “major transportation project” has the same meaning as set forth in subdivision a of section 19-101.2."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
       "text": "School. The term \"school\" has the same meaning as such term is defined in section 19-189."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "School loading zone. The term “school loading zone” means any area on a street immediately adjacent to a school where the standing or parking of a vehicle is restricted or limited during specified hours on school days."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Speed reducer. The term “speed reducer” has the same meaning as set forth in subdivision a of section 19-185.1."
     },
     {
       "level": "paragraph",
@@ -57,6 +77,16 @@
       "level": "subdivision",
       "designator": "c",
       "text": "No later than September 30, 2024, the department shall install a traffic control device at each intersection identified pursuant to the requirement set forth in subdivision b of this section. The department shall determine which type of traffic control device is appropriate at each such intersection, in accordance with the most recent version of the manual on uniform traffic control devices, and based upon the department's engineering expertise and judgment."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Where a traffic study conducted by the department determines it is appropriate to install a covered safety treatment on any portion of a street adjacent to a school, the department shall use reasonable efforts to complete such installation within 120 days, provided that the department shall have 180 days if such covered safety treatment is a traffic control signal. Notwithstanding the foregoing, the department shall not be required to complete any such installation within the time period required by this subdivision if such installation is part of a major transportation project, or where the department determines that completing such installation would be impracticable, or that in its professional engineering judgment such installation would endanger public safety."
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "No later than December 31, 2028, and no later than December 31 every 2 years thereafter, the department shall post on the department’s website, and submit to the speaker of the council and the mayor, a report regarding the installations completed by the department pursuant to subdivision d of this section during the 2 year period immediately preceding the due date of such report."
     }
   ],
   "history": {
@@ -66,10 +96,15 @@
       "number": 1,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 174,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "effective": "2022-01-09",
+    "effective": "2026-12-12",
     "events": [
       {
         "action": "added",
@@ -81,14 +116,33 @@
         },
         "date": "2022-01-09",
         "effective": "2022-01-09"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 174,
+          "state": false
+        },
+        "date": "2026-12-12",
+        "effective": "2026-12-12"
       }
     ],
-    "note": "(L.L. 2022/001, 1/9/2022, eff. 1/9/2022)"
+    "note": "(L.L. 2022/001, 1/9/2022, eff. 1/9/2022; Am. L.L. 2026/174, 12/12/2026, eff. 12/12/2026)"
   },
   "references": [
     {
       "code": "administrative code",
+      "cite": "19-101.2"
+    },
+    {
+      "code": "administrative code",
       "cite": "19-189"
+    },
+    {
+      "code": "administrative code",
+      "cite": "19-185.1"
     },
     {
       "code": "administrative code",
@@ -98,7 +152,7 @@
   "source": {
     "file": "0-0-0-30397.xml",
     "record_id": "0-0-0-136973",
-    "sequence": 38642,
+    "sequence": 38996,
     "version": "1106"
   }
 }

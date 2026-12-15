@@ -2562,6 +2562,13 @@
           },
           {
             "level": "section",
+            "designator": "3307-02",
+            "heading": "Containment Netting as an Alternative to Pedestrian Protection or Adjoining Property Protection.",
+            "cite": "3307-02",
+            "file": "title-1/chapter-3300/3307-02.json"
+          },
+          {
+            "level": "section",
             "designator": "3310-01",
             "heading": "Site Safety.",
             "cite": "3310-01",
@@ -9346,16 +9353,18 @@
               {
                 "level": "section",
                 "designator": "2-232a",
-                "heading": "Surety Bond Requirements for Process Server and Process Serving Agencies.",
+                "heading": "Surety Bond Requirements for Process Server and Process Serving Agencies. [Repealed]",
                 "cite": "2-232a",
-                "file": "title-6/chapter-2/subchapter-w/2-232a.json"
+                "file": "title-6/chapter-2/subchapter-w/2-232a.json",
+                "status": "repealed"
               },
               {
                 "level": "section",
                 "designator": "2-232b",
-                "heading": "Employee Exemption from Bond.",
+                "heading": "Employee Exemption from Bond. [Repealed]",
                 "cite": "2-232b",
-                "file": "title-6/chapter-2/subchapter-w/2-232b.json"
+                "file": "title-6/chapter-2/subchapter-w/2-232b.json",
+                "status": "repealed"
               },
               {
                 "level": "section",
@@ -9468,12 +9477,12 @@
           {
             "level": "subchapter",
             "designator": "X",
-            "heading": "Electronic or Home Appliance Service Dealers",
+            "heading": "Electronics",
             "children": [
               {
                 "level": "section",
                 "designator": "2-251",
-                "heading": "Prohibited Practices.",
+                "heading": "Prohibited Practices by Service Dealers.",
                 "cite": "2-251",
                 "file": "title-6/chapter-2/subchapter-x/2-251.json"
               },
@@ -9487,14 +9496,14 @@
               {
                 "level": "section",
                 "designator": "2-253",
-                "heading": "Display of Required Information.",
+                "heading": "Display of Required Information by Service Dealers.",
                 "cite": "2-253",
                 "file": "title-6/chapter-2/subchapter-x/2-253.json"
               },
               {
                 "level": "section",
                 "designator": "2-254",
-                "heading": "Disclosures Required for Repairs Made on Licensee's Premises.",
+                "heading": "Disclosures Required for Repairs Made on Service Dealer's Premises.",
                 "cite": "2-254",
                 "file": "title-6/chapter-2/subchapter-x/2-254.json"
               },
@@ -9508,28 +9517,28 @@
               {
                 "level": "section",
                 "designator": "2-256",
-                "heading": "Estimated Completion Date.",
+                "heading": "Estimated Completion Date by Service Dealers.",
                 "cite": "2-256",
                 "file": "title-6/chapter-2/subchapter-x/2-256.json"
               },
               {
                 "level": "section",
                 "designator": "2-257",
-                "heading": "Final Bill Required.",
+                "heading": "Final Bill Required from Service Dealers.",
                 "cite": "2-257",
                 "file": "title-6/chapter-2/subchapter-x/2-257.json"
               },
               {
                 "level": "section",
                 "designator": "2-258",
-                "heading": "Copies of Documents.",
+                "heading": "Copies of Service Dealer Documents.",
                 "cite": "2-258",
                 "file": "title-6/chapter-2/subchapter-x/2-258.json"
               },
               {
                 "level": "section",
                 "designator": "2-259",
-                "heading": "Return of Removed Parts.",
+                "heading": "Return of Removed Parts by Service Dealers.",
                 "cite": "2-259",
                 "file": "title-6/chapter-2/subchapter-x/2-259.json"
               },
@@ -9544,14 +9553,14 @@
               {
                 "level": "section",
                 "designator": "2-261",
-                "heading": "Warranties and Guarantees Given in Connection with Repairs.",
+                "heading": "Service Dealer Warranties and Guarantees Given in Connection with Repairs.",
                 "cite": "2-261",
                 "file": "title-6/chapter-2/subchapter-x/2-261.json"
               },
               {
                 "level": "section",
                 "designator": "2-262",
-                "heading": "Insurance Coverage.",
+                "heading": "Service Dealer Insurance Coverage.",
                 "cite": "2-262",
                 "file": "title-6/chapter-2/subchapter-x/2-262.json"
               },
@@ -9568,6 +9577,20 @@
                 "heading": "Severability.",
                 "cite": "2-264",
                 "file": "title-6/chapter-2/subchapter-x/2-264.json"
+              },
+              {
+                "level": "section",
+                "designator": "2-265",
+                "heading": "Audio Equipment.",
+                "cite": "2-265",
+                "file": "title-6/chapter-2/subchapter-x/2-265.json"
+              },
+              {
+                "level": "section",
+                "designator": "2-266",
+                "heading": "Disclosures Pertaining to Gray Market Merchandise.",
+                "cite": "2-266",
+                "file": "title-6/chapter-2/subchapter-x/2-266.json"
               }
             ]
           },
@@ -9721,9 +9744,10 @@
               {
                 "level": "section",
                 "designator": "2-312",
-                "heading": "Licensing of General Vendor Distributors.",
+                "heading": "Licensing of General Vendor Distributors. [Repealed]",
                 "cite": "2-312",
-                "file": "title-6/chapter-2/subchapter-aa/2-312.json"
+                "file": "title-6/chapter-2/subchapter-aa/2-312.json",
+                "status": "repealed"
               },
               {
                 "level": "section",
@@ -9772,9 +9796,10 @@
               {
                 "level": "section",
                 "designator": "2-319",
-                "heading": "Waiting List for General Vendor Licenses.",
+                "heading": "Waitlist for White and Green General Vendor Licenses.",
                 "cite": "2-319",
-                "file": "title-6/chapter-2/subchapter-aa/2-319.json"
+                "file": "title-6/chapter-2/subchapter-aa/2-319.json",
+                "status": "repealed"
               }
             ]
           },
@@ -9886,21 +9911,24 @@
           {
             "level": "subchapter",
             "designator": "CC",
-            "heading": "Electronic Stores",
+            "heading": "Electronic Stores [Repealed]",
+            "status": "repealed",
             "children": [
               {
                 "level": "section",
                 "designator": "2-340",
-                "heading": "Audio Equipment.",
+                "heading": "Audio Equipment. [Repealed]",
                 "cite": "2-340",
-                "file": "title-6/chapter-2/subchapter-cc/2-340.json"
+                "file": "title-6/chapter-2/subchapter-cc/2-340.json",
+                "status": "repealed"
               },
               {
                 "level": "section",
                 "designator": "2-341",
-                "heading": "Disclosures Pertaining to Gray Market Merchandise.",
+                "heading": "Disclosures Pertaining to Gray Market Merchandise. [Repealed]",
                 "cite": "2-341",
-                "file": "title-6/chapter-2/subchapter-cc/2-341.json"
+                "file": "title-6/chapter-2/subchapter-cc/2-341.json",
+                "status": "repealed"
               },
               {
                 "level": "section",
@@ -10463,6 +10491,62 @@
                 "heading": "Transfer of License; Change in Ownership or Partnership.",
                 "cite": "2-483",
                 "file": "title-6/chapter-2/subchapter-mm/2-483.json"
+              }
+            ]
+          },
+          {
+            "level": "subchapter",
+            "designator": "NN",
+            "heading": "Self-Storage Facilities",
+            "children": [
+              {
+                "level": "section",
+                "designator": "2-491",
+                "heading": "Definitions.",
+                "cite": "2-491",
+                "file": "title-6/chapter-2/subchapter-nn/2-491.json"
+              },
+              {
+                "level": "section",
+                "designator": "2-492",
+                "heading": "License Application Requirements.",
+                "cite": "2-492",
+                "file": "title-6/chapter-2/subchapter-nn/2-492.json"
+              },
+              {
+                "level": "section",
+                "designator": "2-493",
+                "heading": "Records.",
+                "cite": "2-493",
+                "file": "title-6/chapter-2/subchapter-nn/2-493.json"
+              },
+              {
+                "level": "section",
+                "designator": "2-494",
+                "heading": "Notices, Explanations, and Disclosures.",
+                "cite": "2-494",
+                "file": "title-6/chapter-2/subchapter-nn/2-494.json"
+              },
+              {
+                "level": "section",
+                "designator": "2-495",
+                "heading": "Cleanliness and Retrieval of Prescription Medications and Government Identifications.",
+                "cite": "2-495",
+                "file": "title-6/chapter-2/subchapter-nn/2-495.json"
+              },
+              {
+                "level": "section",
+                "designator": "2-496",
+                "heading": "Advertisements.",
+                "cite": "2-496",
+                "file": "title-6/chapter-2/subchapter-nn/2-496.json"
+              },
+              {
+                "level": "section",
+                "designator": "2-497",
+                "heading": "Price Increases.",
+                "cite": "2-497",
+                "file": "title-6/chapter-2/subchapter-nn/2-497.json"
               }
             ]
           }
@@ -13312,7 +13396,7 @@
               {
                 "level": "section",
                 "designator": "6-31",
-                "heading": "Electronic or Home Appliance Service Dealer Penalty Schedule.",
+                "heading": "Electronics Penalty Schedule.",
                 "cite": "6-31",
                 "file": "title-6/chapter-6/subchapter-b/6-31.json"
               },
@@ -13340,9 +13424,10 @@
               {
                 "level": "section",
                 "designator": "6-35",
-                "heading": "Electronic Stores Penalty Schedule.",
+                "heading": "Electronic Stores Penalty Schedule. [Repealed]",
                 "cite": "6-35",
-                "file": "title-6/chapter-6/subchapter-b/6-35.json"
+                "file": "title-6/chapter-6/subchapter-b/6-35.json",
+                "status": "repealed"
               },
               {
                 "level": "section",
@@ -13723,6 +13808,13 @@
                 "heading": "Fees for Rental of Residential Property Penalty Schedule.",
                 "cite": "6-89",
                 "file": "title-6/chapter-6/subchapter-b/6-89.json"
+              },
+              {
+                "level": "section",
+                "designator": "6-90",
+                "heading": "Self-Storage Facility Penalty Schedule.",
+                "cite": "6-90",
+                "file": "title-6/chapter-6/subchapter-b/6-90.json"
               }
             ]
           },
@@ -34979,7 +35071,7 @@
                   {
                     "level": "section",
                     "designator": "207.05",
-                    "heading": "Correction of Records; Filing of New Birth Certificates.",
+                    "heading": "Correction of Records; Filing of New Birth and Death Certificates.",
                     "cite": "207.05",
                     "file": "title-24/new-york-city-health-code/subchapter-v/part-207/207.05.json"
                   },
@@ -39367,6 +39459,132 @@
             "heading": "Penalties for violations of affordability requirements.",
             "cite": "64-09",
             "file": "title-28/chapter-64/64-09.json"
+          }
+        ]
+      },
+      {
+        "level": "chapter",
+        "designator": "65",
+        "heading": "City Housing Assistance Program",
+        "children": [
+          {
+            "level": "section",
+            "designator": "65-01",
+            "heading": "Definitions.",
+            "cite": "65-01",
+            "file": "title-28/chapter-65/65-01.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-02",
+            "heading": "Priorities for the Distribution of Voucher Certificates.",
+            "cite": "65-02",
+            "file": "title-28/chapter-65/65-02.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-03",
+            "heading": "Administration of the Application Process and Waiting List.",
+            "cite": "65-03",
+            "file": "title-28/chapter-65/65-03.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-04",
+            "heading": "Eligibility.",
+            "cite": "65-04",
+            "file": "title-28/chapter-65/65-04.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-05",
+            "heading": "Issuance of Voucher Certificates.",
+            "cite": "65-05",
+            "file": "title-28/chapter-65/65-05.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-06",
+            "heading": "Approval of Assisted Tenancy.",
+            "cite": "65-06",
+            "file": "title-28/chapter-65/65-06.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-07",
+            "heading": "Housing Assistance Payments Contracts.",
+            "cite": "65-07",
+            "file": "title-28/chapter-65/65-07.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-08",
+            "heading": "Monthly Rental Assistance and Rental Contribution.",
+            "cite": "65-08",
+            "file": "title-28/chapter-65/65-08.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-09",
+            "heading": "Calculation of Household Income.",
+            "cite": "65-09",
+            "file": "title-28/chapter-65/65-09.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-10",
+            "heading": "Occupancy Standards.",
+            "cite": "65-10",
+            "file": "title-28/chapter-65/65-10.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-11",
+            "heading": "Renewals of Rental Assistance.",
+            "cite": "65-11",
+            "file": "title-28/chapter-65/65-11.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-12",
+            "heading": "Household Obligations.",
+            "cite": "65-12",
+            "file": "title-28/chapter-65/65-12.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-13",
+            "heading": "Denial and Termination of Rental Assistance.",
+            "cite": "65-13",
+            "file": "title-28/chapter-65/65-13.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-14",
+            "heading": "Owner Requirements; Disapproval of Owner.",
+            "cite": "65-14",
+            "file": "title-28/chapter-65/65-14.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-15",
+            "heading": "Housing Quality Standards and Inspection Requirements.",
+            "cite": "65-15",
+            "file": "title-28/chapter-65/65-15.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-16",
+            "heading": "Requirements Governing Move-Out from a Unit.",
+            "cite": "65-16",
+            "file": "title-28/chapter-65/65-16.json"
+          },
+          {
+            "level": "section",
+            "designator": "65-17",
+            "heading": "Administrative Review of Department Determinations.",
+            "cite": "65-17",
+            "file": "title-28/chapter-65/65-17.json"
           }
         ]
       }
@@ -54526,7 +54744,7 @@
           {
             "level": "section",
             "designator": "3-04",
-            "heading": "Applications for Exemption from § 8-107(4)(a) Administrative Code.",
+            "heading": "Applications for Exemption from § 8-107(4)(a) of the Code.",
             "cite": "3-04",
             "file": "title-47/chapter-3/3-04.json"
           },
@@ -62158,12 +62376,12 @@
           {
             "level": "subchapter",
             "designator": "B",
-            "heading": "Uniform Land Use Review (ULURP)",
+            "heading": "Land Use Review (ULURP and ELURP)",
             "children": [
               {
                 "level": "section",
                 "designator": "3-06",
-                "heading": "Fees for Applications Pursuant to Section 197-c of the Charter and Other Applications.",
+                "heading": "Fees for Applications Pursuant to Sections 197-c and 197-e of the Charter and Other Applications.",
                 "cite": "3-06",
                 "file": "title-62/chapter-3/subchapter-b/3-06.json"
               },
@@ -62208,6 +62426,27 @@
                 "heading": "Contributions to the West Chelsea Affordable Housing Fund Pursuant to § 98-262(c) of the New York City Zoning Resolution.",
                 "cite": "3-11",
                 "file": "title-62/chapter-3/subchapter-c/3-11.json"
+              }
+            ]
+          },
+          {
+            "level": "subchapter",
+            "designator": "D",
+            "heading": "Street Number Applications",
+            "children": [
+              {
+                "level": "section",
+                "designator": "3-12",
+                "heading": "Fees for Applications Pursuant to Section 198(d) of the Charter and 62 RCNY Chapter 16.",
+                "cite": "3-12",
+                "file": "title-62/chapter-3/subchapter-d/3-12.json"
+              },
+              {
+                "level": "section",
+                "designator": "3-13",
+                "heading": "Schedule of Charges.",
+                "cite": "3-13",
+                "file": "title-62/chapter-3/subchapter-d/3-13.json"
               }
             ]
           }
@@ -62831,6 +63070,202 @@
             "heading": "Determination and Posting of Community District List.",
             "cite": "13-06",
             "file": "title-62/chapter-13/13-06.json"
+          }
+        ]
+      },
+      {
+        "level": "chapter",
+        "designator": "14",
+        "heading": "Expedited Land Use Review Procedure (ELURP)",
+        "children": [
+          {
+            "level": "section",
+            "designator": "14-01",
+            "heading": "Definitions.",
+            "cite": "14-01",
+            "file": "title-62/chapter-14/14-01.json"
+          },
+          {
+            "level": "section",
+            "designator": "14-02",
+            "heading": "Actions Subject to Procedure.",
+            "cite": "14-02",
+            "file": "title-62/chapter-14/14-02.json"
+          },
+          {
+            "level": "section",
+            "designator": "14-02.1",
+            "heading": "Designations of Zoning Districts Pursuant to Section 197-e(b)(2) of the Charter.",
+            "cite": "14-02.1",
+            "file": "title-62/chapter-14/14-02.1.json"
+          },
+          {
+            "level": "section",
+            "designator": "14-03",
+            "heading": "Applications.",
+            "cite": "14-03",
+            "file": "title-62/chapter-14/14-03.json"
+          },
+          {
+            "level": "section",
+            "designator": "14-04",
+            "heading": "Community Board Actions.",
+            "cite": "14-04",
+            "file": "title-62/chapter-14/14-04.json"
+          },
+          {
+            "level": "section",
+            "designator": "14-05",
+            "heading": "Borough President Actions.",
+            "cite": "14-05",
+            "file": "title-62/chapter-14/14-05.json"
+          },
+          {
+            "level": "section",
+            "designator": "14-06",
+            "heading": "City Planning Commission Actions.",
+            "cite": "14-06",
+            "file": "title-62/chapter-14/14-06.json"
+          },
+          {
+            "level": "section",
+            "designator": "14-07",
+            "heading": "Administrative Provisions.",
+            "cite": "14-07",
+            "file": "title-62/chapter-14/14-07.json"
+          },
+          {
+            "level": "section",
+            "designator": "14-08",
+            "heading": "Applications Pursuant to Section 197-e(k) of the Charter.",
+            "cite": "14-08",
+            "file": "title-62/chapter-14/14-08.json"
+          },
+          {
+            "level": "section",
+            "designator": "14-09",
+            "heading": "Interpretation and Amendment of Regulations.",
+            "cite": "14-09",
+            "file": "title-62/chapter-14/14-09.json"
+          }
+        ]
+      },
+      {
+        "level": "chapter",
+        "designator": "15",
+        "heading": "Affordable Housing Appeals Board",
+        "children": [
+          {
+            "level": "section",
+            "designator": "15-01",
+            "heading": "Definitions.",
+            "cite": "15-01",
+            "file": "title-62/chapter-15/15-01.json"
+          },
+          {
+            "level": "section",
+            "designator": "15-02",
+            "heading": "Affordable Housing Appeals Board.",
+            "cite": "15-02",
+            "file": "title-62/chapter-15/15-02.json"
+          },
+          {
+            "level": "section",
+            "designator": "15-03",
+            "heading": "Designation by Members of the Board.",
+            "cite": "15-03",
+            "file": "title-62/chapter-15/15-03.json"
+          },
+          {
+            "level": "section",
+            "designator": "15-04",
+            "heading": "Powers of the Affordable Housing Appeals Board.",
+            "cite": "15-04",
+            "file": "title-62/chapter-15/15-04.json"
+          },
+          {
+            "level": "section",
+            "designator": "15-05",
+            "heading": "Actions that Directly Facilitate the Development of Affordable Housing.",
+            "cite": "15-05",
+            "file": "title-62/chapter-15/15-05.json"
+          },
+          {
+            "level": "section",
+            "designator": "15-06",
+            "heading": "Requests for Affordable Housing Appeals Board Review.",
+            "cite": "15-06",
+            "file": "title-62/chapter-15/15-06.json"
+          },
+          {
+            "level": "section",
+            "designator": "15-07",
+            "heading": "Meetings of the Affordable Housing Appeals Board.",
+            "cite": "15-07",
+            "file": "title-62/chapter-15/15-07.json"
+          },
+          {
+            "level": "section",
+            "designator": "15-08",
+            "heading": "Actions of the Affordable Housing Appeals Board.",
+            "cite": "15-08",
+            "file": "title-62/chapter-15/15-08.json"
+          }
+        ]
+      },
+      {
+        "level": "chapter",
+        "designator": "16",
+        "heading": "Street Number Assignment",
+        "children": [
+          {
+            "level": "section",
+            "designator": "16-01",
+            "heading": "Purpose.",
+            "cite": "16-01",
+            "file": "title-62/chapter-16/16-01.json"
+          },
+          {
+            "level": "section",
+            "designator": "16-02",
+            "heading": "Definitions.",
+            "cite": "16-02",
+            "file": "title-62/chapter-16/16-02.json"
+          },
+          {
+            "level": "section",
+            "designator": "16-03",
+            "heading": "Director of City Planning to Adjust Numbering.",
+            "cite": "16-03",
+            "file": "title-62/chapter-16/16-03.json"
+          },
+          {
+            "level": "section",
+            "designator": "16-04",
+            "heading": "Street Number Assignment and Street Number Verification Applications.",
+            "cite": "16-04",
+            "file": "title-62/chapter-16/16-04.json"
+          },
+          {
+            "level": "section",
+            "designator": "16-05",
+            "heading": "Street Number Specifications.",
+            "cite": "16-05",
+            "file": "title-62/chapter-16/16-05.json"
+          },
+          {
+            "level": "section",
+            "designator": "16-06",
+            "heading": "Vanity Addresses.",
+            "cite": "16-06",
+            "file": "title-62/chapter-16/16-06.json"
+          },
+          {
+            "level": "section",
+            "designator": "16-07",
+            "heading": "Enforcement and Violations.",
+            "cite": "16-07",
+            "file": "title-62/chapter-16/16-07.json"
           }
         ]
       },

@@ -1,0 +1,68 @@
+{
+  "id": "rules/28/65-14",
+  "code": "rules",
+  "cite": "65-14",
+  "citation": "28 RCNY § 65-14",
+  "file": "title-28/chapter-65/65-14.json",
+  "heading": "Owner Requirements; Disapproval of Owner.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "65",
+      "heading": "City Housing Assistance Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Owners of units occupied by households participating in the program shall comply with all obligations contained in the HAP contract, maintain the unit in accordance with 28 RCNY § 65-15, make required repairs, provide access to the department to inspect units and common areas, return any overpayment of assistance to the department, notify the department within 30 days after they learn that the household has moved out of the unit, and comply with all requirements of the program and this chapter."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department may terminate a HAP contract if an owner fails to comply with its obligations under the program, the HAP contract or this chapter."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-12-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-11-27",
+        "effective": "2026-12-27"
+      }
+    ],
+    "note": "(Added City Record 11/27/2026, eff. 12/27/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "65-15"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-157089.xml",
+    "record_id": "0-0-0-157269",
+    "sequence": 69317,
+    "version": "3126"
+  }
+}

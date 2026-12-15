@@ -183,6 +183,26 @@
           "Upper Manhattan",
           "October 1, 2026",
           "November 30, 2026"
+        ],
+        [
+          "Brooklyn East",
+          "January 1, 2027",
+          "February 28, 2027"
+        ],
+        [
+          "Manhattan Northeast",
+          "January 1, 2027",
+          "February 28, 2027"
+        ],
+        [
+          "Queens West",
+          "April 1, 2027",
+          "May 31, 2027"
+        ],
+        [
+          "Manhattan West",
+          "April 1, 2027",
+          "May 31, 2027"
         ]
       ]
     }
@@ -200,7 +220,7 @@
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2026-07-11",
+    "effective": "2026-10-16",
     "events": [
       {
         "action": "added",
@@ -271,14 +291,24 @@
         },
         "date": "2026-06-11",
         "effective": "2026-07-11"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-09-16",
+        "effective": "2026-10-16"
       }
     ],
-    "note": "(Added City Record 2/14/2020, eff. 3/15/2020; amended City Record 4/19/2024, eff. 5/19/2024; amended City Record 6/30/2025, eff. 7/30/2025; amended City Record 10/9/2025, eff. 11/8/2025; amended City Record 11/25/2025, eff. 12/25/2025; amended City Record 4/3/2026, eff. 5/3/2026; amended City Record 6/11/2026, eff. 7/11/2026)"
+    "note": "(Added City Record 2/14/2020, eff. 3/15/2020; amended City Record 4/19/2024, eff. 5/19/2024; amended City Record 6/30/2025, eff. 7/30/2025; amended City Record 10/9/2025, eff. 11/8/2025; amended City Record 11/25/2025, eff. 12/25/2025; amended City Record 4/3/2026, eff. 5/3/2026; amended City Record 6/11/2026, eff. 7/11/2026; amended City Record 9/16/2026, eff. 10/16/2026)"
   },
   "source": {
     "file": "0-0-0-130034.xml",
     "record_id": "0-0-0-130166",
-    "sequence": 39307,
+    "sequence": 39527,
     "version": "2970"
   }
 }

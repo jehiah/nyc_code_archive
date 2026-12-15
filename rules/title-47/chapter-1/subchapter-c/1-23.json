@@ -31,7 +31,7 @@
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "Timing. Within 30 days of service of the notice of dismissal, a notice of appeal must be mailed or hand delivered to the Office of the Chair and must be served on all other parties. A request for extension of the time to file a notice of appeal must be submitted in writing to the Office of the Chair, with copies to all other parties, and will only be granted for good cause. Untimely appeals will be dismissed, unless good cause for delay is shown."
+      "text": "Timing. Within 30 days of service of the notice of dismissal, a notice of appeal must be mailed or hand delivered to the Office of the Chair, or emailed to an email address made publicly available for this purpose by the Commission, and must be served on all other parties. A request for extension of the time to file a notice of appeal must be submitted in writing to the Office of the Chair, with copies to all other parties, and will only be granted for good cause. Untimely appeals will be dismissed, unless good cause for delay is shown."
     },
     {
       "level": "subdivision",
@@ -55,7 +55,10 @@
       "year": 2019,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
     "effective": "2019-09-05",
@@ -69,9 +72,16 @@
         },
         "date": "2019-08-06",
         "effective": "2019-09-05"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "state": false
+        }
       }
     ],
-    "note": "(Added City Record 8/6/2019, eff. 9/5/2019)"
+    "note": "(Added City Record 8/6/2019, eff. 9/5/2019; amended City Record 9/30/25, eff. 10/30/26)"
   },
   "references": [
     {
@@ -86,7 +96,7 @@
   "source": {
     "file": "0-0-0-83143.xml",
     "record_id": "0-0-0-121394",
-    "sequence": 98213,
+    "sequence": 98684,
     "version": "1556"
   }
 }

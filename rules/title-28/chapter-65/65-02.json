@@ -1,0 +1,73 @@
+{
+  "id": "rules/28/65-02",
+  "code": "rules",
+  "cite": "65-02",
+  "citation": "28 RCNY § 65-02",
+  "file": "title-28/chapter-65/65-02.json",
+  "heading": "Priorities for the Distribution of Voucher Certificates.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "65",
+      "heading": "City Housing Assistance Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The department shall allocate program funding to eligible households subject to the timing of approval for rental assistance payments according to the following priorities:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "50 percent of the available funding in any fiscal year shall be used to provide rental assistance payments to the households described in paragraph 1 of subdivision (a) of § 26-3903 of the Administrative Code; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "50 percent of the available funding in any fiscal year shall be used to provide rental assistance payments to the households described in paragraphs 2 and 3 of subdivision (a) of § 26-3903 of the Administrative Code. A substantial portion of the voucher certificates issued to households residing in a shelter shall be distributed to households in each type of shelter described in paragraphs 2 and 3 of such subdivision."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-12-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-11-27",
+        "effective": "2026-12-27"
+      }
+    ],
+    "note": "(Added City Record 11/27/2026, eff. 12/27/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "26-3903"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-157089.xml",
+    "record_id": "0-0-0-157281",
+    "sequence": 69197,
+    "version": "3126"
+  }
+}

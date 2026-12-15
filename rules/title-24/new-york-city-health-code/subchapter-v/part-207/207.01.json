@@ -30,7 +30,52 @@
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "The Commissioner or the Commissioner's designee may approve the amendment of a birth, termination of pregnancy or death certificate, or of a confidential medical report of birth, spontaneous termination of pregnancy or death. Application shall be made on a form furnished by the Department. Application for amendment of a birth certificate may be made only by the person whose birth certificate is to be corrected if such person is 18 years of age or over, or by the parents or surviving parent of a child that is deceased, by the legal guardian of the person whose birth certificate is to be corrected, or by an agency in accordance with subdivision (e) of this section if such person is under 18 years of age. Application for amendment of a spontaneous termination of pregnancy shall be made by the parents or surviving parent. Application for amendment of a death certificate, or of a confidential medical report of death shall be made by the person in control of disposition as defined in 24 RCNY Health Code Article 205 or by the person identified on the death certificate as providing the personal particulars pursuant to 24 RCNY Health Code Article 205."
+      "text": "The Commissioner or the Commissioner’s designee may approve the amendment of a birth, termination of pregnancy or death certificate, or of a confidential medical report of birth, spontaneous termination of pregnancy or death. Application shall be made on a form furnished by the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Application for amendment of a birth certificate may be made only by the person whose birth certificate is to be corrected if such person is 18 years of age or over, or by the parents or surviving parent of a child that is deceased, by the legal guardian of the person whose birth certificate is to be corrected, or by an agency in accordance with subdivision (e) of this section if such person is under 18 years of age."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Application for amendment of a certificate of termination of pregnancy may be made by the parents or surviving parent."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Subject to paragraph (4) of this subdivision, application for amendment of a death certificate, or of a confidential medical report of death shall be made in the manner specified in this section by"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "the person identified on the death certificate as providing the personal particulars pursuant to 24 RCNY Health Code Article 205 within six months of the date of death, or"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "the spouse, domestic partner, parent, sibling, or child of the decedent at any time,"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "a duly appointed executor or fiduciary of the decedent’s estate at any time, or"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "a beneficiary of an entitlement, pension, benefits, money, or property due to decedent’s death."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The marital status or domestic partnership of a decedent may not be amended except (i) by the Office of Chief Medical Examiner at any time; (ii) by a funeral director within one year of the date of the death certificate; or (iii) by the Department at any time, upon submission of an order of a court of competent jurisdiction defining the marital status and submission of the order as part of an application for amendment in the manner specified in this section and using forms provided by the Department."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "Subject to subdivision (c) of 24 RCNY Health Code § 207.03, the confidential medical report of birth, termination of pregnancy, or death may be amended by the healthcare professional reporting the event."
     },
     {
       "level": "subdivision",
@@ -40,7 +85,7 @@
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "No application shall be approved unless the Commissioner or the Commissioner's designee is satisfied that the evidence submitted shows the true facts and that an error or omission was made at the time of preparing and filing of the certificate or confidential medical report of birth, spontaneous termination of pregnancy or death, or that the name of a person named in a birth certificate has been changed pursuant to court order. However, a funeral director, undertaker or the Office of Chief Medical Examiner who has taken control of human remains may, without approval by the Commissioner or the Commissioner's designee, use the Electronic Death Registration System to amend a certificate or confidential medical report of death if the funeral director, undertaker or the Office of Chief Medical Examiner is amending the name of the funeral establishment or the method, place, location, or date of disposition."
+      "text": "No application shall be approved unless the Commissioner or the Commissioner's designee is satisfied that the evidence submitted shows the true facts and that an error or omission was made at the time of preparing and filing of the certificate or confidential medical report of birth, spontaneous termination of pregnancy or death, or that the name of a person named in a birth certificate has been changed pursuant to court order. However, a funeral director, undertaker or the Office of Chief Medical Examiner who has taken control of human remains may, without approval by the Commissioner or the Commissioner's designee, use the Electronic Death Registration System to amend a certificate or confidential medical report of death if the funeral director, undertaker or the Office of Chief Medical Examiner is amending the name of the funeral establishment or the method, place, location, or date of disposition or providing “personal particulars” for issuance of an interim disposition permit for such remains."
     },
     {
       "level": "subdivision",
@@ -57,7 +102,6 @@
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2023,
       "state": false
     },
     "redesignated": null,
@@ -83,14 +127,25 @@
         },
         "date": "2023-02-17",
         "effective": "2023-03-19"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "state": false
+        }
       }
     ],
-    "note": "(Amended City Record 3/25/2016, eff. 4/24/2016; amended City Record 2/17/2023, eff. 3/19/2023)"
+    "note": "(Amended City Record 3/25/2016, eff. 4/24/2016; amended City Record 2/17/2023, eff. 3/19/2023; amended City Record 9/29/25, eff. 10/29/26)"
   },
   "references": [
     {
       "code": "rules",
       "cite": "205.00"
+    },
+    {
+      "code": "rules",
+      "cite": "207.03"
     },
     {
       "code": "rules",
@@ -100,7 +155,7 @@
   "source": {
     "file": "0-0-0-147482.xml",
     "record_id": "0-0-0-52960",
-    "sequence": 61176,
+    "sequence": 61405,
     "version": "1950"
   }
 }

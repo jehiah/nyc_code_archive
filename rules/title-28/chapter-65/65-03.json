@@ -1,0 +1,86 @@
+{
+  "id": "rules/28/65-03",
+  "code": "rules",
+  "cite": "65-03",
+  "citation": "28 RCNY § 65-03",
+  "file": "title-28/chapter-65/65-03.json",
+  "heading": "Administration of the Application Process and Waiting List.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "65",
+      "heading": "City Housing Assistance Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The department shall accept referrals for households to obtain voucher certificates from (i) the department of social services and other city agencies operating a shelter directly or by contract, and (ii) non-profit organizations or legal services providers. Such referrals shall include a certification from the referring agency, non-profit organization, or legal services provider that the household meets the eligibility criteria of § 26-3903 of the Administrative Code and this chapter. The department shall make best efforts to accept referrals to align with the priorities for the distribution of funds as required in 28 RCNY § 65-02."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department shall manage a waiting list of applicants that have been identified as potentially eligible for assistance by the referring entities in accordance with subdivision (a) of this section pursuant to § 26-3906 of the Administrative Code. Within each priority category, applicants shall be selected from the waiting list by the date and time of the department’s receipt of their completed and signed application."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department may close the waiting list and stop accepting applications to maintain proper administration of the program."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "An applicant does not have any right or entitlement to be listed on the waiting list."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-12-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-11-27",
+        "effective": "2026-12-27"
+      }
+    ],
+    "note": "(Added City Record 11/27/2026, eff. 12/27/2026)"
+  },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "26-3903"
+    },
+    {
+      "code": "rules",
+      "cite": "65-02"
+    },
+    {
+      "code": "administrative code",
+      "cite": "26-3906"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-157089.xml",
+    "record_id": "0-0-0-157280",
+    "sequence": 69202,
+    "version": "3126"
+  }
+}

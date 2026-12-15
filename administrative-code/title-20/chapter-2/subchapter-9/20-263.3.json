@@ -1,10 +1,10 @@
 {
-  "id": "administrative-code/20-266",
+  "id": "administrative-code/20-263.3",
   "code": "administrative code",
-  "cite": "20-266",
-  "citation": "NYC Admin. Code § 20-266",
-  "file": "title-20/chapter-2/subchapter-9/20-266.json",
-  "heading": "Reporting.*",
+  "cite": "20-263.3",
+  "citation": "NYC Admin. Code § 20-263.3",
+  "file": "title-20/chapter-2/subchapter-9/20-263.3.json",
+  "heading": "Reporting.",
   "path": [
     {
       "level": "title",
@@ -30,28 +30,38 @@
     }
   ],
   "notes": [
-    "Editor's note: this section has been renumbered by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
-    "* Editor's note: there are two sections designated as § 20-266.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2025/183."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 183,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Am. L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-235657",
-    "sequence": 40871,
-    "version": "2276"
+    "sequence": 41236,
+    "version": "2534"
   }
 }

@@ -26,45 +26,59 @@
     {
       "level": "section",
       "designator": "",
-      "text": "For purposes of this subchapter:"
+      "text": "As used in this subchapter, the following terms have the following meanings:"
     },
     {
-      "level": "subdivision",
-      "designator": "a",
-      "text": "\"Storage warehouse\" means a building or structure, or any part thereof, in which a consumer's household goods are received for storage for compensation, except warehouses in which such goods are stored by or on behalf of a merchant for resale or other use in the course of the merchant's business."
+      "level": "paragraph",
+      "designator": "",
+      "text": "Household goods. The term “household goods” means property commonly used in a household, including but not limited to furniture, clothing, and appliances, but not including goods stored by or on behalf of a merchant for resale or other use in the merchant’s business."
     },
     {
-      "level": "subdivision",
-      "designator": "b",
-      "text": "\"Storage warehouse operator\" means any person operating any storage warehouse as defined herein."
+      "level": "paragraph",
+      "designator": "",
+      "text": "Storage fee. The term “storage fee” means the total of all recurring fees that a consumer is required to pay to the owner of a storage warehouse for a storage space at such storage warehouse, excluding any penalty fees."
     },
     {
-      "level": "subdivision",
-      "designator": "c",
-      "text": "\"Household goods\" shall mean property commonly used in a household, including but not limited to furniture, clothing and appliances but not including goods stored by, or on behalf of, a merchant for resale or other use in the merchant's business."
+      "level": "paragraph",
+      "designator": "",
+      "text": "Storage warehouse. The term “storage warehouse” means a building or structure, or any part thereof, in which a consumer’s household goods are accepted for storage for compensation, but excludes a building or structure, or any part thereof, in which such goods are stored by or on behalf of a merchant for resale or other use in the merchant’s business."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Storage warehouse operator. The term “storage warehouse operator” means a person operating a storage warehouse."
     }
-  ],
-  "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/171, 11/28/2025, eff. 8/25/2026."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 171,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-08-25",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 171,
+          "state": false
+        },
+        "date": "2025-11-28",
+        "effective": "2026-08-25"
+      }
+    ],
+    "note": "(Am. L.L. 2025/171, 11/28/2025, eff. 8/25/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7411700&GUID=8F84A101-6EF9-4BFF-AE09-16C0C0930CB0&Options=ID%7cText%7c&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-34358",
-    "sequence": 42366,
+    "sequence": 42745,
     "version": "3"
   }
 }

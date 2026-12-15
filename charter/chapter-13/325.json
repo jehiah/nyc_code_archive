@@ -20,7 +20,7 @@
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "Agencies that award client services contracts shall produce a draft and final plan and schedule detailing anticipated contracting actions for the upcoming fiscal year, and shall hold at least one public hearing each year immediately following the release of the draft plan and schedule to receive testimony regarding the plan and schedule. The draft and final plan and schedule shall include, but not be limited to: the type of services to be provided, the authorized maximum amount of funding associated with the program, the authorized number of contracts to be let for a particular program, the month and year of the next planned competitive solicitation. Failure to include a contract in the plan and schedule issued pursuant to this section shall not be grounds for invalidating the contract. The procurement policy board shall promulgate rules governing the issuance of the draft and final plans and schedules, which shall ensure that the draft plan and schedule is issued promptly following the submission of the executive budget and that the final plan and schedule is issued no later than September thirtieth each year."
+      "text": "Agencies that award client services contracts shall produce a plan and schedule detailing anticipated contracting actions for the upcoming fiscal year. The plan and schedule shall include, but not be limited to: the type of services to be provided, the authorized maximum amount of funding associated with the program, the authorized number of contracts to be let for a particular program, the month and year of the next planned competitive solicitation. Failure to include a contract in the plan and schedule issued pursuant to this section shall not be grounds for invalidating the contract. The procurement policy board shall promulgate rules governing the issuance of the plans and schedules, which shall ensure that any such plan and schedule is issued no later than September thirtieth each year."
     },
     {
       "level": "subdivision",
@@ -83,10 +83,29 @@
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 172,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-12-01",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 172,
+          "state": false
+        },
+        "date": "2026-12-01",
+        "effective": "2026-12-01"
+      }
+    ],
+    "note": "(Am. L.L. 2026/172, 12/1/2026, eff. 12/1/2026)"
   },
   "references": [
     {
@@ -121,7 +140,7 @@
   "source": {
     "file": "0-0-0-1350.xml",
     "record_id": "0-0-0-1438",
-    "sequence": 2443,
+    "sequence": 2446,
     "version": "456"
   }
 }

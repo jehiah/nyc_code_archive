@@ -19,48 +19,64 @@
     {
       "level": "subchapter",
       "designator": "24",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics Stores and Electronic or Home Appliance Service Dealers"
     }
   ],
   "blocks": [
     {
-      "level": "paragraph",
-      "designator": "1",
+      "level": "subdivision",
+      "designator": "a",
       "text": "In addition to any other powers of the commissioner, and not in limitation thereof, the commissioner shall have the power to enforce the provisions of this subchapter, to investigate any violation thereof, and to investigate the business, business practices and business methods of any person who is or may be subject to this subchapter, if in the opinion of the commissioner, such investigation is warranted. Each person shall be obliged upon the request of the commissioner, to supply such information as may be required concerning the business, business practices or business methods or the proposed business practices or business methods."
     },
     {
-      "level": "paragraph",
-      "designator": "2",
+      "level": "subdivision",
+      "designator": "b",
       "text": "For the purpose of enforcing the provisions of this subchapter and in conducting investigations relating to any violation thereof, and for the purpose of investigating the character, competence and integrity of any person who is or may be subject to this subchapter, and the business, business practices and business methods thereof, the commissioner, or commissioner's designee shall have the power to compel the attendance of witnesses and the production of books and records, in accordance with the provisions of the civil practice law and rules. However, no information supplied by any person at the request of the commissioner concerning his or her business, business practices or business methods, or proposed business practices or methods shall be disclosed, except as may be necessary for the purpose of enforcing the provisions of this subchapter."
     },
     {
-      "level": "paragraph",
-      "designator": "3",
+      "level": "subdivision",
+      "designator": "c",
       "text": "The commissioner may establish and properly equip an electronic or home appliance laboratory for the purpose of testing the competence and integrity of licensed service dealers, whenever complaints against such licensees would indicate the necessity or advisability for such testing, and such laboratory may be further used in the necessary investigations that may be conducted by the commissioner in connection with the proper administration and enforcement of the provisions of this subchapter and the rules adopted thereunder."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The commissioner shall have the authority to enforce the provisions of this subchapter and chapter 1 of this title with respect to all sales and advertising activities of an electronics store, including such activities not relating to electronic goods or to merchandise described in any rules of the commissioner promulgated under this subchapter."
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1992/039 and L.L. 2025/183."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 183,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Am. L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-219227",
-    "sequence": 41970,
+    "sequence": 42364,
     "version": "1653"
   }
 }

@@ -4,7 +4,7 @@
   "cite": "20-264",
   "citation": "NYC Admin. Code § 20-264",
   "file": "title-20/chapter-2/subchapter-11/20-264.json",
-  "heading": "Definitions.*",
+  "heading": "Definitions.",
   "path": [
     {
       "level": "title",
@@ -121,7 +121,7 @@
     {
       "level": "paragraph",
       "designator": "1",
-      "text": "Pianos, books, magazines, rugs, tapestries, artists' burlaps, painting, sculpture, drawings, etchings and engravings;"
+      "text": "Pianos, books, magazines, rugs, tapestries, artists' burlaps, painting, sculpture, drawings, etchings, engravings, clothing, shoes, footwear, and other apparel;"
     },
     {
       "level": "paragraph",
@@ -136,12 +136,17 @@
     {
       "level": "paragraph",
       "designator": "4",
-      "text": "The acceptance or receipt of second-hand merchandise as a return, trade-in, exchange, or for credit or refund if such merchandise was originally purchased as new merchandise from the person accepting or receiving the same, nor to the first subsequent sale or exchange of such merchandise to any person other than an ultimate consumer;"
+      "text": "The acceptance or receipt of second-hand merchandise as a return, trade-in, exchange, or for credit or refund if such merchandise was originally purchased as new merchandise from the person accepting or receiving the same, nor to the first subsequent sale or exchange of such merchandise to any person other than a consumer, as defined in section 20-701;"
     },
     {
       "level": "paragraph",
       "designator": "5",
-      "text": "The first sale, at retail of merchandise which has been rebuilt by the manufacturer or vendor originally manufacturing it, or the licensed agents thereof, and sold as factory rebuilt merchandise."
+      "text": "The first sale at retail of merchandise which has been rebuilt by the manufacturer or vendor originally manufacturing it, or the licensed agents thereof, and sold as factory rebuilt merchandise; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "6",
+      "text": "The purchase or sale of goods if such purchase or sale is conducted solely on the internet."
     },
     {
       "level": "subdivision",
@@ -150,21 +155,19 @@
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
-    "* Editor's note: there are two sections designated as § 20-264.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2025/183."
   ],
   "history": {
     "added": null,
     "amended": {
       "type": "local law",
-      "year": 2017,
-      "number": 197,
+      "year": 2025,
+      "number": 183,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2018-02-13",
+    "effective": "2026-09-08",
     "events": [
       {
         "action": "amended",
@@ -176,21 +179,31 @@
         },
         "date": "2017-10-16",
         "effective": "2018-02-13"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
       }
     ],
-    "note": "(Am. L.L. 2017/197, 10/16/2017, eff. 2/13/2018)"
+    "note": "(Am. L.L. 2017/197, 10/16/2017, eff. 2/13/2018; Am. L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
   "references": [
     {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
+      "code": "administrative code",
+      "cite": "20-701"
     }
   ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-33093",
-    "sequence": 40879,
-    "version": "3"
+    "sequence": 41243,
+    "version": "2534"
   }
 }

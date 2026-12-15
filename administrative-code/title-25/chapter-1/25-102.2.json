@@ -21,16 +21,38 @@
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "Beginning July 1, 2023, for any street, park, playground, facility or structure, or portion thereof, renamed or co-named in accordance with section 25-102.1 of this chapter, an office or agency designated by the mayor, shall make biographical and/or background information about the person or entity for whom the naming is on behalf of available on its website within 90 days of the enactment of the local law which named the street, park, playground, facility or structure, or portion thereof."
+      "text": "Beginning July 1, 2023, for any street, park, playground, facility or structure, or portion thereof, renamed or co-named in accordance with section 25-102.1 of this chapter, an office or agency designated by the mayor, shall make biographical or background information about the person or entity for whom the naming is on behalf of available on its website within 90 days of the enactment of the local law which named the street, park, playground, facility or structure, or portion thereof."
     },
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "To the extent practicable, no later than July 1, 2024, an office or agency designated by the mayor, shall make biographical and/or background information available on its website about the person or entity for whom a street, park, playground, facility or structure, or portion thereof, was renamed or co-named by any bill enacted between January 1, 1990 and July 1, 2023."
+      "text": "To the extent practicable, no later than July 1, 2024, an office or agency designated by the mayor, shall make biographical or background information available on its website about the person or entity for whom a street, park, playground, facility or structure, or portion thereof, was renamed or co-named by any local law enacted between January 1, 1990 and July 1, 2023."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "c. 1. An office or agency designated by the mayor pursuant to this section shall obtain biographical or background information about a person or entity for whom a street, park, playground, facility or structure, or portion thereof, was renamed or co-named from:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "The legislative record for the local law that named such street, park, playground, facility or structure, or portion thereof; or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "Where such legislative record does not include any such biographical or background information, any other source such office or agency identifies through its own research."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Where such an office or agency obtains such biographical or background information through its own research, such office or agency shall, to the extent practicable, indicate on its website the source of any such information."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Where biographical or background information required to be made available pursuant to subdivision a or b of this section is not available, such office or agency shall indicate on its website that such information is not available."
     }
-  ],
-  "notes": [
-    "Editor's note: this section has been amended by L.L. 2026/122, 7/30/2026, eff. 10/28/2026."
   ],
   "history": {
     "added": {
@@ -39,10 +61,15 @@
       "number": 104,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 122,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "effective": "2023-07-23",
+    "effective": "2026-10-28",
     "events": [
       {
         "action": "added",
@@ -54,16 +81,22 @@
         },
         "date": "2023-07-23",
         "effective": "2023-07-23"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 122,
+          "state": false
+        },
+        "date": "2026-07-30",
+        "effective": "2026-10-28"
       }
     ],
-    "note": "(L.L. 2023/104, 7/23/2023, eff. 7/23/2023)"
+    "note": "(L.L. 2023/104, 7/23/2023, eff. 7/23/2023; Am. L.L. 2026/122, 7/30/2026, eff. 10/28/2026)"
   },
   "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7998285&GUID=3B789269-7BDD-4608-88C7-DE7E72162BAE&Options=ID|Text|&Search="
-    },
     {
       "code": "administrative code",
       "cite": "25-102.1"
@@ -72,7 +105,7 @@
   "source": {
     "file": "0-0-0-45639.xml",
     "record_id": "0-0-0-225125",
-    "sequence": 58756,
+    "sequence": 59281,
     "version": "1894"
   }
 }

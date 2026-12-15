@@ -66,12 +66,22 @@
         [
           "Admin. Code § 20-476",
           "Operating without a storage warehouse license",
+          "$750 per day",
           "$1,000 per day",
-          "$1,000 per day",
-          "$1,000 per day",
+          "$900 per day",
           "$1,000 per day",
           "$1,000 per day",
           "$1,000 per day"
+        ],
+        [
+          "Admin. Code § 20-477",
+          "Failure to provide notice at least 60 days prior to increasing a storage fee",
+          "$750",
+          "$1,000",
+          "$900",
+          "$1,000",
+          "$1,000",
+          "$1,000"
         ],
         [
           "Admin. Code § 20-478",
@@ -245,10 +255,14 @@
       "year": 2016,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "effective": "2016-08-22",
+    "effective": "2026-09-17",
     "events": [
       {
         "action": "added",
@@ -259,14 +273,28 @@
         },
         "date": "2016-08-22",
         "effective": "2016-08-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-18",
+        "effective": "2026-09-17"
       }
     ],
-    "note": "(Added City Record 8/22/2016, eff. 8/22/2016)"
+    "note": "(Added City Record 8/22/2016, eff. 8/22/2016; amended City Record 8/18/2026, eff. 9/17/2026)"
   },
   "references": [
     {
       "code": "administrative code",
       "cite": "20-476"
+    },
+    {
+      "code": "administrative code",
+      "cite": "20-477"
     },
     {
       "code": "administrative code",
@@ -332,7 +360,7 @@
   "source": {
     "file": "0-0-0-131279.xml",
     "record_id": "0-0-0-98090",
-    "sequence": 23265,
+    "sequence": 23481,
     "version": "149"
   }
 }

@@ -31,7 +31,7 @@
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "There shall be a biennial fee for a license to engage in towing and for each tow truck in excess of one operated pursuant to such license. Such fee for a license to engage in towing shall be six hundred dollars and such fee for each tow truck in excess of one shall be six hundred dollars. There shall be a biennial fee for a tow truck operator's license. The fee for such tow truck operator's license shall be twenty dollars. In the event of the loss, mutilation or destruction of any license issued hereunder, the licensee may file such statement and proof of facts as the commissioner shall require, with a fee of fifteen dollars per license, at the department, and the department shall issue a duplicate or substitute license."
+      "text": "There shall be a biennial fee for a license to engage in towing and for each tow truck in excess of 1 operated pursuant to such license. Such fee for a license to engage in towing shall be $600 and such fee for each tow truck in excess of 1 shall be $600. There shall be a biennial fee for a tow truck operator's license. The fee for such tow truck operator’s license shall be $20. In the event of the loss, mutilation or destruction of any license issued hereunder, the licensee may file such statement and proof of facts as the commissioner shall require, at the department, and the department shall issue a duplicate or substitute license without charging or collecting any fee therefor."
     },
     {
       "level": "subdivision",
@@ -40,27 +40,38 @@
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1987/028, L.L. 2004/014, and L.L. 2025/183."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 183,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Am. L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-222598",
-    "sequence": 42584,
+    "sequence": 42918,
     "version": "1727"
   }
 }

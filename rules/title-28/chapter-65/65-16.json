@@ -1,0 +1,78 @@
+{
+  "id": "rules/28/65-16",
+  "code": "rules",
+  "cite": "65-16",
+  "citation": "28 RCNY § 65-16",
+  "file": "title-28/chapter-65/65-16.json",
+  "heading": "Requirements Governing Move-Out from a Unit.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "65",
+      "heading": "City Housing Assistance Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "A household meeting the criteria in paragraph (1) of subdivision (b) of 28 RCNY § 65-04 shall not move from its current unit to a new unit except in cases where such move is necessary (i) for a reasonable accommodation of a disability; (ii) to enable the household to leave a situation of domestic violence, provided that in such circumstances the household will be deemed not to include the perpetrator of such violence and such perpetrator shall not be authorized to occupy the new unit; or (iii) because of other extraordinary health and safety circumstances as determined by the commissioner of housing preservation and development."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The department may prohibit a household from moving to another unit during the initial lease term except in the cases listed in subdivision (a) of this section."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "A household may not continue to receive rental assistance if it moves to another unit without the prior written approval of the department."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "The department may require that the household move out from the assisted unit and find a new unit when the assisted unit no longer meets the requirements under the HAP contract or this chapter."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-12-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-11-27",
+        "effective": "2026-12-27"
+      }
+    ],
+    "note": "(Added City Record 11/27/2026, eff. 12/27/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "65-04"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-157089.xml",
+    "record_id": "0-0-0-157267",
+    "sequence": 69326,
+    "version": "3126"
+  }
+}

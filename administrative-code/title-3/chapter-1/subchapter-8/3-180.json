@@ -56,12 +56,22 @@
     {
       "level": "paragraph",
       "designator": "",
+      "text": "Healthcare provider. The term “healthcare provider” has the same meaning as set forth in section 17-199.32."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
       "text": "Office. The term \"office\" means the office to end domestic and gender-based violence."
     },
     {
       "level": "paragraph",
       "designator": "",
       "text": "Relevant organization. The term \"relevant organization\" means an organization that provides services to a survivor, which include, but are not limited to, child and youth, education, employment, health, housing, immigration, income, legal, safety planning, and transportation services."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Screening for gender-based violence. The term “screening for gender-based violence” means an assessment of whether an individual is experiencing gender-based violence, including domestic violence, using open-ended questions, forms, or other assessment tools."
     },
     {
       "level": "paragraph",
@@ -78,13 +88,13 @@
     },
     "amended": {
       "type": "local law",
-      "year": 2025,
-      "number": 160,
+      "year": 2026,
+      "number": 166,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2025-11-28",
+    "effective": "2026-11-21",
     "events": [
       {
         "action": "added",
@@ -129,14 +139,31 @@
         },
         "date": "2025-11-28",
         "effective": "2025-11-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 166,
+          "state": false
+        },
+        "date": "2026-11-21",
+        "effective": "2026-11-21"
       }
     ],
-    "note": "(L.L. 2019/038, 2/24/2019, eff. 2/24/2019; Am. L.L. 2021/109, 10/10/2021, eff. 1/8/2022; Am. L.L. 2022/112, 11/22/2022, eff. 11/22/2022; Am. L.L. 2025/160, 11/28/2025, eff. 11/28/2025)"
+    "note": "(L.L. 2019/038, 2/24/2019, eff. 2/24/2019; Am. L.L. 2021/109, 10/10/2021, eff. 1/8/2022; Am. L.L. 2022/112, 11/22/2022, eff. 11/22/2022; Am. L.L. 2025/160, 11/28/2025, eff. 11/28/2025; Am. L.L. 2026/166, 11/21/2026, eff. 11/21/2026)"
   },
+  "references": [
+    {
+      "code": "administrative code",
+      "cite": "17-199.32"
+    }
+  ],
   "source": {
     "file": "0-0-0-108.xml",
     "record_id": "0-0-0-134805",
-    "sequence": 1168,
+    "sequence": 1191,
     "version": "1100"
   }
 }

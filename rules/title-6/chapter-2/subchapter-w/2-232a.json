@@ -4,7 +4,8 @@
   "cite": "2-232a",
   "citation": "6 RCNY § 2-232a",
   "file": "title-6/chapter-2/subchapter-w/2-232a.json",
-  "heading": "Surety Bond Requirements for Process Server and Process Serving Agencies.",
+  "heading": "Surety Bond Requirements for Process Server and Process Serving Agencies. [Repealed]",
+  "status": "repealed",
   "path": [
     {
       "level": "title",
@@ -22,39 +23,31 @@
       "heading": "Process Servers"
     }
   ],
-  "blocks": [
-    {
-      "level": "subdivision",
-      "designator": "a",
-      "text": "The surety bond required under § 20-406.1 of the Administrative Code shall be paid in full and must be effective for the entire term of the license."
-    },
-    {
-      "level": "subdivision",
-      "designator": "b",
-      "text": "If a process server or process serving agency's surety bond lapses for any reason, the license issued pursuant to § 20-403 of the Administrative Code shall become void for such process server or process serving agency."
-    }
-  ],
+  "blocks": [],
   "history": {
     "added": null,
     "amended": null,
     "redesignated": null,
-    "repealed": false,
-    "note": ""
+    "repealed": true,
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "repealed",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Repealed City Record 8/6/2026, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "administrative code",
-      "cite": "20-406.1"
-    },
-    {
-      "code": "administrative code",
-      "cite": "20-403"
-    }
-  ],
   "source": {
     "file": "0-0-0-127530.xml",
     "record_id": "0-0-0-16898",
-    "sequence": 19585,
-    "version": "3"
+    "sequence": 19688,
+    "version": "3086"
   }
 }

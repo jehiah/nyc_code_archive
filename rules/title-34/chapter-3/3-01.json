@@ -507,6 +507,12 @@
           "750"
         ],
         [
+          "34 RCNY § 2-02(d)(8)",
+          "Failure to take corrective action within three (3) hours of issuance of a priority CAR",
+          "750",
+          "1,000"
+        ],
+        [
           "34 RCNY § 2-02(g)(4)",
           "Failure to repair defects caused by respondent's underground structure",
           "1,200",
@@ -517,6 +523,18 @@
           "Illegally working on a street during an embargo",
           "1,200",
           "3,600"
+        ],
+        [
+          "34 RCNY § 2-02(o)",
+          "Failure to comply with all applicable sections of the Highway Rules, the Standard Specifications, Standard Detail Drawings, and all other applicable laws or rules",
+          "750",
+          "2,250"
+        ],
+        [
+          "34 RCNY § 2-02(p)",
+          "Tampered with, and/or falsely altered DOT permit",
+          "5,000",
+          "15,000"
         ],
         [
           "34 RCNY § 2-04(f)(1)",
@@ -557,14 +575,14 @@
         [
           "34 RCNY § 2-05(h)(1)",
           "Construction shanty/trailer without DOT permit",
-          "150",
-          "450"
+          "1,200",
+          "3,600"
         ],
         [
           "34 RCNY § 2-05(h)(4)",
           "Failure to remove shanties/trailers from roadway/sidewalk",
-          "250",
-          "750"
+          "750",
+          "2,250"
         ],
         [
           "34 RCNY § 2-05(i)(1)",
@@ -671,8 +689,8 @@
         [
           "34 RCNY § 2-09(f)(4)(xvi)",
           "Except as in NYC Administrative Code § 19-152, failure to obtain DOT approval for distinctive sidewalk",
-          "250",
-          "750"
+          "500",
+          "1,500"
         ],
         [
           "34 RCNY § 2-09(f)(4)(xvi)(C)",
@@ -809,8 +827,8 @@
         [
           "34 RCNY § 2-11(e)(10)(viii)",
           "Failure to add required identifying information to plating and decking",
-          "250",
-          "500"
+          "500",
+          "1,500"
         ],
         [
           "34 RCNY § 2-11(e)(11)(iv)",
@@ -875,8 +893,8 @@
         [
           "34 RCNY § 2-11(e)(12)(vii)",
           "Failure to restore pavement in kind in designated historic district",
-          "250",
-          "750"
+          "750",
+          "2,250"
         ],
         [
           "34 RCNY § 2-11(e)(12)(viii)",
@@ -977,8 +995,14 @@
         [
           "34 RCNY § 2-11(f)(4)(v)",
           "Failure to conform to the applicable Standard Detail Drawing #H-1042 or DOT approved standard (protected street)",
-          "750",
-          "1,000"
+          "1,200",
+          "3,600"
+        ],
+        [
+          "34 RCNY § 2-11(f)(4)(vi)",
+          "Failure to restore street opening or excavation to DOT protected street restoration requirements",
+          "1,200",
+          "3,600"
         ],
         [
           "34 RCNY § 2-11(g)(1)(i)",
@@ -1135,6 +1159,18 @@
           "Commercial refuse container/debris obstructing sidewalks, gutters, crosswalks, bike lanes or driveway",
           "250",
           "750"
+        ],
+        [
+          "34 RCNY § 2-14(g)(1)",
+          "Placement of storage box on or attachment to City street or street furniture",
+          "1,200",
+          "3,600"
+        ],
+        [
+          "34 RCNY § 2-14(g)(2)",
+          "Placement of CONEX box on City street without authorization from the Commissioner",
+          "1,200",
+          "3,600"
         ],
         [
           "34 RCNY § 2-14(j)",
@@ -1954,12 +1990,12 @@
     },
     "amended": {
       "type": "city record",
-      "year": 2024,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2024-03-29",
+    "effective": "2026-09-24",
     "events": [
       {
         "action": "added",
@@ -2070,9 +2106,19 @@
         },
         "date": "2024-02-28",
         "effective": "2024-03-29"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-25",
+        "effective": "2026-09-24"
       }
     ],
-    "note": "(Added City Record 9/1/2017, eff. 10/1/2017; amended City Record 7/26/2018, eff. 8/25/2018; amended City Record 12/3/2020, eff. 1/2/2021; amended City Record 9/7/2021, eff. 9/7/2021; amended City Record 12/9/2021, eff. 12/9/2021; amended City Record 12/14/2021, eff. 12/14/2021; amended City Record 7/20/2022, eff. 8/19/2022; amended City Record 8/4/2022, eff. 9/3/2022; amended City Record 9/12/2023, eff. 9/12/2023; amended City Record 2/2/2024, eff. 3/3/2024; amended City Record 2/28/2024, eff. 3/29/2024)"
+    "note": "(Added City Record 9/1/2017, eff. 10/1/2017; amended City Record 7/26/2018, eff. 8/25/2018; amended City Record 12/3/2020, eff. 1/2/2021; amended City Record 9/7/2021, eff. 9/7/2021; amended City Record 12/9/2021, eff. 12/9/2021; amended City Record 12/14/2021, eff. 12/14/2021; amended City Record 7/20/2022, eff. 8/19/2022; amended City Record 8/4/2022, eff. 9/3/2022; amended City Record 9/12/2023, eff. 9/12/2023; amended City Record 2/2/2024, eff. 3/3/2024; amended City Record 2/28/2024, eff. 3/29/2024; amended City Record 8/25/2026, eff. 9/24/2026)"
   },
   "references": [
     {
@@ -2311,7 +2357,7 @@
   "source": {
     "file": "0-0-0-63485.xml",
     "record_id": "0-0-0-63486",
-    "sequence": 74230,
+    "sequence": 74676,
     "version": "674"
   }
 }

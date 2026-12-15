@@ -4,7 +4,7 @@
   "cite": "2-262",
   "citation": "6 RCNY § 2-262",
   "file": "title-6/chapter-2/subchapter-x/2-262.json",
-  "heading": "Insurance Coverage.",
+  "heading": "Service Dealer Insurance Coverage.",
   "path": [
     {
       "level": "title",
@@ -19,42 +19,59 @@
     {
       "level": "subchapter",
       "designator": "X",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics"
     }
   ],
   "blocks": [
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "A licensee shall at all times carry insurance which, in the opinion of the Commissioner, is adequate to protect the public. Sufficient coverage shall include protection against liability for damage done to the customer's property and against loss by fire and theft of the average number of articles entrusted to the licensee or his or her agents or left by customers at any one time with the licensee for service. Where special circumstances make it difficult or impossible to obtain the required insurance, an application may be made to the Commissioner for approval of a substitute means of coverage."
+      "text": "A service dealer must at all times carry insurance which, in the opinion of the Commissioner, is adequate to protect the public. Sufficient coverage must include protection against liability for damage done to the customer’s property and against loss by fire and theft of the average number of articles entrusted to the service dealer or their agents or left by customers at any one time with the service dealer for service. Where special circumstances make it difficult or impossible to obtain the required insurance, an application may be made to the Commissioner for approval of a substitute means of coverage."
     },
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "A certificate of insurance, in which the insurance company undertakes to notify the Department of Consumer Affairs as an interested party, shall accompany every application for a license. Where a licensee's insurance coverage is suspended or revoked for any reason, the applicable insurance carrier shall promptly notify this Department of the extent and terms of the suspension or revocation."
+      "text": "A certificate of insurance, in which the insurance company undertakes to notify the Department of Consumer and Worker Protection as an interested party, must accompany every application by a service dealer for a license. Where a service dealer’s insurance coverage is suspended or revoked for any reason, the applicable insurance carrier must promptly notify this Department of the extent and terms of the suspension or revocation."
     },
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "A licensee shall notify this Department within five working days of damage to, theft or loss of customers' property which is in excess of 10 per cent of the average number of articles entrusted to the licensee or his or her agents or left by customers at any one time with the license for service."
+      "text": "A service dealer must notify this Department within five working days of damage to, theft or loss of customers’ property which is in excess of 10 per cent of the average number of articles entrusted to the service dealer or their agents or left by customers at any one time with the service dealer for service."
     },
     {
       "level": "subdivision",
       "designator": "d",
-      "text": "Failure to maintain such insurance at all times shall be considered grounds for the suspension or revocation of a license issued pursuant to Subchapter 24 of Chapter 2 of Title 20 of the Administrative Code."
+      "text": "Failure to maintain such insurance at all times shall be considered grounds for the suspension or revocation of a license issued to a service dealer pursuant to Subchapter 24 of Chapter 2 of Title 20 of the Administrative Code."
     }
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Amended City Record 8/6/2026, eff. 9/8/2026)"
   },
   "source": {
     "file": "0-0-0-127530.xml",
-    "record_id": "0-0-0-17232",
-    "sequence": 19912,
-    "version": "3"
+    "record_id": "0-0-0-156438",
+    "sequence": 20020,
+    "version": "3086"
   }
 }

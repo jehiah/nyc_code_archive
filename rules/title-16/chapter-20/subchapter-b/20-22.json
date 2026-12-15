@@ -26,17 +26,12 @@
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "General prohibition; minimum level of service."
+      "text": "General prohibition; default level of service."
     },
     {
       "level": "paragraph",
       "designator": "1",
-      "text": "An awardee may not deny, suspend, or terminate commercial waste collection service to any commercial establishment within a zone for which the awardee has been awarded an agreement, except as otherwise provided in this section and as set forth in the agreement between the awardee and the Department pursuant to § 16-1002 of the Administrative Code."
-    },
-    {
-      "level": "paragraph",
-      "designator": "2",
-      "text": "An awardee must offer to each commercial establishment within a zone for which the awardee has been awarded an agreement including the following minimum level of service:"
+      "text": "An awardee must offer to each commercial establishment within a zone for which the awardee has been awarded an agreement including the following default level of service:"
     },
     {
       "level": "subdivision",
@@ -55,8 +50,13 @@
     },
     {
       "level": "paragraph",
+      "designator": "2",
+      "text": "An awardee may not deny, suspend, or terminate commercial waste collection service to any commercial establishment within a zone for which the awardee has been awarded an agreement, including a commercial establishment that needs less frequent collection than the default level of service described in paragraph (1) of this section, except as otherwise provided in this section and as set forth in the agreement between the awardee and the Department pursuant to § 16-1002 of the Administrative Code."
+    },
+    {
+      "level": "paragraph",
       "designator": "3",
-      "text": "Nothing in this subdivision shall prevent a commercial establishment and an awardee from mutually agreeing on terms of service that include less frequent or more frequent collection than the minimum level of service described in paragraph (2) of this subdivision."
+      "text": "A commercial establishment and an awardee may mutually agree on terms of service that include less frequent or more frequent collection than the default level of service described in paragraph (2) of this subdivision, provided that an awardee may not refuse service to a customer because the customer needs less frequent collection than the default level of service."
     },
     {
       "level": "subdivision",
@@ -180,12 +180,12 @@
     },
     "amended": {
       "type": "city record",
-      "year": 2025,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2025-11-08",
+    "effective": "2026-10-16",
     "events": [
       {
         "action": "added",
@@ -206,9 +206,19 @@
         },
         "date": "2025-10-09",
         "effective": "2025-11-08"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-09-16",
+        "effective": "2026-10-16"
       }
     ],
-    "note": "(Added City Record 11/16/2021, eff. 12/16/2021*; amended City Record 10/9/2025, eff. 11/8/2025)"
+    "note": "(Added City Record 11/16/2021, eff. 12/16/2021*; amended City Record 10/9/2025, eff. 11/8/2025; amended City Record 9/16/2026, eff. 10/16/2026)"
   },
   "references": [
     {
@@ -219,7 +229,7 @@
   "source": {
     "file": "0-0-0-130034.xml",
     "record_id": "0-0-0-130626",
-    "sequence": 39382,
+    "sequence": 39602,
     "version": "2126"
   }
 }

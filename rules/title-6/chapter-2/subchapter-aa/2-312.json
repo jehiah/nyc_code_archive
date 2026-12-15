@@ -4,7 +4,8 @@
   "cite": "2-312",
   "citation": "6 RCNY § 2-312",
   "file": "title-6/chapter-2/subchapter-aa/2-312.json",
-  "heading": "Licensing of General Vendor Distributors.",
+  "heading": "Licensing of General Vendor Distributors. [Repealed]",
+  "status": "repealed",
   "path": [
     {
       "level": "title",
@@ -22,24 +23,31 @@
       "heading": "General Vendors"
     }
   ],
-  "blocks": [
-    {
-      "level": "section",
-      "designator": "",
-      "text": "The annual fee for a general vendor distributor's license shall be two hundred dollars."
-    }
-  ],
+  "blocks": [],
   "history": {
     "added": null,
     "amended": null,
     "redesignated": null,
-    "repealed": false,
-    "note": ""
+    "repealed": true,
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "repealed",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Repealed City Record 8/6/2026, eff. 9/8/2026)"
   },
   "source": {
     "file": "0-0-0-127530.xml",
     "record_id": "0-0-0-153225",
-    "sequence": 20052,
-    "version": "2947"
+    "sequence": 20176,
+    "version": "3086"
   }
 }

@@ -4,7 +4,7 @@
   "cite": "3-06",
   "citation": "62 RCNY § 3-06",
   "file": "title-62/chapter-3/subchapter-b/3-06.json",
-  "heading": "Fees for Applications Pursuant to Section 197-c of the Charter and Other Applications.",
+  "heading": "Fees for Applications Pursuant to Sections 197-c and 197-e of the Charter and Other Applications.",
   "path": [
     {
       "level": "title",
@@ -19,7 +19,7 @@
     {
       "level": "subchapter",
       "designator": "B",
-      "heading": "Uniform Land Use Review (ULURP)"
+      "heading": "Land Use Review (ULURP and ELURP)"
     }
   ],
   "blocks": [
@@ -33,12 +33,12 @@
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2018,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2018-04-20",
+    "effective": "2026-11-14",
     "events": [
       {
         "action": "amended",
@@ -49,9 +49,19 @@
         },
         "date": "2018-03-21",
         "effective": "2018-04-20"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-10-15",
+        "effective": "2026-11-14"
       }
     ],
-    "note": "(Amended City Record 3/21/2018, eff. 4/20/2018)"
+    "note": "(Amended City Record 3/21/2018, eff. 4/20/2018; amended City Record 10/15/2026, eff. 11/14/2026)"
   },
   "references": [
     {
@@ -61,8 +71,8 @@
   ],
   "source": {
     "file": "0-0-0-89338.xml",
-    "record_id": "0-0-0-89346",
-    "sequence": 106997,
-    "version": "1751"
+    "record_id": "0-0-0-157017",
+    "sequence": 107488,
+    "version": "3122"
   }
 }

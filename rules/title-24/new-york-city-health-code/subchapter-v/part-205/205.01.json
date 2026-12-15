@@ -45,79 +45,33 @@
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "\"Human remains\" or \"remains\" means all or any part of the dead body of a human being but does not include human ashes recovered after cremation. For purposes of this Article a conceptus of any gestational age for which the issuance of a disposition permit pursuant to 24 RCNY Health Code § 205.21 has been requested shall be treated as human remains."
+      "text": "“Disposition” means the care, disposal, transportation, burial, cremation, natural organic reduction, or embalming of the body of a deceased person, and associated measures."
     },
     {
       "level": "subdivision",
       "designator": "d",
-      "text": "\"Hospice\" means a program issued a certificate of approval pursuant to Article 40 of the Public Health Law and defined as such in § 4002 of said law."
+      "text": "\"Human remains\" or \"remains\" means all or any part of the dead body of a human being but does not include human ashes recovered after cremation. For purposes of this Article a conceptus of any gestational age for which the issuance of a disposition permit pursuant to 24 RCNY Health Code § 205.21 has been requested shall be treated as human remains."
     },
     {
       "level": "subdivision",
       "designator": "e",
-      "text": "\"Person in control of disposition\" means, in accordance with all of the provisions of § 4201 of the Public Health Law, the following persons who are eighteen years of age or older in descending order of priority:"
+      "text": "\"Hospice\" means a program issued a certificate of approval pursuant to Article 40 of the Public Health Law and defined as such in § 4002 of said law."
     },
     {
-      "level": "paragraph",
-      "designator": "1",
-      "text": "the person designated in a written instrument executed pursuant to the provisions of § 4201 of the Public Health Law;"
+      "level": "subdivision",
+      "designator": "f",
+      "text": "“Interim disposition” means the non-final, temporary location of a decedent before the final disposition is determined."
     },
     {
-      "level": "paragraph",
-      "designator": "2",
-      "text": "the decedent's surviving spouse;"
-    },
-    {
-      "level": "paragraph",
-      "designator": "",
-      "text": "(2-a) the decedent's surviving domestic partner;"
-    },
-    {
-      "level": "paragraph",
-      "designator": "3",
-      "text": "any of the decedent's surviving children;"
-    },
-    {
-      "level": "paragraph",
-      "designator": "4",
-      "text": "either of the decedent's surviving parents;"
-    },
-    {
-      "level": "paragraph",
-      "designator": "5",
-      "text": "any of the decedent's surviving siblings;"
-    },
-    {
-      "level": "paragraph",
-      "designator": "6",
-      "text": "a guardian appointed pursuant to article seventeen or seventeen-a of the Surrogate's Court Procedure Act or article eighty-one of the Mental Hygiene Law;"
-    },
-    {
-      "level": "paragraph",
-      "designator": "7",
-      "text": "any person who would be entitled to share in the estate of the decedent as specified in § 4-1.1 of the Estates, Powers and Trusts Law, with the person in closest relationship having the highest priority;"
-    },
-    {
-      "level": "paragraph",
-      "designator": "8",
-      "text": "a duly appointed fiduciary of the estate of the decedent;"
-    },
-    {
-      "level": "paragraph",
-      "designator": "9",
-      "text": "a close friend or relative who is reasonably familiar with the decedent's wishes, including the decedent's religious or moral beliefs, when no person higher on this list is reasonably available, willing, or competent to act, provided that such person has executed a written statement pursuant to subdivision seven of § 4201 of the Public Health Law; or"
-    },
-    {
-      "level": "paragraph",
-      "designator": "10",
-      "text": "a chief fiscal officer of a county or a public administrator appointed pursuant to article twelve or thirteen of the surrogate's court procedure act, or any other person acting on behalf of the decedent, provided that such person has executed a written statement pursuant to subdivision seven of § 4201 of the Public Health Law."
+      "level": "subdivision",
+      "designator": "g",
+      "text": "\"Person in control of disposition\" means a person who has the right to control the disposition of the remains of a decedent in accordance with the provisions of § 4201 of the Public Health Law."
     }
   ],
   "history": {
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2024,
       "state": false
     },
     "redesignated": null,
@@ -133,9 +87,16 @@
         },
         "date": "2024-10-08",
         "effective": "2024-11-07"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "state": false
+        }
       }
     ],
-    "note": "(Amended City Record 10/8/2024, eff. 11/7/2024)"
+    "note": "(Amended City Record 10/8/2024, eff. 11/7/2024; amended City Record 9/29/25, eff. 10/29/26)"
   },
   "references": [
     {
@@ -146,7 +107,7 @@
   "source": {
     "file": "0-0-0-147482.xml",
     "record_id": "0-0-0-52869",
-    "sequence": 61081,
+    "sequence": 61316,
     "version": "3"
   }
 }

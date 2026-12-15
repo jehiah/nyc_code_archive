@@ -1,0 +1,78 @@
+{
+  "id": "rules/28/65-06",
+  "code": "rules",
+  "cite": "65-06",
+  "citation": "28 RCNY § 65-06",
+  "file": "title-28/chapter-65/65-06.json",
+  "heading": "Approval of Assisted Tenancy.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "65",
+      "heading": "City Housing Assistance Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Prior to the approval of a tenancy or the execution of a HAP contract with the owner, the department shall determine that the unit and owner are eligible and there is a valid lease complying with the requirements of this chapter. The department may require that the unit be inspected for and comply with housing quality standards pursuant to 28 RCNY § 65-15 before making housing assistance payments for the unit."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The lease must contain the name of the owner and tenant, the address and any apartment number of the unit, the term of the lease and provisions for lease renewal, and the amount of the monthly rent to the owner. The department may also require that a lease include addenda related to the program and specifications concerning which utilities and appliances are to be supplied by the owner and which are to be supplied by the tenant. The lease must be executed by both the owner and tenant. The owner and household must receive department approval for changes in lease provisions governing tenant or owner responsibilities for utilities or appliances, or the term of the lease."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The department may decline to approve a tenancy if the lease does not comply with state and local law."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Households may only receive assistance for units located in the city of New York."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-12-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-11-27",
+        "effective": "2026-12-27"
+      }
+    ],
+    "note": "(Added City Record 11/27/2026, eff. 12/27/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "65-15"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-157089.xml",
+    "record_id": "0-0-0-157277",
+    "sequence": 69223,
+    "version": "3126"
+  }
+}

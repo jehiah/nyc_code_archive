@@ -110,7 +110,22 @@
     {
       "level": "paragraph",
       "designator": "4",
-      "text": "Sale, lease (other than the lease of office space), exchange, or other disposition of the real property of the city, including the sale or lease of land under water pursuant to section eight hundred twenty-four, chapter fifteen, and other applicable provisions of law, to private owners of abutting property or an entity comprised thereof, provided such real property of the city is not inalienable property and cannot be independently developed, as determined by the mayor, because singly or in combination, its size, shape, applicable zoning, configuration, or topography render such development economically impracticable or infeasible;"
+      "text": "Sale, lease (other than the lease of office space), exchange, or other disposition of the real property of the city, including the sale or lease of land under water pursuant to section eight hundred twenty-four, chapter fifteen, and other applicable provisions of law:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "to private owners of abutting property or an entity comprised thereof, provided such real property of the city is not inalienable property and cannot be independently developed, as determined by the mayor, because singly or in combination, its size, shape, applicable zoning, configuration, or topography render such development economically impracticable or infeasible;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "where the lot area of such real property does not exceed 10,000 square feet and is not an individual landmark designated pursuant to subdivisions 8 or 9 of section 3020; or"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "where such real property consists solely of development rights from a landmark site, and any property interest necessary to facilitate such disposition;"
     },
     {
       "level": "paragraph",
@@ -285,10 +300,15 @@
       "number": 177,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 172,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "effective": "2025-12-02",
+    "effective": "2026-12-01",
     "events": [
       {
         "action": "added",
@@ -300,9 +320,20 @@
         },
         "date": "2025-12-02",
         "effective": "2025-12-02"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 172,
+          "state": false
+        },
+        "date": "2026-12-01",
+        "effective": "2026-12-01"
       }
     ],
-    "note": "(L.L. 2025/177, 12/2/2025, eff. 12/2/2025)"
+    "note": "(L.L. 2025/177, 12/2/2025, eff. 12/2/2025; Am. L.L. 2026/172, 12/1/2026, eff. 12/1/2026)"
   },
   "references": [
     {
@@ -335,6 +366,10 @@
     },
     {
       "code": "charter",
+      "cite": "3020"
+    },
+    {
+      "code": "charter",
       "cite": "197-f"
     },
     {
@@ -345,7 +380,7 @@
   "source": {
     "file": "0-0-0-795.xml",
     "record_id": "0-0-0-873",
-    "sequence": 1738,
+    "sequence": 1737,
     "version": "987"
   }
 }

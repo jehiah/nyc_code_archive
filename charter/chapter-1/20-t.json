@@ -4,7 +4,7 @@
   "cite": "20-t",
   "citation": "New York City Charter § 20-t",
   "file": "chapter-1/20-t.json",
-  "heading": "Office of contract services.*",
+  "heading": "Office of contract services.",
   "path": [
     {
       "level": "title",
@@ -115,7 +115,7 @@
     {
       "level": "subparagraph",
       "designator": "b",
-      "text": "Any other approvals or functions required by law, rule, or regulation, except that the approval of the mayor required under subdivision b of section 317 shall not be delegated to an agency chief contracting officer."
+      "text": "Any other approvals or functions required by law, rule, or regulation, except that the approval of the mayor required under subdivision b of section 317 may be delegated to an agency chief contracting officer only with the consent of the head of such agency."
     },
     {
       "level": "paragraph",
@@ -166,10 +166,42 @@
       "level": "paragraph",
       "designator": "2",
       "text": "Nothing in this section shall be construed to alter or impede the authority of the procurement policy board or the franchise and concession review committee. Any rule, directive, or guideline issued pursuant to subdivision f of this section that does not implement a power conferred upon the mayor by law shall be superseded by any applicable rule of the procurement policy board and franchise and concession review committee."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "h. 1. Notwithstanding any provision of local law, the director shall be responsible for the operation and maintenance of the computerized data system described in subdivision b of section 6-116.2 of the administrative code. The director shall determine the form and format of the information maintained in such system."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Such director shall also be responsible for the policy decisions relating to such system, provided that such policy decisions are consistent with the rules promulgated pursuant to paragraph 3 of this subdivision."
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Notwithstanding any provision of section 6-116.2 of the administrative code, the rulemaking body shall adopt rules specifying what information is required to be submitted for inclusion in such system and the time frame and intervals in which such information is required to be submitted, provided that such rules may require different information to be submitted based on the total dollar amount of a contract, the industry of a contract, or whether a contractor is a small business, or based on any other factor, as such board deems appropriate for the purposes of promoting efficient and transparent administration of city business."
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "For the purposes of this subdivision, the term “rulemaking body” means:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "with respect to contracts subject to chapter 13 of this charter, the procurement policyboard;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "with respect to any franchise or concession subject to chapter 14 of this charter, thefranchise and concession review committee."
+    },
+    {
+      "level": "paragraph",
+      "designator": "5",
+      "text": "This subdivision shall not be construed to affect the provisions of subdivision b of section 6-116.2 of the administrative code until the adoption of rules of the applicable rulemaking body pursuant to this subdivision."
     }
-  ],
-  "notes": [
-    "* Editor's note: there are two sections numbered as Section 20-t."
   ],
   "history": {
     "added": {
@@ -178,10 +210,15 @@
       "number": 175,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 172,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "effective": "2026-06-02",
+    "effective": "2026-12-01",
     "events": [
       {
         "action": "added",
@@ -193,9 +230,20 @@
         },
         "date": "2025-12-04",
         "effective": "2026-06-02"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 172,
+          "state": false
+        },
+        "date": "2026-12-01",
+        "effective": "2026-12-01"
       }
     ],
-    "note": "(L.L. 2025/175, 12/4/2025, eff. 6/2/2026)"
+    "note": "(L.L. 2025/175, 12/4/2025, eff. 6/2/2026; Am. L.L. 2026/172, 12/1/2026, eff. 12/1/2026)"
   },
   "references": [
     {
@@ -205,12 +253,16 @@
     {
       "code": "charter",
       "cite": "317"
+    },
+    {
+      "code": "administrative code",
+      "cite": "6-116.2"
     }
   ],
   "source": {
     "file": "0-0-0-9.xml",
     "record_id": "0-0-0-7464",
-    "sequence": 948,
-    "version": "1001"
+    "sequence": 947,
+    "version": "1090"
   }
 }

@@ -25,7 +25,7 @@
     {
       "level": "subparagraph",
       "designator": "a",
-      "text": "to purchase, lease condemn or otherwise acquire real property for the city, subject to the approval of the mayor, and to sell, lease, exchange or otherwise dispose of real property of the city, subject to the requirements of section three hundred eighty-four and subject to review and approval either pursuant to section one hundred ninety-five, if applicable, or pursuant to sections one hundred ninety-seven-c and one hundred ninety-seven-d. No such purchase, lease, condemnation or other acquisition shall be authorized until a public hearing has been held with respect to such acquisition after the publishing of notice in the City Record at least ten days but not more than thirty days in advance of such hearing; provided, however, that in the case of an acquisition by purchase or condemnation, no such hearing shall be required if a public hearing is held with respect to such purchase or condemnation pursuant to any other requirement of law. In the case of a lease in which the city is to be the tenant, the notice for the hearing required in this subdivision shall include a statement of the location and proposed use of the premises, and the term and annual rent of the proposed lease. Before submitting an application pursuant to section one hundred ninety-seven-c for an acquisition or a disposition pursuant to this section, the commissioner shall take into consideration the criteria for location of city facilities established pursuant to section two hundred three. If two years, not including time spent in litigation, have elapsed between (1) the final approval of a disposition or acquisition pursuant to section one hundred ninety-seven-c and section one hundred ninety-seven-d and (2) execution of an agreement in connection with such disposition or acquisition, a public hearing shall be held on the proposed acquisition or disposition after the publishing of notice in the City Record at least forty-five days in advance of such hearing;"
+      "text": "to purchase, lease condemn or otherwise acquire real property for the city, subject to the approval of the mayor, and to sell, lease, exchange or otherwise dispose of real property of the city, subject to the requirements of section 384 and subject to review and approval either pursuant to section 824.1, if applicable, or pursuant to sections 197-c and 197-d. No such purchase, lease, condemnation or other acquisition, other than an acquisition pursuant to section 824.1, shall be authorized until a public hearing has been held with respect to such acquisition after the publishing of notice in the City Record at least 10 days but not more than 30 days in advance of such hearing; provided, however, that in the case of an acquisition by purchase or condemnation, no such hearing shall be required if a public hearing is held with respect to such purchase or condemnation pursuant to any other requirement of law. In the case of a lease in which the city is to be the tenant, the notice for the hearing required in this subdivision shall include a statement of the location and proposed use of the premises, and the term and annual rent of the proposed lease. Before submitting an application pursuant to section 197-c for an acquisition or a disposition pursuant to this section, the commissioner shall take into consideration the criteria for location of city facilities established pursuant to section 203;"
     },
     {
       "level": "subparagraph",
@@ -58,10 +58,29 @@
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 172,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-12-01",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 172,
+          "state": false
+        },
+        "date": "2026-12-01",
+        "effective": "2026-12-01"
+      }
+    ],
+    "note": "(Am. L.L. 2026/172, 12/1/2026, eff. 12/1/2026)"
   },
   "references": [
     {
@@ -70,15 +89,15 @@
     },
     {
       "code": "charter",
-      "cite": "195"
-    },
-    {
-      "code": "charter",
       "cite": "197-c"
     },
     {
       "code": "charter",
       "cite": "197-d"
+    },
+    {
+      "code": "charter",
+      "cite": "824.1"
     },
     {
       "code": "charter",
@@ -92,7 +111,7 @@
   "source": {
     "file": "0-0-0-2433.xml",
     "record_id": "0-0-0-6737",
-    "sequence": 3953,
+    "sequence": 3979,
     "version": "710"
   }
 }

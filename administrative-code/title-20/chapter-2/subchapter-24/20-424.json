@@ -19,7 +19,7 @@
     {
       "level": "subchapter",
       "designator": "24",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics Stores and Electronic or Home Appliance Service Dealers"
     }
   ],
   "blocks": [
@@ -36,31 +36,52 @@
     {
       "level": "paragraph",
       "designator": "",
-      "text": "2. any school, public or private, offering as part of a vocational education program, courses and training in repair service and the instructors and teachers thereof; provided the exclusion granted herein shall be applicable only to repair service rendered in and as part of a regularly constituted vocational education program and when such repair service is not offered to the public for compensation or other consideration."
+      "text": "2. any school, public or private, offering as part of a vocational education program, courses and training in repair service and the instructors and teachers thereof; provided the exclusion granted herein shall be applicable only to repair service rendered in and as part of a regularly constituted vocational education program and when such repair service is not offered to the public for compensation or other consideration;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "3. any store that does not provide repair services and that uses less than 20 percent of its display space, as measured by linear feet and not by square feet, for the display of electronic goods; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "4. any store that does not provide repair services and that displays fewer than 30 items that are electronic goods in its display space."
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1992/039 and L.L. 2025/183."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 183,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Am. L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-34046",
-    "sequence": 41978,
+    "sequence": 42373,
     "version": "3"
   }
 }

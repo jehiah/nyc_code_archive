@@ -4,7 +4,7 @@
   "cite": "20-406.3",
   "citation": "NYC Admin. Code § 20-406.3",
   "file": "title-20/chapter-2/subchapter-23/20-406.3.json",
-  "heading": "Records, Audits.",
+  "heading": "Records.",
   "path": [
     {
       "level": "title",
@@ -26,39 +26,38 @@
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "Every process server and process serving agency licensed under this subchapter shall retain records in compliance with section 89-cc of the New York state general business law for no less than seven (7) years of each process served. Such records shall be retained in electronic form. Tampering with any such electronic records shall be prohibited."
+      "text": "Every process server and process serving agency licensed under this subchapter shall retain records in compliance with section 89-cc of the New York state general business law for no less than 7 years of each process served. Such records shall be retained in electronic form. Tampering with any such electronic records shall be prohibited."
     },
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "A process server licensed under this subchapter who engages in the business of serving process exclusively as an employee of a process serving agency licensed under this subchapter shall not be subject to the provisions of subdivision (a) of this section, but shall be required to comply with all other applicable laws."
+      "text": "A process server licensed under this subchapter who engages in the business of serving process exclusively as an employee of a process serving agency licensed under this subchapter shall not be subject to the provisions of subdivision a of this section, but shall be required to comply with all other applicable laws."
     },
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "The commissioner shall conduct audits of the information required to be kept pursuant to subdivision a of this section in order to monitor compliance with this subchapter. The commissioner shall conduct annual audits, of the information required to be kept pursuant to subdivision a, for at least 20 percent of the licensed process servers who have certified, pursuant to subdivision d, having served at least one summons, subpoena, notice, citation or other process, directing an appearance or response to a legal action, legal proceeding or administrative proceeding that is subject to the provisions of section 110 of the civil court act."
+      "text": "The commissioner may conduct audits of the information required to be kept pursuant to subdivision a of this section in order to monitor compliance with this subchapter. The commissioner may request, as part of any audit of the information required to be kept pursuant to subdivision a, records from any licensed process servers who have certified, pursuant to subdivision d, having served at least one summons, subpoena, notice, citation or other process, directing an appearance or response to a legal action, legal proceeding or administrative proceeding that is subject to the provisions of section 110 of the civil court act, in accordance with applicable law and rules and with appropriate notice."
     },
     {
       "level": "subdivision",
       "designator": "d",
-      "text": "By February 1, 2020 and every six months thereafter, each licensed process server shall submit electronically to the commissioner a certification, in a form to be determined by the commissioner, stating whether the licensed process server has served at least one summons, subpoena, notice, citation or other process, directing an appearance or response to a legal action, legal proceeding or administrative proceeding that is subject to the provisions of section 110 of the civil court act within the immediately prior semi-annual calendar year period."
+      "text": "No later than 12 months after the commissioner issues a process server a license, and every 12 months thereafter, each licensed process server shall submit electronically to the commissioner a certification, in a form to be determined by the commissioner, stating whether the licensed process server has served at least one summons, subpoena, notice, citation or other process, directing an appearance or response to a legal action, legal proceeding or administrative proceeding that is subject to the provisions of section 110 of the civil court act within the immediately prior semi-annual calendar year period."
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2025/183."
   ],
   "history": {
     "added": null,
     "amended": {
       "type": "local law",
-      "year": 2019,
-      "number": 112,
+      "year": 2025,
+      "number": 183,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2019-10-06",
+    "effective": "2026-09-08",
     "events": [
       {
         "action": "amended",
@@ -70,21 +69,25 @@
         },
         "date": "2019-06-08",
         "effective": "2019-10-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
       }
     ],
-    "note": "(Am. L.L. 2019/112, 6/8/2019, eff. 10/6/2019)"
+    "note": "(Am. L.L. 2019/112, 6/8/2019, eff. 10/6/2019; Am. L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-33962",
-    "sequence": 41861,
-    "version": "3"
+    "sequence": 42234,
+    "version": "2536"
   }
 }

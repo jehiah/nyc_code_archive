@@ -61,7 +61,7 @@
     {
       "level": "subdivision",
       "designator": "d",
-      "text": "By February 1st and August 1st of each calendar year, a process server must submit, by electronic means, a certification to the Department stating whether it has served at least one summons, subpoena, notice, citation or other process, directing an appearance or response to a legal action, legal proceeding or administrative proceeding that is subject to the provisions of section 110 of the civil court act in the most recent six-month period, as follows: the February 1st certification must cover the six-month period from July through December of the previous year; the August 1st certification must cover the six-month period from January through June of the current year."
+      "text": "No later than 12 months after the commissioner issues a process server a license, and every 12 months thereafter, a process server must submit, by electronic means, a certification to the Department stating whether it has served at least one summons, subpoena, notice, citation or other process, directing an appearance or response to a legal action, legal proceeding or administrative proceeding that is subject to the provisions of section 110 of the civil court act in the most recent twelve-month period."
     },
     {
       "level": "subdivision",
@@ -82,12 +82,12 @@
     },
     "amended": {
       "type": "city record",
-      "year": 2024,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2025-03-01",
+    "effective": "2026-09-08",
     "events": [
       {
         "action": "added",
@@ -118,9 +118,19 @@
         },
         "date": "2024-12-31",
         "effective": "2025-03-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
       }
     ],
-    "note": "(Added City Record 5/11/2020, eff. 6/10/2020; amended City Record 9/23/2022, eff. 10/23/2022; amended City Record 12/31/2024, eff. 3/1/2025)"
+    "note": "(Added City Record 5/11/2020, eff. 6/10/2020; amended City Record 9/23/2022, eff. 10/23/2022; amended City Record 12/31/2024, eff. 3/1/2025; amended City Record 8/6/2026, eff. 9/8/2026)"
   },
   "references": [
     {
@@ -147,7 +157,7 @@
   "source": {
     "file": "0-0-0-127530.xml",
     "record_id": "0-0-0-149157",
-    "sequence": 19774,
+    "sequence": 19872,
     "version": "2828"
   }
 }

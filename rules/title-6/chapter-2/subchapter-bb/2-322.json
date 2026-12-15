@@ -46,7 +46,7 @@
     {
       "level": "paragraph",
       "designator": "4",
-      "text": "whether there is a minimum monthly storage charge or charge for a minimum number of months' storage and, if so, the amount of the charges;"
+      "text": "whether there is a minimum monthly storage fee or charge for a minimum number of months' storage and, if so, the amount of the charges;"
     },
     {
       "level": "paragraph",
@@ -113,12 +113,12 @@
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2018,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2018-08-25",
+    "effective": "2026-09-17",
     "events": [
       {
         "action": "amended",
@@ -129,14 +129,24 @@
         },
         "date": "2018-07-26",
         "effective": "2018-08-25"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-18",
+        "effective": "2026-09-17"
       }
     ],
-    "note": "(Amended City Record 7/26/2018, eff. 8/25/2018)"
+    "note": "(Amended City Record 7/26/2018, eff. 8/25/2018; amended City Record 8/18/2026, eff. 9/17/2026)"
   },
   "source": {
     "file": "0-0-0-127530.xml",
     "record_id": "0-0-0-17532",
-    "sequence": 20204,
+    "sequence": 20342,
     "version": "967"
   }
 }

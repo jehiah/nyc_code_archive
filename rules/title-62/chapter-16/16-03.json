@@ -1,0 +1,62 @@
+{
+  "id": "rules/62/16-03",
+  "code": "rules",
+  "cite": "16-03",
+  "citation": "62 RCNY § 16-03",
+  "file": "title-62/chapter-16/16-03.json",
+  "heading": "Director of City Planning to Adjust Numbering.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "62",
+      "heading": "City Planning"
+    },
+    {
+      "level": "chapter",
+      "designator": "16",
+      "heading": "Street Number Assignment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "In all cases where a street shall have been numbered or renumbered, the Director shall thereafter adjust and renumber such street as the same may be required from time to time. In numbering and renumbering houses, the Director shall leave sufficient numbers on each block, so that there would be but one block where a change would be required, in case of renumbering at any subsequent time."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Whenever any street north of Ninth street, inclusive, in the borough of Manhattan shall be directed to be numbered or renumbered, the Director shall cause the numbers to commence at Fifth avenue, numbering east and west, beginning with number one, on the west side of Fifth avenue; number one hundred, on the west side of Sixth avenue; number two hundred on the west side of Seventh avenue, and so on, east and west of Fifth avenue, through the whole series of streets north of Ninth street, and including Ninth street. Such streets shall hereafter be called and known as East Ninth and West Ninth street, and so on, the dividing line to be Fifth avenue."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2027-01-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-12-02",
+        "effective": "2027-01-01"
+      }
+    ],
+    "note": "(Added City Record 12/2/2026, eff. 1/1/2027)"
+  },
+  "source": {
+    "file": "0-0-0-157357.xml",
+    "record_id": "0-0-0-157418",
+    "sequence": 108508,
+    "version": "3130"
+  }
+}

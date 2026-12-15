@@ -64,7 +64,7 @@
           "Third and Subsequent Default"
         ],
         [
-          "Admin. Code § 20-265",
+          "Admin. Code § 20-263.3",
           "Operating as a second hand dealer without a license",
           "$100 per day",
           "$100 per day",
@@ -517,12 +517,12 @@
     },
     "amended": {
       "type": "city record",
-      "year": 2023,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2023-07-06",
+    "effective": "2026-09-08",
     "events": [
       {
         "action": "added",
@@ -573,9 +573,19 @@
         },
         "date": "2023-06-06",
         "effective": "2023-07-06"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
       }
     ],
-    "note": "(Added City Record 8/22/2016, eff. 8/22/2016; amended City Record 8/22/2017, eff. 9/21/2017; amended City Record 6/29/2018, eff. 7/29/2018; amended City Record 11/26/2021, eff. 12/26/2021; amended, City Record 6/6/2023, eff. 7/6/2023)"
+    "note": "(Added City Record 8/22/2016, eff. 8/22/2016; amended City Record 8/22/2017, eff. 9/21/2017; amended City Record 6/29/2018, eff. 7/29/2018; amended City Record 11/26/2021, eff. 12/26/2021; amended, City Record 6/6/2023, eff. 7/6/2023; amended City Record 8/6/2026, eff. 9/8/2026)"
   },
   "references": [
     {
@@ -632,7 +642,7 @@
     },
     {
       "code": "administrative code",
-      "cite": "20-265"
+      "cite": "20-263.3"
     },
     {
       "code": "administrative code",
@@ -670,7 +680,7 @@
   "source": {
     "file": "0-0-0-131279.xml",
     "record_id": "0-0-0-98075",
-    "sequence": 23165,
+    "sequence": 23381,
     "version": "149"
   }
 }

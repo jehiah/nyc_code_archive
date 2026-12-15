@@ -1,0 +1,67 @@
+{
+  "id": "rules/28/65-10",
+  "code": "rules",
+  "cite": "65-10",
+  "citation": "28 RCNY § 65-10",
+  "file": "title-28/chapter-65/65-10.json",
+  "heading": "Occupancy Standards.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "28",
+      "heading": "Housing Preservation and Development"
+    },
+    {
+      "level": "chapter",
+      "designator": "65",
+      "heading": "City Housing Assistance Program"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Each household will be determined to need one bedroom for, at a maximum, each two members of the household. An additional bedroom may be approved for a live-in aide."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "For each household, the department shall determine the appropriate number of bedrooms under the occupancy standards."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The maximum monthly rental assistance for a household shall be based on the smaller of the occupancy standards for the actual unit size or the size listed on the voucher certificate."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-12-27",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-11-27",
+        "effective": "2026-12-27"
+      }
+    ],
+    "note": "(Added City Record 11/27/2026, eff. 12/27/2026)"
+  },
+  "source": {
+    "file": "0-0-0-157089.xml",
+    "record_id": "0-0-0-157273",
+    "sequence": 69249,
+    "version": "3126"
+  }
+}

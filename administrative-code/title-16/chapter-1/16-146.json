@@ -1,0 +1,65 @@
+{
+  "id": "administrative-code/16-146",
+  "code": "administrative code",
+  "cite": "16-146",
+  "citation": "NYC Admin. Code § 16-146",
+  "file": "title-16/chapter-1/16-146.json",
+  "heading": "Dog waste complaints.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "16",
+      "heading": "Sanitation"
+    },
+    {
+      "level": "chapter",
+      "designator": "1",
+      "heading": "Department of Sanitation"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "No later than 14 days after the department receives 7 or more credible complaints of dog waste on the same city block within a 7-day period, the commissioner shall dispatch employees of the department to evaluate the conditions on such block and enforce section 161.03 of the health code and section 1310 of the public health law as appropriate."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "local law",
+      "year": 2026,
+      "number": 154,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-10-10",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 154,
+          "state": false
+        },
+        "date": "2026-10-10",
+        "effective": "2026-10-10"
+      }
+    ],
+    "note": "(L.L. 2026/154, 10/10/2026, eff. 10/10/2026)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "161.03"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-25974.xml",
+    "record_id": "0-0-0-226784",
+    "sequence": 31594,
+    "version": "2559"
+  }
+}

@@ -4,7 +4,8 @@
   "cite": "20-485.1",
   "citation": "NYC Admin. Code § 20-485.1",
   "file": "title-20/chapter-2/subchapter-29/20-485.1.json",
-  "heading": "Application; fee; term.",
+  "heading": "Application; fee; term. [Repealed]",
+  "status": "repealed",
   "path": [
     {
       "level": "title",
@@ -19,43 +20,38 @@
     {
       "level": "subchapter",
       "designator": "29",
-      "heading": "Electronics Stores"
+      "heading": "Electronics Stores [Repealed]"
     }
   ],
-  "blocks": [
-    {
-      "level": "subdivision",
-      "designator": "a",
-      "text": "An application for any license required under this subchapter or for any renewal thereof shall be made to the commissioner in such form or manner as he or she shall prescribe by rule."
-    },
-    {
-      "level": "subdivision",
-      "designator": "b",
-      "text": "There shall be a biennial fee for a license to maintain or operate an electronics store. Such fee for a license to maintain or operate an electronics store shall be three hundred and forty dollars."
-    }
-  ],
+  "blocks": [],
   "notes": [
-    "Editor's note: this section has been repealed by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1992/038 and L.L. 2025/183."
   ],
   "history": {
     "added": null,
     "amended": null,
     "redesignated": null,
-    "repealed": false,
-    "note": ""
+    "repealed": true,
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "repealed",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Repealed L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-235735",
-    "sequence": 42423,
-    "version": "2276"
+    "sequence": 42788,
+    "version": "2537"
   }
 }

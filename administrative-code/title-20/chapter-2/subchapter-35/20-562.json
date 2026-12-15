@@ -31,11 +31,26 @@
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "For the purposes of this subdivision, the term \"arm's length transaction\" shall have the same definition as contained in subdivision d of section 20-202."
+      "text": "For the purposes of this section, the term \"arm's length transaction\" shall have the same definition as contained in subdivision d of section 20-202."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "In addition to any other powers of the commissioner, and not in limitation thereof, the commissioner may, after due notice and opportunity to be heard, refuse to renew any license required under this subchapter and may suspend or revoke such license if the person holding such license has been found to have:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "1. violated subdivision a of section 7-551 of this code or any rules promulgated thereunder; or"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "2. violated subdivision 1 or 1-a of section 125 of the cannabis law or any rules promulgated thereunder through the unregistered, unlicensed, or unpermitted distribution for sale, selling at wholesale or retail, or delivering to consumers of any cannabis, cannabis product, or medical cannabis, or any product marketed or labeled as such, as such terms are defined in section 3 of the cannabis law, or through the indirect retail sale of any cannabis, cannabis product, or medical cannabis, as such terms are defined in section 3 of the cannabis law, irrespective of whether such person has obtained a registration, license, or permit issued under the cannabis law."
     }
   ],
   "notes": [
-    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2017/144."
+    "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2017/144 and L.L. 2026/152."
   ],
   "history": {
     "added": {
@@ -44,10 +59,15 @@
       "number": 144,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 152,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "effective": "2018-01-25",
+    "effective": "2026-10-10",
     "events": [
       {
         "action": "added",
@@ -59,9 +79,20 @@
         },
         "date": "2017-08-28",
         "effective": "2018-01-25"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 152,
+          "state": false
+        },
+        "date": "2026-10-10",
+        "effective": "2026-10-10"
       }
     ],
-    "note": "(L.L. 2017/144, 8/28/2017, eff. 1/25/2018)"
+    "note": "(L.L. 2017/144, 8/28/2017, eff. 1/25/2018; Am. L.L. 2026/152, 10/10/2026, eff. 10/10/2026)"
   },
   "references": [
     {
@@ -79,12 +110,16 @@
     {
       "code": "administrative code",
       "cite": "20-202"
+    },
+    {
+      "code": "administrative code",
+      "cite": "7-551"
     }
   ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-129311",
-    "sequence": 43100,
+    "sequence": 43436,
     "version": "546"
   }
 }

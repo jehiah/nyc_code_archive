@@ -4,7 +4,7 @@
   "cite": "2-253",
   "citation": "6 RCNY § 2-253",
   "file": "title-6/chapter-2/subchapter-x/2-253.json",
-  "heading": "Display of Required Information.",
+  "heading": "Display of Required Information by Service Dealers.",
   "path": [
     {
       "level": "title",
@@ -19,14 +19,14 @@
     {
       "level": "subchapter",
       "designator": "X",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics"
     }
   ],
   "blocks": [
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "Required information on licensee's sign. Each licensee must prominently display in the department or area where electronic and home appliances are accepted for repair at each location of the service dealer a sign which contains the following information:"
+      "text": "Required information on service dealer's sign. Each service dealer must prominently display in the department or area where electronic and home appliances are accepted for repair at each location of the service dealer a sign which contains the following information:"
     },
     {
       "level": "paragraph",
@@ -46,7 +46,7 @@
     {
       "level": "paragraph",
       "designator": "2",
-      "text": "the licensee's policy to accept \"cash only\" or \"cash or certified check only,\" where applicable; and"
+      "text": "the service dealer's policy to accept \"cash only\" or \"cash or certified check only,\" where applicable; and"
     },
     {
       "level": "paragraph",
@@ -56,7 +56,7 @@
     {
       "level": "paragraph",
       "designator": "",
-      "text": "NOTICE NEW YORK CITY DEPARTMENT OF CONSUMER AFFAIRS REQUIRES THAT:"
+      "text": "NOTICE NEW YORK CITY DEPARTMENT OF CONSUMER AND WORKER PROTECTION REQUIRES THAT:"
     },
     {
       "level": "paragraph",
@@ -71,19 +71,19 @@
     {
       "level": "paragraph",
       "designator": "3",
-      "text": "In most circumstances, the service dealer must return replaced parts to the customer. If the service dealer charges for a written estimate, this fact shall be disclosed in Item 1 of the Notice set forth above."
+      "text": "In most circumstances, the service dealer must return replaced parts to the customer. If the service dealer charges for a written estimate, this fact must be disclosed in Item 1 of the Notice set forth above."
     }
   ],
   "history": {
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2018,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2018-08-25",
+    "effective": "2026-09-08",
     "events": [
       {
         "action": "amended",
@@ -94,14 +94,24 @@
         },
         "date": "2018-07-26",
         "effective": "2018-08-25"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
       }
     ],
-    "note": "(Amended City Record 7/26/2018, eff. 8/25/2018)"
+    "note": "(Amended City Record 7/26/2018, eff. 8/25/2018; amended City Record 8/6/2026, eff. 9/8/2026)"
   },
   "source": {
     "file": "0-0-0-127530.xml",
-    "record_id": "0-0-0-17100",
-    "sequence": 19812,
-    "version": "3"
+    "record_id": "0-0-0-156415",
+    "sequence": 19913,
+    "version": "3086"
   }
 }

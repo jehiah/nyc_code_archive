@@ -97,10 +97,62 @@
       "level": "paragraph",
       "designator": "",
       "text": "2. provide hospitals with the resources needed to engage with such individuals, including directions to drop-in centers, shelters, warming centers, and cooling centers, including during any extended hours, and transportation to such locations."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Subject to appropriation, the commissioner shall make best efforts to coordinate during a code blue alert or a code red alert with hospitals located within the city, in order to make available certain supplies to each person experiencing homelessness who is discharged from a hospital during such alerts. Such supplies shall include but need not be limited to:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "During a code blue alert:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "A mylar thermal blanket;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "A set of hand warmers;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "A winter hat; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "A pair of gloves."
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "During a code red alert:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "a",
+      "text": "A mylar thermal blanket;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "b",
+      "text": "A reusable water bottle filled with water;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "c",
+      "text": "Cooling wipes; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "d",
+      "text": "A bandana."
     }
-  ],
-  "notes": [
-    "Editor's note: this section has been amended by L.L. 2026/098, 5/30/2026, eff. 11/26/2026."
   ],
   "history": {
     "added": {
@@ -109,10 +161,15 @@
       "number": 97,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2026,
+      "number": 98,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "effective": "2026-05-30",
+    "effective": "2026-11-26",
     "events": [
       {
         "action": "added",
@@ -124,16 +181,22 @@
         },
         "date": "2026-05-30",
         "effective": "2026-05-30"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 98,
+          "state": false
+        },
+        "date": "2026-05-30",
+        "effective": "2026-11-26"
       }
     ],
-    "note": "(L.L. 2026/097, 5/30/2026, eff. 5/30/2026)"
+    "note": "(L.L. 2026/097, 5/30/2026, eff. 5/30/2026; Am. L.L. 2026/098, 5/30/2026, eff. 11/26/2026)"
   },
   "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7929685&GUID=09292107-F296-4223-BE36-EB9D3499C8B1&Options=ID|Text|&Search="
-    },
     {
       "code": "administrative code",
       "cite": "30-116"
@@ -142,7 +205,7 @@
   "source": {
     "file": "0-0-0-246557.xml",
     "record_id": "0-0-0-225072",
-    "sequence": 48457,
+    "sequence": 48883,
     "version": "2488"
   }
 }

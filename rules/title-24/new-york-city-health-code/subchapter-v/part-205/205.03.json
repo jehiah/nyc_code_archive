@@ -60,12 +60,12 @@
     {
       "level": "subdivision",
       "designator": "d",
-      "text": "All hospitals, skilled nursing facilities and hospices that report 10 or more deaths to the Department per year, and the Office of Chief Medical Examiner, shall electronically prepare any death certificates and confidential medical reports, and shall, within 24 hours after the death or finding of the remains, file such documents electronically with the Department by means of computer programs specified and provided or otherwise authorized for use by the Department. In circumstances where a person required to report a death pursuant subdivision (a) of this section files a report thereof electronically with the Department, and an authorized funeral director or undertaker has taken charge of the remains, such funeral director or undertaker shall, within 72 hours after the death or the finding of the remains, file such document with the Department electronically by means of computer programs specified and provided or otherwise authorized for use by the Department. If the remains are to be buried in the City cemetery, the person required to report a death pursuant to subdivision (a) of this section shall complete the process of electronically filing the entire certificate of death and confidential medical report, if any, within 72 hours after the death or finding of the remains. All persons required or authorized to report a death or to file a death certificate with the Department that are not required to report or file electronically pursuant to this subdivision may, at their election and upon approval by the Department, implement an electronic reporting system. Such election will be irrevocable upon commencement of electronic filing by such facilities."
+      "text": "All hospitals, skilled nursing facilities, healthcare professionals, hospices, and the Office of Chief Medical Examiner shall electronically prepare any death certificates and confidential medical reports, and shall, within 24 hours after the death or finding of the remains, file such documents electronically with the Department by means of computer programs specified and provided or otherwise authorized for use by the Department. In circumstances where a person required to report a death pursuant subdivision (a) of this section files a report thereof electronically with the Department, and an authorized funeral director or undertaker has taken charge of the remains, such funeral director or undertaker shall, within 72 hours after the death or the finding of the remains, file such document with the Department electronically by means of computer programs specified and provided or otherwise authorized for use by the Department. If the remains are to be buried in the City cemetery, the person required to report a death pursuant to subdivision (a) of this section shall complete the process of electronically filing the entire certificate of death and confidential medical report, if any, within 72 hours after the death or finding of the remains."
     },
     {
       "level": "subdivision",
       "designator": "e",
-      "text": "All facilities, organizations or individuals required or electing to report electronically pursuant to subdivision (d) of this section shall apply to the Department prior to implementing any system and, upon approval by the Department, shall make electronic reports only in such manner and on computer programs prescribed and provided or otherwise authorized by the Department. All individuals utilizing the Department's electronic reporting system to prepare, certify, enter information onto or file death certificates or confidential medical reports, pursuant to 24 RCNY Health Code § 205.05, shall be trained or approved by the Department in the proper use of the system and completion of the electronic reporting forms. Written paper reports may be submitted for a limited period of time only in the case of extenuating circumstances, temporary equipment failure, or prolonged inability to access the electronic reporting system, and only with the specific approval of the Department. In addition, the Department may on its own initiative allow written, paper reports to be submitted if electronic reporting is not possible in a particular circumstance. The Department may, in addition, require summary, cumulative or periodic reports on such reporting schedule as it may deem necessary."
+      "text": "All facilities, organizations or individuals required to report electronically pursuant to subdivision (d) of this section shall apply to the Department prior to implementing any system and, upon approval by the Department, shall make electronic reports only in such manner and on computer programs prescribed and provided or otherwise authorized by the Department. All individuals utilizing the Department’s electronic reporting system to prepare, certify, enter information onto or file death certificates or confidential medical reports, pursuant to 24 RCNY Health Code § 205.05, shall be trained or approved by the Department in the proper use of the system and completion of the electronic reporting forms. Written paper reports may be submitted during emergencies declared by the commissioner or the mayor, as well as for a limited period of time only in the case of extenuating circumstances, temporary equipment failure, or prolonged inability to access the electronic reporting system. In addition, the Department may on its own initiative allow written, paper reports to be submitted if electronic reporting is not possible in a particular circumstance. The Department may, in addition, require summary, cumulative or periodic reports on such reporting schedule as it may deem necessary."
     },
     {
       "level": "subdivision",
@@ -85,10 +85,22 @@
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "state": false
+        }
+      }
+    ],
+    "note": "(Amended City Record 9/29/25, eff. 10/29/26)"
   },
   "references": [
     {
@@ -99,7 +111,7 @@
   "source": {
     "file": "0-0-0-147482.xml",
     "record_id": "0-0-0-147942",
-    "sequence": 61100,
+    "sequence": 61326,
     "version": "2795"
   }
 }

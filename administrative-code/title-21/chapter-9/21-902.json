@@ -271,7 +271,57 @@
     {
       "level": "paragraph",
       "designator": "5",
-      "text": "ACS may use preliminary data to prepare the report required by this chapter to be delivered no later than July 31, 2006 and may include an acknowledgement that any preliminary data used in the report is non-final and subject to change."
+      "text": "Gender-based violence screenings."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Definitions. As used in this subdivision, the following terms have the following meanings:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Domestic violence. The term “domestic violence” has the same meaning as set forth in section 3-180."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Gender-based violence. The term “gender-based violence” has the same meaning as set forth in section 3-180."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Relevant organization. The term “relevant organization” has the same meaning as set forth in section 3-180."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Screening for gender-based violence. The term “screening for gender-based violence” has the same meaning as set forth in section 3-180."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "No later than January 31, 2028, the following information regarding screenings for gender-based violence shall be included in the quarterly report and shall be disaggregated by the type of location in which the screening occurred:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "A description of the method used to screen for gender-based violence, including any questions, form, or assessment tool used;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "The number of individuals served at the type of location;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "The number of screenings conducted overall for gender-based violence at the type of location; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "The number of screenings for gender-based violence that resulted in referrals made to services and relevant organizations related to gender-based violence, disaggregated by type of service and relevant organization, if available."
     }
   ],
   "notes": [
@@ -282,13 +332,13 @@
     "added": null,
     "amended": {
       "type": "local law",
-      "year": 2021,
-      "number": 134,
+      "year": 2026,
+      "number": 166,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2022-04-01",
+    "effective": "2026-11-21",
     "events": [
       {
         "action": "amended",
@@ -322,20 +372,35 @@
         },
         "date": "2021-11-21",
         "effective": "2022-04-01"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 166,
+          "state": false
+        },
+        "date": "2026-11-21",
+        "effective": "2026-11-21"
       }
     ],
-    "note": "(Am. L.L. 2021/131, 11/21/2021, eff. 4/1/2022; Am. L.L. 2021/133, 11/21/2021, eff. 11/21/2021; Am. L.L. 2021/134, 11/21/2021, eff. 4/1/2022)"
+    "note": "(Am. L.L. 2021/131, 11/21/2021, eff. 4/1/2022; Am. L.L. 2021/133, 11/21/2021, eff. 11/21/2021; Am. L.L. 2021/134, 11/21/2021, eff. 4/1/2022; Am. L.L. 2026/166, 11/21/2026, eff. 11/21/2026)"
   },
   "references": [
     {
       "code": "administrative code",
       "cite": "21-902.1"
+    },
+    {
+      "code": "administrative code",
+      "cite": "3-180"
     }
   ],
   "source": {
     "file": "0-0-0-209312.xml",
     "record_id": "0-0-0-203961",
-    "sequence": 48891,
+    "sequence": 49342,
     "version": "1356"
   }
 }

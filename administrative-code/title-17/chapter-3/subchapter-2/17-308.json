@@ -51,7 +51,7 @@
     {
       "level": "subdivision",
       "designator": "d",
-      "text": "The fee for issuing a duplicate license, permit or plate when the original has been lost, destroyed or mutilated shall be: ten dollars."
+      "text": "No fee shall be charged or collected for issuing a duplicate license, permit or plate when the original has been lost, destroyed or mutilated."
     },
     {
       "level": "subdivision",
@@ -65,20 +65,19 @@
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2008/009, L.L. 2021/018, and L.L. 2025/183."
   ],
   "history": {
     "added": null,
     "amended": {
       "type": "local law",
-      "year": 2021,
-      "number": 18,
+      "year": 2025,
+      "number": 183,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2021-02-28",
+    "effective": "2026-09-08",
     "events": [
       {
         "action": "amended",
@@ -90,16 +89,22 @@
         },
         "date": "2021-02-28",
         "effective": "2021-02-28"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
       }
     ],
-    "note": "(Am. L.L. 2021/018, 2/28/2021, eff. 2/28/2021 and 8/27/2021)"
+    "note": "(Am. L.L. 2021/018, 2/28/2021, eff. 2/28/2021 and 8/27/2021; Am. L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
   "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    },
     {
       "code": "administrative code",
       "cite": "17-307"
@@ -108,7 +113,7 @@
   "source": {
     "file": "0-0-0-28228.xml",
     "record_id": "0-0-0-131687",
-    "sequence": 34444,
+    "sequence": 34742,
     "version": "783"
   }
 }

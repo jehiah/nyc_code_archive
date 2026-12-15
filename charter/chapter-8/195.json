@@ -4,7 +4,8 @@
   "cite": "195",
   "citation": "New York City Charter § 195",
   "file": "chapter-8/195.json",
-  "heading": "Acquisitions of office space.",
+  "heading": "Acquisitions of office space. [Repealed]",
+  "status": "repealed",
   "path": [
     {
       "level": "title",
@@ -16,50 +17,32 @@
       "heading": "City Planning"
     }
   ],
-  "blocks": [
-    {
-      "level": "section",
-      "designator": "",
-      "text": "Acquisitions by the city of office space or existing buildings for office use, whether by purchase, condemnation, exchange or lease, shall be subject to the following review and approval procedure:"
-    },
-    {
-      "level": "subdivision",
-      "designator": "a",
-      "text": "The agency proposing any such acquisition shall file with the department of city planning a notice of intent to acquire. The department of city planning shall send such notice to the community board in which the proposed acquisition is located and to all borough presidents."
-    },
-    {
-      "level": "subdivision",
-      "designator": "b",
-      "text": "Within thirty days of the filing of such notice, the city planning commission shall hold a public hearing on such acquisition and shall approve or disapprove such acquisition. Notice of such hearing shall be published in the City Record not less than ten days in advance of such hearing."
-    },
-    {
-      "level": "subdivision",
-      "designator": "c",
-      "text": "In reviewing any such acquisition, the commission shall apply the criteria for the location of city facilities provided for in section two hundred and three."
-    },
-    {
-      "level": "subdivision",
-      "designator": "d",
-      "text": "Within the thirty days provided for commission action pursuant to subdivision b of this section, the commission shall file any approval of such an acquisition with the council. Within twenty days of such filing, the council may by two-thirds vote disapprove such acquisition."
-    }
-  ],
+  "blocks": [],
   "history": {
     "added": null,
     "amended": null,
     "redesignated": null,
-    "repealed": false,
-    "note": ""
+    "repealed": true,
+    "effective": "2026-12-01",
+    "events": [
+      {
+        "action": "repealed",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 172,
+          "state": false
+        },
+        "date": "2026-12-01",
+        "effective": "2026-12-01"
+      }
+    ],
+    "note": "(Repealed L.L. 2026/172, 12/1/2026, eff. 12/1/2026)"
   },
-  "references": [
-    {
-      "code": "charter",
-      "cite": "203"
-    }
-  ],
   "source": {
     "file": "0-0-0-795.xml",
     "record_id": "0-0-0-818",
-    "sequence": 1676,
-    "version": "3"
+    "sequence": 1679,
+    "version": "1091"
   }
 }

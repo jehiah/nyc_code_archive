@@ -35,7 +35,7 @@
     {
       "level": "paragraph",
       "designator": "2",
-      "text": "Certification. A certificate of death and the confidential medical report, if any, shall be certified by a physician in attendance or such physician's duly authorized medical associate, by the chief medical officer of the hospital or hospice reporting the death, or by the physician in charge of the service on which the death occurred. When a death certificate is filed by the Office of Chief Medical Examiner, the certificate shall be certified by a medical examiner within that office. A person certifying a certificate and confidential medical report, if any, shall examine said documents for correctness of the information contained thereon and make necessary changes."
+      "text": "Certification. A certificate of death and the confidential medical report, if any, shall be certified by a physician in attendance or such physician’s duly authorized medical associate, by the chief medical officer of the facility reporting the death, or by the physician in charge of the service on which the death occurred. For the purpose of issuing an interim disposition permit pursuant to 24 RCNY Health Code § 205.21, information concerning the decedent characterized as “personal particulars” may alternatively be certified by a designee of the person in charge of the facility where the death occurred or of the physician’s office reporting the death, provided that such designee is trained or approved by the Department. When a death certificate is filed by the Office of Chief Medical Examiner, the certificate shall be certified by a medical examiner within that office. A person certifying a certificate and confidential medical report, if any, shall examine said documents for correctness of the information contained thereon and make necessary changes."
     },
     {
       "level": "subdivision",
@@ -45,21 +45,37 @@
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "state": false
+        }
+      }
+    ],
+    "note": "(Amended City Record 9/29/25, eff. 10/29/26)"
   },
   "references": [
     {
       "code": "rules",
       "cite": "205.03"
+    },
+    {
+      "code": "rules",
+      "cite": "205.21"
     }
   ],
   "source": {
     "file": "0-0-0-147482.xml",
     "record_id": "0-0-0-52899",
-    "sequence": 61112,
+    "sequence": 61339,
     "version": "1950"
   }
 }

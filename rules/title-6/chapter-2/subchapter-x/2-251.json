@@ -4,7 +4,7 @@
   "cite": "2-251",
   "citation": "6 RCNY § 2-251",
   "file": "title-6/chapter-2/subchapter-x/2-251.json",
-  "heading": "Prohibited Practices.",
+  "heading": "Prohibited Practices by Service Dealers.",
   "path": [
     {
       "level": "title",
@@ -19,14 +19,14 @@
     {
       "level": "subchapter",
       "designator": "X",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics"
     }
   ],
   "blocks": [
     {
       "level": "section",
       "designator": "",
-      "text": "No service dealer or any of his or her agents or employees shall:"
+      "text": "No service dealer or any of their agents or employees shall:"
     },
     {
       "level": "subdivision",
@@ -81,7 +81,7 @@
     {
       "level": "subdivision",
       "designator": "l",
-      "text": "refuse to pay or fail to satisfy any legally enforceable final judgment secured against the licensee by a customer, provided that such judgment was secured against the service dealer for acts of commission or omission with regard to the business maintained, operated or conducted by him pursuant to the license issued under this subchapter;"
+      "text": "refuse to pay or fail to satisfy any legally enforceable final judgment secured against the licensee by a customer, provided that such judgment was secured against the service dealer for acts of commission or omission with regard to the business maintained, operated or conducted by him pursuant to the license issued under this subchapter; or"
     },
     {
       "level": "subdivision",
@@ -91,10 +91,27 @@
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Amended City Record 8/6/2026, eff. 9/8/2026)"
   },
   "references": [
     {
@@ -109,7 +126,7 @@
   "source": {
     "file": "0-0-0-127530.xml",
     "record_id": "0-0-0-17075",
-    "sequence": 19787,
-    "version": "3"
+    "sequence": 19886,
+    "version": "3086"
   }
 }

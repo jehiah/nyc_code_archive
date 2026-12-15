@@ -36,6 +36,11 @@
     {
       "level": "paragraph",
       "designator": "",
+      "text": "Benchmark project. The term “benchmark project” means a department capital project that would contribute towards achieving a benchmark required to be achieved by subdivision c of this section."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
       "text": "Bicycle network. The term \"bicycle network\" means a contiguous network of protected bicycle lanes, designated bicycle paths on bridges, off-street bicycle paths or trails, and shared streets. A bicycle network shall be connected by intersections with mixing zones, fully split phases, delayed turns, offset crossing designs, or similar street treatments designed to improve safety and reduce conflicts for all street users at intersections."
     },
     {
@@ -57,6 +62,11 @@
       "level": "paragraph",
       "designator": "",
       "text": "Daylighting. The term “daylighting” means street design elements for enhancing visibility of cross traffic and pedestrians for motorists approaching an intersection."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "Department capital project. The term “department capital project” means a capital construction project for which funds have been appropriated in a capital budget, regardless of whether work on such project has commenced, that is within the jurisdiction of the department, but does not include projects that are exclusively to acquire, maintain, replace, or supplement infrastructure, or assets, not used by the general public."
     },
     {
       "level": "paragraph",
@@ -231,7 +241,22 @@
     {
       "level": "paragraph",
       "designator": "2",
-      "text": "By February 1, 2023 and by each February 1 thereafter, the department shall submit to the mayor and the speaker of the council and post on the department's website an update regarding any changes to the plan from the previous year, the bicycle lane network coverage index, and the status of the implementation of each benchmark identified in such plan, including but not limited to those benchmarks listed in subdivision c. Such information shall include a data set containing data on geographic feature boundaries, as represented by points, lines, or polygons. In addition, each report due beginning February 1, 2028 shall include the bicycle connectivity index for the previous year and describe the installation of traffic infrastructure during the previous year in the underserved neighborhood tabulation areas identified in the most recent master plan."
+      "text": "By February 1, 2023 and by each February 1 thereafter, the department shall submit to the mayor and the speaker of the council and post on the department's website an update regarding any changes to the plan from the previous year, the bicycle lane network coverage index, and the status of the implementation of each benchmark identified in such plan, including but not limited to those benchmarks listed in subdivision c of this section. Each such update shall include:"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "i",
+      "text": "A data set for such information containing data on geographic feature boundaries, as represented by points, lines, or polygons;"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "A description of each benchmark project the department expects to complete during the year in which such update is submitted, and the progress each such benchmark project is expected to contribute towards the relevant benchmark described in subdivision c of this section; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
+      "text": "(iii) Beginning February 1, 2028, the bicycle connectivity index for the previous year and a description of the installation of traffic infrastructure during the previous year in the underserved neighborhood tabulation areas identified in the most recent master plan."
     },
     {
       "level": "paragraph",
@@ -274,9 +299,6 @@
       "text": "Public education campaign. The department shall conduct a public education campaign regarding the benefits of each master plan, including, but not limited to, the impacts on safety, the environment, accessibility, mobility, and the city's economy."
     }
   ],
-  "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/062, 5/10/2025, eff. 11/6/2026."
-  ],
   "history": {
     "added": {
       "type": "local law",
@@ -286,13 +308,13 @@
     },
     "amended": {
       "type": "local law",
-      "year": 2023,
-      "number": 160,
+      "year": 2025,
+      "number": 62,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2023-11-19",
+    "effective": "2026-11-06",
     "events": [
       {
         "action": "added",
@@ -315,16 +337,22 @@
         },
         "date": "2023-11-19",
         "effective": "2023-11-19"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 62,
+          "state": false
+        },
+        "date": "2025-05-10",
+        "effective": "2026-11-06"
       }
     ],
-    "note": "(L.L. 2019/195, 11/19/2019, eff. 11/19/2019; Am. L.L. 2023/160, 11/19/2023, eff. 11/19/2023)"
+    "note": "(L.L. 2019/195, 11/19/2019, eff. 11/19/2019; Am. L.L. 2023/160, 11/19/2023, eff. 11/19/2023; Am. L.L. 2025/062, 5/10/2025, eff. 11/6/2026)"
   },
   "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7019729&GUID=A798A71F-065F-466B-A8DE-D206E68662E8&Options=ID|Text|&Search="
-    },
     {
       "code": "administrative code",
       "cite": "19-182.2"
@@ -333,7 +361,7 @@
   "source": {
     "file": "0-0-0-30397.xml",
     "record_id": "0-0-0-129533",
-    "sequence": 38772,
+    "sequence": 39132,
     "version": "559"
   }
 }

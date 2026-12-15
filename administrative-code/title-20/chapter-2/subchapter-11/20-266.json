@@ -4,7 +4,7 @@
   "cite": "20-266",
   "citation": "NYC Admin. Code § 20-266",
   "file": "title-20/chapter-2/subchapter-11/20-266.json",
-  "heading": "Bonds; fee; term; fingerprinting.*",
+  "heading": "Fee; term; fingerprinting.",
   "path": [
     {
       "level": "title",
@@ -26,42 +26,47 @@
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "Each dealer securing a general license shall furnish a bond to the city, with sufficient surety, to be approved by the commissioner in the penal sum of one thousand dollars conditioned for the due observance of the law relating to such dealers."
+      "text": "The fee for licenses shall be as follows: for a general license, a biennial fee of $340; for a second-hand automobile dealer's license, a biennial fee of $600."
     },
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "The fee for licenses shall be as follows: for a general license, a biennial fee of three hundred forty dollars; for a second-hand automobile dealer's license, a biennial fee of six hundred dollars."
-    },
-    {
-      "level": "subdivision",
-      "designator": "c",
-      "text": "The commissioner shall require that applicants for licenses issued pursuant to this subchapter be fingerprinted for the purpose of securing criminal history records from the state division of criminal justice services. The applicant shall pay a processing fee as required by the state division of criminal justice services. Fingerprints shall be taken of the individual owner if the applicant is a sole proprietorship; the general partners if the applicant is a partnership; and the officers, principals, directors, and stockholders owning more than ten percent of the outstanding stock of the corporation if the applicant is a corporation. Any person required to be fingerprinted hereunder shall furnish to the department three current passport-size photographs of such person. Notwithstanding the foregoing, the commissioner need not require applicants for licenses required under this subchapter to be fingerprinted if criminal history records concerning such applicants are not available from the state division of criminal justice services."
+      "text": "The commissioner shall require that applicants for licenses issued pursuant to this subchapter to be second-hand automobile dealers must be fingerprinted for the purpose of securing criminal history records from the state division of criminal justice services. The applicant shall pay a processing fee as required by the state division of criminal justice services. Fingerprints shall be taken of the individual owner if the applicant is a sole proprietorship; the general partners if the applicant is a partnership; and the officers, principals, directors, and stockholders owning more than ten percent of the outstanding stock of the corporation if the applicant is a corporation. Any person required to be fingerprinted hereunder shall furnish to the department three current passport-size photographs of such person. Notwithstanding the foregoing, the commissioner need not require applicants for licenses required under this subchapter to be fingerprinted if criminal history records concerning such applicants are not available from the state division of criminal justice services."
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/183, 12/12/2025, eff. 9/8/2026.",
-    "* Editor's note: there are two sections designated as § 20-266.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 1995/007, L.L. 1995/008, and L.L. 2025/183."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 183,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 183,
+          "state": false
+        },
+        "date": "2025-12-12",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Am. L.L. 2025/183, 12/12/2025, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7423870&GUID=936312B5-EB50-4C5B-845B-A63BB2AF3365&Options=ID|Text|&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-217373",
-    "sequence": 40914,
-    "version": "1611"
+    "sequence": 41276,
+    "version": "2535"
   }
 }

@@ -26,30 +26,39 @@
     {
       "level": "section",
       "designator": "",
-      "text": "Every storage warehouse operator shall, upon obtaining a license, file with the department schedules showing the rates and charges for the storage and handling of property in the warehouse, and such schedules shall be kept in convenient form and be open at all times during business hours to public inspection at the warehouse or warehouses and the office of the commissioner. Prior to accepting any goods for storage, the schedule of all rates and charges must be presented to the individual requesting the goods to be stored. One copy of this schedule shall be retained by the individual requesting storage and another shall be signed by such individual and retained by the warehouse operator. Any rate or charge not included on such document may not be collected at a later date."
+      "text": "Every storage warehouse operator shall, upon obtaining a license, file with the department schedules showing the storage fee and any other rates and charges for such warehouse, and such schedules shall be kept in convenient form and be open at all times during business hours to public inspection at the warehouse. The schedule of all rates and charges must be presented a consumer prior to the consumer entering a contract with the operator. One copy of this schedule shall be retained by the consumer and another shall be signed by such consumer and retained by the warehouse operator. Any rate or charge not included on such document may not be collected at a later date."
     }
-  ],
-  "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/171, 11/28/2025, eff. 8/25/2026."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 171,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-08-25",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 171,
+          "state": false
+        },
+        "date": "2025-11-28",
+        "effective": "2026-08-25"
+      }
+    ],
+    "note": "(Am. L.L. 2025/171, 11/28/2025, eff. 8/25/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7411700&GUID=8F84A101-6EF9-4BFF-AE09-16C0C0930CB0&Options=ID%7cText%7c&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-235414",
-    "sequence": 42379,
+    "sequence": 42759,
     "version": "2267"
   }
 }

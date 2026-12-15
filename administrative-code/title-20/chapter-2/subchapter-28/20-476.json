@@ -26,30 +26,39 @@
     {
       "level": "section",
       "designator": "",
-      "text": "No person shall operate a storage warehouse without a license. The annual fee for a license or a renewal shall be two hundred ninety-five dollars for the first warehouse and one hundred fifty dollars for each additional warehouse. The license shall be posted in a conspicuous place in the office of each warehouse."
+      "text": "No person shall operate a storage warehouse without a license. The annual fee for a license or a renewal shall be $295. The license shall be posted in a conspicuous place in the office of each warehouse."
     }
-  ],
-  "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/171, 11/28/2025, eff. 8/25/2026."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "local law",
+      "year": 2025,
+      "number": 171,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-08-25",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 171,
+          "state": false
+        },
+        "date": "2025-11-28",
+        "effective": "2026-08-25"
+      }
+    ],
+    "note": "(Am. L.L. 2025/171, 11/28/2025, eff. 8/25/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7411700&GUID=8F84A101-6EF9-4BFF-AE09-16C0C0930CB0&Options=ID%7cText%7c&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-34363",
-    "sequence": 42372,
+    "sequence": 42752,
     "version": "3"
   }
 }

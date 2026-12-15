@@ -41,16 +41,25 @@
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "Committed two or more violations of chapter five of title twenty of this code and any rules promulgated thereunder in the preceding two years; or"
+      "text": "Committed two or more violations of chapter five of title twenty of this code and any rules promulgated thereunder in the preceding two years;"
     },
     {
       "level": "subdivision",
       "designator": "d",
-      "text": "Committed two or more violations of chapter fifteen of title twenty of this code and any rules promulgated thereunder in the preceding two years."
+      "text": "Committed two or more violations of chapter fifteen of title twenty of this code and any rules promulgated thereunder in the preceding two years;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "e",
+      "text": "Committed three or more violations of paragraph 1 of subdivision c of section 10-157; subdivision d of section 10-157; paragraph 1 of subdivision e of section 10-157; paragraph 3 of subdivision e of section 10-157; subdivision f of section 10-157; or paragraph 1 of subdivision i of section 10-157, within a 2 year period, provided that violation of any rule promulgated pursuant to each such provision constitutes a violation of such provision; or"
+    },
+    {
+      "level": "subdivision",
+      "designator": "f",
+      "text": "Committed six or more violations of any provision of paragraph 1 of subdivision c of section 10-157; subdivision d of section 10-157; paragraph 1 of subdivision e of section 10-157; paragraph 3 of subdivision e of section 10-157; subdivision f of section 10-157; or paragraph 1 of subdivision i of section 10-157, or of any rule promulgated by the department of transportation pursuant to each such provision within a 2 year period."
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2025/133, 10/10/2025, eff. 10/10/2026.",
     "Editor's note: For related unconsolidated provisions, see Appendix A at L.L. 2021/118."
   ],
   "history": {
@@ -62,13 +71,13 @@
     },
     "amended": {
       "type": "local law",
-      "year": 2021,
-      "number": 118,
+      "year": 2025,
+      "number": 133,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2022-04-22",
+    "effective": "2026-10-10",
     "events": [
       {
         "action": "added",
@@ -102,21 +111,31 @@
         },
         "date": "2021-10-24",
         "effective": "2022-04-22"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 133,
+          "state": false
+        },
+        "date": "2025-10-10",
+        "effective": "2026-10-10"
       }
     ],
-    "note": "(L.L. 2021/100, 9/26/2021, eff. 1/24/2022; Am. L.L. 2021/113, 10/24/2021, eff. 4/22/2022; Am. L.L. 2021/118, 10/24/2021, eff. 4/22/2022)"
+    "note": "(L.L. 2021/100, 9/26/2021, eff. 1/24/2022; Am. L.L. 2021/113, 10/24/2021, eff. 4/22/2022; Am. L.L. 2021/118, 10/24/2021, eff. 4/22/2022; Am. L.L. 2025/133, 10/10/2025, eff. 10/10/2026)"
   },
   "references": [
     {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=6495021&GUID=DFE8BE00-E0E8-4B86-BCB9-A76B68CFEADD&Options=ID|Text|&Search="
+      "code": "administrative code",
+      "cite": "10-157"
     }
   ],
   "source": {
     "file": "0-0-0-135587.xml",
     "record_id": "0-0-0-134611",
-    "sequence": 43214,
+    "sequence": 43553,
     "version": "1004"
   }
 }

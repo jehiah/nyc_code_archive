@@ -4,7 +4,8 @@
   "cite": "20-479",
   "citation": "NYC Admin. Code § 20-479",
   "file": "title-20/chapter-2/subchapter-28/20-479.json",
-  "heading": "Bond.",
+  "heading": "Bond. [Repealed]",
+  "status": "repealed",
   "path": [
     {
       "level": "title",
@@ -22,34 +23,32 @@
       "heading": "Storage Warehouses"
     }
   ],
-  "blocks": [
-    {
-      "level": "section",
-      "designator": "",
-      "text": "Each storage warehouse operator shall file before receipt of a warehouse license and maintain with the department a surety bond in the sum of ten thousand dollars executed by the storage warehouse operator as principal, and a surety company authorized to do business in this city as surety, payable to the city of New York and conditioned upon the storage warehouse operator's compliance with the provisions of this subchapter and any regulations duly promulgated and upon the further conditions that the licensee will pay to the city any fine, penalty or other obligation within thirty days of its imposition and faithfully account in the manner required by law to the owners of all goods, wares, or other property that the storage warehouse operator receives, handles, stores or otherwise deals in as a storage warehouse operator. The commissioner may increase the amount of the bond required of storage warehouse operators."
-    }
-  ],
-  "notes": [
-    "Editor's note: this section has been repealed by L.L. 2025/171, 11/28/2025, eff. 8/25/2026."
-  ],
+  "blocks": [],
   "history": {
     "added": null,
     "amended": null,
     "redesignated": null,
-    "repealed": false,
-    "note": ""
+    "repealed": true,
+    "effective": "2026-08-25",
+    "events": [
+      {
+        "action": "repealed",
+        "law": {
+          "type": "local law",
+          "year": 2025,
+          "number": 171,
+          "state": false
+        },
+        "date": "2025-11-28",
+        "effective": "2026-08-25"
+      }
+    ],
+    "note": "(Repealed L.L. 2025/171, 11/28/2025, eff. 8/25/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7411700&GUID=8F84A101-6EF9-4BFF-AE09-16C0C0930CB0&Options=ID%7cText%7c&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-135587.xml",
-    "record_id": "0-0-0-34369",
-    "sequence": 42382,
-    "version": "3"
+    "record_id": "0-0-0-246591",
+    "sequence": 42762,
+    "version": "2529"
   }
 }

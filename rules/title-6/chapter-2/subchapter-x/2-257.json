@@ -4,7 +4,7 @@
   "cite": "2-257",
   "citation": "6 RCNY § 2-257",
   "file": "title-6/chapter-2/subchapter-x/2-257.json",
-  "heading": "Final Bill Required.",
+  "heading": "Final Bill Required from Service Dealers.",
   "path": [
     {
       "level": "title",
@@ -19,19 +19,19 @@
     {
       "level": "subchapter",
       "designator": "X",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics"
     }
   ],
   "blocks": [
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "A licensee shall give a legible copy of the Final Bill, together with the repaired item, to every customer."
+      "text": "A service dealer must give a legible copy of the Final Bill, together with the repaired item, to every customer."
     },
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "A Final Bill shall mean a writing containing:"
+      "text": "A Final Bill means a document containing:"
     },
     {
       "level": "paragraph",
@@ -56,7 +56,7 @@
     {
       "level": "paragraph",
       "designator": "5",
-      "text": "the complete and legible signature of the licensee or his or her agent, or in cases where service is performed and completed in the customer's home, the signature of the licensee's agent who performed the service; and"
+      "text": "the complete and legible signature of the service dealer or their agent, or in cases where service is performed and completed in the customer’s home, the signature of the agent who performed the service; and"
     },
     {
       "level": "paragraph",
@@ -66,7 +66,7 @@
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "The statement of total charges shall include:"
+      "text": "The statement of total charges must include:"
     },
     {
       "level": "paragraph",
@@ -81,7 +81,7 @@
     {
       "level": "subparagraph",
       "designator": "ii",
-      "text": "state if a part is used, rebuilt or reconditioned, provided however that if a picture tube is installed, the description of such replacement tube shall conform to the requirements provided by 6 RCNY § 2-260; and"
+      "text": "state if a part is used, rebuilt or reconditioned; and"
     },
     {
       "level": "subparagraph",
@@ -101,12 +101,12 @@
     {
       "level": "subparagraph",
       "designator": "vi",
-      "text": "state the licensee's policy regarding warranties and guarantees on parts and labor, including:"
+      "text": "state the service dealer's policy regarding warranties and guarantees on parts and labor, including:"
     },
     {
       "level": "item",
       "designator": "A",
-      "text": "the licensee's warranties or guarantees given in connection with repairs, and"
+      "text": "the service dealer's warranties or guarantees given in connection with repairs, and"
     },
     {
       "level": "item",
@@ -141,21 +141,32 @@
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Amended City Record 8/6/2026, eff. 9/8/2026)"
   },
-  "references": [
-    {
-      "code": "rules",
-      "cite": "2-260"
-    }
-  ],
   "source": {
     "file": "0-0-0-127530.xml",
-    "record_id": "0-0-0-17157",
-    "sequence": 19868,
-    "version": "3"
+    "record_id": "0-0-0-156426",
+    "sequence": 19972,
+    "version": "3086"
   }
 }

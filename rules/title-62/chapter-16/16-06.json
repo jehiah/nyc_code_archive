@@ -1,0 +1,82 @@
+{
+  "id": "rules/62/16-06",
+  "code": "rules",
+  "cite": "16-06",
+  "citation": "62 RCNY § 16-06",
+  "file": "title-62/chapter-16/16-06.json",
+  "heading": "Vanity Addresses.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "62",
+      "heading": "City Planning"
+    },
+    {
+      "level": "chapter",
+      "designator": "16",
+      "heading": "Street Number Assignment"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The rules set forth in this section apply to Vanity Addresses."
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Vanity Address Assignments. Vanity Address Street Number Assignments may be assigned at the discretion of the Director. The application requirements set forth in 62 RCNY § 16-04 apply to requests for Vanity Address Street Number Assignments."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Review of Vanity Address Applications. The Director shall evaluate a Street Number Assignment request for a Vanity Address based on factors including, but not limited to, the historical context of the requested street or place name, proximity of the building to the requested street or place name, mail delivery, and emergency services. The tax lot on which a building is or will be located must have frontage on the street requested to be included or referenced in such building’s Vanity Address Street Number Assignment."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "Vanity Address Specifications. The specifications set forth in 62 RCNY § 16-05 shall apply to Vanity Address Street Number Assignments, except where otherwise modified on a case-by-case basis when deemed appropriate by the Director."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2027-01-01",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-12-02",
+        "effective": "2027-01-01"
+      }
+    ],
+    "note": "(Added City Record 12/2/2026, eff. 1/1/2027)"
+  },
+  "references": [
+    {
+      "code": "rules",
+      "cite": "16-04"
+    },
+    {
+      "code": "rules",
+      "cite": "16-05"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-157357.xml",
+    "record_id": "0-0-0-157415",
+    "sequence": 108545,
+    "version": "3130"
+  }
+}

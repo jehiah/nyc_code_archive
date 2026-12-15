@@ -1,0 +1,82 @@
+{
+  "id": "rules/62/15-04",
+  "code": "rules",
+  "cite": "15-04",
+  "citation": "62 RCNY § 15-04",
+  "file": "title-62/chapter-15/15-04.json",
+  "heading": "Powers of the Affordable Housing Appeals Board.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "62",
+      "heading": "City Planning"
+    },
+    {
+      "level": "chapter",
+      "designator": "15",
+      "heading": "Affordable Housing Appeals Board"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "section",
+      "designator": "",
+      "text": "The Board shall have the power to review actions of the City Council that meet the following criteria:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "Such action is taken pursuant to subdivision c of Section 197-d of the Charter;"
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "Such action disapproves or approves with modifications an application that would directly facilitate the development of affordable housing; and"
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "The application does not include land located in two or more boroughs or relate to an urban renewal plan filed pursuant to paragraph eight of subdivision a of Section 197-c of the Charter."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-11-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-10-15",
+        "effective": "2026-11-14"
+      }
+    ],
+    "note": "(Added City Record 10/15/2026, eff. 11/14/2026)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "197-d"
+    },
+    {
+      "code": "charter",
+      "cite": "197-c"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-156574.xml",
+    "record_id": "0-0-0-156571",
+    "sequence": 108454,
+    "version": "3112"
+  }
+}

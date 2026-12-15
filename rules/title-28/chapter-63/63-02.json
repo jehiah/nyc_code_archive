@@ -51,7 +51,7 @@
     {
       "level": "subdivision",
       "designator": "d",
-      "text": "No Application shall be filed with respect to any Homeownership Project before (1) the first assessment following the Completion Date; and (2) there are Board Authorization and Consent Forms and Deeds for each unit in such Homeownership Project."
+      "text": "No Application shall be filed with respect to any Homeownership Project before the first assessment following the Completion Date."
     },
     {
       "level": "subdivision",
@@ -186,7 +186,7 @@
     {
       "level": "paragraph",
       "designator": "7",
-      "text": "With respect to a Homeownership Project, the Deed and the Board Authorization and Consent Form for every unit in such Homeownership Project."
+      "text": "With respect to a Homeownership Project, the Offering Plan and the executed Purchase Contracts for no less than fifty percent (50%) of the units in such Homeownership Project; provided, however, that no Application for a Homeownership Project shall be approved until executed Purchase Contracts for every unit in such Homeownership Project have been submitted to the Agency."
     },
     {
       "level": "paragraph",
@@ -212,12 +212,12 @@
     },
     "amended": {
       "type": "city record",
-      "year": 2025,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2025-04-08",
+    "effective": "2026-09-13",
     "events": [
       {
         "action": "added",
@@ -238,9 +238,19 @@
         },
         "date": "2025-04-08",
         "effective": "2025-04-08"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-14",
+        "effective": "2026-09-13"
       }
     ],
-    "note": "(Added City Record 12/16/2024, eff. 1/15/2025; amended City Record 4/8/2025, eff. 4/8/2025)"
+    "note": "(Added City Record 12/16/2024, eff. 1/15/2025; amended City Record 4/8/2025, eff. 4/8/2025; amended City Record 8/14/2026, eff. 9/13/2026)"
   },
   "references": [
     {
@@ -255,7 +265,7 @@
   "source": {
     "file": "0-0-0-148268.xml",
     "record_id": "0-0-0-148135",
-    "sequence": 68755,
+    "sequence": 69005,
     "version": "2802"
   }
 }

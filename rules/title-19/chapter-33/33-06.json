@@ -21,7 +21,7 @@
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "Neither income and expense statements filed in accordance with § 11-208.1 of the Administrative Code and these rules, nor any information set forth or contained in such statements, shall be disclosed to any person or entity, except:"
+      "text": "Neither income and expense statements filed in accordance with § 11-208.1 of the Administrative Code and these rules, nor any information set forth or contained in such statements, shall be disclosed to any person, except:"
     },
     {
       "level": "paragraph",
@@ -56,26 +56,51 @@
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "The Department of Finance shall notify any person or entity that has filed an income and expense statement in accordance with § 11-208.1 of the Administrative Code and these rules of any proceeding commenced or motion or subpoena served to compel disclosure of such statement or of any information contained therein within five business days of receiving any papers requesting such relief, except that in the event of a proceeding, motion or subpoena seeking disclosure of more than fifty income and expense statements, the Department of Finance shall give notice to those authorized representatives whose names are on file with the Department of Finance within fifteen business days of receiving any papers requesting such relief."
+      "text": "The Department of Finance shall notify any person that has filed an income and expense statement in accordance with § 11-208.1 of the Administrative Code and these rules of any proceeding commenced or motion or subpoena served to compel disclosure of such statement or of any information contained therein within five business days of receiving any papers requesting such relief, except that in the event of a proceeding, motion or subpoena seeking disclosure of more than fifty income and expense statements, the Department of Finance shall give notice to those authorized representatives whose names are on file with the Department of Finance within fifteen business days of receiving any papers requesting such relief."
     }
+  ],
+  "notes": [
+    "* Editor's note: Section 9 of the rule set forth in City Record 7/22/2026 provides that the rule applies to filings made pursuant to 19 RCNY Chapter 33 after January 1, 2027."
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-08-21",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-07-22",
+        "effective": "2026-08-21"
+      }
+    ],
+    "note": "(Amended City Record 7/22/2026, eff. 8/21/2026*)"
   },
   "references": [
     {
       "code": "administrative code",
       "cite": "11-208.1"
+    },
+    {
+      "code": "external",
+      "cite": "",
+      "url": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2026/cityrecord-07-22-26.pdf"
     }
   ],
   "source": {
     "file": "0-0-0-40276.xml",
     "record_id": "0-0-0-40493",
-    "sequence": 47778,
+    "sequence": 48006,
     "version": "3"
   }
 }

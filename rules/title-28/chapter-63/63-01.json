@@ -61,11 +61,6 @@
     {
       "level": "paragraph",
       "designator": "",
-      "text": "Board Authorization and Consent Form. “Board Authorization and Consent Form” means a form executed by the owner of a unit in a Homeownership Project that (i) authorizes an officer of the board for said Homeownership Project to file an Application on behalf of such Homeownership Project; (ii) authorizes such board officer to execute and record the restrictive declaration required pursuant to 28 RCNY § 63-02(g)(1) on behalf of such unit owner; and (iii) contains the unit owner’s acknowledgement of the Primary Residence Requirement, the Building Size Requirement, and the Post-Completion Square Foot Assessment Cap Requirement."
-    },
-    {
-      "level": "paragraph",
-      "designator": "",
       "text": "Building. “Building” shall have the meaning set forth in § 12-10 of the Zoning Resolution."
     },
     {
@@ -97,11 +92,6 @@
       "level": "paragraph",
       "designator": "",
       "text": "Contract Rents. “Contract Rents” means the rent approved by the United States Department of Housing and Urban Development for Affordable Housing Units in an Eligible Multiple Dwelling with a HAP Contract."
-    },
-    {
-      "level": "paragraph",
-      "designator": "",
-      "text": "Deed. “Deed” means an executed and recorded deed that contains the Primary Residence Requirement for a dwelling unit in a Homeownership Project."
     },
     {
       "level": "paragraph",
@@ -201,6 +191,11 @@
     {
       "level": "paragraph",
       "designator": "",
+      "text": "Offering Plan. “Offering Plan” means an offering statement or prospectus governing the offering and sale of condominium or cooperative units in a Homeownership Project that has been approved by the New York State Department of Law and that (i) complies with Article 23-A of the General Business Law (“Martin Act”), the Act and this chapter; (ii) includes disclosure of the Building Size Requirement, Primary Residence Requirement and Post-Completion Square Foot Assessment Cap Requirement; (iii) includes the form deed as an exhibit to such offering statement or prospectus and such form deed expressly references the Primary Residence Requirement; and (iv) authorizes the filing of the Application with the Agency and both the execution and the recordation of any documents pertaining thereto in order to grant such Homeownership Project ANNY Program Benefits."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
       "text": "Participation Goal. “Participation Goal” means twenty-five percent of the Applicable Costs."
     },
     {
@@ -256,6 +251,11 @@
     {
       "level": "paragraph",
       "designator": "",
+      "text": "Purchase Contract. “Purchase Contract” means a contract to purchase a dwelling unit in a Homeownership Project in the form that is annexed as an exhibit to the Offering Plan and that (i) contains the Building Size Requirement, the Primary Residence Requirement and the Post-Completion Square Foot Assessment Cap Requirement and (ii) in which the purchaser authorizes the filing of the Application with the Agency and both the execution and the recordation of any documents pertaining thereto in order to grant such Homeownership Project ANNY Program Benefits."
+    },
+    {
+      "level": "paragraph",
+      "designator": "",
       "text": "Reasonable Efforts. “Reasonable Efforts” means that the applicant for ANNY Program Benefits for an Eligible Site or any person acting on behalf of or as an agent of such applicant, in connection with the performance of any work associated with the Design and Construction of such Eligible Site, has demonstrated that it made timely requests for assistance to DSBS, provided the Agency with a description of how any assistance provided by DSBS was acted upon, and, if relevant, provided the Agency with an explanation of why the applicant did not meet the Participation Goal. In addition, the Agency shall consider the following efforts with respect to Minority and Women Owned Business Enterprises along with any other relevant factors: (i) advertisement of opportunities in general circulation media, small business media, or publications for Minority and Women Owned Business Enterprises; (ii) timely notification of specific opportunities to participate in the Design and Construction of the Eligible Site; (iii) thorough and timely responses to any inquiries; (iv) identification of portions of the Design and Construction of such Eligible Site that could be substituted for portions originally designated for participation by Minority and Women Owned Business Enterprises, and for which the applicant claims an inability to retain Minority and Women Owned Business Enterprises; and (iv) holding meetings prior to the date of bids or proposals to explain the scope of the Design and Construction of the Eligible Site."
     },
     {
@@ -300,10 +300,14 @@
       "year": 2024,
       "state": false
     },
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "effective": "2025-01-15",
+    "effective": "2026-09-13",
     "events": [
       {
         "action": "added",
@@ -314,15 +318,21 @@
         },
         "date": "2024-12-16",
         "effective": "2025-01-15"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-14",
+        "effective": "2026-09-13"
       }
     ],
-    "note": "(Added City Record 12/16/2024, eff. 1/15/2025)"
+    "note": "(Added City Record 12/16/2024, eff. 1/15/2025; amended City Record 8/14/2026, eff. 9/13/2026)"
   },
   "references": [
-    {
-      "code": "rules",
-      "cite": "63-02"
-    },
     {
       "code": "administrative code",
       "cite": "27-2001"
@@ -335,7 +345,7 @@
   "source": {
     "file": "0-0-0-148268.xml",
     "record_id": "0-0-0-148124",
-    "sequence": 68698,
+    "sequence": 68948,
     "version": "2802"
   }
 }

@@ -4,7 +4,7 @@
   "cite": "2-256",
   "citation": "6 RCNY § 2-256",
   "file": "title-6/chapter-2/subchapter-x/2-256.json",
-  "heading": "Estimated Completion Date.",
+  "heading": "Estimated Completion Date by Service Dealers.",
   "path": [
     {
       "level": "title",
@@ -19,32 +19,49 @@
     {
       "level": "subchapter",
       "designator": "X",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics"
     }
   ],
   "blocks": [
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "A licensee shall conspicuously set forth on the Written Estimate a delivery date or range of delivery dates, pursuant to 6 RCNY § 2-254(a)(3)."
+      "text": "A service dealer must conspicuously set forth on the Written Estimate a delivery date or range of delivery dates, pursuant to 6 RCNY § 2-254(a)(3)."
     },
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "Delivery of the repaired item, together with a Final Bill, as defined in 6 RCNY § 2-257, shall be made by the latest date promised or stated for delivery in the Written Estimate, unless the customer is notified of the delay and the new anticipated delivery date or range of delivery dates in writing or by verbal communication supplemented within one day by a writing. If the customer does not accept a new delivery date, then he or she must be informed of his or her right to request return of his or her property, completely reassembled, in which case the licensee shall receive payment for only those charges specified on the Written Estimate which were authorized and actually completed. If the customer does not agree to the licensee's request for an extension of time, and if the licensee originally picked up the property at the customer's premises, then the property shall be returned to the customer's premises within five working days; in all other cases, the property shall be ready within three working days to be picked up by the customer or his or her agent."
+      "text": "Delivery of the repaired item, together with a Final Bill, as defined in 6 RCNY § 2-257, must be made by the latest date promised or stated for delivery in the Written Estimate, unless the customer is notified of the delay and the new anticipated delivery date or range of delivery dates in writing or by verbal communication supplemented within one day by a writing. If the customer does not accept a new delivery date, then he or she must be informed of their right to request return of their property, completely reassembled, in which case the service dealer shall receive payment for only those charges specified on the Written Estimate which were authorized and actually completed. If the customer does not agree to the service dealer’s request for an extension of time, and if the service dealer originally picked up the property at the customer’s premises, then the property must be returned to the customer’s premises within five working days; in all other cases, the property must be ready within three working days to be picked up by the customer or their agent."
     },
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "When failure to make timely delivery is caused solely by the customer, a strike, or an act of God, it shall not be a violation of this section, except that notice of the delay and the new anticipated delivery date or range of delivery dates shall be given to the customer as soon as possible in the manner provided in 6 RCNY § 2-256(b)."
+      "text": "When failure to make timely delivery is caused solely by the customer, a strike, or an act of God, it shall not be a violation of this section, except that notice of the delay and the new anticipated delivery date or range of delivery dates must be given to the customer as soon as possible in the manner provided in 6 RCNY § 2-256(b)."
     }
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Amended City Record 8/6/2026, eff. 9/8/2026)"
   },
   "references": [
     {
@@ -62,8 +79,8 @@
   ],
   "source": {
     "file": "0-0-0-127530.xml",
-    "record_id": "0-0-0-17153",
-    "sequence": 19864,
-    "version": "3"
+    "record_id": "0-0-0-156418",
+    "sequence": 19967,
+    "version": "3086"
   }
 }

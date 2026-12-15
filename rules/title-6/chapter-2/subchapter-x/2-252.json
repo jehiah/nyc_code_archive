@@ -19,7 +19,7 @@
     {
       "level": "subchapter",
       "designator": "X",
-      "heading": "Electronic or Home Appliance Service Dealers"
+      "heading": "Electronics"
     }
   ],
   "blocks": [
@@ -31,12 +31,12 @@
     {
       "level": "subdivision",
       "designator": "a",
-      "text": "advertisements shall contain the true business identity of the principal service dealer, as shown on the license issued by this Department;"
+      "text": "advertisements must contain the true business identity of the principal service dealer, as shown on the license issued by this Department;"
     },
     {
       "level": "subdivision",
       "designator": "b",
-      "text": "advertisements shall not list a location for a repair service unless the service dealer actually maintains a place of business where repairs are accepted at the designated location;"
+      "text": "advertisements must not list a location for a repair service unless the service dealer actually maintains a place of business where repairs are accepted at the designated location;"
     },
     {
       "level": "subdivision",
@@ -61,30 +61,47 @@
     {
       "level": "subdivision",
       "designator": "e",
-      "text": "when using the word \"free\" or other words of similar import or meaning in advertising to which this section is applicable, all the terms, conditions and obligations upon which receipt and retention of a free item of merchandise or service are contingent must be set forth, clearly and conspicuously, at the outset so as to leave no reasonable probability that the terms of the advertisement or offer might be misunderstood. Stated differently, all of the terms, conditions and obligations must appear in close conjunction with the word \"free,\" or similar words, in advertising. Disclosure of the terms of the offer, set forth in a footnote of an advertisement to which reference is made by an asterisk or other symbol placed next to the word \"free\" is not regarded as making disclosure at the outset. The terms, conditions and obligations must be printed in a type size at least half as large as the word \"free\" or the words of similar import or meaning. Offers of \"free\" merchandise or services, which may be deceptive for failure to meet the provisions of this section, may not be corrected by the substitution for the word \"free\" of such similar words and terms as \"gift,\" \"given without charge,\" \"bonus,\" or other words and terms which tend to convey to the consuming public the impression that an article of merchandise or service is \"free\""
+      "text": "when using the word \"free\" or other words of similar import or meaning in advertising to which this section is applicable, all the terms, conditions and obligations upon which receipt and retention of a free item of merchandise or service are contingent must be set forth, clearly and conspicuously, at the outset so as to leave no reasonable probability that the terms of the advertisement or offer might be misunderstood. Stated differently, all of the terms, conditions and obligations must appear in close conjunction with the word \"free,\" or similar words, in advertising. Disclosure of the terms of the offer, set forth in a footnote of an advertisement to which reference is made by an asterisk or other symbol placed next to the word \"free\" is not regarded as making disclosure at the outset. The terms, conditions and obligations must be printed in a type size at least half as large as the word \"free\" or the words of similar import or meaning. Offers of \"free\" merchandise or services, which may be deceptive for failure to meet the provisions of this section, may not be corrected by the substitution for the word \"free\" of such similar words and terms as \"gift,\" \"given without charge,\" \"bonus,\" or other words and terms which tend to convey to the consuming public the impression that an article of merchandise or service is \"free\";"
     },
     {
       "level": "subdivision",
       "designator": "f",
-      "text": "terms such as \"24 hour,\" \"Day and Night,\" or \"7-day\" service, or words of like import, shall not be used to describe the operations of the service dealer unless, in close conjunction with such terms, it is also specified whether the service dealer actually performs repair service, will actually complete repairs or is open solely to accept repairs within such time or times;"
+      "text": "terms such as \"24 hour,\" \"Day and Night,\" or \"7-day\" service, or words of like import, must not be used to describe the operations of the service dealer unless, in close conjunction with such terms, it is also specified whether the service dealer actually performs repair service, will actually complete repairs or is open solely to accept repairs within such time or times; and"
     },
     {
       "level": "subdivision",
       "designator": "g",
-      "text": "it shall not be stated or implied in any advertisement that repairs or services will be performed by a person who is \"Factory Trained,\" \"Factory Authorized,\" \"Authorized,\" \"Certified,\" or words of like import, unless such words are true and unless the name of the organization which has trained, authorized or certified such person appears in close conjunction with such word or words. None of these terms shall be used, if its use is based upon the fact that a license has been issued by the Department of Consumer Affairs."
+      "text": "it must not be stated or implied in any advertisement that repairs or services will be performed by a person who is \"Factory Trained,\" \"Factory Authorized,\" \"Authorized,\" \"Certified,\" or words of like import, unless such words are true and unless the name of the organization which has trained, authorized or certified such person appears in close conjunction with such word or words. None of these terms shall be used, if its use is based upon the fact that a license has been issued to the service dealer by the Department of Consumer and Worker Protection."
     }
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "effective": "2026-09-08",
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-08-06",
+        "effective": "2026-09-08"
+      }
+    ],
+    "note": "(Amended City Record 8/6/2026, eff. 9/8/2026)"
   },
   "source": {
     "file": "0-0-0-127530.xml",
     "record_id": "0-0-0-17089",
-    "sequence": 19801,
+    "sequence": 19901,
     "version": "3"
   }
 }

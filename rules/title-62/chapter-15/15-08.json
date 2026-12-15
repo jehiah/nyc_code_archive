@@ -1,0 +1,117 @@
+{
+  "id": "rules/62/15-08",
+  "code": "rules",
+  "cite": "15-08",
+  "citation": "62 RCNY § 15-08",
+  "file": "title-62/chapter-15/15-08.json",
+  "heading": "Actions of the Affordable Housing Appeals Board.",
+  "path": [
+    {
+      "level": "title",
+      "designator": "62",
+      "heading": "City Planning"
+    },
+    {
+      "level": "chapter",
+      "designator": "15",
+      "heading": "Affordable Housing Appeals Board"
+    }
+  ],
+  "blocks": [
+    {
+      "level": "subdivision",
+      "designator": "a",
+      "text": "The Board may, by an affirmative majority vote, approve an application disapproved by the City Council, or reverse one or more modifications made by the City Council, provided that any modifications made by the Board shall be limited to removing one or more modifications made by the City Council and restoring, in relevant part, the application as it was approved by the Commission."
+    },
+    {
+      "level": "subdivision",
+      "designator": "b",
+      "text": "The Board shall not approve with modifications an application subject to its review if the Commission has determined pursuant to Section 197-g(e) of the Charter that additional review of the modifications is required. Prior to approving a decision of the City Council with modifications, the Board shall file any such proposed modifications with the Commission, provided that the Board need not file such proposed modifications with the Commission where such modifications wholly restore the application as it was approved by the Commission. Within fifteen days of such filing, the Commission shall file with the City Council and the Board a written statement indicating whether such proposed modifications are of such significance that additional review of environmental issues or additional review pursuant to section 197-c of the Charter is required. If no additional review is required, the Board may thereafter approve such proposed modifications. The time period for Board action pursuant Section 197-g(e) of the Charter shall be tolled during such fifteen-day period, provided, however, that proposed modifications may be referred to the Commission pursuant to pursuant Section 197-g(e) of the Charter only once with respect to each application or group of related applications under review by the Board."
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Commission review of Board modifications. The Commission shall receive from the Board during its fifteen (15) day period for review the text of any proposed modification to the City Council’s decision. Upon receipt, the Commission shall have fifteen (15) days to review and determine:"
+    },
+    {
+      "level": "subdivision",
+      "designator": "i",
+      "text": "in consultation with the Office of Environmental Coordination and lead agency as necessary, whether the modification may result in any significant adverse environmental effects which were not previously addressed; and"
+    },
+    {
+      "level": "subparagraph",
+      "designator": "ii",
+      "text": "whether the modification requires the initiation of a new application. In making this determination, the Commission shall consider whether the proposed modification:"
+    },
+    {
+      "level": "item",
+      "designator": "A",
+      "text": "increases the height, bulk, envelope or floor area of any building or buildings, decreases open space, or alters conditions or major elements of a site plan in actions (such as a zoning special permit) which require the approval or limitation of these elements;"
+    },
+    {
+      "level": "item",
+      "designator": "B",
+      "text": "increases the lot size or geographic area to be covered by the action;"
+    },
+    {
+      "level": "item",
+      "designator": "C",
+      "text": "makes necessary additional waivers, permits, approvals, authorizations or certifications under sections of the Zoning Resolution, or other laws or regulations not previously acted upon in the application; or"
+    },
+    {
+      "level": "item",
+      "designator": "D",
+      "text": "adds new regulations or deletes or reduces existing regulations or zoning restrictions that were not part of the subject matter of the earlier hearings at the community board or Commission. If the Commission has determined that no additional review is necessary and that, either, no significant environmental impacts will result or that possible environmental impacts can be addressed in the time remaining for Commission and Board review, it shall so report to the Board. The Commission may also transmit any comment or recommendation with respect to the substance of the modification, and any proposed further amendment to the modification which it deems as necessary or appropriate. If the Commission has determined that the proposed modification will require a supplementary environmental review or the initiation of a new application, it shall so advise the Board in a written statement which includes the reasons for its determination."
+    },
+    {
+      "level": "subdivision",
+      "designator": "c",
+      "text": "If, within the time period provided for in Section 197-g(d) or Section 197-g(e) of the Charter, the Board fails to act or fails to act by the required vote, the Board shall be deemed to have affirmed the decision of the City Council."
+    },
+    {
+      "level": "subdivision",
+      "designator": "d",
+      "text": "Following any decision by the Board, a written record of such decision shall be posted online and made available to the public as soon as practicable, and in no case later than five days after such decision."
+    }
+  ],
+  "history": {
+    "added": {
+      "type": "city record",
+      "year": 2026,
+      "state": false
+    },
+    "amended": null,
+    "redesignated": null,
+    "repealed": false,
+    "effective": "2026-11-14",
+    "events": [
+      {
+        "action": "added",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-10-15",
+        "effective": "2026-11-14"
+      }
+    ],
+    "note": "(Added City Record 10/15/2026, eff. 11/14/2026)"
+  },
+  "references": [
+    {
+      "code": "charter",
+      "cite": "197-g"
+    },
+    {
+      "code": "charter",
+      "cite": "197-c"
+    }
+  ],
+  "source": {
+    "file": "0-0-0-156574.xml",
+    "record_id": "0-0-0-156567",
+    "sequence": 108481,
+    "version": "3112"
+  }
+}

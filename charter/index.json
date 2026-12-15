@@ -352,16 +352,9 @@
           {
             "level": "section",
             "designator": "20-t",
-            "heading": "Office of contract services.*",
+            "heading": "Office of contract services.",
             "cite": "20-t",
             "file": "chapter-1/20-t.json"
-          },
-          {
-            "level": "section",
-            "designator": "20-t",
-            "heading": "Office of the census.*",
-            "cite": "20-t",
-            "file": "chapter-1/20-t-2.json"
           },
           {
             "level": "section",
@@ -373,9 +366,16 @@
           {
             "level": "section",
             "designator": "20-v",
-            "heading": "Office of child care and early childhood education.",
+            "heading": "Office of the census.*",
             "cite": "20-v",
             "file": "chapter-1/20-v.json"
+          },
+          {
+            "level": "section",
+            "designator": "20-v",
+            "heading": "Office of child care and early childhood education.*",
+            "cite": "20-v",
+            "file": "chapter-1/20-v-2.json"
           },
           {
             "level": "section",
@@ -996,9 +996,10 @@
           {
             "level": "section",
             "designator": "195",
-            "heading": "Acquisitions of office space.",
+            "heading": "Acquisitions of office space. [Repealed]",
             "cite": "195",
-            "file": "chapter-8/195.json"
+            "file": "chapter-8/195.json",
+            "status": "repealed"
           },
           {
             "level": "section",
@@ -3068,6 +3069,13 @@
           },
           {
             "level": "section",
+            "designator": "643",
+            "heading": "1. Licenses, permits, and certificates of occupancy continued.",
+            "cite": "643",
+            "file": "chapter-26/643-2.json"
+          },
+          {
+            "level": "section",
             "designator": "644",
             "heading": "Department; powers.",
             "cite": "644",
@@ -3525,6 +3533,13 @@
             "heading": "Real property.",
             "cite": "824",
             "file": "chapter-35/824.json"
+          },
+          {
+            "level": "section",
+            "designator": "824",
+            "heading": "1. Acquisitions of office space.",
+            "cite": "824",
+            "file": "chapter-35/824-2.json"
           },
           {
             "level": "section",
@@ -5294,10 +5309,9 @@
           {
             "level": "section",
             "designator": "2204",
-            "heading": "Consumers council. [Repealed]",
+            "heading": "Office of insurance affordability.",
             "cite": "2204",
-            "file": "chapter-64/2204.json",
-            "status": "repealed"
+            "file": "chapter-64/2204.json"
           }
         ]
       },

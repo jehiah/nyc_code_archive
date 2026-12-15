@@ -4,7 +4,7 @@
   "cite": "3-04",
   "citation": "47 RCNY § 3-04",
   "file": "title-47/chapter-3/3-04.json",
-  "heading": "Applications for Exemption from § 8-107(4)(a) Administrative Code.",
+  "heading": "Applications for Exemption from § 8-107(4)(a) of the Code.",
   "path": [
     {
       "level": "title",
@@ -21,30 +21,38 @@
     {
       "level": "section",
       "designator": "",
-      "text": "The owner, lessee, proprietor, manager, superintendent or agent of a place or provider of public accommodation may make an application for exemption of an age-based restriction on access to or services provided by such public accommodation which would otherwise be prohibited pursuant to § 8-107(4)(a) of the Administrative Code of the City of New York and 47 RCNY § 3-03. Such application shall be made in writing to the office of the chairperson of the New York City Commission on Human Rights. The application shall set forth the specific basis for the exemption sought together with any supporting evidence. The chairperson may grant such exemption if he or she determines that the exemption promotes the health, safety or well-being of the public, or prevents physical harm to the property or premises of a place of public accommodation, or undue disruption of the quiet enjoyment of a place of public accommodation and is not inconsistent with the goals and policies of the City Human Rights Law. The decision of the Chairperson shall be final."
+      "text": "The owner, lessee, proprietor, manager, superintendent or agent of a place or provider of public accommodation may additionally make an application for exemption from the prohibition in § 8-107(4)(a) of the Code on making an age-based restriction on access to or services provided by such public accommodation. Such application must be made in writing to the office of the chairperson of the New York City Commission on Human Rights. The application must set forth the specific basis for the exemption sought together with any supporting evidence. The chairperson may grant such exemption if, for example, they determine that the exemption promotes the health, safety or well-being of members of the public, or prevents physical harm to the property or premises of a place of public accommodation, or undue disruption of the quiet enjoyment of a place of public accommodation and is not inconsistent with the goals and policies of the City Human Rights Law. The decision of the Chairperson shall be final."
     }
   ],
   "history": {
     "added": null,
-    "amended": null,
+    "amended": {
+      "type": "city record",
+      "state": false
+    },
     "redesignated": null,
     "repealed": false,
-    "note": ""
+    "events": [
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "state": false
+        }
+      }
+    ],
+    "note": "(Amended City Record 9/30/25, eff. 10/30/26)"
   },
   "references": [
     {
       "code": "administrative code",
       "cite": "8-107"
-    },
-    {
-      "code": "rules",
-      "cite": "3-03"
     }
   ],
   "source": {
     "file": "0-0-0-127670.xml",
     "record_id": "0-0-0-83286",
-    "sequence": 98793,
-    "version": "1880"
+    "sequence": 99282,
+    "version": "3119"
   }
 }

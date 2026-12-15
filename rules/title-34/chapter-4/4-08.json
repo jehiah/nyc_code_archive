@@ -696,7 +696,7 @@
     {
       "level": "paragraph",
       "designator": "1",
-      "text": "Parking of unaltered commercial vehicles prohibited. No person shall stand or park a vehicle with commercial plates in any location unless it has been permanently altered with all seats and rear seat fittings, except the front seats, removed, except that for vehicles designed with a passenger cab and a cargo area separated by a partition, the seating capacity within the cab shall not be considered in determining whether the vehicle is properly altered, and has the name and address of the owner as shown on the registration certificate plainly marked on both sides of the vehicle in letters and numerals not less than three inches in height, in compliance with § 10-127 of the Administrative Code and is also in compliance with paragraph (i) of the definition of commercial vehicle as set forth in 34 RCNY § 4-01."
+      "text": "Parking of unaltered commercial vehicles prohibited. No person shall stand or park a vehicle with commercial plates in any location unless it is a commercial vehicle as defined in 34 RCNY § 4-01."
     },
     {
       "level": "paragraph",
@@ -767,6 +767,11 @@
       "level": "subparagraph",
       "designator": "ii",
       "text": "Commercial parking meter area. Notwithstanding the provisions of subparagraph (i) of this paragraph, where signs are posted regulating the use of the curb by commercial vehicles it shall be unlawful to stand a vehicle in any space on a block unless such vehicle is a \"commercial vehicle\" as defined in 34 RCNY § 4-01(b)(i) or a vehicle with a valid \"combination\" registration from another state, and unless such space is controlled by a parking meter. The maximum time for such metered parking on a single block shall be a total of three hours, unless otherwise indicated by a posted sign. The provisions of subdivision (h) of this section shall apply to commercial vehicles parked at a parking meter pursuant to this paragraph."
+    },
+    {
+      "level": "subparagraph",
+      "designator": "iii",
+      "text": "For-hire vehicles and taxis in commercial parking meter areas. Notwithstanding the provisions of subparagraphs (i) and (ii) of this paragraph, it shall be lawful to stand a for-hire vehicle or a taxi in any space on a block where signs are posted regulating the use of the curb by commercial vehicles, provided such space is controlled by a parking meter. The maximum time for such metered parking on a single block shall be a total of three hours, unless otherwise indicated by a posted sign. The provisions of subdivision (h) of this section shall apply to for-hire vehicles and taxis parked at a parking meter pursuant to this paragraph.*"
     },
     {
       "level": "paragraph",
@@ -2523,18 +2528,19 @@
   ],
   "notes": [
     "* Editor's note: Subsection e. of 72 RCNY § 1-01 provided: \"The program provided for in this section will terminate at the end of the COVID-19 public health emergency, as determined by Order of the Mayor, or on such other date as determined by the Commissioner of Emergency Management or such other person as may be designated to succeed such Commissioner in managing the program provided for in this section\". Executive Order 126, declaring the public health emergency, ended on June 20, 2023.",
+    "* Editor's note: Pursuant to § 4 of the rule published in the City Record on 11/6/2026, eff. 12/6/2026, paragraph (l)(3)(iii) expires and is deemed repealed on July 16, 2028.",
     "* Editor's note: Pursuant to § 7 of the rule published in the City Record on 1/14/2025, eff. 2/13/2025, the rule expires and is deemed repealed on 2/13/2028."
   ],
   "history": {
     "added": null,
     "amended": {
       "type": "city record",
-      "year": 2025,
+      "year": 2026,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2025-04-16",
+    "effective": "2026-12-06",
     "events": [
       {
         "action": "amended",
@@ -2695,9 +2701,19 @@
         },
         "date": "2025-03-17",
         "effective": "2025-04-16"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "city record",
+          "year": 2026,
+          "state": false
+        },
+        "date": "2026-11-06",
+        "effective": "2026-12-06"
       }
     ],
-    "note": "(Amended City Record 10/14/2015, eff. 11/13/2015; amended City Record 3/21/2017, eff. 4/20/2017; amended City Record 9/11/2017, eff. 10/11/2017; amended City Record 7/2/2018, eff. 8/1/2018; amended City Record 5/13/2019, eff. 6/12/2019; amended City Record 5/17/2019, eff. 6/16/2019; amended City Record 2/7/2020, eff. 3/8/2020; amended City Record 6/1/2020, eff. 6/1/2020; amended, City Record 9/21/2020, eff. 9/21/2020; amended City Record 12/20/2021, eff. 1/19/2022; amended City Record 4/25/2022, eff. 5/25/2022; amended City Record 7/18/2022, eff. 8/17/2022; amended City Record 3/21/2023, eff. 4/20/2023; amended City Record 3/27/2024, eff. 4/26/2024; amended City Record 1/14/2025, eff. 2/13/2025*; amended City Record 3/17/2025, eff. 4/16/2025)"
+    "note": "(Amended City Record 10/14/2015, eff. 11/13/2015; amended City Record 3/21/2017, eff. 4/20/2017; amended City Record 9/11/2017, eff. 10/11/2017; amended City Record 7/2/2018, eff. 8/1/2018; amended City Record 5/13/2019, eff. 6/12/2019; amended City Record 5/17/2019, eff. 6/16/2019; amended City Record 2/7/2020, eff. 3/8/2020; amended City Record 6/1/2020, eff. 6/1/2020; amended, City Record 9/21/2020, eff. 9/21/2020; amended City Record 12/20/2021, eff. 1/19/2022; amended City Record 4/25/2022, eff. 5/25/2022; amended City Record 7/18/2022, eff. 8/17/2022; amended City Record 3/21/2023, eff. 4/20/2023; amended City Record 3/27/2024, eff. 4/26/2024; amended City Record 1/14/2025, eff. 2/13/2025*; amended City Record 3/17/2025, eff. 4/16/2025; amended City Record 11/6/2026, eff. 12/6/2026)"
   },
   "references": [
     {
@@ -2727,10 +2743,6 @@
     {
       "code": "administrative code",
       "cite": "10-113"
-    },
-    {
-      "code": "administrative code",
-      "cite": "10-127"
     },
     {
       "code": "rules",
@@ -2764,7 +2776,7 @@
   "source": {
     "file": "0-0-0-102231.xml",
     "record_id": "0-0-0-63770",
-    "sequence": 74543,
+    "sequence": 74989,
     "version": "3"
   }
 }

@@ -30,39 +30,83 @@
     {
       "level": "subdivision",
       "designator": "c",
-      "text": "The youth board shall consist of up to 28 members, appointed by the mayor, 14 of whom shall be appointed upon recommendation of the city council. In making such appointments and recommendations, the mayor and the city council shall make efforts to identify persons who have demonstrated experience with organizations or activities directly concerned with the welfare of youth."
+      "text": "The youth board shall consist of up to 20 members, 10 of whom shall be appointed by the mayor, and 10 of whom shall be appointed by the speaker of the council. In making such appointments and recommendations, the mayor and the speaker of the council shall make best efforts to appoint at least 1 member who resides, works, or has a significant interest in each borough, and shall make best efforts to identify persons who have demonstrated experience with organizations or activities directly concerned with the welfare of youth."
     },
     {
       "level": "subdivision",
       "designator": "d",
-      "text": "The mayor shall designate one of the members of the youth board to be chair."
+      "text": "The mayor shall designate 1 member of the youth board to be chair and the speaker of the council shall designate 1 member of the youth board to be vice chair."
     },
     {
       "level": "subdivision",
       "designator": "e",
-      "text": "The members of the youth board shall serve without compensation."
+      "text": "All appointed members shall serve for a term of 4 years, and no member shall serve for more than 2 terms. The members of the youth board shall serve without compensation. The mayor and the speaker of the council shall appoint members to staggered terms, the terms of which shall be set forth in the bylaws of such board. Upon expiration of the term of a member, such member shall hold over in their position until the appointing official appoints a new member to such position."
     },
     {
       "level": "subdivision",
       "designator": "f",
-      "text": "The youth board shall meet at least quarterly."
+      "text": "The youth board shall:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Meet at least quarterly;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Offer recommendations to the department on matters concerning the welfare of youth; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Submit an annual report on its activities and any policy and legislative recommendations concerning the welfare of youth to the mayor, the commissioner, and the speaker of the council on or before December 31 of each year."
+    },
+    {
+      "level": "subdivision",
+      "designator": "g",
+      "text": "Annually, no later than 90 days after the board submits the report required pursuant to subdivision f of this section, the commissioner shall submit a report to the speaker of the council. Such report shall:"
+    },
+    {
+      "level": "paragraph",
+      "designator": "1",
+      "text": "Detail the actions of the board over the previous year;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "2",
+      "text": "Append the recommendations submitted by the board pursuant to subdivision f of this section;"
+    },
+    {
+      "level": "paragraph",
+      "designator": "3",
+      "text": "Include responses to such recommendations, as deemed appropriate by the commissioner; and"
+    },
+    {
+      "level": "paragraph",
+      "designator": "4",
+      "text": "Be posted on the agency website."
+    },
+    {
+      "level": "subdivision",
+      "designator": "h",
+      "text": "The commissioner shall maintain on the department’s website and regularly update a list of all members appointed to serve on the youth board, including information about the term of each member, the appointing official of such member, and any additional information deemed relevant by the commissioner."
     }
   ],
   "notes": [
-    "Editor's note: this section has been amended by L.L. 2026/076, 3/27/2026, eff. 9/23/2026.",
     "Editor's note: For related unconsolidated provisions, see Administrative Code Appendix A at L.L. 1989/018 and L.L. 1996/081."
   ],
   "history": {
     "added": null,
     "amended": {
       "type": "local law",
-      "year": 2025,
-      "number": 32,
+      "year": 2026,
+      "number": 76,
       "state": false
     },
     "redesignated": null,
     "repealed": false,
-    "effective": "2025-03-29",
+    "effective": "2026-09-23",
     "events": [
       {
         "action": "amended",
@@ -74,21 +118,25 @@
         },
         "date": "2025-03-29",
         "effective": "2025-03-29"
+      },
+      {
+        "action": "amended",
+        "law": {
+          "type": "local law",
+          "year": 2026,
+          "number": 76,
+          "state": false
+        },
+        "date": "2026-03-27",
+        "effective": "2026-09-23"
       }
     ],
-    "note": "(Am. L.L. 2025/032, 3/29/2025, eff. 3/29/2025)"
+    "note": "(Am. L.L. 2025/032, 3/29/2025, eff. 3/29/2025; Am. L.L. 2026/076, 3/27/2026, eff. 9/23/2026)"
   },
-  "references": [
-    {
-      "code": "external",
-      "cite": "",
-      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7824620&GUID=82610FD7-5216-4996-A8C3-FC130D1930AD&Options=ID%7cText%7c&Search="
-    }
-  ],
   "source": {
     "file": "0-0-0-6825.xml",
     "record_id": "0-0-0-6580",
-    "sequence": 3632,
+    "sequence": 3650,
     "version": "685"
   }
 }
